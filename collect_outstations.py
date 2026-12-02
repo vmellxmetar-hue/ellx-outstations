@@ -1,0 +1,76 @@
+import argparse, json, re, urllib.request, urllib.parse
+from pathlib import Path
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from reference_taf import resolve
+UTC=timezone.utc
+AIRPORTS=('EDDB','EDDM','EFRO','GVAC','OMDW')
+ROOT=Path('docs/outstations')
+class Reports(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.active=False; self.parts=[]; self.reports=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=='pre': self.active=True; self.parts=[]
+    def handle_data(self,data):
+        if self.active: self.parts.append(data)
+    def handle_endtag(self,tag):
+        if tag=='pre' and self.active:
+            self.reports.append(' '.join(''.join(self.parts).strip().rstrip('=').split())); self.active=False
+
+def parse_tafs(html,base):
+    p=Reports(); p.feed(html); result={a:[] for a in AIRPORTS}
+    for raw in p.reports:
+        m=re.match(r'TAF\s+(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
+        if not m:
+            if raw.startswith('TAF '): print('Unsupported TAF:',raw)
+            continue
+        a,d,h,mi,sd,sh,ed,eh=m.groups()
+        if a not in result: continue
+        issue=resolve(base,d,h,mi); start=resolve(issue,sd,sh); end=resolve(start,ed,eh)
+        if not timedelta(0)<end-start<=timedelta(hours=72): raise ValueError(raw)
+        result[a].append(dict(issue=issue.isoformat(),start=start.isoformat(),end=end.isoformat(),raw=raw))
+    return result
+
+def get(url,params):
+    req=urllib.request.Request(url+'?'+urllib.parse.urlencode(params),headers={'User-Agent':'ELLX-outstation-pilot/1.0'})
+    with urllib.request.urlopen(req,timeout=90) as r: return r.read().decode('utf-8-sig')
+
+def merge(a,name,rows,keys):
+    if not rows: print(a,name,'NO REPORTS — archive unchanged'); return
+    p=ROOT/a/name; p.parent.mkdir(parents=True,exist_ok=True)
+    old=json.loads(p.read_text()) if p.exists() else []
+    k=lambda r:tuple(r[x] for x in keys)
+    merged={k(r):r for r in old}; merged.update({k(r):r for r in rows})
+    tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(sorted(merged.values(),key=k),indent=2)+'\n'); tmp.replace(p)
+    print(a,name,len(rows),'received;',len(merged),'archived')
+
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument('--sample',type=Path); ap.add_argument('--source', choices=['metar','taf','both'], default='both'); args=ap.parse_args()
+    now=datetime.now(UTC)
+    failures=[]
+    if args.source in ('taf','both'):
+        try:
+            if args.sample:
+                now=datetime(2026,12,1,18,59,tzinfo=UTC); html=args.sample.read_text()
+            else:
+                begin=now-timedelta(hours=24)
+                html=get('https://www.ogimet.com/display_metars2.php',dict(lang='en',lugar=','.join(AIRPORTS),tipo='ALL',ord='REV',nil='SI',fmt='html',ano=begin.year,mes=begin.month,day=begin.day,hora=begin.hour,anof=now.year,mesf=now.month,dayf=now.day,horaf=now.hour,minf=now.minute,send='send'))
+            parsed=parse_tafs(html,now)
+            if not any(parsed.values()): raise ValueError('No valid TAF reports')
+            for a,rows in parsed.items(): merge(a,'taf_archive.json',rows,('issue','raw'))
+        except Exception as e:
+            print('TAF failed:',e); failures.append('TAF')
+    if not args.sample and args.source in ('metar','both'):
+        try:
+            incoming=json.loads(get('https://aviationweather.gov/api/data/metar',dict(ids=','.join(AIRPORTS),format='json',hours=24)))
+            for a in AIRPORTS:
+                rows=[]
+                for x in incoming:
+                    if x.get('icaoId')!=a or not x.get('rawOb') or x.get('obsTime') is None: continue
+                    t=x['obsTime']; t=datetime.fromtimestamp(t,UTC) if isinstance(t,(int,float)) else datetime.fromisoformat(t.replace('Z','+00:00')).astimezone(UTC)
+                    rows.append(dict(utc=t.isoformat(),metar=x['rawOb'],temperature_c=x.get('temp'),wind_kt=x.get('wspd'),visibility=x.get('visib'),qnh_hpa=x.get('altim')))
+                merge(a,'archive.json',rows,('utc','metar'))
+        except Exception as e:
+            print('METAR failed:',e); failures.append('METAR')
+    if failures: raise SystemExit('Failed sources: '+', '.join(failures))
+if __name__=='__main__': main()
