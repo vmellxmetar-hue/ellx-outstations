@@ -430,5 +430,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-02T18:50:00+00:00",
+    "metar": "METAR EFRO 021850Z AUTO 18008KT 9999 -SHRA OVC003 01/01 Q1003 REDZ",
+    "temperature_c": 1,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-02T19:20:00+00:00",
+    "metar": "METAR EFRO 021920Z AUTO 19008KT 4600 BR OVC002 01/01 Q1003 REDZ",
+    "temperature_c": 1,
+    "wind_kt": 8,
+    "visibility": 2.86,
+    "qnh_hpa": 1003
   }
 ]

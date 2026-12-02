@@ -174,5 +174,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-02T18:50:00+00:00",
+    "metar": "METAR EFHK 021850Z 21014KT 9000 -RADZ FEW004 BKN006 07/06 Q1014 TEMPO 4000 -DZ BKN004",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": 5.59,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-02T19:20:00+00:00",
+    "metar": "METAR EFHK 021920Z 21013KT 7000 -RADZ FEW004 BKN006 07/06 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 7,
+    "wind_kt": 13,
+    "visibility": 4.35,
+    "qnh_hpa": 1013
   }
 ]
