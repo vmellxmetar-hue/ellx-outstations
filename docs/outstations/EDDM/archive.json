@@ -1,0 +1,370 @@
+[
+  {
+    "utc": "2026-12-01T15:50:00+00:00",
+    "metar": "METAR EDDM 011550Z AUTO 13007KT 4900 BR OVC003 M02/M03 Q1029 BECMG 2500",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 3.04,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T16:20:00+00:00",
+    "metar": "METAR EDDM 011620Z AUTO 13006KT 100V170 5000 BR OVC003 M03/M04 Q1029 TEMPO 2500 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T16:50:00+00:00",
+    "metar": "METAR EDDM 011650Z AUTO 08004KT 040V110 4600 1900 BR OVC003 M03/M03 Q1029 TEMPO 2500 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 2.86,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T17:20:00+00:00",
+    "metar": "METAR EDDM 011720Z AUTO 13006KT 5000 1900 BR OVC003 M02/M03 Q1029 TEMPO 2500 OVC001",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T17:50:00+00:00",
+    "metar": "METAR EDDM 011750Z AUTO 13006KT 090V150 5000 BR OVC003 M03/M04 Q1029 TEMPO 2500 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T18:20:00+00:00",
+    "metar": "METAR EDDM 011820Z AUTO 10007KT 4600 BR OVC004 M03/M03 Q1029 TEMPO 2500 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 7,
+    "visibility": 2.86,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T18:50:00+00:00",
+    "metar": "METAR EDDM 011850Z AUTO 08006KT 4300 BR OVC003 M03/M03 Q1029 TEMPO 2500 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 2.67,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T19:20:00+00:00",
+    "metar": "METAR EDDM 011920Z AUTO 09007KT 2600 BR OVC003 M03/M04 Q1029 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 7,
+    "visibility": 1.62,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-01T19:50:00+00:00",
+    "metar": "METAR EDDM 011950Z AUTO 08006KT 2500 BR OVC002 M03/M04 Q1030 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 1.55,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T20:20:00+00:00",
+    "metar": "METAR EDDM 012020Z AUTO 07003KT 040V110 2500 BR OVC003 M03/M04 Q1030 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.55,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T20:50:00+00:00",
+    "metar": "METAR EDDM 012050Z AUTO 08006KT 2500 BR OVC002 M03/M04 Q1030 TEMPO -FZDZ BKN001",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 1.55,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T21:20:00+00:00",
+    "metar": "METAR EDDM 012120Z AUTO 06004KT 2600 BR OVC002 M03/M04 Q1030 TEMPO -FZDZ BKN001",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 1.62,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T21:50:00+00:00",
+    "metar": "METAR EDDM 012150Z AUTO 05005KT 030V090 2000 BR OVC002 M03/M04 Q1030 TEMPO 1200 BKN001",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T22:20:00+00:00",
+    "metar": "METAR EDDM 012220Z AUTO 08004KT 040V110 1600 1300 R08L/1700N R08R/P2000N BR OVC002 M03/M03 Q1030 BECMG OVC001",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 0.99,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T22:50:00+00:00",
+    "metar": "METAR EDDM 012250Z AUTO 08004KT 1500 1400 R08L/1900N R08R/1800N BR OVC002 M03/M03 Q1030 TEMPO 1200 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 0.93,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T23:20:00+00:00",
+    "metar": "METAR EDDM 012320Z AUTO 07005KT 1500 1400 R08L/1700N R08R/1900N BR OVC002 M03/M03 Q1030 TEMPO 1200 OVC001",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 0.93,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-01T23:50:00+00:00",
+    "metar": "METAR EDDM 012350Z AUTO 06004KT 1600 1300 R08L/1600N R08R/1900N BR OVC001 M03/M03 Q1031 REFZDZ TEMPO 1200 -FZDZ",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 0.99,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T00:20:00+00:00",
+    "metar": "METAR EDDM 020020Z AUTO 06005KT 1300 R08L/1700U R08R/1700D BR OVC001 M03/M03 Q1031 TEMPO 1200 -FZDZ",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 0.81,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T00:50:00+00:00",
+    "metar": "METAR EDDM 020050Z AUTO 07004KT 040V100 1500 1300 R08L/P2000N R08R/1800N BR OVC001 M03/M03 Q1031 TEMPO 2000",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 0.93,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T01:20:00+00:00",
+    "metar": "METAR EDDM 020120Z AUTO 06005KT 1500 1300 R08L/P2000N R08R/P2000N BR OVC001 M03/M03 Q1031",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 0.93,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T01:50:00+00:00",
+    "metar": "METAR EDDM 020150Z AUTO 04004KT 1700 BR OVC001 M03/M03 Q1031 TEMPO 1200",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 1.06,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T02:20:00+00:00",
+    "metar": "METAR EDDM 020220Z AUTO 06004KT 030V090 1700 BR OVC001 M03/M03 Q1031 TEMPO 1200",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 1.06,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T02:50:00+00:00",
+    "metar": "METAR EDDM 020250Z AUTO 05004KT 030V090 1800 BR OVC001 M03/M03 Q1031 TEMPO 1200",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 1.12,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T03:20:00+00:00",
+    "metar": "METAR EDDM 020320Z AUTO 06004KT 030V090 1900 BR OVC002 M02/M03 Q1031 TEMPO 1200",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 1.18,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T03:50:00+00:00",
+    "metar": "METAR EDDM 020350Z AUTO 06003KT 2000 BR OVC002 M03/M03 Q1031 TEMPO 1200",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T04:20:00+00:00",
+    "metar": "METAR EDDM 020420Z AUTO 10006KT 2600 BR OVC002 M03/M03 Q1031 TEMPO 3000",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 1.62,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T04:50:00+00:00",
+    "metar": "METAR EDDM 020450Z AUTO 09005KT 050V110 3100 BR BKN002 M03/M03 Q1031 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 1.93,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T05:20:00+00:00",
+    "metar": "METAR EDDM 020520Z AUTO 09005KT 3300 BR OVC003 M03/M03 Q1031 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 2.05,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T05:50:00+00:00",
+    "metar": "METAR EDDM 020550Z AUTO 09004KT 3300 BR OVC003 M02/M03 Q1031 REFZDZ TEMPO -FZDZ",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 2.05,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T06:20:00+00:00",
+    "metar": "METAR EDDM 020620Z AUTO 08005KT 3200 BR OVC003 M02/M03 Q1031 REFZDZ TEMPO 2000 -FZDZ",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 1.99,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T06:50:00+00:00",
+    "metar": "METAR EDDM 020650Z AUTO 06004KT 2800 BR BKN003 M02/M03 Q1031 TEMPO -FZDZ",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 1.74,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T07:20:00+00:00",
+    "metar": "METAR EDDM 020720Z AUTO 07004KT 2500 BR BKN003 M02/M03 Q1031 TEMPO -FZDZ OVC003",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 1.55,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T07:50:00+00:00",
+    "metar": "METAR EDDM 020750Z AUTO 08005KT 2300 BR BKN003 M02/M03 Q1031 BECMG 3000",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 1.43,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T08:20:00+00:00",
+    "metar": "METAR EDDM 020820Z AUTO 09006KT 2200 BR OVC003 M02/M03 Q1032 BECMG 3000",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 1.37,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T08:50:00+00:00",
+    "metar": "METAR EDDM 020850Z AUTO 09006KT 2300 BR OVC003 M02/M03 Q1032 TEMPO 3000",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 1.43,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T09:20:00+00:00",
+    "metar": "METAR EDDM 020920Z AUTO 10006KT 2700 BR OVC003 M02/M03 Q1032 BECMG 3000",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 1.68,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T09:50:00+00:00",
+    "metar": "METAR EDDM 020950Z AUTO 09005KT 3000 BR BKN003 OVC010 M02/M02 Q1032 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T10:20:00+00:00",
+    "metar": "METAR EDDM 021020Z AUTO 09005KT 3300 BR OVC003 OVC010 M01/M02 Q1031 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 2.05,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T10:50:00+00:00",
+    "metar": "METAR EDDM 021050Z AUTO 08004KT 050V110 3300 BR OVC003 M01/M02 Q1031 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": 2.05,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T11:20:00+00:00",
+    "metar": "METAR EDDM 021120Z AUTO 07005KT 3200 BR OVC003 M01/M02 Q1031 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 1.99,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T11:50:00+00:00",
+    "metar": "METAR EDDM 021150Z AUTO 07005KT 3200 BR OVC003 M01/M01 Q1031 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 1.99,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T12:20:00+00:00",
+    "metar": "METAR EDDM 021220Z AUTO 07004KT 040V100 3100 BR OVC003 M00/M01 Q1031 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 1.93,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T12:50:00+00:00",
+    "metar": "METAR EDDM 021250Z AUTO 07004KT 2800 BR OVC004 00/M01 Q1031 BECMG 3500",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 1.74,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T13:20:00+00:00",
+    "metar": "METAR EDDM 021320Z AUTO 08004KT 5000 BR OVC005 01/M01 Q1031 TEMPO 4000 OVC004",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T13:50:00+00:00",
+    "metar": "METAR EDDM 021350Z AUTO 11007KT 8000 OVC005 00/M01 Q1031 TEMPO OVC004",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T14:20:00+00:00",
+    "metar": "METAR EDDM 021420Z AUTO 11007KT 4900 BR OVC004 M00/M01 Q1031 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 3.04,
+    "qnh_hpa": 1031
+  }
+]

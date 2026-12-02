@@ -1,0 +1,370 @@
+[
+  {
+    "utc": "2026-12-01T15:50:00+00:00",
+    "metar": "METAR EFRO 011550Z AUTO 12008KT 1200 R21/2000N -FZRA VV002 M00/M01 Q1012 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.75,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T16:20:00+00:00",
+    "metar": "METAR EFRO 011620Z AUTO 12008KT 080V150 0750 R21/1100N FZFG VV002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.47,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T16:50:00+00:00",
+    "metar": "METAR EFRO 011650Z AUTO 13006KT 0900 R21/1700D FZFG VV002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 0.56,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T17:20:00+00:00",
+    "metar": "METAR EFRO 011720Z AUTO 12006KT 0700 R21/1400N FZFG VV002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 0.43,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T17:50:00+00:00",
+    "metar": "METAR EFRO 011750Z AUTO 15007KT 1100 0650 R21/1800D BCFG VV002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 0.68,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T18:20:00+00:00",
+    "metar": "METAR EFRO 011820Z AUTO 16008KT 3100 1100 R21/1900U -FZDZ VV002 M00/M00 Q1012 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 1.93,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T18:50:00+00:00",
+    "metar": "METAR EFRO 011850Z AUTO 15007KT 120V210 1600 1400 R21/1900D BCFG VV002 M00/M00 Q1012 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 0.99,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T19:20:00+00:00",
+    "metar": "METAR EFRO 011920Z AUTO 14007KT 2000 1100 R21/2000N BCFG OVC002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T19:50:00+00:00",
+    "metar": "METAR EFRO 011950Z AUTO 16007KT 9999 OVC002 M00/M00 Q1012 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T20:20:00+00:00",
+    "metar": "METAR EFRO 012020Z AUTO 18006KT 9000 3100 OVC002 M00/M00 Q1013 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 5.59,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-01T20:50:00+00:00",
+    "metar": "METAR EFRO 012050Z AUTO 15005KT 120V180 6000 FZDZ OVC002 M00/M00 Q1013",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-01T21:20:00+00:00",
+    "metar": "METAR EFRO 012120Z AUTO 15005KT 3800 -FZDZ OVC002 M00/M00 Q1013",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 2.36,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-01T21:50:00+00:00",
+    "metar": "METAR EFRO 012150Z AUTO 15006KT 120V180 2600 -FZRA OVC002 M00/M00 Q1013",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 1.62,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-01T22:20:00+00:00",
+    "metar": "METAR EFRO 012220Z AUTO 13007KT 3400 -SHSN OVC002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 2.11,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T22:50:00+00:00",
+    "metar": "METAR EFRO 012250Z AUTO 14007KT 2000 1200 R21/2000N BCFG OVC002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T23:20:00+00:00",
+    "metar": "METAR EFRO 012320Z AUTO 14007KT 1300 R21/1800D BCFG VV003 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 0.81,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-01T23:50:00+00:00",
+    "metar": "METAR EFRO 012350Z AUTO 14007KT 1700 1300 R21/2000N BCFG OVC002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 1.06,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-02T00:20:00+00:00",
+    "metar": "METAR EFRO 020020Z AUTO 15008KT 1600 1200 R21/2000N BR OVC002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.99,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-02T00:50:00+00:00",
+    "metar": "METAR EFRO 020050Z AUTO 15008KT 2000 BCFG OVC002 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 1.24,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-02T01:20:00+00:00",
+    "metar": "METAR EFRO 020120Z AUTO 14009KT 1600 1100 R21/1700U BCFG VV003 M00/M00 Q1012 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": 0.99,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-02T01:50:00+00:00",
+    "metar": "METAR EFRO 020150Z AUTO 15008KT 1600 -FZDZ VV003 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.99,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-02T02:20:00+00:00",
+    "metar": "METAR EFRO 020220Z AUTO 15008KT 1800 BCFG VV003 M00/M00 Q1012",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 1.12,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-02T02:50:00+00:00",
+    "metar": "METAR EFRO 020250Z AUTO 14009KT 1500 1300 R21/1900D FZDZ VV003 M00/M00 Q1011 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": 0.93,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-02T03:20:00+00:00",
+    "metar": "METAR EFRO 020320Z AUTO 15009KT 120V180 1500 1300 R21/1800U BCFG VV003 M00/M00 Q1011",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": 0.93,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-02T03:50:00+00:00",
+    "metar": "METAR EFRO 020350Z AUTO 15007KT 120V180 1700 1400 R21/1900N BCFG VV003 M00/M00 Q1011",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 1.06,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-02T04:20:00+00:00",
+    "metar": "METAR EFRO 020420Z AUTO 15007KT 120V180 1600 BCFG VV003 M00/M00 Q1011",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 0.99,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-02T04:50:00+00:00",
+    "metar": "METAR EFRO 020450Z AUTO 15008KT 1600 BCFG VV003 M00/M00 Q1011 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.99,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-02T05:20:00+00:00",
+    "metar": "METAR EFRO 020520Z AUTO 15008KT 120V180 1500 1300 R21/1800U BCFG VV003 M00/M00 Q1010 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.93,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-02T05:50:00+00:00",
+    "metar": "METAR EFRO 020550Z AUTO 15008KT 120V180 1600 -FZRA VV003 M00/M00 Q1010",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 0.99,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-02T06:20:00+00:00",
+    "metar": "METAR EFRO 020620Z AUTO 16009KT 130V190 1700 BCFG VV004 M00/M00 Q1010 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": 1.06,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-02T06:50:00+00:00",
+    "metar": "METAR EFRO 020650Z AUTO 16009KT 2100 BCFG VV004 M00/M00 Q1010",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": 1.3,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-02T07:20:00+00:00",
+    "metar": "METAR EFRO 020720Z AUTO 16010KT 120V180 1900 FZDZ VV003 M00/M00 Q1009 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": 1.18,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-02T07:50:00+00:00",
+    "metar": "METAR EFRO 020750Z AUTO 15011KT 120V180 2400 BR VV004 M00/M00 Q1009 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": 1.49,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-02T08:20:00+00:00",
+    "metar": "METAR EFRO 020820Z AUTO 15011KT 120V180 1900 -FZRA OVC002 M00/M00 Q1009 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": 1.18,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-02T08:50:00+00:00",
+    "metar": "METAR EFRO 020850Z AUTO 15012KT 2300 -FZRA OVC002 M00/M00 Q1008 REFZDZ",
+    "temperature_c": 0,
+    "wind_kt": 12,
+    "visibility": 1.43,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-02T09:20:00+00:00",
+    "metar": "METAR EFRO 020920Z AUTO 15012KT 1800 -FZRA OVC002 M00/M00 Q1008",
+    "temperature_c": 0,
+    "wind_kt": 12,
+    "visibility": 1.12,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-02T09:50:00+00:00",
+    "metar": "METAR EFRO 020950Z AUTO 16013KT 2200 BR OVC002 M00/M00 Q1008 REFZRA",
+    "temperature_c": 0,
+    "wind_kt": 13,
+    "visibility": 1.37,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-02T10:20:00+00:00",
+    "metar": "METAR EFRO 021020Z AUTO 16011KT 3300 -FZRA OVC002 M00/M00 Q1007",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": 2.05,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-02T10:50:00+00:00",
+    "metar": "METAR EFRO 021050Z AUTO 15012KT 2200 -FZRA OVC002 M00/M00 Q1007",
+    "temperature_c": 0,
+    "wind_kt": 12,
+    "visibility": 1.37,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-02T11:20:00+00:00",
+    "metar": "METAR EFRO 021120Z AUTO 16013KT 2200 -FZRA OVC002 M00/M00 Q1006",
+    "temperature_c": 0,
+    "wind_kt": 13,
+    "visibility": 1.37,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-02T11:50:00+00:00",
+    "metar": "METAR EFRO 021150Z AUTO 16014KT 2900 -SHRA VV005 00/M00 Q1006",
+    "temperature_c": 0,
+    "wind_kt": 14,
+    "visibility": 1.8,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-02T12:20:00+00:00",
+    "metar": "METAR EFRO 021220Z AUTO 15013KT 3900 -SHRA OVC003 00/00 Q1006 REDZ",
+    "temperature_c": 0,
+    "wind_kt": 13,
+    "visibility": 2.42,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-02T12:50:00+00:00",
+    "metar": "METAR EFRO 021250Z AUTO 16013KT 5000 -SHRA OVC002 00/00 Q1005 REDZ",
+    "temperature_c": 0,
+    "wind_kt": 13,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-02T13:20:00+00:00",
+    "metar": "METAR EFRO 021320Z AUTO 16012KT 5000 -SHRA VV005 00/00 Q1005 REDZ",
+    "temperature_c": 0,
+    "wind_kt": 12,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-02T13:50:00+00:00",
+    "metar": "METAR EFRO 021350Z AUTO 16012KT 6000 -SHRA VV005 00/00 Q1005 REDZ",
+    "temperature_c": 0,
+    "wind_kt": 12,
+    "visibility": 3.73,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-02T14:20:00+00:00",
+    "metar": "METAR EFRO 021420Z AUTO 16011KT 6000 DZ OVC003 00/00 Q1004",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1004
+  }
+]
