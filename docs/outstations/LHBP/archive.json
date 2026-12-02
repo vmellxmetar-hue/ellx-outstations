@@ -230,5 +230,21 @@
     "wind_kt": 6,
     "visibility": 3.73,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-02T22:00:00+00:00",
+    "metar": "METAR LHBP 022200Z 25006KT 220V280 6000 OVC008 M05/M07 Q1037 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-02T22:30:00+00:00",
+    "metar": "METAR LHBP 022230Z 27005KT 220V290 6000 OVC008 M05/M07 Q1037 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1037
   }
 ]

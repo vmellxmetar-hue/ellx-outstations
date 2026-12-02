@@ -230,5 +230,21 @@
     "wind_kt": 3,
     "visibility": 1.43,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T22:00:00+00:00",
+    "metar": "METAR EPKK 022200Z 20002KT 2500 BR NSC M12/M13 Q1032",
+    "temperature_c": -12,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T22:30:00+00:00",
+    "metar": "METAR EPKK 022230Z VRB01KT 2300 BR NSC M11/M12 Q1032",
+    "temperature_c": -11,
+    "wind_kt": 1,
+    "visibility": 1.43,
+    "qnh_hpa": 1032
   }
 ]

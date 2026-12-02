@@ -230,5 +230,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-02T21:50:00+00:00",
+    "metar": "METAR ENGM 022150Z 23005KT CAVOK 00/M02 Q1019 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-02T22:20:00+00:00",
+    "metar": "METAR ENGM 022220Z VRB02KT CAVOK M00/M02 Q1019",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
