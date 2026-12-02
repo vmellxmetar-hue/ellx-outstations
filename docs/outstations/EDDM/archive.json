@@ -446,5 +446,21 @@
     "wind_kt": 6,
     "visibility": 1.43,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T19:50:00+00:00",
+    "metar": "METAR EDDM 021950Z AUTO 14007KT 1700 BR OVC002 M02/M02 Q1032 BECMG 1000 OVC001",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 1.06,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T20:20:00+00:00",
+    "metar": "METAR EDDM 022020Z AUTO 13005KT 100V170 1800 1100 R08L/P2000N R08R/1300N BR OVC001 M02/M02 Q1032 BECMG 0600 FZFG",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 1.12,
+    "qnh_hpa": 1032
   }
 ]

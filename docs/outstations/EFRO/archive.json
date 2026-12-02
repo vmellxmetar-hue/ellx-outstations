@@ -446,5 +446,21 @@
     "wind_kt": 8,
     "visibility": 2.86,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-02T19:50:00+00:00",
+    "metar": "METAR EFRO 021950Z AUTO 21007KT 4500 -DZ OVC002 01/01 Q1003",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": 2.8,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-02T20:20:00+00:00",
+    "metar": "METAR EFRO 022020Z AUTO 22005KT 1200 R21/2000N BR VV004 01/01 Q1003",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.75,
+    "qnh_hpa": 1003
   }
 ]

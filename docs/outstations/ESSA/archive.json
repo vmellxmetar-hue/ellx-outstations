@@ -190,5 +190,21 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T19:50:00+00:00",
+    "metar": "METAR ESSA 021950Z 23009KT 5000 DZ OVC004 05/05 Q1013 TEMPO 4000 BKN006",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T20:20:00+00:00",
+    "metar": "METAR ESSA 022020Z 23008KT 4500 DZ OVC004 05/05 Q1013 TEMPO 5000 BKN006",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": 2.8,
+    "qnh_hpa": 1013
   }
 ]

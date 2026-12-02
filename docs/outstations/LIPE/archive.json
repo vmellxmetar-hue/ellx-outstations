@@ -198,5 +198,21 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T19:50:00+00:00",
+    "metar": "METAR LIPE 021950Z 21004KT 8000 NSC 00/M02 Q1032",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T20:20:00+00:00",
+    "metar": "METAR LIPE 022020Z 22003KT 8000 NSC M00/M02 Q1032",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1032
   }
 ]
