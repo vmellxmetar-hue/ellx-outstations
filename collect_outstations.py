@@ -51,10 +51,15 @@ def main():
     if args.source in ('taf','both'):
         try:
             if args.sample:
-                now=datetime(2026,12,1,18,59,tzinfo=UTC); html=args.sample.read_text()
+                html=args.sample.read_text()
+                stamp=re.search(r'Query made at (\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2}) UTC',html)
+                if not stamp: raise ValueError('Sample query timestamp missing')
+                now=datetime.strptime(stamp.group(1),'%m/%d/%Y %H:%M:%S').replace(tzinfo=UTC)
             else:
+                now=now.replace(minute=0,second=0,microsecond=0)
                 begin=now-timedelta(hours=24)
-                html=get('https://www.ogimet.com/display_metars2.php',dict(lang='en',lugar=','.join(AIRPORTS),tipo='ALL',ord='REV',nil='SI',fmt='html',ano=begin.year,mes=begin.month,day=begin.day,hora=begin.hour,anof=now.year,mesf=now.month,dayf=now.day,horaf=now.hour,minf=now.minute,send='send'))
+                html=get('https://www.ogimet.com/display_metars2.php',dict(lang='en',lugar=','.join(AIRPORTS),tipo='ALL',ord='REV',nil='SI',fmt='html',ano=begin.strftime("%Y"),mes=begin.strftime("%m"),day=begin.strftime("%d"),hora=begin.strftime("%H"),anof=now.strftime("%Y"),mesf=now.strftime("%m"),dayf=now.strftime("%d"),horaf=now.strftime("%H"),minf=now.strftime("%M"),send='send'))
+            if re.search(r"Bad date argument",html,re.I): raise ValueError("Ogimet: Bad date argument")
             parsed=parse_tafs(html,now)
             if not any(parsed.values()): raise ValueError('No valid TAF reports')
             for a,rows in parsed.items(): merge(a,'taf_archive.json',rows,('issue','raw'))
