@@ -1,0 +1,35 @@
+name: Collect outstation weather
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: outstation-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Collect METARs
+        id: metar
+        continue-on-error: true
+        run: python collect_outstations.py --source metar
+      - name: Collect TAFs
+        id: taf
+        continue-on-error: true
+        run: python collect_outstations.py --source taf
+      - name: Save archives
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/outstations
+          git diff --cached --quiet || (git commit -m 'Update outstation archives' && git push)
+      - name: Check collection outcomes
+        if: steps.metar.outcome != 'success' || steps.taf.outcome != 'success'
+        run: exit 1
