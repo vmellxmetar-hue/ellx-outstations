@@ -462,5 +462,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-02T20:50:00+00:00",
+    "metar": "METAR EDDB 022050Z AUTO 22007KT 9999 OVC015 03/01 Q1029 TEMPO BKN014",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-02T21:20:00+00:00",
+    "metar": "METAR EDDB 022120Z AUTO 20006KT 9999 BKN014 OVC022 03/01 Q1029 BECMG BKN020",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

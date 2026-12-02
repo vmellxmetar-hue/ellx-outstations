@@ -462,5 +462,21 @@
     "wind_kt": 5,
     "visibility": 0.75,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-02T20:50:00+00:00",
+    "metar": "METAR EFRO 022050Z AUTO 23005KT 0750 R21/1600D FG VV004 01/01 Q1003",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.47,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-02T21:20:00+00:00",
+    "metar": "METAR EFRO 022120Z AUTO 23006KT 0800 0750 R21/0900N FG VV002 01/01 Q1004",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": 0.5,
+    "qnh_hpa": 1004
   }
 ]
