@@ -238,5 +238,21 @@
     "wind_kt": 5,
     "visibility": 1.86,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-02T22:50:00+00:00",
+    "metar": "METAR ESSA 022250Z 26004KT 4000 DZ VV004 06/05 Q1014 TEMPO 5000 BKN006",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-02T23:20:00+00:00",
+    "metar": "METAR ESSA 022320Z 29007KT 7000 -DZ VV004 06/05 Q1015 BECMG BKN010",
+    "temperature_c": 6,
+    "wind_kt": 7,
+    "visibility": 4.35,
+    "qnh_hpa": 1015
   }
 ]

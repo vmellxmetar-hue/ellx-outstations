@@ -238,5 +238,21 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-02T22:50:00+00:00",
+    "metar": "METAR EKCH 022250Z AUTO 26005KT 8000 SCT068/// BKN120/// 06/06 Q1026 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-02T23:20:00+00:00",
+    "metar": "METAR EKCH 022320Z AUTO 27006KT 9999 FEW009/// BKN120/// 06/06 Q1026 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
