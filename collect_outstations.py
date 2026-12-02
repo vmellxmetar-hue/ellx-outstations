@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from reference_taf import resolve
 UTC=timezone.utc
-AIRPORTS=('EDDB','EDDM','EFRO','GVAC','OMDW')
+AIRPORTS=('EDDB','EDDM','EFRO','GVAC','OMDW','EFHK','ENGM','ESSA','EKCH','EDDH','LKPR','EPKK','LHBP','LOWW','LJLJ','LROP','LIMC','LIPZ','LIPE')
 ROOT=Path('docs/outstations')
 class Reports(HTMLParser):
     def __init__(self):
@@ -20,7 +20,7 @@ class Reports(HTMLParser):
 def parse_tafs(html,base):
     p=Reports(); p.feed(html); result={a:[] for a in AIRPORTS}
     for raw in p.reports:
-        m=re.match(r'TAF\s+(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
+        m=re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
         if not m:
             if raw.startswith('TAF '): print('Unsupported TAF:',raw)
             continue
@@ -32,7 +32,7 @@ def parse_tafs(html,base):
     return result
 
 def get(url,params):
-    req=urllib.request.Request(url+'?'+urllib.parse.urlencode(params),headers={'User-Agent':'ELLX-outstation-pilot/1.0'})
+    req=urllib.request.Request(url+'?'+urllib.parse.urlencode(params),headers={'User-Agent':'ELLX-outstations/18.0'})
     with urllib.request.urlopen(req,timeout=90) as r: return r.read().decode('utf-8-sig')
 
 def merge(a,name,rows,keys):
@@ -63,11 +63,15 @@ def main():
             parsed=parse_tafs(html,now)
             if not any(parsed.values()): raise ValueError('No valid TAF reports')
             for a,rows in parsed.items(): merge(a,'taf_archive.json',rows,('issue','raw'))
+            missing=[a for a,rows in parsed.items() if not rows]
+            print(f'TAF coverage: {len(AIRPORTS)-len(missing)}/{len(AIRPORTS)}')
+            if missing: raise ValueError('Missing TAF airports: '+', '.join(missing))
         except Exception as e:
             print('TAF failed:',e); failures.append('TAF')
     if not args.sample and args.source in ('metar','both'):
         try:
             incoming=json.loads(get('https://aviationweather.gov/api/data/metar',dict(ids=','.join(AIRPORTS),format='json',hours=24)))
+            missing=[]
             for a in AIRPORTS:
                 rows=[]
                 for x in incoming:
@@ -75,6 +79,9 @@ def main():
                     t=x['obsTime']; t=datetime.fromtimestamp(t,UTC) if isinstance(t,(int,float)) else datetime.fromisoformat(t.replace('Z','+00:00')).astimezone(UTC)
                     rows.append(dict(utc=t.isoformat(),metar=x['rawOb'],temperature_c=x.get('temp'),wind_kt=x.get('wspd'),visibility=x.get('visib'),qnh_hpa=x.get('altim')))
                 merge(a,'archive.json',rows,('utc','metar'))
+                if not rows: missing.append(a)
+            print(f'METAR coverage: {len(AIRPORTS)-len(missing)}/{len(AIRPORTS)}')
+            if missing: raise ValueError('Missing METAR airports: '+', '.join(missing))
         except Exception as e:
             print('METAR failed:',e); failures.append('METAR')
     if failures: raise SystemExit('Failed sources: '+', '.join(failures))
