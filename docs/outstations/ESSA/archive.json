@@ -1,0 +1,170 @@
+[
+  {
+    "utc": "2026-12-02T07:20:00+00:00",
+    "metar": "METAR ESSA 020720Z 22013KT 7000 OVC003 05/04 Q1014 TEMPO 3000 BKN005",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-02T07:50:00+00:00",
+    "metar": "METAR ESSA 020750Z 21011KT 3200 DZ OVC004 05/04 Q1013 TEMPO 3000 BKN005",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": 1.99,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T08:20:00+00:00",
+    "metar": "METAR ESSA 020820Z 21012KT 9999 -RA OVC005 05/04 Q1013 TEMPO 3000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T08:50:00+00:00",
+    "metar": "METAR ESSA 020850Z 21012KT 9999 -RA OVC006 05/05 Q1013 TEMPO 3000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T09:20:00+00:00",
+    "metar": "METAR ESSA 020920Z 21012KT 9999 -RA OVC006 05/04 Q1013 TEMPO 3000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T10:20:00+00:00",
+    "metar": "METAR ESSA 021020Z 21012KT 9999 OVC006 05/04 Q1013 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T10:50:00+00:00",
+    "metar": "METAR ESSA 021050Z 21012KT 9999 OVC005 05/04 Q1013 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T11:20:00+00:00",
+    "metar": "METAR ESSA 021120Z 21012KT 9999 OVC005 05/04 Q1013 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T11:50:00+00:00",
+    "metar": "METAR ESSA 021150Z 21012KT 9999 OVC005 05/04 Q1013 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T12:20:00+00:00",
+    "metar": "METAR ESSA 021220Z 22010KT 9999 -RA OVC005 05/04 Q1013 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T12:50:00+00:00",
+    "metar": "METAR ESSA 021250Z 21010KT 9999 -DZ OVC005 05/04 Q1013 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T13:20:00+00:00",
+    "metar": "METAR ESSA 021320Z 22010KT 9999 -DZ OVC006 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T13:50:00+00:00",
+    "metar": "METAR ESSA 021350Z 22010KT 9999 -RADZ OVC006 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T14:20:00+00:00",
+    "metar": "METAR ESSA 021420Z 22011KT 9999 -RA OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T14:50:00+00:00",
+    "metar": "METAR ESSA 021450Z 22011KT 9999 DZ OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T15:20:00+00:00",
+    "metar": "METAR ESSA 021520Z 22010KT 9999 -DZ OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T15:50:00+00:00",
+    "metar": "METAR ESSA 021550Z 22011KT 9999 -RADZ OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T16:20:00+00:00",
+    "metar": "METAR ESSA 021620Z 22011KT 9999 OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T16:50:00+00:00",
+    "metar": "METAR ESSA 021650Z 22010KT 9999 OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T17:20:00+00:00",
+    "metar": "METAR ESSA 021720Z 22010KT 9999 -RA OVC005 05/04 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-02T17:50:00+00:00",
+    "metar": "METAR ESSA 021750Z 22009KT 9999 -RA OVC005 05/05 Q1013 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  }
+]

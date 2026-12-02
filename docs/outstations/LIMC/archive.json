@@ -1,0 +1,170 @@
+[
+  {
+    "utc": "2026-12-02T07:50:00+00:00",
+    "metar": "METAR LIMC 020750Z 01004KT 5000 BR NSC M03/M03 Q1031 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T08:20:00+00:00",
+    "metar": "METAR LIMC 020820Z 36002KT 5000 BR NSC M01/M02 Q1031 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T08:50:00+00:00",
+    "metar": "METAR LIMC 020850Z 36003KT 5000 BR NSC 01/00 Q1032 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T09:20:00+00:00",
+    "metar": "METAR LIMC 020920Z 03003KT 6000 NSC 02/01 Q1032 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T09:50:00+00:00",
+    "metar": "METAR LIMC 020950Z 36003KT 330V030 7000 NSC 03/01 Q1032 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T10:20:00+00:00",
+    "metar": "METAR LIMC 021020Z VRB02KT 7000 NSC 05/02 Q1032 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T10:50:00+00:00",
+    "metar": "METAR LIMC 021050Z VRB02KT 7000 VCFG NSC 05/02 Q1032 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T11:20:00+00:00",
+    "metar": "METAR LIMC 021120Z VRB02KT 8000 NSC 05/02 Q1031 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T11:50:00+00:00",
+    "metar": "METAR LIMC 021150Z 30003KT 210V020 9000 NSC 06/03 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T12:20:00+00:00",
+    "metar": "METAR LIMC 021220Z 29003KT 250V340 CAVOK 06/02 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T12:50:00+00:00",
+    "metar": "METAR LIMC 021250Z VRB02KT 9000 NSC 07/02 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T13:20:00+00:00",
+    "metar": "METAR LIMC 021320Z VRB02KT 9000 NSC 07/02 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T13:50:00+00:00",
+    "metar": "METAR LIMC 021350Z VRB01KT 9000 NSC 08/02 Q1031 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T14:20:00+00:00",
+    "metar": "METAR LIMC 021420Z VRB02KT 9000 NSC 08/02 Q1031 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T14:50:00+00:00",
+    "metar": "METAR LIMC 021450Z 23003KT 190V260 9000 NSC 07/02 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T15:20:00+00:00",
+    "metar": "METAR LIMC 021520Z 24003KT 210V280 9000 NSC 06/02 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T15:50:00+00:00",
+    "metar": "METAR LIMC 021550Z 25003KT 8000 NSC 06/02 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T16:20:00+00:00",
+    "metar": "METAR LIMC 021620Z 27004KT 8000 NSC 06/02 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T16:50:00+00:00",
+    "metar": "METAR LIMC 021650Z VRB02KT 9000 NSC 04/01 Q1031 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T17:20:00+00:00",
+    "metar": "METAR LIMC 021720Z VRB02KT CAVOK 02/01 Q1031 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T17:50:00+00:00",
+    "metar": "METAR LIMC 021750Z 36002KT CAVOK 02/01 Q1031 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "utc": "2026-12-02T07:30:00+00:00",
+    "metar": "METAR EPKK 020730Z VRB02KT 2500 BR NSC M14/M16 Q1033",
+    "temperature_c": -14,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-02T08:00:00+00:00",
+    "metar": "METAR EPKK 020800Z 24002KT 2500 BR NSC M13/M15 Q1033",
+    "temperature_c": -13,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-02T08:30:00+00:00",
+    "metar": "METAR EPKK 020830Z VRB01KT 2500 BR NSC M12/M14 Q1033",
+    "temperature_c": -12,
+    "wind_kt": 1,
+    "visibility": 1.55,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-02T09:00:00+00:00",
+    "metar": "METAR EPKK 020900Z VRB02KT 2500 BR NSC M10/M12 Q1033",
+    "temperature_c": -10,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-02T09:30:00+00:00",
+    "metar": "METAR EPKK 020930Z VRB01KT 2800 BR NSC M10/M11 Q1032",
+    "temperature_c": -10,
+    "wind_kt": 1,
+    "visibility": 1.74,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T10:00:00+00:00",
+    "metar": "METAR EPKK 021000Z 22002KT 3500 BR NSC M08/M10 Q1032",
+    "temperature_c": -8,
+    "wind_kt": 2,
+    "visibility": 2.17,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T10:30:00+00:00",
+    "metar": "METAR EPKK 021030Z VRB01KT 3500 BR NSC M07/M09 Q1032",
+    "temperature_c": -7,
+    "wind_kt": 1,
+    "visibility": 2.17,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T11:00:00+00:00",
+    "metar": "METAR EPKK 021100Z 27003KT 3500 BR NSC M07/M10 Q1032",
+    "temperature_c": -7,
+    "wind_kt": 3,
+    "visibility": 2.17,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T11:30:00+00:00",
+    "metar": "METAR EPKK 021130Z 25003KT 4000 BR NSC M05/M09 Q1032",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T12:00:00+00:00",
+    "metar": "METAR EPKK 021200Z 21004KT 4500 BR NSC M04/M08 Q1032",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 2.8,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T12:30:00+00:00",
+    "metar": "METAR EPKK 021230Z 23003KT 5000 BR NSC M04/M08 Q1032",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-02T13:00:00+00:00",
+    "metar": "METAR EPKK 021300Z VRB02KT 6000 NSC M03/M08 Q1031",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T13:30:00+00:00",
+    "metar": "METAR EPKK 021330Z 21005KT 8000 NSC M03/M08 Q1031",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T14:00:00+00:00",
+    "metar": "METAR EPKK 021400Z 22004KT 8000 NSC M04/M09 Q1031",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T14:30:00+00:00",
+    "metar": "METAR EPKK 021430Z 24003KT 7000 NSC M05/M09 Q1031",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T15:00:00+00:00",
+    "metar": "METAR EPKK 021500Z 23003KT 6000 NSC M06/M09 Q1031",
+    "temperature_c": -6,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T15:30:00+00:00",
+    "metar": "METAR EPKK 021530Z 21003KT 170V230 5000 BR NSC M08/M10 Q1031",
+    "temperature_c": -8,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T16:00:00+00:00",
+    "metar": "METAR EPKK 021600Z 27002KT 4600 BR NSC M07/M09 Q1031",
+    "temperature_c": -7,
+    "wind_kt": 2,
+    "visibility": 2.86,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T16:30:00+00:00",
+    "metar": "METAR EPKK 021630Z VRB02KT 4700 BR NSC M07/M09 Q1031",
+    "temperature_c": -7,
+    "wind_kt": 2,
+    "visibility": 2.92,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T17:00:00+00:00",
+    "metar": "METAR EPKK 021700Z 28002KT 4700 BR NSC M09/M11 Q1031",
+    "temperature_c": -9,
+    "wind_kt": 2,
+    "visibility": 2.92,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T17:30:00+00:00",
+    "metar": "METAR EPKK 021730Z 26003KT 4000 BR NSC M11/M12 Q1031",
+    "temperature_c": -11,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-02T18:00:00+00:00",
+    "metar": "METAR EPKK 021800Z 24002KT 4500 BR NSC M10/M11 Q1031",
+    "temperature_c": -10,
+    "wind_kt": 2,
+    "visibility": 2.8,
+    "qnh_hpa": 1031
+  }
+]

@@ -414,5 +414,13 @@
     "wind_kt": 10,
     "visibility": 4.35,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-02T17:50:00+00:00",
+    "metar": "METAR EFRO 021750Z AUTO 18010KT 7000 DZRA OVC003 01/01 Q1003",
+    "temperature_c": 1,
+    "wind_kt": 10,
+    "visibility": 4.35,
+    "qnh_hpa": 1003
   }
 ]

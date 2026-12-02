@@ -1,0 +1,170 @@
+[
+  {
+    "utc": "2026-12-02T07:50:00+00:00",
+    "metar": "METAR EKCH 020750Z 21013KT 7000 -DZ OVC007 05/04 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T08:20:00+00:00",
+    "metar": "METAR EKCH 020820Z 21013KT 8000 -DZ OVC007 05/04 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T08:50:00+00:00",
+    "metar": "METAR EKCH 020850Z 21014KT 9999 OVC007 05/04 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T09:20:00+00:00",
+    "metar": "METAR EKCH 020920Z 21012KT 9999 OVC007 05/05 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T09:50:00+00:00",
+    "metar": "METAR EKCH 020950Z 21014KT 9999 OVC006 05/05 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T10:20:00+00:00",
+    "metar": "METAR EKCH 021020Z 21014KT 9999 -DZ OVC006 05/05 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T10:50:00+00:00",
+    "metar": "METAR EKCH 021050Z 21012KT 9999 OVC006 05/05 Q1022 TEMPO 4000 BR BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T11:20:00+00:00",
+    "metar": "METAR EKCH 021120Z 21013KT 9000 OVC006 05/05 Q1022 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T11:50:00+00:00",
+    "metar": "METAR EKCH 021150Z 21012KT 9000 OVC006 05/05 Q1022 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T12:20:00+00:00",
+    "metar": "METAR EKCH 021220Z 22012KT 7000 OVC006 05/05 Q1022 TEMPO BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T12:50:00+00:00",
+    "metar": "METAR EKCH 021250Z 22011KT 7000 OVC006 06/05 Q1022 TEMPO BKN004",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T13:20:00+00:00",
+    "metar": "METAR EKCH 021320Z 21010KT 6000 -DZ OVC005 06/06 Q1022 TEMPO BKN004",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T13:50:00+00:00",
+    "metar": "METAR EKCH 021350Z 21011KT 4000 -DZ BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T14:21:00+00:00",
+    "metar": "METAR EKCH 021421Z 22012KT 4000 BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T14:50:00+00:00",
+    "metar": "METAR EKCH 021450Z 22013KT 4000 BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T15:20:00+00:00",
+    "metar": "METAR EKCH 021520Z 23014KT 4000 BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T15:50:00+00:00",
+    "metar": "METAR EKCH 021550Z 23013KT 3000 -RA BR OVC003 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 1.86,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T16:20:00+00:00",
+    "metar": "METAR EKCH 021620Z 23014KT 3000 -RA BR OVC003 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": 1.86,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T16:50:00+00:00",
+    "metar": "METAR EKCH 021650Z 22012KT 4000 BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T17:20:00+00:00",
+    "metar": "METAR EKCH 021720Z 23013KT 4000 -DZ BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-02T17:50:00+00:00",
+    "metar": "METAR EKCH 021750Z 23012KT 4000 -DZ BR OVC004 06/06 Q1022 TEMPO 6000 NSW BKN005",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  }
+]
