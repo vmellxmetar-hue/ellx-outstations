@@ -270,5 +270,21 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T00:50:00+00:00",
+    "metar": "METAR LIMC 030050Z 04003KT 9999 BCFG NSC M03/M03 Q1032 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T01:20:00+00:00",
+    "metar": "METAR LIMC 030120Z 02002KT 9999 BCFG NSC M02/M03 Q1032 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

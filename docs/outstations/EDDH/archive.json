@@ -270,5 +270,21 @@
     "wind_kt": 4,
     "visibility": 2.05,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T00:50:00+00:00",
+    "metar": "METAR EDDH 030050Z AUTO 28004KT 240V310 3800 -RADZ BR OVC003 07/07 Q1030 REDZ TEMPO 1200 BCFG SCT003",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 2.36,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T01:20:00+00:00",
+    "metar": "METAR EDDH 030120Z AUTO 30003KT 4300 BR OVC003 07/07 Q1030 TEMPO 2000",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 2.67,
+    "qnh_hpa": 1030
   }
 ]
