@@ -534,5 +534,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T01:50:00+00:00",
+    "metar": "METAR EDDB 030150Z AUTO 22006KT 9999 OVC015 04/01 Q1030 BECMG BKN013",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T02:20:00+00:00",
+    "metar": "METAR EDDB 030220Z AUTO 22005KT 9999 OVC014 04/01 Q1030 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

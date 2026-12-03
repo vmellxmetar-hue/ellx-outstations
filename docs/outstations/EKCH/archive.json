@@ -286,5 +286,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-03T01:50:00+00:00",
+    "metar": "METAR EKCH 030150Z AUTO 29006KT 9999 NCD 05/05 Q1028 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-03T02:20:00+00:00",
+    "metar": "METAR EKCH 030220Z AUTO 29008KT 9999 NCD 05/05 Q1029 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
