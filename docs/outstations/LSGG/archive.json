@@ -182,5 +182,13 @@
     "wind_kt": 2,
     "visibility": 2.86,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T20:20:00+00:00",
+    "metar": "METAR LSGG 032020Z AUTO 00000KT 4800 BR FEW011 02/02 Q1035 BECMG BKN010",
+    "temperature_c": 2,
+    "wind_kt": 0,
+    "visibility": 2.98,
+    "qnh_hpa": 1035
   }
 ]
