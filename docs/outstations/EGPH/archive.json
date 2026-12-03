@@ -174,5 +174,13 @@
     "wind_kt": 5,
     "visibility": 0.16,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T19:50:00+00:00",
+    "metar": "METAR EGPH 031950Z VRB02KT 1200 R24/P1500D BCFG BKN001 00/00 Q1037",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1037
   }
 ]

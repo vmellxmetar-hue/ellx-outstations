@@ -574,5 +574,13 @@
     "wind_kt": 8,
     "visibility": 4.97,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-03T19:50:00+00:00",
+    "metar": "METAR EKCH 031950Z 27007KT 0500 R22L/P1500N R04L/0750N R12/P1500D FG VV001 04/04 Q1038 BECMG 0300",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": 0.31,
+    "qnh_hpa": 1038
   }
 ]

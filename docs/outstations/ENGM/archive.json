@@ -582,5 +582,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T19:50:00+00:00",
+    "metar": "METAR ENGM 031950Z 22003KT CAVOK 03/M01 Q1031 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
