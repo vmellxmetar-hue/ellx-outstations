@@ -78,5 +78,13 @@
     "wind_kt": 17,
     "visibility": 4.35,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-03T14:00:00+00:00",
+    "metar": "METAR DTTJ 031400Z 03014KT 8000 RA SCT016 SCT023 17/11 Q1028",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

@@ -734,5 +734,13 @@
     "wind_kt": 4,
     "visibility": 0.5,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-03T13:50:00+00:00",
+    "metar": "METAR EFRO 031350Z AUTO 29003KT 240V360 1400 0650 R21/P2000U BCFG BKN002 M06/M07 Q1010 REFZDZ",
+    "temperature_c": -6,
+    "wind_kt": 3,
+    "visibility": 0.87,
+    "qnh_hpa": 1010
   }
 ]
