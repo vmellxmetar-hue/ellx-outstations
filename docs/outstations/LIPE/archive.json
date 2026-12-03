@@ -358,5 +358,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T05:50:00+00:00",
+    "metar": "METAR LIPE 030550Z AUTO 21007KT 9999 NCD M01/M05 Q1033",
+    "temperature_c": -1,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T06:20:00+00:00",
+    "metar": "METAR LIPE 030620Z 20004KT CAVOK M02/M05 Q1033",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]

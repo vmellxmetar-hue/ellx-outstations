@@ -358,5 +358,29 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T06:00:00+00:00",
+    "metar": "METAR LHBP 030600Z 06003KT 5000 BR OVC006 M05/M07 Q1036 TEMPO 4000",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T06:22:00+00:00",
+    "metar": "SPECI LHBP 030622Z 07002KT 3800 BR OVC006 M05/M06 Q1037 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 2.36,
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T06:30:00+00:00",
+    "metar": "METAR LHBP 030630Z VRB02KT 3300 BR OVC006 M05/M06 Q1037 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 2.05,
+    "qnh_hpa": 1037
   }
 ]
