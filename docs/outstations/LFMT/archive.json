@@ -142,5 +142,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T17:30:00+00:00",
+    "metar": "METAR LFMT 031730Z AUTO 02004KT 9999 SCT024 SCT035 BKN100 11/08 Q1033 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
