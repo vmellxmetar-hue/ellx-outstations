@@ -158,5 +158,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T18:30:00+00:00",
+    "metar": "METAR LEMD 031830Z VRB01KT 9999 BKN017 BKN020 08/06 Q1032 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

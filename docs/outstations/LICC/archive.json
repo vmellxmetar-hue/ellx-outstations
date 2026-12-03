@@ -150,5 +150,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T18:20:00+00:00",
+    "metar": "METAR LICC 031820Z 29004KT 9999 FEW070 10/06 Q1030",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

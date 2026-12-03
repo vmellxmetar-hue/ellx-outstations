@@ -798,5 +798,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-03T18:20:00+00:00",
+    "metar": "METAR EDDB 031820Z AUTO VRB02KT 9999 OVC010 05/03 Q1039 BECMG BKN008",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1039
   }
 ]
