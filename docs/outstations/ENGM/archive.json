@@ -262,5 +262,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-02T23:50:00+00:00",
+    "metar": "METAR ENGM 022350Z 27004KT 240V320 CAVOK M01/M02 Q1021",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-03T00:20:00+00:00",
+    "metar": "METAR ENGM 030020Z VRB01KT CAVOK M01/M02 Q1021",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
