@@ -54,5 +54,21 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T12:00:00+00:00",
+    "metar": "METAR LEVC 031200Z VRB02KT CAVOK 17/09 Q1032 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T12:30:00+00:00",
+    "metar": "METAR LEVC 031230Z 15003KT 110V200 CAVOK 17/10 Q1031 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

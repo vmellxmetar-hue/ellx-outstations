@@ -446,5 +446,21 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T11:50:00+00:00",
+    "metar": "METAR LOWW 031150Z 02004KT 350V050 5000 BR FEW004 BKN006 M06/M07 Q1037 BECMG SCT020",
+    "temperature_c": -6,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T12:20:00+00:00",
+    "metar": "METAR LOWW 031220Z 04003KT 360V070 5000 BR FEW005 BKN006 M05/M07 Q1037 BECMG SCT020",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1037
   }
 ]

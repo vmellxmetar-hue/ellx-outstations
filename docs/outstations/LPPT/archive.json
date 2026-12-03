@@ -46,5 +46,21 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T12:00:00+00:00",
+    "metar": "METAR LPPT 031200Z VRB09G21KT 8000 FEW002 BKN003 08/08 Q1031 BECMG 9999 FEW018",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T12:30:00+00:00",
+    "metar": "METAR LPPT 031230Z 06007KT 350V080 9999 FEW003 BKN005 09/09 Q1031 BECMG FEW018",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

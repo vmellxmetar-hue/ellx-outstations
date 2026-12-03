@@ -454,5 +454,21 @@
     "wind_kt": 1,
     "visibility": 0.5,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T12:00:00+00:00",
+    "metar": "METAR LJLJ 031200Z VRB02KT 0900 R30/1700D FZFG VV001 M05/M05 Q1035 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T12:30:00+00:00",
+    "metar": "METAR LJLJ 031230Z VRB01KT 0900 R30/1900N FZFG -SN VV001 M05/M05 Q1035 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 1,
+    "visibility": 0.56,
+    "qnh_hpa": 1035
   }
 ]

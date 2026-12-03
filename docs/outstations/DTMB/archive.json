@@ -46,5 +46,21 @@
     "wind_kt": 14,
     "visibility": 4.97,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T12:00:00+00:00",
+    "metar": "METAR DTMB 031200Z 01014KT 8000 BKN023 18/05 Q1030",
+    "temperature_c": 18,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T12:30:00+00:00",
+    "metar": "METAR DTMB 031230Z 02015KT 8000 BKN023 18/05 Q1030",
+    "temperature_c": 18,
+    "wind_kt": 15,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
   }
 ]

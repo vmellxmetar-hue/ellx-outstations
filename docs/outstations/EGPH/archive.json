@@ -46,5 +46,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T11:50:00+00:00",
+    "metar": "METAR EGPH 031150Z VRB02KT 0100 R24/0500N FG BKN001 04/04 Q1037",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 0.06,
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T12:20:00+00:00",
+    "metar": "METAR EGPH 031220Z VRB01KT 0600 R24/0800U BCFG BKN001 04/04 Q1037",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 0.37,
+    "qnh_hpa": 1037
   }
 ]

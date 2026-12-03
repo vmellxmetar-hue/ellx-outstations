@@ -46,5 +46,21 @@
     "wind_kt": 3,
     "visibility": 0.31,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T11:50:00+00:00",
+    "metar": "METAR LIML 031150Z VRB02KT 1200 R35/1500U BR BKN002 03/03 Q1033 BECMG 3000 BR",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T12:20:00+00:00",
+    "metar": "METAR LIML 031220Z 17003KT 130V200 1000 R35/1600N BCFG BKN002 03/03 Q1033 BECMG 3000 BR",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 0.62,
+    "qnh_hpa": 1033
   }
 ]
