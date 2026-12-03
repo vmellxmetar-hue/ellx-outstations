@@ -718,5 +718,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T13:20:00+00:00",
+    "metar": "METAR EDDB 031320Z AUTO 01005KT 320V060 9999 OVC007 06/04 Q1037 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1037
   }
 ]
