@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from reference_taf import resolve
 UTC=timezone.utc
-AIRPORTS=('EDDB','EDDM','EFRO','GVAC','OMDW','EFHK','ENGM','ESSA','EKCH','EDDH','LKPR','EPKK','LHBP','LOWW','LJLJ','LROP','LIMC','LIPZ','LIPE')
+AIRPORTS=('LEAL', 'LEMG', 'HEMA', 'HEGN', 'GCTS', 'LTAI', 'LEVC', 'LEPA', 'LPFR', 'DTTJ', 'GCLP', 'GCRR', 'GCFV', 'GVAC', 'GVNP', 'GVBA', 'GVSV', 'DTTA', 'GOBD', 'EFRO', 'LICA', 'LIEE', 'LIBD', 'LICJ', 'LICC', 'LIRN', 'LIRI', 'GCLA', 'LEJR', 'LEAM', 'LPPS', 'LPMA', 'LGRP', 'LTBJ', 'LGIR', 'LGSA', 'DTMB', 'DTNH', 'GMMX', 'LMML', 'GMAD', 'LEBB', 'LEBL', 'LPPT', 'LPPR', 'LEMD', 'EGCC', 'EGLC', 'EGPH', 'EIDW', 'EFHK', 'EKCH', 'LKPR', 'ENGM', 'LJLJ', 'EPKK', 'ESSA', 'LHBP', 'LIML', 'LIRQ', 'LIPZ', 'LIRF', 'LIPE', 'LIBP', 'LIMC', 'LOWW', 'LDZD', 'LDSP', 'LFPG', 'LFBD', 'LFMT', 'LFMN', 'LSGG', 'LROP', 'OMDW', 'EDDB', 'EDDH', 'EDDM')
 ROOT=Path('docs/outstations')
 class Reports(HTMLParser):
     def __init__(self):
@@ -22,6 +22,8 @@ def parse_tafs(html,base):
     for raw in p.reports:
         m=re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
         if not m:
+            if re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*[A-Z]{4}\s+\d{6}Z\s+NIL$',raw):
+                print('NIL forecast (not scored):',raw); continue
             if raw.startswith('TAF '): print('Unsupported TAF:',raw)
             continue
         a,d,h,mi,sd,sh,ed,eh=m.groups()
@@ -32,7 +34,7 @@ def parse_tafs(html,base):
     return result
 
 def get(url,params):
-    req=urllib.request.Request(url+'?'+urllib.parse.urlencode(params),headers={'User-Agent':'ELLX-outstations/18.0'})
+    req=urllib.request.Request(url+'?'+urllib.parse.urlencode(params),headers={'User-Agent':'ELLX-outstations/19.0'})
     with urllib.request.urlopen(req,timeout=90) as r: return r.read().decode('utf-8-sig')
 
 def merge(a,name,rows,keys):
