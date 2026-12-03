@@ -230,5 +230,13 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-03T23:00:00+00:00",
+    "metar": "METAR GMAD 032300Z 03005KT 6000 SCT003 13/13 Q1026 TEMPO 3000 BR BKN003",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1026
   }
 ]
