@@ -206,5 +206,13 @@
     "wind_kt": 1,
     "visibility": 2.3,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T21:50:00+00:00",
+    "metar": "METAR LSGG 032150Z AUTO VRB01KT 3500 BR SCT010 01/00 Q1035 TEMPO 2500 BKN010",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 2.17,
+    "qnh_hpa": 1035
   }
 ]

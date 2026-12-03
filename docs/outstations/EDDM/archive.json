@@ -862,5 +862,13 @@
     "wind_kt": 2,
     "visibility": 0.75,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T21:50:00+00:00",
+    "metar": "METAR EDDM 032150Z AUTO VRB02KT 1200 0900 R08L/1700N R08R/1400N BCFG OVC001 M03/M03 Q1037 BECMG FZFG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1037
   }
 ]

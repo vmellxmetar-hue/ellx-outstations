@@ -206,5 +206,13 @@
     "wind_kt": 5,
     "visibility": 2.86,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T21:50:00+00:00",
+    "metar": "METAR EGLC 032150Z AUTO 10005KT 3100 BR BKN002 OVC007 11/10 Q1035",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 1.93,
+    "qnh_hpa": 1035
   }
 ]

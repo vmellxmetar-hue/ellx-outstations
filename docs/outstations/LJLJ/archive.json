@@ -614,5 +614,13 @@
     "wind_kt": 2,
     "visibility": 0.25,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T22:00:00+00:00",
+    "metar": "METAR LJLJ 032200Z VRB01KT 2000 0400SE R30/1100D PRFG BR OVC002 M06/M07 Q1037 NOSIG",
+    "temperature_c": -6,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1037
   }
 ]
