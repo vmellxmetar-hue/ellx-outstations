@@ -222,5 +222,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T22:30:00+00:00",
+    "metar": "METAR LDSP 032230Z AUTO 00000KT CAVOK 06/M04 Q1031",
+    "temperature_c": 6,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

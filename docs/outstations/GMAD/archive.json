@@ -222,5 +222,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-03T22:30:00+00:00",
+    "metar": "METAR GMAD 032230Z 00000KT 8000 NSC 14/14 Q1026 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

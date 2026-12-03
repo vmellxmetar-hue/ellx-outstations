@@ -222,5 +222,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T22:30:00+00:00",
+    "metar": "METAR LFBD 032230Z AUTO 30001KT 1800 0500S R23/1000U R05/0600N R29/0700D BR BCFG FEW002 07/06 Q1033 TEMPO 1500 MIFG",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 1.12,
+    "qnh_hpa": 1033
   }
 ]

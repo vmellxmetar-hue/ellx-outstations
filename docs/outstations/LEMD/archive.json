@@ -222,5 +222,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T22:30:00+00:00",
+    "metar": "METAR LEMD 032230Z VRB02KT 5000 1400SE BR NSC 04/03 Q1032 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
   }
 ]
