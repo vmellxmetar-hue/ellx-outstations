@@ -558,5 +558,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-03T18:50:00+00:00",
+    "metar": "METAR EFHK 031850Z 30015KT 9999 BKN020 03/00 Q1021 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
