@@ -110,5 +110,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T16:00:00+00:00",
+    "metar": "METAR LDZD 031600Z 33002KT CAVOK 05/01 Q1031 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T16:30:00+00:00",
+    "metar": "METAR LDZD 031630Z 35003KT CAVOK 02/M00 Q1031 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

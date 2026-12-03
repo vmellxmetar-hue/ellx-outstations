@@ -110,5 +110,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T16:00:00+00:00",
+    "metar": "METAR LPPR 031600Z 10003KT 040V170 9999 FEW030 15/07 Q1031",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T16:30:00+00:00",
+    "metar": "METAR LPPR 031630Z 08003KT 030V140 9999 FEW030 15/07 Q1031",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

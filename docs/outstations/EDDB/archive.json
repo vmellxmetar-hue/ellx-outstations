@@ -758,5 +758,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-03T15:50:00+00:00",
+    "metar": "METAR EDDB 031550Z AUTO 06005KT 9999 OVC010 05/03 Q1038 TEMPO BKN008",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-03T16:20:00+00:00",
+    "metar": "METAR EDDB 031620Z AUTO 07005KT 9999 OVC010 05/03 Q1038 TEMPO BKN008",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1038
   }
 ]

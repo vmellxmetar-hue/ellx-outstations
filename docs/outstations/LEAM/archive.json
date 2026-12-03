@@ -118,5 +118,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T16:00:00+00:00",
+    "metar": "METAR LEAM 031600Z 08014KT 9999 SCT040 19/10 Q1030",
+    "temperature_c": 19,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T16:30:00+00:00",
+    "metar": "METAR LEAM 031630Z 08011KT 9999 SCT080 18/11 Q1030",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

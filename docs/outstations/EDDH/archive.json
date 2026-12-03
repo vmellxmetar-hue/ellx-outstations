@@ -510,5 +510,21 @@
     "wind_kt": 1,
     "visibility": 0.56,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-03T15:50:00+00:00",
+    "metar": "METAR EDDH 031550Z AUTO 33003KT 0900 0300 R23/1000U R33/1500D FG OVC002 05/05 Q1039 TEMPO 0300 OVC001",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 0.56,
+    "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-03T16:20:00+00:00",
+    "metar": "METAR EDDH 031620Z AUTO 31003KT 280V350 0550 0350 R23/0800U R33/0800N FG VV003 04/04 Q1039 TEMPO OVC001",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 0.34,
+    "qnh_hpa": 1039
   }
 ]

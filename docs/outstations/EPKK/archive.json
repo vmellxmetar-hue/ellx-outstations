@@ -518,5 +518,21 @@
     "wind_kt": 7,
     "visibility": 1.86,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T16:00:00+00:00",
+    "metar": "METAR EPKK 031600Z 24007KT 2500 -FZDZ BR OVC004 M01/M01 Q1036",
+    "temperature_c": -1,
+    "wind_kt": 7,
+    "visibility": 1.55,
+    "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T16:30:00+00:00",
+    "metar": "METAR EPKK 031630Z 25006KT 3000 -FZDZ BR OVC004 M00/M01 Q1036",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 1.86,
+    "qnh_hpa": 1036
   }
 ]

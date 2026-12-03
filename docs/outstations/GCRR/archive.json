@@ -118,5 +118,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-03T16:00:00+00:00",
+    "metar": "METAR GCRR 031600Z 15004KT 120V210 9999 SCT035 22/15 Q1024",
+    "temperature_c": 22,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-03T16:30:00+00:00",
+    "metar": "METAR GCRR 031630Z 15004KT 9999 SCT035 22/15 Q1024",
+    "temperature_c": 22,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

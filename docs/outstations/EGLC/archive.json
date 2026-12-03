@@ -110,5 +110,21 @@
     "wind_kt": 3,
     "visibility": 1.43,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T15:50:00+00:00",
+    "metar": "METAR EGLC 031550Z AUTO 08005KT 2900 -RADZ BKN002 OVC007 11/10 Q1034 RERA REDZ",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 1.8,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T16:20:00+00:00",
+    "metar": "METAR EGLC 031620Z AUTO 07006KT 6000 -RA BKN003 OVC034 11/10 Q1034",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1034
   }
 ]
