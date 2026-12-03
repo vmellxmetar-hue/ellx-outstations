@@ -622,5 +622,21 @@
     "wind_kt": 17,
     "visibility": 2.49,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-03T08:00:00+00:00",
+    "metar": "METAR OMDW 030800Z 17016KT 5000 DU NSC 29/16 Q1016 NOSIG",
+    "temperature_c": 29,
+    "wind_kt": 16,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR OMDW 030830Z 18014KT 5000 DU NSC 29/16 Q1016 NOSIG",
+    "temperature_c": 29,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
   }
 ]

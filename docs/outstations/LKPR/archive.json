@@ -390,5 +390,21 @@
     "wind_kt": 3,
     "visibility": 2.8,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T08:00:00+00:00",
+    "metar": "METAR LKPR 030800Z 21003KT 4800 BR FEW004 OVC005 M03/M04 Q1035 BECMG 5000 BR OVC007",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 2.98,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR LKPR 030830Z 21003KT 170V230 4800 BR FEW004 OVC005 M02/M03 Q1035 BECMG 5000 BR",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 2.98,
+    "qnh_hpa": 1035
   }
 ]
