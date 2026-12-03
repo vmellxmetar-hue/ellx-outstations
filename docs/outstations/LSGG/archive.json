@@ -126,5 +126,13 @@
     "wind_kt": 2,
     "visibility": 5.59,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T16:50:00+00:00",
+    "metar": "METAR LSGG 031650Z AUTO VRB01KT 8000 FEW012 BKN076 05/03 Q1034",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1034
   }
 ]

@@ -126,5 +126,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T16:45:00+00:00",
+    "metar": "METAR LMML 031645Z 04005KT 9999 FEW043 14/06 Q1029 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
