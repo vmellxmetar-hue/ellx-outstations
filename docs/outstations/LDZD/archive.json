@@ -62,5 +62,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T13:00:00+00:00",
+    "metar": "METAR LDZD 031300Z 33005KT 300V010 CAVOK 11/03 Q1031 TEMPO 32008KT",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
