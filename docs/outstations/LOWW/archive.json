@@ -302,5 +302,21 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T02:50:00+00:00",
+    "metar": "METAR LOWW 030250Z 02003KT 360V060 6000 BKN006 M05/M07 Q1036 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T03:20:00+00:00",
+    "metar": "METAR LOWW 030320Z 03003KT 6000 OVC006 M05/M07 Q1036 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1036
   }
 ]

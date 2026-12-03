@@ -310,5 +310,21 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T03:00:00+00:00",
+    "metar": "METAR LROP 030300Z 24005KT 7000 NSC M08/M09 Q1031 NOSIG",
+    "temperature_c": -8,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T03:30:00+00:00",
+    "metar": "METAR LROP 030330Z 25005KT 7000 NSC M09/M09 Q1031 NOSIG",
+    "temperature_c": -9,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1031
   }
 ]
