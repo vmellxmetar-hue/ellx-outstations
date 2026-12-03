@@ -230,5 +230,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T23:15:00+00:00",
+    "metar": "METAR LMML 032315Z 31003KT 280V350 9999 FEW038 BKN049 11/07 Q1030",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
