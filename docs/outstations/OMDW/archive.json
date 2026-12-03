@@ -734,5 +734,13 @@
     "wind_kt": 8,
     "visibility": 4.35,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-03T15:00:00+00:00",
+    "metar": "METAR OMDW 031500Z 18008KT 7000 NSC 29/16 Q1015 NOSIG",
+    "temperature_c": 29,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1015
   }
 ]

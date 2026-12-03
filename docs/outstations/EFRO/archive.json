@@ -750,5 +750,13 @@
     "wind_kt": 1,
     "visibility": 0.56,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-03T14:50:00+00:00",
+    "metar": "METAR EFRO 031450Z AUTO VRB02KT 3400 -FZDZ BKN001 M07/M08 Q1011",
+    "temperature_c": -7,
+    "wind_kt": 2,
+    "visibility": 2.11,
+    "qnh_hpa": 1011
   }
 ]
