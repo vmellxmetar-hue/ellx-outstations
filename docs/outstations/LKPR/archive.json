@@ -422,5 +422,21 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LKPR 031000Z VRB02KT 7000 OVC007 M01/M03 Q1035 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LKPR 031030Z VRB03KT 7000 BKN008 OVC012 M01/M02 Q1035 BECMG BKN012",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1035
   }
 ]

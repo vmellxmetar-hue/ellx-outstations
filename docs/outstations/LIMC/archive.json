@@ -414,5 +414,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR LIMC 030950Z VRB02KT CAVOK 05/02 Q1033 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR LIMC 031020Z 23003KT 200V260 CAVOK 05/02 Q1033 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
