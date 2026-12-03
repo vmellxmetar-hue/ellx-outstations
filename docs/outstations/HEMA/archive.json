@@ -1,0 +1,26 @@
+[
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR HEMA 030900Z 35016KT CAVOK 22/12 Q1020 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR HEMA 031000Z 35017KT 9999 FEW030 SCT100 23/12 Q1020 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR HEMA 031100Z 34018KT 9999 FEW030 SCT100 23/13 Q1019 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  }
+]

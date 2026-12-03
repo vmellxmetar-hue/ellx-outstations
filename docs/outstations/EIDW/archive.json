@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR EIDW 030830Z VRB03KT 9999 FEW022 00/00 Q1035 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR EIDW 030900Z VRB02KT 9999 FEW018 SCT029 00/00 Q1035 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR EIDW 030930Z VRB01KT 9999 FEW015 01/01 Q1035 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR EIDW 031000Z COR VRB03KT 9999 FEW021 02/02 Q1035 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR EIDW 031030Z 34003KT 330V060 9999 FEW018 SCT025 02/02 Q1035 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR EIDW 031100Z VRB03KT 9999 FEW018 04/04 Q1036 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1036
+  }
+]

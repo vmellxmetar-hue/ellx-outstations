@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR GOBD 030900Z 08011KT CAVOK 26/14 Q1017 NOSIG",
+    "temperature_c": 26,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR GOBD 030930Z 08014KT CAVOK 27/12 Q1017 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR GOBD 031000Z 08014KT CAVOK 27/11 Q1017 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR GOBD 031030Z 08011KT CAVOK 27/11 Q1017 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR GOBD 031100Z 09011KT CAVOK 28/10 Q1017 NOSIG",
+    "temperature_c": 28,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  }
+]

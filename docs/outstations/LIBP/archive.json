@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR LIBP 030850Z AUTO 24005KT 9999 NCD 05/02 Q1034",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR LIBP 030920Z AUTO 23005KT 9999 NCD 07/02 Q1034",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR LIBP 030950Z AUTO 20004KT 150V260 9999 NCD 08/02 Q1033",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR LIBP 031020Z AUTO VRB02KT 9999 NCD 09/03 Q1033",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T10:50:00+00:00",
+    "metar": "METAR LIBP 031050Z AUTO 06004KT 010V110 9999 NCD 09/03 Q1033",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  }
+]

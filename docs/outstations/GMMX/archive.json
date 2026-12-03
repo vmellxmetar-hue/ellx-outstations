@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR GMMX 030830Z 07003KT CAVOK 12/07 Q1026 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR GMMX 030900Z 08003KT CAVOK 15/07 Q1026 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR GMMX 030930Z 06003KT 020V100 8000 NSC 16/07 Q1026 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR GMMX 031000Z VRB02KT 8000 NSC 18/08 Q1027 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR GMMX 031030Z VRB02KT 8000 NSC 20/08 Q1027 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR GMMX 031100Z 06003KT 010V120 8000 NSC 21/08 Q1027 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  }
+]

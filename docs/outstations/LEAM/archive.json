@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR LEAM 030830Z 34012KT 9999 FEW040 15/08 Q1031",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LEAM 030900Z 34011KT 9999 FEW040 16/08 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LEAM 030930Z 34008KT 320V020 9999 FEW040 17/09 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LEAM 031000Z VRB06KT CAVOK 19/10 Q1031",
+    "temperature_c": 19,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LEAM 031030Z 07010KT 030V110 CAVOK 19/10 Q1031",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR LEAM 031100Z 08010KT 030V110 9999 FEW030 20/10 Q1031",
+    "temperature_c": 20,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  }
+]

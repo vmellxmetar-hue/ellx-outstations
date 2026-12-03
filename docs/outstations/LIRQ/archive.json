@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR LIRQ 030850Z VRB01KT CAVOK 00/M01 Q1034",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR LIRQ 030920Z VRB01KT CAVOK 02/M01 Q1034",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR LIRQ 030950Z VRB02KT CAVOK 03/M01 Q1034",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR LIRQ 031020Z VRB01KT CAVOK 04/M01 Q1034",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T10:50:00+00:00",
+    "metar": "METAR LIRQ 031050Z VRB02KT CAVOK 05/M01 Q1033",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  }
+]

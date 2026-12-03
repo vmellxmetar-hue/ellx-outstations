@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR EGPH 030850Z 24002KT 9999 FEW039 01/01 Q1037",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR EGPH 030920Z VRB02KT 9999 FEW039 01/01 Q1037",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR EGPH 030950Z VRB02KT 9999 6000N VCFG FEW039 02/02 Q1037",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR EGPH 031020Z VRB02KT 9999 5000N VCFG NSC 03/02 Q1037",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T10:50:00+00:00",
+    "metar": "METAR EGPH 031050Z 27003KT 9999 4000N VCFG NSC 04/03 Q1037",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR EGLC 030850Z AUTO 03008KT 330V060 2300 DZ BKN004 OVC008 10/09 Q1032",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 1.43,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR EGLC 030920Z AUTO 03007KT 330V070 1600 RADZ BKN004 OVC013 10/09 Q1032",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 0.99,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR EGLC 030950Z AUTO 04009KT 1900 RADZ BKN004 OVC009 10/09 Q1033",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": 1.18,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR EGLC 031020Z AUTO 04008KT 4100 -RADZ BKN004 OVC009 10/09 Q1033 RERA REDZ",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 2.55,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T10:50:00+00:00",
+    "metar": "METAR EGLC 031050Z AUTO 05007KT 010V110 4400 -DZ BKN004 OVC009 10/09 Q1033",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 2.73,
+    "qnh_hpa": 1033
+  }
+]

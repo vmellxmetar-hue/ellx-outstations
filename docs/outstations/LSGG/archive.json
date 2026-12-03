@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR LSGG 030850Z AUTO VRB02KT 3600 BR OVC004 03/02 Q1034 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 2.24,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR LSGG 030920Z AUTO VRB02KT 3900 BR OVC004 03/02 Q1034 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 2.42,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR LSGG 030950Z AUTO VRB01KT 4000 BR OVC004 03/02 Q1034 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR LSGG 031020Z VRB01KT 4500 BR OVC006 03/02 Q1035 BECMG 6000",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 2.8,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-03T10:50:00+00:00",
+    "metar": "METAR LSGG 031050Z AUTO VRB02KT 5000 BR OVC007 04/02 Q1034 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1034
+  }
+]

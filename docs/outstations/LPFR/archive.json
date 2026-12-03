@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR LPFR 030830Z 07003KT 020V100 CAVOK 13/08 Q1029",
+    "temperature_c": 13,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LPFR 030900Z 03004KT CAVOK 14/08 Q1029",
+    "temperature_c": 14,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LPFR 030930Z 06007KT CAVOK 16/09 Q1029",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LPFR 031000Z 07008KT CAVOK 17/09 Q1029",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LPFR 031030Z 07008KT CAVOK 17/09 Q1029",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR LPFR 031100Z 08007KT 040V110 CAVOK 18/09 Q1029",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  }
+]

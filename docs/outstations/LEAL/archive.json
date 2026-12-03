@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LEAL 030900Z VRB01KT 9999 FEW009 BKN028 13/09 Q1032 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LEAL 030930Z VRB01KT 9999 FEW025 SCT040 15/09 Q1032 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LEAL 031000Z 00000KT 9999 FEW013 SCT070 17/09 Q1032 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LEAL 031030Z 06003KT 020V100 9999 FEW021 BKN035 17/10 Q1032 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR LEAL 031100Z VRB02KT 9999 FEW021 BKN040 17/10 Q1032 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  }
+]

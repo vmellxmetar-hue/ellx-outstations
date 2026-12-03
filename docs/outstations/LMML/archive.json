@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:45:00+00:00",
+    "metar": "METAR LMML 030845Z 01009KT 350V050 9999 FEW045 16/06 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T09:15:00+00:00",
+    "metar": "METAR LMML 030915Z 36010KT 9999 FEW044 16/07 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T09:45:00+00:00",
+    "metar": "METAR LMML 030945Z 01010KT 9999 FEW044 16/06 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T10:15:00+00:00",
+    "metar": "METAR LMML 031015Z 02008KT 340V060 9999 FEW045 16/07 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T10:45:00+00:00",
+    "metar": "METAR LMML 031045Z 03008KT 9999 FEW035 16/08 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-03T11:15:00+00:00",
+    "metar": "METAR LMML 031115Z 02007KT 350V050 9999 FEW035 16/08 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  }
+]

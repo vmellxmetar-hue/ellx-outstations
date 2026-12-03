@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR LEPA 030830Z VRB01KT 9999 FEW025 08/08 Q1032 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LEPA 030900Z VRB02KT 9999 FEW030 10/09 Q1032 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LEPA 030930Z 00000KT 9999 FEW030 13/10 Q1032 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LEPA 031000Z 00000KT 9999 FEW030 15/10 Q1033 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LEPA 031030Z 00000KT 9999 FEW030 16/10 Q1032 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR LEPA 031100Z VRB03KT 9999 FEW020 17/08 Q1032 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  }
+]

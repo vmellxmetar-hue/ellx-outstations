@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR DTMB 030900Z 04013KT 8000 SCT023 SCT026 17/09 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR DTMB 030930Z 03013KT 8000 SCT023 SCT026 17/08 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR DTMB 031000Z 02014KT 8000 SCT023 SCT026 Q1030",
+    "temperature_c": null,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR DTMB 031030Z 02013KT 8000 SCT023 SCT026 18/08 Q1030",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR DTMB 031100Z 01014KT 8000 BKN023 17/07 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  }
+]

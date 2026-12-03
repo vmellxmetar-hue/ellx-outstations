@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR EGCC 030850Z COR 12003KT 9999 VCFG NSC M02/M02 Q1037 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR EGCC 030920Z COR VRB01KT 9999 VCFG NSC 00/00 Q1037 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T09:50:00+00:00",
+    "metar": "METAR EGCC 030950Z COR 02005KT 9999 VCFG NSC 02/02 Q1037 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T10:20:00+00:00",
+    "metar": "METAR EGCC 031020Z COR 04008KT CAVOK 03/03 Q1037 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T10:50:00+00:00",
+    "metar": "METAR EGCC 031050Z COR 05006KT CAVOK 05/04 Q1037 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  }
+]

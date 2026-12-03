@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LPPT 030900Z 04009KT 0600 R02/1800U PRFG SCT000 BKN001 07/07 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 0.37,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LPPT 030930Z 05009KT 2500 BR FEW000 BKN002 07/07 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 1.55,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LPPT 031000Z 05010KT 4000 1800NW BR SCT001 BKN002 07/07 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": 2.49,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LPPT 031030Z 05011G27KT 020V100 5000 FEW001 SCT002 BKN003 07/07 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR LPPT 031100Z 06009KT 5000 FEW002 BKN003 08/08 Q1031 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  }
+]

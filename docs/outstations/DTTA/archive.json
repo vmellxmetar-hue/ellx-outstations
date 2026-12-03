@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR DTTA 030830Z 12003KT 080V170 9999 SCT020 SCT026 14/11 Q1031",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR DTTA 030900Z VRB01KT 9999 SCT020 16/11 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR DTTA 030930Z 17003KT 080V220 9999 SCT020 16/11 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR DTTA 031000Z VRB02KT 9999 SCT020 17/11 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR DTTA 031030Z VRB02KT 9999 SCT020 17/10 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR DTTA 031100Z 01007KT 340V040 9999 SCT020 SCT026 17/09 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  }
+]

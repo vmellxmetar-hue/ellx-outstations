@@ -1,0 +1,50 @@
+[
+  {
+    "utc": "2026-12-03T08:30:00+00:00",
+    "metar": "METAR LFBD 030830Z AUTO VRB01KT 5000 0700S R23/P2300 R05/1100D R29/P2300 BR BCFG NSC 07/07 Q1032 BECMG CAVOK",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LFBD 030900Z AUTO 12003KT 7000 NSC 07/07 Q1032 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LFBD 030930Z AUTO 13006KT 8000 BKN180/// 09/08 Q1032 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T10:00:00+00:00",
+    "metar": "METAR LFBD 031000Z AUTO 12005KT 9999 FEW230/// 09/08 Q1032 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T10:30:00+00:00",
+    "metar": "METAR LFBD 031030Z AUTO 10004KT CAVOK 11/08 Q1033 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-03T11:00:00+00:00",
+    "metar": "METAR LFBD 031100Z AUTO 10004KT 070V130 9999 NCD 12/08 Q1032 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  }
+]
