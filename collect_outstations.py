@@ -17,13 +17,15 @@ class Reports(HTMLParser):
         if tag=='pre' and self.active:
             self.reports.append(' '.join(''.join(self.parts).strip().rstrip('=').split())); self.active=False
 
-def parse_tafs(html,base):
+def parse_tafs(html,base,nil_reports=None):
     p=Reports(); p.feed(html); result={a:[] for a in AIRPORTS}
     for raw in p.reports:
         m=re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
         if not m:
             if re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*[A-Z]{4}\s+\d{6}Z\s+NIL$',raw):
-                print('NIL forecast (not scored):',raw); continue
+                print('NIL forecast (not scored):',raw)
+                if nil_reports is not None: nil_reports.append(raw)
+                continue
             if raw.startswith('TAF '): print('Unsupported TAF:',raw)
             continue
         a,d,h,mi,sd,sh,ed,eh=m.groups()
@@ -46,11 +48,29 @@ def merge(a,name,rows,keys):
     tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(sorted(merged.values(),key=k),indent=2)+'\n'); tmp.replace(p)
     print(a,name,len(rows),'received;',len(merged),'archived')
 
+def publish_status(source, started, counts, error=None, nil_reports=None):
+    p=ROOT/'collection_status.json'
+    p.parent.mkdir(parents=True,exist_ok=True)
+    status=json.loads(p.read_text()) if p.exists() else {'schema_version':1}
+    previous=status.get(source,{})
+    covered=sorted(a for a,n in counts.items() if n)
+    state='success' if not error else ('partial' if covered and len(covered)<len(AIRPORTS) else 'failed')
+    finished=datetime.now(UTC).isoformat()
+    entry=dict(status=state,attempted_utc=started,completed_utc=finished,
+        last_success_utc=finished if state=='success' else previous.get('last_success_utc'),
+        expected_airports=len(AIRPORTS),covered_airports=len(covered),
+        missing_airports=sorted(set(AIRPORTS)-set(covered)),reports_received=sum(counts.values()),
+        reports_by_airport=counts,error=error,provider='AWC' if source=='metar' else 'Ogimet')
+    if source=='taf': entry['nil_reports']=sorted(set(nil_reports or []))
+    status[source]=entry
+    tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(status,indent=2)+'\n'); tmp.replace(p)
+
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--sample',type=Path); ap.add_argument('--source', choices=['metar','taf','both'], default='both'); args=ap.parse_args()
     now=datetime.now(UTC)
     failures=[]
     if args.source in ('taf','both'):
+        started=datetime.now(UTC).isoformat(); counts={}; nil_reports=[]; error=None
         try:
             if args.sample:
                 html=args.sample.read_text()
@@ -62,15 +82,20 @@ def main():
                 begin=now-timedelta(hours=24)
                 html=get('https://www.ogimet.com/display_metars2.php',dict(lang='en',lugar=','.join(AIRPORTS),tipo='ALL',ord='REV',nil='SI',fmt='html',ano=begin.strftime("%Y"),mes=begin.strftime("%m"),day=begin.strftime("%d"),hora=begin.strftime("%H"),anof=now.strftime("%Y"),mesf=now.strftime("%m"),dayf=now.strftime("%d"),horaf=now.strftime("%H"),minf=now.strftime("%M"),send='send'))
             if re.search(r"Bad date argument",html,re.I): raise ValueError("Ogimet: Bad date argument")
-            parsed=parse_tafs(html,now)
+            parsed=parse_tafs(html,now,nil_reports)
             if not any(parsed.values()): raise ValueError('No valid TAF reports')
-            for a,rows in parsed.items(): merge(a,'taf_archive.json',rows,('issue','raw'))
+            for a,rows in parsed.items():
+                merge(a,'taf_archive.json',rows,('issue','raw'))
+                counts[a]=len(rows)
             missing=[a for a,rows in parsed.items() if not rows]
             print(f'TAF coverage: {len(AIRPORTS)-len(missing)}/{len(AIRPORTS)}')
             if missing: raise ValueError('Missing TAF airports: '+', '.join(missing))
         except Exception as e:
-            print('TAF failed:',e); failures.append('TAF')
+            print('TAF failed:',e); failures.append('TAF'); error=str(e)
+        finally:
+            if not args.sample: publish_status('taf',started,counts,error,nil_reports)
     if not args.sample and args.source in ('metar','both'):
+        started=datetime.now(UTC).isoformat(); counts={}; error=None
         try:
             incoming=json.loads(get('https://aviationweather.gov/api/data/metar',dict(ids=','.join(AIRPORTS),format='json',hours=24)))
             missing=[]
@@ -81,10 +106,13 @@ def main():
                     t=x['obsTime']; t=datetime.fromtimestamp(t,UTC) if isinstance(t,(int,float)) else datetime.fromisoformat(t.replace('Z','+00:00')).astimezone(UTC)
                     rows.append(dict(utc=t.isoformat(),metar=x['rawOb'],temperature_c=x.get('temp'),wind_kt=x.get('wspd'),visibility=x.get('visib'),qnh_hpa=x.get('altim')))
                 merge(a,'archive.json',rows,('utc','metar'))
+                counts[a]=len(rows)
                 if not rows: missing.append(a)
             print(f'METAR coverage: {len(AIRPORTS)-len(missing)}/{len(AIRPORTS)}')
             if missing: raise ValueError('Missing METAR airports: '+', '.join(missing))
         except Exception as e:
-            print('METAR failed:',e); failures.append('METAR')
+            print('METAR failed:',e); failures.append('METAR'); error=str(e)
+        finally:
+            publish_status('metar',started,counts,error)
     if failures: raise SystemExit('Failed sources: '+', '.join(failures))
 if __name__=='__main__': main()
