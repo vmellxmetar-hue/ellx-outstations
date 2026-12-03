@@ -622,5 +622,21 @@
     "wind_kt": 2,
     "visibility": 0.4,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T06:50:00+00:00",
+    "metar": "METAR EDDM 030650Z AUTO VRB02KT 1000 0900 R08L/1600U R08R/1400D BCFG OVC001 M02/M02 Q1034 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 0.62,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T07:20:00+00:00",
+    "metar": "METAR EDDM 030720Z AUTO VRB02KT 1200 1000 R08L/1900N R08R/1300D BR OVC001 M02/M02 Q1034 REFZDZ TEMPO 2000 BR OVC003",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1034
   }
 ]

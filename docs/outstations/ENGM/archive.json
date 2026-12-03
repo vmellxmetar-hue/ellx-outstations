@@ -374,5 +374,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-03T06:50:00+00:00",
+    "metar": "METAR ENGM 030650Z 05003KT CAVOK M01/M04 Q1025 WS R01R NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-03T07:20:00+00:00",
+    "metar": "METAR ENGM 030720Z VRB02KT CAVOK 03/M03 Q1025 WS R01R NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

@@ -622,5 +622,21 @@
     "wind_kt": 3,
     "visibility": 0.68,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-03T06:50:00+00:00",
+    "metar": "METAR EFRO 030650Z AUTO 25005KT 0600 R21/1000D FZFG VV001 M03/M03 Q1007",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 0.37,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-03T07:20:00+00:00",
+    "metar": "METAR EFRO 030720Z AUTO VRB02KT 2000 0800 R21/P2000D BCFG SCT002 M03/M04 Q1007",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1007
   }
 ]
