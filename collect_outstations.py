@@ -17,10 +17,17 @@ class Reports(HTMLParser):
         if tag=='pre' and self.active:
             self.reports.append(' '.join(''.join(self.parts).strip().rstrip('=').split())); self.active=False
 
-def parse_tafs(html,base,nil_reports=None):
+def parse_tafs(html,base,nil_reports=None,events=None):
     p=Reports(); p.feed(html); result={a:[] for a in AIRPORTS}
     for raw in p.reports:
         m=re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(\d{2})(\d{2})/(\d{2})(\d{2})\b',raw)
+        event=re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*([A-Z]{4})\s+(\d{2})(\d{2})(\d{2})Z\s+(?:\d{4}/\d{4}\s+)?(NIL|CNL)$',raw)
+        if event:
+            a,d,h,mi,state=event.groups()
+            if a in result:
+                if events is not None: events[a].append(dict(issue=resolve(base,d,h,mi).isoformat(),raw=raw,status=state))
+                if state=="NIL" and nil_reports is not None: nil_reports.append(raw)
+            continue
         if not m:
             if re.match(r'(?:TAF\s+)?(?:(?:AMD|COR)\s+)*[A-Z]{4}\s+\d{6}Z\s+NIL$',raw):
                 print('NIL forecast (not scored):',raw)
@@ -82,7 +89,10 @@ def main():
                 begin=now-timedelta(hours=24)
                 html=get('https://www.ogimet.com/display_metars2.php',dict(lang='en',lugar=','.join(AIRPORTS),tipo='ALL',ord='REV',nil='SI',fmt='html',ano=begin.strftime("%Y"),mes=begin.strftime("%m"),day=begin.strftime("%d"),hora=begin.strftime("%H"),anof=now.strftime("%Y"),mesf=now.strftime("%m"),dayf=now.strftime("%d"),horaf=now.strftime("%H"),minf=now.strftime("%M"),send='send'))
             if re.search(r"Bad date argument",html,re.I): raise ValueError("Ogimet: Bad date argument")
-            parsed=parse_tafs(html,now,nil_reports)
+            events={a:[] for a in AIRPORTS}
+            parsed=parse_tafs(html,now,nil_reports,events)
+            for a,rows in events.items():
+                if rows: merge(a,"taf_status_archive.json",rows,("issue","raw"))
             if not any(parsed.values()): raise ValueError('No valid TAF reports')
             for a,rows in parsed.items():
                 merge(a,'taf_archive.json',rows,('issue','raw'))
