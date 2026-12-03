@@ -86,5 +86,13 @@
     "wind_kt": 3,
     "visibility": 0.06,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-03T14:20:00+00:00",
+    "metar": "METAR EGPH 031420Z 30003KT 250V340 0100 R24/0600N FG BKN001 04/04 Q1037",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1037
   }
 ]
