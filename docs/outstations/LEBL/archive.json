@@ -150,5 +150,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T18:00:00+00:00",
+    "metar": "METAR LEBL 031800Z VRB06KT 9999 FEW024 14/10 Q1032 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
