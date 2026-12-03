@@ -646,5 +646,21 @@
     "wind_kt": 3,
     "visibility": 0.99,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR EDDB 030850Z AUTO 26004KT 1200 1100 R24R/1500N R24L/1900N BR OVC002 05/05 Q1034 TEMPO 1400 -RADZ",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 0.75,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR EDDB 030920Z AUTO 26005KT 1400 1200 R24R/1600N R24L/1900N BR OVC002 05/05 Q1035 TEMPO BKN001",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": 0.87,
+    "qnh_hpa": 1035
   }
 ]

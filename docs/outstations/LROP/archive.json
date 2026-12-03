@@ -406,5 +406,21 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR LROP 030900Z VRB02KT 6000 NSC M02/M05 Q1032 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR LROP 030930Z VRB01KT 6000 NSC M01/M05 Q1032 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
   }
 ]

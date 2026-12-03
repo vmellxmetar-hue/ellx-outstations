@@ -406,5 +406,21 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:00:00+00:00",
+    "metar": "METAR EPKK 030900Z 21006KT 5000 BR NSC M05/M07 Q1034",
+    "temperature_c": -5,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T09:30:00+00:00",
+    "metar": "METAR EPKK 030930Z 21008KT 5000 BR NSC M05/M06 Q1034",
+    "temperature_c": -5,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 1034
   }
 ]

@@ -654,5 +654,21 @@
     "wind_kt": 2,
     "visibility": 0.34,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-03T08:50:00+00:00",
+    "metar": "METAR EFRO 030850Z AUTO 22003KT 2600 1000 R21/1700U BR SCT002 M04/M04 Q1008",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 1.62,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-03T09:20:00+00:00",
+    "metar": "METAR EFRO 030920Z AUTO 22004KT 0700 R21/P2000D BCFG NCD M04/M05 Q1008",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 0.43,
+    "qnh_hpa": 1008
   }
 ]
