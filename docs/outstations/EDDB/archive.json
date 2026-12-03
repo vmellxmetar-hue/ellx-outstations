@@ -582,5 +582,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T04:50:00+00:00",
+    "metar": "METAR EDDB 030450Z AUTO 23004KT 9999 OVC010 04/02 Q1032 BECMG BKN009",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T05:20:00+00:00",
+    "metar": "METAR EDDB 030520Z AUTO 22006KT 9999 -DZ OVC007 04/02 Q1032 TEMPO 4000 BR BKN004",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

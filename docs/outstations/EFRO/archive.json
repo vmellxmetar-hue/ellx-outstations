@@ -590,5 +590,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-03T04:50:00+00:00",
+    "metar": "METAR EFRO 030450Z AUTO 25003KT 3100 0400 R21/P2000N BR NCD M02/M02 Q1006",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 1.93,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-03T05:20:00+00:00",
+    "metar": "METAR EFRO 030520Z AUTO 25004KT 9999 1800 NCD M02/M02 Q1006",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

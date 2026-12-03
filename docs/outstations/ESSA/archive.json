@@ -334,5 +334,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-03T04:50:00+00:00",
+    "metar": "METAR ESSA 030450Z 28005KT CAVOK 02/01 Q1021 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-03T05:20:00+00:00",
+    "metar": "METAR ESSA 030520Z 27006KT CAVOK 01/01 Q1021 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
