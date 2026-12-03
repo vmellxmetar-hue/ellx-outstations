@@ -46,5 +46,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-03T11:30:00+00:00",
+    "metar": "METAR LEMG 031130Z 11006KT 070V150 9999 FEW030 18/09 Q1031 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
