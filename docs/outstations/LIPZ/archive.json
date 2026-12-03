@@ -326,5 +326,21 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T03:50:00+00:00",
+    "metar": "METAR LIPZ 030350Z 32002KT 6000 NSC M03/M03 Q1032 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-03T04:20:00+00:00",
+    "metar": "METAR LIPZ 030420Z 32004KT 280V360 6000 NSC M03/M03 Q1032 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
   }
 ]

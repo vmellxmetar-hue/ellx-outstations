@@ -326,5 +326,21 @@
     "wind_kt": 4,
     "visibility": 1.86,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T04:00:00+00:00",
+    "metar": "METAR LJLJ 030400Z 29004KT 3000 BR SCT001 OVC003 M06/M07 Q1034 NOSIG",
+    "temperature_c": -6,
+    "wind_kt": 4,
+    "visibility": 1.86,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-03T04:30:00+00:00",
+    "metar": "METAR LJLJ 030430Z 29003KT 2000 BR SCT001 OVC003 M06/M07 Q1034 NOSIG",
+    "temperature_c": -6,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 1034
   }
 ]

@@ -326,5 +326,21 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T04:00:00+00:00",
+    "metar": "METAR LHBP 030400Z VRB01KT 5000 BR OVC005 M06/M07 Q1036 NOSIG",
+    "temperature_c": -6,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-03T04:30:00+00:00",
+    "metar": "METAR LHBP 030430Z VRB01KT 5000 BR OVC005 M06/M07 Q1036 NOSIG",
+    "temperature_c": -6,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1036
   }
 ]

@@ -558,5 +558,21 @@
     "wind_kt": 17,
     "visibility": 4.35,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-03T04:00:00+00:00",
+    "metar": "METAR OMDW 030400Z 16017KT 6000 NSC 24/16 Q1017 TEMPO 4000 BLDU",
+    "temperature_c": 24,
+    "wind_kt": 17,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-03T04:30:00+00:00",
+    "metar": "METAR OMDW 030430Z 16017KT 5000 BLDU NSC 25/16 Q1017 TEMPO 4000",
+    "temperature_c": 25,
+    "wind_kt": 17,
+    "visibility": 3.11,
+    "qnh_hpa": 1017
   }
 ]
