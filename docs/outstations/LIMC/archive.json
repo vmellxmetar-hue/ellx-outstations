@@ -686,5 +686,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T03:20:00+00:00",
+    "metar": "METAR LIMC 040320Z 01004KT 9999 MIFG NSC M04/M04 Q1034 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
