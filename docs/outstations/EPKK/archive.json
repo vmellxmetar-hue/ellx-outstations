@@ -758,5 +758,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-04T07:00:00+00:00",
+    "metar": "METAR EPKK 040700Z 28006KT 8000 OVC005 M01/M02 Q1039",
+    "temperature_c": -1,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1039
   }
 ]

@@ -350,5 +350,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T06:50:00+00:00",
+    "metar": "METAR LIRF 040650Z 07005KT CAVOK 00/M01 Q1033 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
