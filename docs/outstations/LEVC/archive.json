@@ -558,5 +558,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T19:00:00+00:00",
+    "metar": "METAR LEVC 041900Z 30003KT 7000 NSC 11/10 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
   }
 ]
