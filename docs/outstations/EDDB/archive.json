@@ -926,5 +926,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-04T02:20:00+00:00",
+    "metar": "METAR EDDB 040220Z AUTO VRB02KT 9999 OVC005 02/01 Q1040 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1040
   }
 ]

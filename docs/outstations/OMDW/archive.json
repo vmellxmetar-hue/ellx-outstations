@@ -910,5 +910,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-04T02:30:00+00:00",
+    "metar": "METAR OMDW 040230Z 23009KT 9999 -RA BKN040 25/17 Q1015 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

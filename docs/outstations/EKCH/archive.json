@@ -670,5 +670,13 @@
     "wind_kt": 5,
     "visibility": 0.43,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-04T02:21:00+00:00",
+    "metar": "METAR EKCH 040221Z 30004KT 280V340 0700 R22L/P1500N R04L/P1500N R12/P1500N FG VV002 05/05 Q1039 TEMPO 0500 VV001",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 0.43,
+    "qnh_hpa": 1039
   }
 ]
