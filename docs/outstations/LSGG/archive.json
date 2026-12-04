@@ -558,5 +558,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T19:50:00+00:00",
+    "metar": "METAR LSGG 041950Z AUTO 06003KT 030V100 7000 OVC010 04/02 Q1034 BECMG OVC009",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1034
   }
 ]
