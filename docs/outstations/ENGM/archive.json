@@ -830,5 +830,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T11:20:00+00:00",
+    "metar": "METAR ENGM 041120Z VRB01KT CAVOK 01/M00 Q1034",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
