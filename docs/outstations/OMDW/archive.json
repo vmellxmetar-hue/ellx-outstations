@@ -958,5 +958,13 @@
     "wind_kt": 11,
     "visibility": 4.35,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-04T05:30:00+00:00",
+    "metar": "METAR OMDW 040530Z 29013KT 7000 SCT035 27/19 Q1017 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 13,
+    "visibility": 4.35,
+    "qnh_hpa": 1017
   }
 ]

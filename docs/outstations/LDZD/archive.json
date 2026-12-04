@@ -326,5 +326,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-04T05:30:00+00:00",
+    "metar": "METAR LDZD 040530Z VRB02KT 9999 NSC M03/M04 Q1031 RE// NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

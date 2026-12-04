@@ -726,5 +726,13 @@
     "wind_kt": 1,
     "visibility": 2.8,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-04T05:20:00+00:00",
+    "metar": "METAR LOWW 040520Z VRB01KT 3000 -FZDZ BR FEW002 BKN003 M02/M03 Q1039 BECMG NSW",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 1.86,
+    "qnh_hpa": 1039
   }
 ]

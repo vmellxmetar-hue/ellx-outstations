@@ -326,5 +326,13 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T05:20:00+00:00",
+    "metar": "METAR LIRQ 040520Z AUTO VRB01KT 7000 1800W R05/0800U NCD M06/M06 Q1034",
+    "temperature_c": -6,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1034
   }
 ]
