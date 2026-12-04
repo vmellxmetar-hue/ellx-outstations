@@ -454,5 +454,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T13:50:00+00:00",
+    "metar": "METAR LIBD 041350Z 29007KT 250V310 9999 FEW027 13/06 Q1030",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

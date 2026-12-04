@@ -1110,5 +1110,13 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-04T13:50:00+00:00",
+    "metar": "METAR EDDB 041350Z AUTO 26003KT 210V290 5000 BR OVC003 01/00 Q1040 BECMG 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1040
   }
 ]

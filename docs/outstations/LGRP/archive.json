@@ -438,5 +438,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-04T13:50:00+00:00",
+    "metar": "METAR LGRP 041350Z 30010KT 270V330 9999 FEW018 17/05 Q1018 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
