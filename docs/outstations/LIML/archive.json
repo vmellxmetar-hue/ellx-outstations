@@ -390,5 +390,13 @@
     "wind_kt": 2,
     "visibility": 1.55,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-04T09:20:00+00:00",
+    "metar": "METAR LIML 040920Z 25003KT 220V290 2500 R35/1200U BCFG SCT002 00/00 Q1036 TEMPO 0800 FG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 1.55,
+    "qnh_hpa": 1036
   }
 ]
