@@ -318,5 +318,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T04:45:00+00:00",
+    "metar": "METAR LMML 040445Z 36005KT CAVOK 12/07 Q1030",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
