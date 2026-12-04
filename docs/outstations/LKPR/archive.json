@@ -958,5 +958,13 @@
     "wind_kt": 3,
     "visibility": 0.81,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-04T19:30:00+00:00",
+    "metar": "METAR LKPR 041930Z 26004KT 240V340 1800 BR VV002 M02/M03 Q1038 BECMG VV003",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 1.12,
+    "qnh_hpa": 1038
   }
 ]
