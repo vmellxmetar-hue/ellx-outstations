@@ -974,5 +974,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T20:50:00+00:00",
+    "metar": "METAR EFHK 042050Z 28005KT 9999 BKN003 03/03 Q1030 TEMPO 5000",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T21:20:00+00:00",
+    "metar": "METAR EFHK 042120Z 28003KT 240V310 6000 FEW002 BKN003 03/03 Q1030 TEMPO 4000 BR",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1030
   }
 ]

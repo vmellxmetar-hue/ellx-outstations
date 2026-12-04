@@ -574,5 +574,21 @@
     "wind_kt": 4,
     "visibility": 3.11,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-04T20:50:00+00:00",
+    "metar": "METAR LICA 042050Z AUTO VRB02KT 7000 NCD 05/05 Q1029",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-04T21:20:00+00:00",
+    "metar": "METAR LICA 042120Z AUTO 10003KT 7000 SCT034/// 06/05 Q1029",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1029
   }
 ]

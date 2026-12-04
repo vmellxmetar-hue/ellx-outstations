@@ -574,5 +574,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T21:00:00+00:00",
+    "metar": "METAR LEPA 042100Z VRB02KT 9999 FEW020 SCT050 09/07 Q1032 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T21:30:00+00:00",
+    "metar": "METAR LEPA 042130Z VRB01KT 9999 FEW020 SCT050 08/07 Q1032 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

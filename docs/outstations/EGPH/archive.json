@@ -574,5 +574,21 @@
     "wind_kt": 2,
     "visibility": 5.59,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T20:50:00+00:00",
+    "metar": "METAR EGPH 042050Z VRB02KT CAVOK 03/03 Q1030",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T21:20:00+00:00",
+    "metar": "METAR EGPH 042120Z VRB01KT CAVOK 04/03 Q1030",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

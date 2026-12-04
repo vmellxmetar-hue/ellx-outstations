@@ -574,5 +574,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T21:00:00+00:00",
+    "metar": "METAR LEJR 042100Z 07003KT CAVOK 11/08 Q1030",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T21:30:00+00:00",
+    "metar": "METAR LEJR 042130Z VRB02KT CAVOK 10/08 Q1030",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

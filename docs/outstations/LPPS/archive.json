@@ -574,5 +574,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-04T21:00:00+00:00",
+    "metar": "METAR LPPS 042100Z 07003KT 9999 FEW014 19/15 Q1027",
+    "temperature_c": 19,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-04T21:30:00+00:00",
+    "metar": "METAR LPPS 042130Z 03003KT 360V070 9999 FEW014 18/15 Q1027",
+    "temperature_c": 18,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

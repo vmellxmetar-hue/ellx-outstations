@@ -574,5 +574,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-04T21:00:00+00:00",
+    "metar": "METAR GCFV 042100Z VRB01KT CAVOK 19/08 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-04T21:30:00+00:00",
+    "metar": "METAR GCFV 042130Z 32004KT 280V010 CAVOK 19/08 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

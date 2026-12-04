@@ -982,5 +982,29 @@
     "wind_kt": 6,
     "visibility": 0.25,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-04T20:50:00+00:00",
+    "metar": "METAR EKCH 042050Z 29005KT 0400 R22L/1300N R04L/1000N R12/1000N FG VV002 03/03 Q1039 TEMPO 0600",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-04T21:06:00+00:00",
+    "metar": "METAR EKCH 042106Z 29005KT 0600 R22L/P1500U R04L/1000U R12/P1500N FG VV002 03/03 Q1039 TEMPO 1000",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 0.37,
+    "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-04T21:21:00+00:00",
+    "metar": "METAR EKCH 042121Z 27004KT 1500 R22L/P1500N R04L/1000N R12/P1500U BCFG VV002 03/03 Q1039 TEMPO 0600 FG",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 0.93,
+    "qnh_hpa": 1039
   }
 ]

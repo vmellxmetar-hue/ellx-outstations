@@ -1222,5 +1222,21 @@
     "wind_kt": 4,
     "visibility": 0.68,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-04T20:50:00+00:00",
+    "metar": "METAR EDDB 042050Z AUTO 25004KT 1400 1000 R24R/1200N R24L/1800N BR OVC001 M01/M01 Q1040 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": 0.87,
+    "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-04T21:20:00+00:00",
+    "metar": "METAR EDDB 042120Z AUTO 23003KT 1700 1000 R24R/1200N R24L/P2000N BR OVC001 M01/M01 Q1040 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 1.06,
+    "qnh_hpa": 1040
   }
 ]
