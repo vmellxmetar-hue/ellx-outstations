@@ -614,5 +614,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T23:00:00+00:00",
+    "metar": "METAR LFBD 042300Z AUTO 00000KT 5000 BR NSC 07/07 Q1032 BECMG 0300 FG VV///",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
   }
 ]
