@@ -926,5 +926,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-04T01:50:00+00:00",
+    "metar": "METAR EFRO 040150Z AUTO 28004KT 9999 NCD M07/M08 Q1016",
+    "temperature_c": -7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

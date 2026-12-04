@@ -678,5 +678,13 @@
     "wind_kt": 1,
     "visibility": 0.31,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-04T02:00:00+00:00",
+    "metar": "METAR LJLJ 040200Z 00000KT 0400 R30/0900N FZFG VV001 M06/M07 Q1037 NOSIG",
+    "temperature_c": -6,
+    "wind_kt": 0,
+    "visibility": 0.25,
+    "qnh_hpa": 1037
   }
 ]

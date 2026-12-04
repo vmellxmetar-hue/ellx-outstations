@@ -270,5 +270,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T01:50:00+00:00",
+    "metar": "METAR LIRQ 040150Z AUTO 07001KT 8000 NCD M04/M04 Q1034",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1034
   }
 ]
