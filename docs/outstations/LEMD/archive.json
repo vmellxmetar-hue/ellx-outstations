@@ -606,5 +606,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-04T22:00:00+00:00",
+    "metar": "METAR LEMD 042200Z 34003KT 7000 3400SE VCFG FEW001 04/04 Q1032 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
   }
 ]

@@ -606,5 +606,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-04T22:00:00+00:00",
+    "metar": "METAR LEVC 042200Z 31005KT 6000 FEW012 10/09 Q1032 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
   }
 ]

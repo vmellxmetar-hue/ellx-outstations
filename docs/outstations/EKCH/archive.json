@@ -1006,5 +1006,13 @@
     "wind_kt": 4,
     "visibility": 0.93,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-04T21:50:00+00:00",
+    "metar": "METAR EKCH 042150Z 28004KT 4000 BR SCT002 BKN012 03/03 Q1039 BECMG 6000",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1039
   }
 ]
