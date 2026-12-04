@@ -254,5 +254,21 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T00:30:00+00:00",
+    "metar": "METAR LEMD 040030Z 34002KT 5000 1900SE BR NSC 02/02 Q1032 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T00:37:00+00:00",
+    "metar": "SPECI LEMD 040037Z VRB02KT 1100 R32L/P2000 R32R/0900U BR BCFG NSC 03/02 Q1032 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1032
   }
 ]

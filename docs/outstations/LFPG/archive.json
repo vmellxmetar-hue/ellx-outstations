@@ -254,5 +254,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-04T00:30:00+00:00",
+    "metar": "METAR LFPG 040030Z 05004KT 8000 NSC 06/05 Q1036 BECMG 4500 BR",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1036
   }
 ]

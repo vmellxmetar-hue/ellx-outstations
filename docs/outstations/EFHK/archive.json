@@ -646,5 +646,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-04T00:20:00+00:00",
+    "metar": "METAR EFHK 040020Z 31007KT CAVOK M00/M01 Q1023 TEMPO BKN005",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
