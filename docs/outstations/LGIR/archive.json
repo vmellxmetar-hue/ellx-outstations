@@ -230,5 +230,21 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-04T00:20:00+00:00",
+    "metar": "METAR LGIR 040020Z 30024KT 9000 -RA FEW010 BKN018 12/09 Q1022 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 24,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-04T00:50:00+00:00",
+    "metar": "METAR LGIR 040050Z 30022KT 9000 -RA FEW010 BKN018 11/10 Q1022 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 22,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
   }
 ]

@@ -254,5 +254,13 @@
     "wind_kt": 4,
     "visibility": 0.28,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-04T00:50:00+00:00",
+    "metar": "METAR EGPH 040050Z 24004KT 0400 R24/0375N FZFG OVC001 M01/M01 Q1037",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": 0.25,
+    "qnh_hpa": 1037
   }
 ]
