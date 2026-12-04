@@ -358,5 +358,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-04T07:30:00+00:00",
+    "metar": "METAR GCFV 040730Z COR 31006KT 290V350 9999 FEW019 17/14 Q1026",
+    "temperature_c": 17,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
