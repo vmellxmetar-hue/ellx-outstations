@@ -318,5 +318,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-04T04:30:00+00:00",
+    "metar": "METAR LDSP 040430Z AUTO 36004KT CAVOK 06/M10 Q1030 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
