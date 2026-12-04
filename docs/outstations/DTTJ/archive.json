@@ -398,5 +398,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T10:30:00+00:00",
+    "metar": "METAR DTTJ 041030Z 36012KT 18/09 Q1032",
+    "temperature_c": 18,
+    "wind_kt": 12,
+    "visibility": null,
+    "qnh_hpa": 1032
   }
 ]
