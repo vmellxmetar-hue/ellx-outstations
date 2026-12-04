@@ -534,5 +534,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-04T18:00:00+00:00",
+    "metar": "METAR LEMG 041800Z 00000KT CAVOK 13/09 Q1031 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

@@ -518,5 +518,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-04T17:50:00+00:00",
+    "metar": "METAR LGSA 041750Z 35004KT 9999 FEW020 SCT030 10/06 Q1025",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
