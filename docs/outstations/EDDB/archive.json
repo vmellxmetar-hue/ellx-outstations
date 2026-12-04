@@ -1134,5 +1134,21 @@
     "wind_kt": 3,
     "visibility": 2.49,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-04T15:20:00+00:00",
+    "metar": "METAR EDDB 041520Z AUTO VRB02KT 4600 BR OVC002 01/00 Q1040 TEMPO 2000 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 2.86,
+    "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-04T15:50:00+00:00",
+    "metar": "METAR EDDB 041550Z AUTO 26002KT 3900 BR OVC002 01/00 Q1040 TEMPO 2000 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 2.42,
+    "qnh_hpa": 1040
   }
 ]

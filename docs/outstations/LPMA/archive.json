@@ -486,5 +486,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-04T15:30:00+00:00",
+    "metar": "METAR LPMA 041530Z 33003KT 240V010 9999 BKN014 19/16 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-04T16:00:00+00:00",
+    "metar": "METAR LPMA 041600Z 34004KT 9999 BKN014 19/16 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

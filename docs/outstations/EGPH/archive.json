@@ -486,5 +486,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-04T15:20:00+00:00",
+    "metar": "METAR EGPH 041520Z 06005KT 9999 SCT013 BKN034 06/05 Q1032",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T15:50:00+00:00",
+    "metar": "METAR EGPH 041550Z 36003KT 330V050 9999 FEW013 SCT033 BKN046 05/05 Q1032",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

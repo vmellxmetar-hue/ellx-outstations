@@ -486,5 +486,21 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T15:20:00+00:00",
+    "metar": "METAR LSGG 041520Z AUTO 03003KT 350V090 7000 OVC011 05/02 Q1034 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T15:50:00+00:00",
+    "metar": "METAR LSGG 041550Z AUTO VRB02KT 7000 OVC012 05/02 Q1034 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1034
   }
 ]

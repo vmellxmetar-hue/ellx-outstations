@@ -486,5 +486,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-04T15:30:00+00:00",
+    "metar": "METAR DTNH 041530Z 03010KT 9999 SCT026 17/08 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-04T16:00:00+00:00",
+    "metar": "METAR DTNH 041600Z 02010KT 9999 SCT026 16/08 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
