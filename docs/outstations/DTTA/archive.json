@@ -270,5 +270,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T01:30:00+00:00",
+    "metar": "METAR DTTA 040130Z AUTO 28004KT /// 12/09 Q1032",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": null,
+    "qnh_hpa": 1032
   }
 ]

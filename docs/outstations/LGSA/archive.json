@@ -246,5 +246,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-04T00:50:00+00:00",
+    "metar": "METAR LGSA 040050Z COR 30010KT 9999 FEW008 BKN020 09/07 Q1024",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-04T01:20:00+00:00",
+    "metar": "METAR LGSA 040120Z 30010KT 9999 FEW008 BKN020 09/07 Q1024",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
