@@ -366,5 +366,13 @@
     "wind_kt": 1,
     "visibility": 2.42,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-04T07:50:00+00:00",
+    "metar": "METAR LSGG 040750Z AUTO VRB01KT 4700 2200 BR BKN012 03/01 Q1036 BECMG 7000",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 2.92,
+    "qnh_hpa": 1036
   }
 ]

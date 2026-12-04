@@ -366,5 +366,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T07:50:00+00:00",
+    "metar": "METAR LIEE 040750Z 35006KT CAVOK 05/05 Q1034",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
