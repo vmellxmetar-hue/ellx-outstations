@@ -1030,5 +1030,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-04T08:20:00+00:00",
+    "metar": "METAR EFRO 040820Z AUTO 22008KT CAVOK M08/M09 Q1018",
+    "temperature_c": -8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

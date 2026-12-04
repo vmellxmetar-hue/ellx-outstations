@@ -390,5 +390,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T08:30:00+00:00",
+    "metar": "METAR LEMD 040830Z 34004KT 310V010 9999 SCT012 BKN018 BKN025 05/03 Q1034 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
