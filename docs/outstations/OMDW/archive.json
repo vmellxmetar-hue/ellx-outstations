@@ -1062,5 +1062,13 @@
     "wind_kt": 16,
     "visibility": 4.35,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-04T12:00:00+00:00",
+    "metar": "METAR OMDW 041200Z 29014KT 7000 FEW040 27/17 Q1014 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
   }
 ]

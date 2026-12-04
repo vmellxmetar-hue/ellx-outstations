@@ -438,5 +438,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T12:00:00+00:00",
+    "metar": "METAR LFMT 041200Z AUTO 02008KT 350V050 9999 SCT017 SCT024 OVC042 12/08 Q1034 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
