@@ -614,5 +614,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-04T23:20:00+00:00",
+    "metar": "METAR EGLC 042320Z AUTO 13003KT 100V160 9000 BKN005 OVC020 10/09 Q1035",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1035
   }
 ]
