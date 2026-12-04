@@ -1174,5 +1174,13 @@
     "wind_kt": 11,
     "visibility": 3.11,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-04T17:20:00+00:00",
+    "metar": "METAR EFRO 041720Z AUTO 22010KT 1400 R21/P2000D BCFG BKN001 M01/M01 Q1016 REFZDZ",
+    "temperature_c": -1,
+    "wind_kt": 10,
+    "visibility": 0.87,
+    "qnh_hpa": 1016
   }
 ]
