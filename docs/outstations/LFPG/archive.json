@@ -246,5 +246,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-04T00:00:00+00:00",
+    "metar": "METAR LFPG 040000Z 05005KT CAVOK 06/05 Q1036 BECMG 4500 BR",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1036
   }
 ]

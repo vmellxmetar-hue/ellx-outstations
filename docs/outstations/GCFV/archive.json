@@ -246,5 +246,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-04T00:00:00+00:00",
+    "metar": "METAR GCFV 040000Z AUTO 32005KT CAVOK 18/14 Q1026",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
