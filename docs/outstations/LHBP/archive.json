@@ -1006,5 +1006,13 @@
     "wind_kt": 5,
     "visibility": 2.49,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-04T20:30:00+00:00",
+    "metar": "METAR LHBP 042030Z 25005KT 4000 BR OVC006 M01/M02 Q1037 TEMPO 2500 -FZDZ BR OVC004",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 2.49,
+    "qnh_hpa": 1037
   }
 ]
