@@ -542,5 +542,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-04T18:30:00+00:00",
+    "metar": "METAR LFMN 041830Z 34009KT 9999 SCT020 09/04 Q1031 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

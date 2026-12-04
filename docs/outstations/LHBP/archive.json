@@ -966,5 +966,21 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-04T18:10:00+00:00",
+    "metar": "SPECI LHBP 041810Z 25005KT 3700 BR OVC004 M01/M02 Q1037 TEMPO 2800 BR",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 2.3,
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-04T18:30:00+00:00",
+    "metar": "METAR LHBP 041830Z 25006KT 3500 -FZDZ BR OVC004 M01/M02 Q1037 TEMPO 2800 BR",
+    "temperature_c": -1,
+    "wind_kt": 6,
+    "visibility": 2.17,
+    "qnh_hpa": 1037
   }
 ]
