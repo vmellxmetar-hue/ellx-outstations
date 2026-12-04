@@ -294,5 +294,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T03:00:00+00:00",
+    "metar": "METAR LEVC 040300Z VRB02KT 9999 FEW015 BKN025 12/10 Q1032 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

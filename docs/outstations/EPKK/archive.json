@@ -694,5 +694,13 @@
     "wind_kt": 0,
     "visibility": 0.87,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-04T03:00:00+00:00",
+    "metar": "METAR EPKK 040300Z 06002KT 1200 R25/P2000N -FZDZ BR BKN004 M01/M01 Q1038",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1038
   }
 ]

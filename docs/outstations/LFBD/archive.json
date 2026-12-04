@@ -294,5 +294,13 @@
     "wind_kt": 0,
     "visibility": 0.68,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-04T03:00:00+00:00",
+    "metar": "METAR LFBD 040300Z AUTO 03001KT 4900 0450S R23/P2300 R05/0500N R29/P2300 BR BCFG NSC 04/03 Q1033 TEMPO 0300 FG VV///",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 3.04,
+    "qnh_hpa": 1033
   }
 ]

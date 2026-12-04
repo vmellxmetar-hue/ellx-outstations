@@ -678,5 +678,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-04T02:50:00+00:00",
+    "metar": "METAR LIMC 040250Z VRB01KT 9999 R35R/1300D R17L/P2000N R35L/1900N MIFG NSC M03/M04 Q1034 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]
