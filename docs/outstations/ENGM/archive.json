@@ -1246,5 +1246,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-05T13:20:00+00:00",
+    "metar": "METAR ENGM 051320Z 17006KT 130V190 8000 BKN002 M02/M03 Q1028 TEMPO 1200 BCFG",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]
