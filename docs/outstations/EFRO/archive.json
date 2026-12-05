@@ -1302,5 +1302,13 @@
     "wind_kt": 9,
     "visibility": 0.43,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-05T01:20:00+00:00",
+    "metar": "METAR EFRO 050120Z AUTO 24010KT 0600 R21/0800N FG VV001 00/00 Q1017",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": 0.37,
+    "qnh_hpa": 1017
   }
 ]

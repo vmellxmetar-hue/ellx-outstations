@@ -638,5 +638,21 @@
     "wind_kt": 8,
     "visibility": null,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T01:00:00+00:00",
+    "metar": "METAR DTMB 050100Z COR 29008KT 9999 SCT040 12/08 Q1030",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T01:30:00+00:00",
+    "metar": "METAR DTMB 050130Z 29008KT 9999 SCT040 12/08 Q1030",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
