@@ -1334,5 +1334,13 @@
     "wind_kt": 1,
     "visibility": 1.55,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-05T03:50:00+00:00",
+    "metar": "METAR EDDB 050350Z AUTO VRB02KT 2200 1300 R24R/P2000N R24L/P2000N BR OVC001 M01/M01 Q1039 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 1.37,
+    "qnh_hpa": 1039
   }
 ]
