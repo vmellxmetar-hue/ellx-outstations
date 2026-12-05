@@ -1214,5 +1214,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T11:50:00+00:00",
+    "metar": "METAR LIPZ 051150Z 01005KT 340V040 CAVOK 12/M00 Q1030 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
