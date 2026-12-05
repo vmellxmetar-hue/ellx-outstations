@@ -790,5 +790,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-05T10:20:00+00:00",
+    "metar": "METAR LICA 051020Z AUTO 28010KT 9999 FEW055/// 16/10 Q1026",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

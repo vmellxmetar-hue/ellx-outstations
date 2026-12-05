@@ -1190,5 +1190,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T10:20:00+00:00",
+    "metar": "METAR EFHK 051020Z 21005KT CAVOK 03/02 Q1030 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
