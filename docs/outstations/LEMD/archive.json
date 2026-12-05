@@ -774,5 +774,13 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T08:30:00+00:00",
+    "metar": "METAR LEMD 050830Z 00000KT 7000 2000E VCFG FEW001 01/01 Q1032 TEMPO 3000 BR BKN004",
+    "temperature_c": 1,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
   }
 ]
