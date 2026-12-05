@@ -1118,5 +1118,13 @@
     "wind_kt": 10,
     "visibility": 0.87,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T05:50:00+00:00",
+    "metar": "METAR ESSA 050550Z 25010KT 1300 -DZ OVC002 01/00 Q1032 TEMPO 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 10,
+    "visibility": 0.81,
+    "qnh_hpa": 1032
   }
 ]
