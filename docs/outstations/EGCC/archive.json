@@ -918,5 +918,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-05T18:20:00+00:00",
+    "metar": "METAR EGCC 051820Z AUTO 19003KT 150V220 9999 BKN020 OVC025 10/09 Q1035 TEMPO BKN014",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]

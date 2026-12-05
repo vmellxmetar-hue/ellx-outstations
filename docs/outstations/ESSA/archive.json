@@ -1318,5 +1318,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-05T18:20:00+00:00",
+    "metar": "METAR ESSA 051820Z 25015KT 9999 BKN011 05/03 Q1027 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

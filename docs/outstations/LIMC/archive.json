@@ -1310,5 +1310,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-05T18:20:00+00:00",
+    "metar": "METAR LIMC 051820Z 02006KT CAVOK 01/M01 Q1031 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
