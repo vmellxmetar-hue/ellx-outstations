@@ -1374,5 +1374,13 @@
     "wind_kt": 2,
     "visibility": 1.12,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-05T21:30:00+00:00",
+    "metar": "METAR LKPR 052130Z 28003KT 250V310 1700 R24/P2000N R30/0900N BR BCFG SCT002 OVC003 M03/M04 Q1037 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.06,
+    "qnh_hpa": 1037
   }
 ]
