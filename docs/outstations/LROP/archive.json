@@ -1414,5 +1414,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-05T23:30:00+00:00",
+    "metar": "METAR LROP 052330Z AUTO 31005KT 7000 OVC055/// M01/M02 Q1034 TEMPO 3000 -SN BR",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1034
   }
 ]
