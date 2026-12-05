@@ -822,5 +822,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-05T12:30:00+00:00",
+    "metar": "METAR GCFV 051230Z 15012KT CAVOK 22/07 Q1027",
+    "temperature_c": 22,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
