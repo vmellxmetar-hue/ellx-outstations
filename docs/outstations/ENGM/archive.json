@@ -1334,5 +1334,13 @@
     "wind_kt": 5,
     "visibility": 1.74,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-05T18:50:00+00:00",
+    "metar": "METAR ENGM 051850Z 19007KT 1300 0700SE R19R/P2000N R01R/0800N R19L/0800N R01L/P2000N BCFG SCT002 OVC005 01/00 Q1026 TEMPO 3000 BCFG SCT002 BKN004",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": 0.81,
+    "qnh_hpa": 1026
   }
 ]

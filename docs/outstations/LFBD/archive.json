@@ -934,5 +934,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T19:00:00+00:00",
+    "metar": "METAR LFBD 051900Z AUTO 03009KT 9999 OVC004 06/05 Q1032 TEMPO 0800 FG VV///",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
