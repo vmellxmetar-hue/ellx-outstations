@@ -1030,5 +1030,13 @@
     "wind_kt": 7,
     "visibility": 2.8,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-05T00:00:00+00:00",
+    "metar": "METAR LROP 050000Z 22008KT 5000 BR NSC M04/M05 Q1031 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
   }
 ]

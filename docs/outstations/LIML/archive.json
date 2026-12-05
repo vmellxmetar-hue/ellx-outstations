@@ -622,5 +622,13 @@
     "wind_kt": 1,
     "visibility": 0.37,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-04T23:50:00+00:00",
+    "metar": "METAR LIML 042350Z 00000KT 0600 R35/0275N FZFG NSC M01/M01 Q1032 BECMG 0300 FZFG OVC001",
+    "temperature_c": -1,
+    "wind_kt": 0,
+    "visibility": 0.37,
+    "qnh_hpa": 1032
   }
 ]
