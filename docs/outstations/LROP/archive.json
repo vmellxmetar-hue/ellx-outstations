@@ -1294,5 +1294,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-05T16:00:00+00:00",
+    "metar": "METAR LROP 051600Z 25006KT 5000 BR FEW048 M03/M03 Q1033 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1033
   }
 ]

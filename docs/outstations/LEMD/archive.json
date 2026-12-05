@@ -902,5 +902,13 @@
     "wind_kt": 4,
     "visibility": 1.24,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-05T16:00:00+00:00",
+    "metar": "METAR LEMD 051600Z 17005KT 130V220 1400 0600 R32L/1100U R32R/1100D BR BCFG BKN001 05/05 Q1029 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": 0.87,
+    "qnh_hpa": 1029
   }
 ]
