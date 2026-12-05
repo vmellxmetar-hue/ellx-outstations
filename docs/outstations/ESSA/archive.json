@@ -1038,5 +1038,13 @@
     "wind_kt": 10,
     "visibility": 1.37,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-05T00:50:00+00:00",
+    "metar": "METAR ESSA 050050Z 25010KT 1300 BR OVC002 M01/M01 Q1033 BECMG 0500 FZFG",
+    "temperature_c": -1,
+    "wind_kt": 10,
+    "visibility": 0.81,
+    "qnh_hpa": 1033
   }
 ]
