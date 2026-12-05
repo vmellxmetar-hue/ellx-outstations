@@ -958,5 +958,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-05T20:30:00+00:00",
+    "metar": "METAR LDSP 052030Z 05012G22KT 020V090 CAVOK 10/M08 Q1028 TEMPO 05015G25KT",
+    "temperature_c": 10,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
