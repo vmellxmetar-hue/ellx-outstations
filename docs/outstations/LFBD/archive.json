@@ -750,5 +750,13 @@
     "wind_kt": 3,
     "visibility": 2.05,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T07:30:00+00:00",
+    "metar": "METAR LFBD 050730Z AUTO 25003KT 3100 BR NSC 07/07 Q1032 TEMPO 0400 FG VV///",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 1.93,
+    "qnh_hpa": 1032
   }
 ]
