@@ -1350,5 +1350,13 @@
     "wind_kt": 9,
     "visibility": 0.34,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-05T04:20:00+00:00",
+    "metar": "METAR EFRO 050420Z AUTO 23007KT 0900 0650 R21/0800U FZFG VV001 00/00 Q1017",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 0.56,
+    "qnh_hpa": 1017
   }
 ]

@@ -702,5 +702,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-05T04:30:00+00:00",
+    "metar": "METAR LEMG 050430Z 29010KT CAVOK 08/07 Q1031 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

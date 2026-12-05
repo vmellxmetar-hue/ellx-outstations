@@ -710,5 +710,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-05T04:30:00+00:00",
+    "metar": "METAR LEMD 050430Z 01002KT 6000 0900SE R32R/1000D BCFG FEW001 01/01 Q1031 TEMPO 3000 BR BKN004",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1031
   }
 ]
