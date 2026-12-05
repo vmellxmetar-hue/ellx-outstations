@@ -1214,5 +1214,13 @@
     "wind_kt": 2,
     "visibility": 0.99,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-05T11:20:00+00:00",
+    "metar": "METAR ENGM 051120Z VRB01KT 4800 1200E BCFG OVC002 M03/M03 Q1029 TEMPO 2500",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": 2.98,
+    "qnh_hpa": 1029
   }
 ]

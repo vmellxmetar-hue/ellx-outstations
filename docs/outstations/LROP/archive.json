@@ -1214,5 +1214,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T11:30:00+00:00",
+    "metar": "METAR LROP 051130Z 26005KT 4400 -SN BR FEW044 M01/M03 Q1032 TEMPO 1500 -SN BR",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 2.73,
+    "qnh_hpa": 1032
   }
 ]
