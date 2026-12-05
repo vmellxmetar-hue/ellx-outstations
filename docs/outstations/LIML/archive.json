@@ -750,5 +750,13 @@
     "wind_kt": 2,
     "visibility": 1.55,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-05T07:50:00+00:00",
+    "metar": "METAR LIML 050750Z 25001KT 4000 BR NSC M01/M01 Q1031 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1031
   }
 ]

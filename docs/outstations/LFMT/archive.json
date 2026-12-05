@@ -758,5 +758,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T08:00:00+00:00",
+    "metar": "METAR LFMT 050800Z AUTO VRB01KT 9999 BKN019/// BKN100/// OVC120/// ///TCU 06/06 Q1030 TEMPO RA BECMG FEW020 BKN095",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
