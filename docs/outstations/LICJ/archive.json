@@ -822,5 +822,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-05T14:50:00+00:00",
+    "metar": "METAR LICJ 051450Z AUTO 36007KT 9999 BKN041/// 16/07 Q1026",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

@@ -878,5 +878,21 @@
     "wind_kt": 6,
     "visibility": 3.73,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-05T15:00:00+00:00",
+    "metar": "METAR LEMD 051500Z 16005KT 130V190 3000 BR VCFG BKN004 06/05 Q1029 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-05T15:08:00+00:00",
+    "metar": "SPECI LEMD 051508Z 14005KT 080V160 2500 BR BKN002 06/05 Q1029 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 1.55,
+    "qnh_hpa": 1029
   }
 ]

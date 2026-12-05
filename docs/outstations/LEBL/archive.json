@@ -870,5 +870,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-05T15:00:00+00:00",
+    "metar": "METAR LEBL 051500Z 21005KT 180V260 CAVOK 15/09 Q1028 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
