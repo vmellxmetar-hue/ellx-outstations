@@ -894,5 +894,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-05T16:30:00+00:00",
+    "metar": "METAR GCTS 051630Z 14008KT 9999 FEW040 23/11 Q1024 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-05T17:00:00+00:00",
+    "metar": "METAR GCTS 051700Z 15008KT 100V170 9999 FEW040 22/11 Q1024 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

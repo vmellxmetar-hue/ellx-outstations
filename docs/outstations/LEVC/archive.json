@@ -902,5 +902,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-05T16:30:00+00:00",
+    "metar": "METAR LEVC 051630Z 08006KT 060V120 CAVOK 14/11 Q1028 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-05T17:00:00+00:00",
+    "metar": "METAR LEVC 051700Z 07006KT 9999 SCT014 14/11 Q1028 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

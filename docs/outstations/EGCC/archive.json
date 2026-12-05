@@ -886,5 +886,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-05T16:20:00+00:00",
+    "metar": "METAR EGCC 051620Z VRB02KT 9999 6000E BKN022 BKN041 10/09 Q1035 TEMPO BKN012",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-05T16:50:00+00:00",
+    "metar": "METAR EGCC 051650Z AUTO VRB02KT 9999 BKN022 OVC046 10/09 Q1035 TEMPO BKN012",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]

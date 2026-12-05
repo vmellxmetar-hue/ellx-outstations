@@ -894,5 +894,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T16:30:00+00:00",
+    "metar": "METAR LFBD 051630Z AUTO 02008KT CAVOK 08/06 Q1032 TEMPO 3000 BR BKN004",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T17:00:00+00:00",
+    "metar": "METAR LFBD 051700Z AUTO 01008KT 9999 FEW002 07/05 Q1032 TEMPO 3000 BR BKN004",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

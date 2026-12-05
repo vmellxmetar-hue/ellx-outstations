@@ -902,5 +902,21 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-05T16:30:00+00:00",
+    "metar": "METAR LFPG 051630Z 06007KT 010V100 6000 FEW004 OVC008 04/03 Q1035 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": 3.73,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-05T17:00:00+00:00",
+    "metar": "METAR LFPG 051700Z 06006KT 8000 SCT006 BKN011 04/03 Q1035 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1035
   }
 ]
