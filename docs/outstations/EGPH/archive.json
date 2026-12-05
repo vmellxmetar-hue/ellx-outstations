@@ -854,5 +854,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-05T14:20:00+00:00",
+    "metar": "METAR EGPH 051420Z VRB02KT 9999 5000S FEW020 SCT026 BKN032 10/09 Q1032",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
