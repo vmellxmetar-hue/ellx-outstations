@@ -1590,5 +1590,13 @@
     "wind_kt": 5,
     "visibility": 0.93,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-05T19:50:00+00:00",
+    "metar": "METAR EDDB 051950Z AUTO 20004KT 140V240 1900 1100 R24R/1300D R24L/1800U BR OVC001 M02/M02 Q1039 TEMPO 0700 FZFG OVC000",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 1.18,
+    "qnh_hpa": 1039
   }
 ]

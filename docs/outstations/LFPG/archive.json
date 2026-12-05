@@ -958,5 +958,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-05T20:00:00+00:00",
+    "metar": "METAR LFPG 052000Z 05003KT 020V080 6000 FEW004 BKN007 OVC016 04/03 Q1036 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1036
   }
 ]
