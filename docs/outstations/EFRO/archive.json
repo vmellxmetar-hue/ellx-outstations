@@ -1366,5 +1366,13 @@
     "wind_kt": 6,
     "visibility": 0.47,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-05T05:20:00+00:00",
+    "metar": "METAR EFRO 050520Z AUTO 22007KT 1800 0900 R21/P2000D BCFG SCT001 M00/M00 Q1016",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 1.12,
+    "qnh_hpa": 1016
   }
 ]

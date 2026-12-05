@@ -1110,5 +1110,13 @@
     "wind_kt": 8,
     "visibility": 0.37,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T05:20:00+00:00",
+    "metar": "METAR ESSA 050520Z 25010KT 1400 BR OVC002 00/00 Q1032 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": 0.87,
+    "qnh_hpa": 1032
   }
 ]

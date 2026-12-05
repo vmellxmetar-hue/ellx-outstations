@@ -1334,5 +1334,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-05T05:30:00+00:00",
+    "metar": "METAR OMDW 050530Z 25004KT 200V300 9999 BKN045 25/16 Q1018 BECMG 29012KT",
+    "temperature_c": 25,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
