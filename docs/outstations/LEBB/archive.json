@@ -966,5 +966,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-05T21:00:00+00:00",
+    "metar": "METAR LEBB 052100Z 31004KT 280V340 9999 FEW016 SCT065 10/10 Q1032 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
