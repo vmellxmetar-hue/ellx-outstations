@@ -630,5 +630,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-05T00:20:00+00:00",
+    "metar": "METAR LSGG 050020Z AUTO 10004KT 040V130 6000 OVC007 03/01 Q1033 TEMPO 4500 BR",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1033
   }
 ]
