@@ -1382,5 +1382,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-05T06:20:00+00:00",
+    "metar": "METAR EFRO 050620Z AUTO 23008KT 5000 1300 R21/P2000D FEW002 00/00 Q1016 REFZUP",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
   }
 ]

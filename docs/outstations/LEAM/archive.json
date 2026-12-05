@@ -734,5 +734,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T06:30:00+00:00",
+    "metar": "METAR LEAM 050630Z 34012KT 320V020 CAVOK 12/06 Q1030",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
