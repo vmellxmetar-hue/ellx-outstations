@@ -1054,5 +1054,13 @@
     "wind_kt": 4,
     "visibility": 0.5,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-05T01:50:00+00:00",
+    "metar": "METAR EFHK 050150Z 27004KT 0800 R04L/P2000N R15/P2000N R22L/P2000N R22R/P2000N FG VV002 01/01 Q1030 TEMPO 2000 BR",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 0.5,
+    "qnh_hpa": 1030
   }
 ]

@@ -1054,5 +1054,13 @@
     "wind_kt": 8,
     "visibility": 0.5,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-05T01:50:00+00:00",
+    "metar": "METAR ESSA 050150Z 25008KT 0550 R01L/1800N R19R/1600N R01R/1900N R19L/1900D FZFG VV002 M01/M01 Q1033 TEMPO 0300",
+    "temperature_c": -1,
+    "wind_kt": 8,
+    "visibility": 0.34,
+    "qnh_hpa": 1033
   }
 ]
