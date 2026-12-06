@@ -1998,5 +1998,13 @@
     "wind_kt": 4,
     "visibility": 1.18,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-06T21:20:00+00:00",
+    "metar": "METAR EDDB 062120Z AUTO 25005KT 1300 1100 R24R/1600U R24L/1700N FZDZ BR OVC001 M01/M02 Q1040 TEMPO NSW",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 0.81,
+    "qnh_hpa": 1040
   }
 ]

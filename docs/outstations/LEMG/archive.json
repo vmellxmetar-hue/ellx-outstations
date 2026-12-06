@@ -1382,5 +1382,21 @@
     "wind_kt": 9,
     "visibility": 2.49,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T21:24:00+00:00",
+    "metar": "SPECI LEMG 062124Z 30005KT 3000 +TSRA SCT020CB BKN030 OVC040 10/10 Q1027 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T21:30:00+00:00",
+    "metar": "METAR LEMG 062130Z 30005KT 3000 +TSRA SCT020CB BKN030 OVC040 10/10 Q1027 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1027
   }
 ]
