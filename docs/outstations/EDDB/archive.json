@@ -1870,5 +1870,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-06T13:20:00+00:00",
+    "metar": "METAR EDDB 061320Z AUTO 25006KT 8000 OVC003 M02/M02 Q1039 TEMPO 3000 BR",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1039
   }
 ]
