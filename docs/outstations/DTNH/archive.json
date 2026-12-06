@@ -1222,5 +1222,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-06T15:00:00+00:00",
+    "metar": "METAR DTNH 061500Z 12003KT 360V150 9999 FEW030 18/08 Q1026",
+    "temperature_c": 18,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-06T15:30:00+00:00",
+    "metar": "METAR DTNH 061530Z 09003KT 9999 FEW030 18/08 Q1026",
+    "temperature_c": 18,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

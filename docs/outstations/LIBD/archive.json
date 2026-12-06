@@ -1206,5 +1206,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T14:50:00+00:00",
+    "metar": "METAR LIBD 061450Z VRB04KT 7000 RA BKN025 09/06 Q1029",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T15:20:00+00:00",
+    "metar": "METAR LIBD 061520Z VRB02KT 9999 BKN025 08/06 Q1029 RERA",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
