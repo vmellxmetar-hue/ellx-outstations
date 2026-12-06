@@ -1054,5 +1054,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-06T02:30:00+00:00",
+    "metar": "METAR EIDW 060230Z 31003KT 290V360 9999 FEW016 SCT044 03/03 Q1037 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1037
   }
 ]

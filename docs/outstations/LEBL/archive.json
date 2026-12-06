@@ -1054,5 +1054,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T02:14:00+00:00",
+    "metar": "SPECI LEBL 060214Z 32009KT 9999 SCT052 11/07 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T02:30:00+00:00",
+    "metar": "METAR LEBL 060230Z 33009KT 9999 FEW029 BKN050 11/08 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

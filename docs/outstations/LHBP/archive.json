@@ -1494,5 +1494,21 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T02:23:00+00:00",
+    "metar": "SPECI LHBP 060223Z 31006KT 5000 BR SCT004 OVC044 M02/M03 Q1038 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T02:30:00+00:00",
+    "metar": "METAR LHBP 060230Z 31006KT 5000 BR SCT004 OVC044 M03/M03 Q1038 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1038
   }
 ]
