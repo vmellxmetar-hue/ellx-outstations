@@ -1022,5 +1022,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T01:00:00+00:00",
+    "metar": "METAR LPPT 060100Z 36004KT CAVOK 09/07 Q1028 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

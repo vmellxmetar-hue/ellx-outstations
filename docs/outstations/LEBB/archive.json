@@ -1030,5 +1030,13 @@
     "wind_kt": 0,
     "visibility": 2.61,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-06T01:00:00+00:00",
+    "metar": "METAR LEBB 060100Z AUTO VRB01KT 3300 -RA BR SCT016 BKN036 OVC067 10/10 Q1032",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": 2.05,
+    "qnh_hpa": 1032
   }
 ]

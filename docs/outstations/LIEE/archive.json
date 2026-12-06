@@ -1014,5 +1014,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T00:50:00+00:00",
+    "metar": "METAR LIEE 060050Z 35005KT 7000 NSC 06/05 Q1028",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1028
   }
 ]
