@@ -1406,5 +1406,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-05T23:50:00+00:00",
+    "metar": "METAR EDDH 052350Z AUTO 26005KT 230V290 6000 OVC003 M02/M03 Q1039 TEMPO 4500 BR",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1039
   }
 ]

@@ -1014,5 +1014,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T00:00:00+00:00",
+    "metar": "METAR GCLP 060000Z 33007KT 260V340 CAVOK 18/05 Q1025 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

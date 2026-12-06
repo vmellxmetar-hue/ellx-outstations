@@ -1414,5 +1414,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-05T23:50:00+00:00",
+    "metar": "METAR ENGM 052350Z 32004KT 270V020 9999 R19R/P2000N R01R/1200D R19L/P2000N R01L/1800U FEW002 02/01 Q1028",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

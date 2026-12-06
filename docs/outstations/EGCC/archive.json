@@ -1006,5 +1006,13 @@
     "wind_kt": 1,
     "visibility": 0.56,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-05T23:50:00+00:00",
+    "metar": "METAR EGCC 052350Z 06002KT 0900 R05L/1300N FG BKN007 OVC010 10/10 Q1038 TEMPO 1500 BR",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1038
   }
 ]
