@@ -1358,5 +1358,21 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-06T21:50:00+00:00",
+    "metar": "METAR LIML 062150Z 00000KT 7000 1500N BCFG NSC M00/M00 Q1035 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-06T22:20:00+00:00",
+    "metar": "METAR LIML 062220Z VRB01KT 7000 R35/0450D BCFG NSC M01/M01 Q1036 BECMG 3000 BCFG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1036
   }
 ]

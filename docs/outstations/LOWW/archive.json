@@ -1758,5 +1758,21 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-06T21:50:00+00:00",
+    "metar": "METAR LOWW 062150Z VRB02KT 3300 BR SCT001 BKN002 M03/M03 Q1039 TEMPO 1500 -SN",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 2.05,
+    "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-06T22:20:00+00:00",
+    "metar": "METAR LOWW 062220Z 15002KT 4600 BR FEW001 BKN002 M02/M03 Q1039 TEMPO 1500 -SN",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 2.86,
+    "qnh_hpa": 1039
   }
 ]

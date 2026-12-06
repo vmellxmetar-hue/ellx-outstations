@@ -1374,5 +1374,21 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-06T22:00:00+00:00",
+    "metar": "METAR LFPG 062200Z AUTO 02005KT 360V160 4700 BR NSC 00/M00 Q1040 BECMG 8000 NSW SCT008 BKN010",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 2.92,
+    "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-06T22:30:00+00:00",
+    "metar": "METAR LFPG 062230Z AUTO 02005KT 4200 BR NSC 00/M01 Q1040 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 2.61,
+    "qnh_hpa": 1040
   }
 ]

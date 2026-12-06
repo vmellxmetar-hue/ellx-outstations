@@ -2014,5 +2014,21 @@
     "wind_kt": 3,
     "visibility": 1.93,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T21:50:00+00:00",
+    "metar": "METAR EDDM 062150Z AUTO 16005KT 130V200 4200 BR OVC002 M03/M04 Q1038 TEMPO 3000",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 2.61,
+    "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T22:20:00+00:00",
+    "metar": "METAR EDDM 062220Z AUTO 13003KT 070V180 4100 BR OVC002 M03/M04 Q1038 TEMPO 3000",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 2.55,
+    "qnh_hpa": 1038
   }
 ]

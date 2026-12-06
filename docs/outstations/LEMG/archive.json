@@ -1398,5 +1398,21 @@
     "wind_kt": 5,
     "visibility": 1.86,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T22:00:00+00:00",
+    "metar": "METAR LEMG 062200Z 28007KT 4000 TSRA SCT020CB SCT040 BKN050 10/10 Q1027 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T22:30:00+00:00",
+    "metar": "METAR LEMG 062230Z 26006KT 220V280 6000 SHRA VCTS FEW020CB SCT040 BKN050 10/10 Q1028 RETS NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1028
   }
 ]
