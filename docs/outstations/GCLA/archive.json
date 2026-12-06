@@ -1166,5 +1166,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T10:00:00+00:00",
+    "metar": "METAR GCLA 061000Z VRB02KT CAVOK 22/14 Q1025",
+    "temperature_c": 22,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
