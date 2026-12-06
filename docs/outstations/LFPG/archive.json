@@ -1070,5 +1070,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-06T03:00:00+00:00",
+    "metar": "METAR LFPG 060300Z 06005KT 9999 OVC016 04/01 Q1037 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1037
   }
 ]
