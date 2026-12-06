@@ -1062,5 +1062,13 @@
     "wind_kt": 3,
     "visibility": 0.22,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T01:30:00+00:00",
+    "metar": "METAR LEMD 060130Z VRB01KT 0350 R32L/0900N R32R/0800N FG VV001 03/03 Q1029 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 0.22,
+    "qnh_hpa": 1029
   }
 ]

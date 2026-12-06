@@ -1030,5 +1030,13 @@
     "wind_kt": 4,
     "visibility": 3.73,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-06T01:20:00+00:00",
+    "metar": "METAR EGLC 060120Z AUTO 10004KT 7000 SCT008 OVC017 08/07 Q1039",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1039
   }
 ]
