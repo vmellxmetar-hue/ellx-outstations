@@ -1310,5 +1310,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T20:00:00+00:00",
+    "metar": "METAR DTTJ 062000Z 26003KT 9999 FEW020 12/07 Q1027",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
