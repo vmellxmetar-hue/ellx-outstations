@@ -1142,5 +1142,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T07:30:00+00:00",
+    "metar": "METAR LEAL 060730Z 02005KT 320V080 9999 FEW030 BKN048 13/08 Q1027 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

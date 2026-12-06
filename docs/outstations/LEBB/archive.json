@@ -1134,5 +1134,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-06T07:30:00+00:00",
+    "metar": "METAR LEBB 060730Z 11005KT 9999 FEW012 SCT022 BKN046 10/09 Q1033 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
