@@ -1582,5 +1582,13 @@
     "wind_kt": 7,
     "visibility": 5.59,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-06T09:30:00+00:00",
+    "metar": "METAR LROP 060930Z 08008KT 7000 OVC008 01/M01 Q1037 TEMPO 5000 -SN BR",
+    "temperature_c": 1,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1037
   }
 ]
