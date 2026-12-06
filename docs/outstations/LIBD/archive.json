@@ -1134,5 +1134,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T10:20:00+00:00",
+    "metar": "METAR LIBD 061020Z 13004KT 8000 -RA SCT030 10/06 Q1029 RERA",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1029
   }
 ]

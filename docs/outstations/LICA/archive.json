@@ -1174,5 +1174,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T10:20:00+00:00",
+    "metar": "METAR LICA 061020Z AUTO 22003KT 160V270 9999 NCD 16/02 Q1026",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

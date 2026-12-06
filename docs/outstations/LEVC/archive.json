@@ -1198,5 +1198,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-06T10:30:00+00:00",
+    "metar": "METAR LEVC 061030Z 32009KT 9999 -RA FEW018 BKN025 10/09 Q1030 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-06T10:38:00+00:00",
+    "metar": "SPECI LEVC 061038Z 32008KT 290V360 4500 RA FEW018 BKN022 10/09 Q1030 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 2.8,
+    "qnh_hpa": 1030
   }
 ]

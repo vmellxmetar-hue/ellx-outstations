@@ -1574,5 +1574,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-06T10:20:00+00:00",
+    "metar": "METAR ENGM 061020Z VRB01KT 9999 VCFG NSC M03/M04 Q1035 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]
