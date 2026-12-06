@@ -1350,5 +1350,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-06T20:30:00+00:00",
+    "metar": "METAR LFPG 062030Z AUTO 03005KT 360V100 6000 FEW010 01/M00 Q1040 BECMG SCT008 BKN010",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1040
   }
 ]

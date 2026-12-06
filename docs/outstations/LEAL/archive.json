@@ -1350,5 +1350,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T20:30:00+00:00",
+    "metar": "METAR LEAL 062030Z 01007KT 9999 SCT044 BKN050 14/08 Q1029 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T20:38:00+00:00",
+    "metar": "SPECI LEAL 062038Z 02006KT 360V060 9999 -RA SCT041 BKN048 14/08 Q1029 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
