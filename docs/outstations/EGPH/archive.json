@@ -1062,5 +1062,13 @@
     "wind_kt": 1,
     "visibility": 0.75,
     "qnh_hpa": 1042
+  },
+  {
+    "utc": "2026-12-06T03:20:00+00:00",
+    "metar": "METAR EGPH 060320Z VRB02KT 1700 R06/0700D BR NSC M02/M02 Q1042",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 1.06,
+    "qnh_hpa": 1042
   }
 ]
