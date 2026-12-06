@@ -1414,5 +1414,13 @@
     "wind_kt": 6,
     "visibility": 3.73,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T23:00:00+00:00",
+    "metar": "METAR LEMG 062300Z COR 31007KT 280V340 8000 SHRA VCTS FEW020CB SCT040 OVC060 10/09 Q1028 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

@@ -2030,5 +2030,13 @@
     "wind_kt": 3,
     "visibility": 2.55,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T22:50:00+00:00",
+    "metar": "METAR EDDM 062250Z AUTO VRB02KT 4200 BR OVC002 M03/M04 Q1038 TEMPO 3000",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 2.61,
+    "qnh_hpa": 1038
   }
 ]

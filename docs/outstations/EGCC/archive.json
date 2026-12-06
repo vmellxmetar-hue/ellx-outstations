@@ -1374,5 +1374,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1041
+  },
+  {
+    "utc": "2026-12-06T22:50:00+00:00",
+    "metar": "METAR EGCC 062250Z AUTO VRB02KT 5000 BR FEW013 OVC029 09/09 Q1041 TEMPO 4000",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1041
   }
 ]

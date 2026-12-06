@@ -1382,5 +1382,13 @@
     "wind_kt": 5,
     "visibility": 1.37,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-06T23:00:00+00:00",
+    "metar": "METAR LFBD 062300Z AUTO 03004KT 360V060 1300 1100S R23/1400N R05/1700D R29/1800U BR VV/// 04/04 Q1037 TEMPO 0500 FG VV///",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": 0.81,
+    "qnh_hpa": 1037
   }
 ]
