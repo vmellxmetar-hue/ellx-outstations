@@ -1414,5 +1414,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-06T00:20:00+00:00",
+    "metar": "METAR ESSA 060020Z 26012KT 8000 -DZ BKN006 03/02 Q1026 TEMPO 4000 BR BKN004",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

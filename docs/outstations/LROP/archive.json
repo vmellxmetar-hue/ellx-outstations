@@ -1430,5 +1430,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-06T00:30:00+00:00",
+    "metar": "METAR LROP 060030Z AUTO 30004KT 270V360 6000 OVC059/// M01/M03 Q1034 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1034
   }
 ]
