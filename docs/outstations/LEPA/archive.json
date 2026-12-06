@@ -1182,5 +1182,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T11:00:00+00:00",
+    "metar": "METAR LEPA 061100Z 07008KT 050V110 9999 FEW014 SCT036 15/11 Q1029 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
