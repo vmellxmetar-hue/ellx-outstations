@@ -1134,5 +1134,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T06:30:00+00:00",
+    "metar": "METAR LEVC 060630Z 33006KT 290V020 6000 -RA FEW012 BKN030 11/10 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1029
   }
 ]

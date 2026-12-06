@@ -1766,5 +1766,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-06T06:20:00+00:00",
+    "metar": "METAR EFRO 060620Z AUTO 24003KT 210V290 CAVOK 00/M00 Q1007",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
