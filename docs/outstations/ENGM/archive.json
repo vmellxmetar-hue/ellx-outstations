@@ -1478,5 +1478,13 @@
     "wind_kt": 2,
     "visibility": 0.68,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-06T03:50:00+00:00",
+    "metar": "METAR ENGM 060350Z 36003KT 2600 1000W R19R/1000U R01R/P2000N R19L/1800U R01L/P2000N PRFG SCT002 M03/M03 Q1031",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.62,
+    "qnh_hpa": 1031
   }
 ]
