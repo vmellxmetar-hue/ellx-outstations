@@ -1134,5 +1134,13 @@
     "wind_kt": 1,
     "visibility": 1.24,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-06T07:50:00+00:00",
+    "metar": "METAR LIML 060750Z VRB01KT 3500 R35/1400U BR NSC M02/M02 Q1035 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 2.17,
+    "qnh_hpa": 1035
   }
 ]
