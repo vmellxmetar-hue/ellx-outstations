@@ -1190,5 +1190,13 @@
     "wind_kt": 1,
     "visibility": 2.17,
     "qnh_hpa": 1042
+  },
+  {
+    "utc": "2026-12-06T11:20:00+00:00",
+    "metar": "METAR EGPH 061120Z 25004KT 230V290 1300 R24/0650D BCFG MIFG SCT003 00/00 Q1042",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.81,
+    "qnh_hpa": 1042
   }
 ]
