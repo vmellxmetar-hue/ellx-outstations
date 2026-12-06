@@ -518,5 +518,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T15:50:00+00:00",
+    "metar": "METAR LIRI 061550Z 04011KT 330V070 9999 SCT045 12/M01 Q1028",
+    "temperature_c": 12,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
