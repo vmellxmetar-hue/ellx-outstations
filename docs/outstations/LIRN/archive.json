@@ -1358,5 +1358,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-06T23:20:00+00:00",
+    "metar": "METAR LIRN 062320Z 06006KT 9999 FEW060 08/M01 Q1030 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

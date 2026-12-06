@@ -1390,5 +1390,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-06T23:30:00+00:00",
+    "metar": "METAR LEBB 062330Z AUTO 10003KT 070V220 CAVOK 06/06 Q1034",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]

@@ -2038,5 +2038,13 @@
     "wind_kt": 2,
     "visibility": 2.61,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T23:20:00+00:00",
+    "metar": "METAR EDDM 062320Z AUTO 07001KT 3800 BR OVC002 M04/M04 Q1038 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": 2.36,
+    "qnh_hpa": 1038
   }
 ]
