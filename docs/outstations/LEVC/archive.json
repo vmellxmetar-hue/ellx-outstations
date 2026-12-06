@@ -1318,5 +1318,13 @@
     "wind_kt": 4,
     "visibility": 1.55,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T16:30:00+00:00",
+    "metar": "METAR LEVC 061630Z 27004KT 4000 RA VCSH SCT009 BKN015 SCT020TCU 12/11 Q1029 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1029
   }
 ]
