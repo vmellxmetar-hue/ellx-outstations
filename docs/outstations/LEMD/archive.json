@@ -1142,5 +1142,21 @@
     "wind_kt": 8,
     "visibility": 0.93,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T05:23:00+00:00",
+    "metar": "SPECI LEMD 060523Z 33007KT 1500 0400 BR BCFG FEW007 BKN075 01/01 Q1029 BECMG NSW",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": 0.93,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T05:30:00+00:00",
+    "metar": "METAR LEMD 060530Z 34006KT 2000 0450 BR BCFG FEW001 SCT040 BKN075 01/01 Q1029 BECMG NSW",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1029
   }
 ]
