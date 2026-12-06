@@ -1094,5 +1094,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T07:00:00+00:00",
+    "metar": "METAR DTNH 060700Z 28009KT 9999 BKN030 12/07 Q1027",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

@@ -1110,5 +1110,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-06T06:30:00+00:00",
+    "metar": "METAR GOBD 060630Z 04010KT CAVOK 21/02 Q1012 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-06T07:00:00+00:00",
+    "metar": "METAR GOBD 060700Z 05010KT CAVOK 21/02 Q1012 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
