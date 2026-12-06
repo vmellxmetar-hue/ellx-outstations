@@ -1342,5 +1342,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T17:00:00+00:00",
+    "metar": "METAR LEMD 061700Z 02005KT 310V070 9999 FEW065 SCT080 09/03 Q1029 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T17:30:00+00:00",
+    "metar": "METAR LEMD 061730Z 02006KT 330V070 9999 FEW047 SCT070 09/03 Q1029 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

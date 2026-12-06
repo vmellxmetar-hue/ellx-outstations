@@ -1262,5 +1262,21 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T16:50:00+00:00",
+    "metar": "METAR LGSA 061650Z 36016KT 9999 FEW018 SCT025 09/05 Q1025",
+    "temperature_c": 9,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T17:20:00+00:00",
+    "metar": "METAR LGSA 061720Z 36012KT 9999 FEW018 BKN025 09/05 Q1026",
+    "temperature_c": 9,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
