@@ -1150,5 +1150,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-06T08:50:00+00:00",
+    "metar": "METAR EGCC 060850Z COR 06003KT 9999 FEW020 BKN032 08/08 Q1040 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1040
   }
 ]

@@ -1550,5 +1550,13 @@
     "wind_kt": 5,
     "visibility": 2.49,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-06T08:50:00+00:00",
+    "metar": "METAR LOWW 060850Z 22004KT 4300 BR FEW002 SCT003 BKN005 M02/M03 Q1040 TEMPO -FZDZ BKN003",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 2.67,
+    "qnh_hpa": 1040
   }
 ]
