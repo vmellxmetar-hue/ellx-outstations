@@ -1318,5 +1318,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T19:00:00+00:00",
+    "metar": "METAR LPFR 061900Z 34003KT 280V030 9999 FEW035 14/12 Q1026",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
