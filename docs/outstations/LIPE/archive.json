@@ -1486,5 +1486,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-06T04:50:00+00:00",
+    "metar": "METAR LIPE 060450Z VRB01KT CAVOK M01/M03 Q1033",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]

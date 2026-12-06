@@ -1086,5 +1086,13 @@
     "wind_kt": 1,
     "visibility": 0.99,
     "qnh_hpa": 1041
+  },
+  {
+    "utc": "2026-12-06T04:50:00+00:00",
+    "metar": "METAR EGPH 060450Z 27001KT 4400 BR SCT029 M02/M02 Q1041",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 2.73,
+    "qnh_hpa": 1041
   }
 ]

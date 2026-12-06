@@ -1486,5 +1486,13 @@
     "wind_kt": 4,
     "visibility": 2.67,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T04:50:00+00:00",
+    "metar": "METAR LOWW 060450Z 33005KT 4800 -FZDZ BR FEW002 BKN003 M02/M03 Q1038 TEMPO 6000 NSW BKN005",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 2.98,
+    "qnh_hpa": 1038
   }
 ]
