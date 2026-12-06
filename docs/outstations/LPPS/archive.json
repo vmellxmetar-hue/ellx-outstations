@@ -1078,5 +1078,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T04:30:00+00:00",
+    "metar": "METAR LPPS 060430Z 12004KT 9999 FEW012 18/15 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
