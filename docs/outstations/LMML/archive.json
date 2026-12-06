@@ -1214,5 +1214,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T12:45:00+00:00",
+    "metar": "METAR LMML 061245Z 03004KT 340V080 9999 FEW042 18/09 Q1025 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

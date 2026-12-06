@@ -1614,5 +1614,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-06T12:50:00+00:00",
+    "metar": "METAR ENGM 061250Z 15004KT 130V190 9999 FEW001 M01/M02 Q1035 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]
