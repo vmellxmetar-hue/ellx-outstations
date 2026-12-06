@@ -1734,5 +1734,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-06T19:20:00+00:00",
+    "metar": "METAR EKCH 061920Z 01005KT 9999 OVC017 06/05 Q1039 TEMPO 4000 BR BKN004",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1039
   }
 ]
