@@ -1654,5 +1654,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-06T14:00:00+00:00",
+    "metar": "METAR LROP 061400Z 10005KT 9999 OVC010 M01/M02 Q1037 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-06T14:30:00+00:00",
+    "metar": "METAR LROP 061430Z 08005KT 9999 -SN OVC010 M01/M03 Q1037 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1037
   }
 ]

@@ -1254,5 +1254,21 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-06T13:50:00+00:00",
+    "metar": "METAR LTAI 061350Z 32018KT 9999 SCT030 BKN080 12/M02 Q1014 NOSIG RMK RWY18C 31017KT RWY36R 31016KT RWY18L 32015KT",
+    "temperature_c": 12,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-06T14:20:00+00:00",
+    "metar": "METAR LTAI 061420Z 32014KT 9999 SCT030 BKN080 12/M02 Q1014 NOSIG RMK RWY18C 31016KT RWY36R 31014KT RWY18L 32014KT",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

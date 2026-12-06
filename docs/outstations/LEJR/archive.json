@@ -1230,5 +1230,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T14:00:00+00:00",
+    "metar": "METAR LEJR 061400Z 31005KT 270V340 9999 SCT033 18/09 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-06T14:30:00+00:00",
+    "metar": "METAR LEJR 061430Z 33006KT 290V020 9999 FEW034 18/10 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

@@ -1214,5 +1214,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T14:00:00+00:00",
+    "metar": "METAR DTTJ 061400Z 31007KT 260V340 9999 FEW020 18/05 Q1027",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T14:30:00+00:00",
+    "metar": "METAR DTTJ 061430Z 30008KT 9999 FEW020 18/05 Q1027",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

@@ -1238,5 +1238,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T14:00:00+00:00",
+    "metar": "METAR LEAM 061400Z 05004KT 350V110 9999 -DZ FEW030 SCT060 17/10 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-06T14:30:00+00:00",
+    "metar": "METAR LEAM 061430Z VRB02KT 9999 SCT030 SCT080 18/10 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

@@ -1230,5 +1230,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T14:00:00+00:00",
+    "metar": "METAR DTTA 061400Z 36005KT 320V040 9999 SCT023 BKN040 17/10 Q1027",
+    "temperature_c": 17,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-06T14:30:00+00:00",
+    "metar": "METAR DTTA 061430Z 01005KT 350V140 9999 SCT023 BKN040 17/10 Q1027",
+    "temperature_c": 17,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

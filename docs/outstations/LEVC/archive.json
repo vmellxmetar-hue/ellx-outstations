@@ -1270,5 +1270,29 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-06T13:49:00+00:00",
+    "metar": "SPECI LEVC 061349Z 29006KT 5000 +SHRA BKN014 SCT025TCU 11/10 Q1028 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T14:00:00+00:00",
+    "metar": "METAR LEVC 061400Z 30006KT 5000 SHRA BKN014 SCT025TCU 11/10 Q1028 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-06T14:30:00+00:00",
+    "metar": "METAR LEVC 061430Z 32005KT 300V360 3500 SHRA BKN011 SCT025TCU 11/10 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 2.17,
+    "qnh_hpa": 1029
   }
 ]
