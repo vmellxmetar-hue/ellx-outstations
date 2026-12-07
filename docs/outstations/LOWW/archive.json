@@ -2126,5 +2126,13 @@
     "wind_kt": 5,
     "visibility": 2.17,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-07T20:50:00+00:00",
+    "metar": "METAR LOWW 072050Z VRB01KT 3600 1700S BR SCT001 OVC002 M04/M05 Q1036 TEMPO 2000 BR",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": 2.24,
+    "qnh_hpa": 1036
   }
 ]

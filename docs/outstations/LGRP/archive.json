@@ -1694,5 +1694,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T20:50:00+00:00",
+    "metar": "METAR LGRP 072050Z 01010KT 340V040 CAVOK 09/M06 Q1025 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
