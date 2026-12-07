@@ -2390,5 +2390,13 @@
     "wind_kt": 5,
     "visibility": 0.81,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-07T21:20:00+00:00",
+    "metar": "METAR EDDM 072120Z AUTO 26006KT 1800 1100 R08L/P2000N R08R/1900N BR BKN001 M03/M04 Q1037 TEMPO 1200 BR OVC002",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 1.12,
+    "qnh_hpa": 1037
   }
 ]
