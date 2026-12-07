@@ -1662,5 +1662,21 @@
     "wind_kt": 3,
     "visibility": 0.81,
     "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-07T15:46:00+00:00",
+    "metar": "METAR LFPG 071546Z 11003KT 060V160 1200 0750N R27L/1200U R09R/1800D R26R/1400U R08L/1300D R26L/1500D R08R/1200N R27R/0900U R09L/1200U BCFG VV/// M01/M01 Q1040 TEMPO 1500 BR BKN002",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 0.75,
+    "qnh_hpa": 1040
+  },
+  {
+    "utc": "2026-12-07T16:00:00+00:00",
+    "metar": "METAR LFPG 071600Z VRB03KT 0800 R27L/1200D R09R/P2000 R26R/1800N R08L/0800N R26L/1700D R08R/1200D R27R/1100U R09L/1500U BCFG VV/// M01/M01 Q1040 TEMPO 1500 BR BKN002",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 0.5,
+    "qnh_hpa": 1040
   }
 ]

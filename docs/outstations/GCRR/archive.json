@@ -1654,5 +1654,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-07T16:00:00+00:00",
+    "metar": "METAR GCRR 071600Z 06016KT 9999 FEW035 21/15 Q1024",
+    "temperature_c": 21,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
