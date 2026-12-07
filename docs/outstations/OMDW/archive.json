@@ -2062,5 +2062,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-07T04:00:00+00:00",
+    "metar": "METAR OMDW 070400Z 14006KT CAVOK 20/16 Q1016 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
