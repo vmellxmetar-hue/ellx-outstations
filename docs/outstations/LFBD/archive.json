@@ -1534,5 +1534,13 @@
     "wind_kt": 6,
     "visibility": 1.49,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-07T08:30:00+00:00",
+    "metar": "METAR LFBD 070830Z AUTO 04007KT 3400 BR OVC002 03/03 Q1037 TEMPO VV/// BECMG 9999 NSW",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 2.11,
+    "qnh_hpa": 1037
   }
 ]
