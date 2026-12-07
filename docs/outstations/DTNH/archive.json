@@ -1446,5 +1446,21 @@
     "wind_kt": 7,
     "visibility": null,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T04:30:00+00:00",
+    "metar": "METAR DTNH 070430Z COR 30007KT CAVOK 11/09 Q1028",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T05:00:00+00:00",
+    "metar": "METAR DTNH 070500Z 30007KT CAVOK 11/09 Q1028",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
