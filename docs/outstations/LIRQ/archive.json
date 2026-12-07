@@ -1622,5 +1622,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-07T14:50:00+00:00",
+    "metar": "METAR LIRQ 071450Z 07006KT 020V180 CAVOK 12/M02 Q1032",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
