@@ -2366,5 +2366,21 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR EDDM 071950Z AUTO VRB02KT 0900 0800 R08L/1400N R08R/1300U FZFG OVC001 M03/M04 Q1037 TEMPO 1500 BR OVC002",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR EDDM 072020Z AUTO 25005KT 190V270 1200 0900 R08L/1900N R08R/1500U BCFG OVC001 M03/M04 Q1037 TEMPO 1500 BR OVC002",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 0.75,
+    "qnh_hpa": 1037
   }
 ]

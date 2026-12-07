@@ -1726,5 +1726,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T20:00:00+00:00",
+    "metar": "METAR LEBL 072000Z 32008KT 250V350 9999 FEW010 10/07 Q1034 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T20:30:00+00:00",
+    "metar": "METAR LEBL 072030Z 32008KT 9999 FEW009 10/07 Q1034 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]

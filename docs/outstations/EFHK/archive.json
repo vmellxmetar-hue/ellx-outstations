@@ -2110,5 +2110,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR EFHK 071950Z 26011KT 9999 BKN014 02/00 Q1006 BECMG BKN015",
+    "temperature_c": 2,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR EFHK 072020Z 26010KT 9999 BKN014 03/00 Q1006 BECMG SCT014",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

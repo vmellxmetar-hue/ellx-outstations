@@ -1718,5 +1718,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T20:00:00+00:00",
+    "metar": "METAR GCLP 072000Z 02015KT 9999 SCT027 21/15 Q1024 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T20:30:00+00:00",
+    "metar": "METAR GCLP 072030Z 02015KT 9999 SCT027 21/15 Q1024 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

@@ -2366,5 +2366,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR EFRO 071950Z AUTO 32006KT 290V350 CAVOK M02/M03 Q0995",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR EFRO 072020Z AUTO 31006KT CAVOK M02/M04 Q0995",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]

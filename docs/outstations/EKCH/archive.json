@@ -2126,5 +2126,21 @@
     "wind_kt": 15,
     "visibility": 1.86,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR EKCH 071950Z 25015KT 3000 DZ BKN004 06/06 Q1025 TEMPO 2000 NSW",
+    "temperature_c": 6,
+    "wind_kt": 15,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR EKCH 072020Z 25011KT 3000 -DZ BKN003 06/06 Q1025 TEMPO 2000",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
   }
 ]

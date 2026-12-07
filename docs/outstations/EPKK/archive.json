@@ -2118,5 +2118,21 @@
     "wind_kt": 8,
     "visibility": 0.99,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T20:00:00+00:00",
+    "metar": "METAR EPKK 072000Z 23007KT 2000 -FZDZ BR OVC003 M02/M02 Q1033",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-07T20:30:00+00:00",
+    "metar": "METAR EPKK 072030Z 24009KT 2000 -FZDZ BR OVC003 M02/M03 Q1033",
+    "temperature_c": -2,
+    "wind_kt": 9,
+    "visibility": 1.24,
+    "qnh_hpa": 1033
   }
 ]

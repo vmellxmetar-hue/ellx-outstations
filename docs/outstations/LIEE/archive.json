@@ -1694,5 +1694,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR LIEE 071950Z 32003KT 9999 FEW040 10/07 Q1031",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR LIEE 072020Z 32003KT 9999 FEW030 11/08 Q1031",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

@@ -2102,5 +2102,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR LIMC 071950Z 03003KT 8000 MIFG NSC M01/M02 Q1035 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR LIMC 072020Z COR 02006KT 8000 MIFG NSC M02/M03 Q1035 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1035
   }
 ]

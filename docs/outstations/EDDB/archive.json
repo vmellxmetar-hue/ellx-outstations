@@ -2358,5 +2358,21 @@
     "wind_kt": 8,
     "visibility": 1.93,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T19:50:00+00:00",
+    "metar": "METAR EDDB 071950Z AUTO 24009KT 5000 BR OVC002 01/01 Q1034 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T20:20:00+00:00",
+    "metar": "METAR EDDB 072020Z AUTO 25009KT 6000 OVC003 01/01 Q1034 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 3.73,
+    "qnh_hpa": 1034
   }
 ]
