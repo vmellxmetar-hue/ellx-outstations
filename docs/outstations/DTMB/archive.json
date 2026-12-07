@@ -1534,5 +1534,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-07T09:00:00+00:00",
+    "metar": "METAR DTMB 070900Z 06012KT 8000 RA SCT023 SCT026 16/10 Q1029",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1029
   }
 ]
