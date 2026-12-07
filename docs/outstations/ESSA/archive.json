@@ -1942,5 +1942,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T09:20:00+00:00",
+    "metar": "METAR ESSA 070920Z 25010KT CAVOK M00/M01 Q1024 BECMG BKN006",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

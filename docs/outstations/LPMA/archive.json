@@ -1542,5 +1542,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-07T09:30:00+00:00",
+    "metar": "METAR LPMA 070930Z 02007KT 330V050 9999 VCSH BKN014 19/16 Q1028",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
