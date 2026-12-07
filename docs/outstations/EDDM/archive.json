@@ -2214,5 +2214,13 @@
     "wind_kt": 2,
     "visibility": 1.06,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-07T10:20:00+00:00",
+    "metar": "METAR EDDM 071020Z AUTO 28001KT 2000 BR BKN002 M03/M04 Q1038 BECMG 3000",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1038
   }
 ]
