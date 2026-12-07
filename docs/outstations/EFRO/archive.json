@@ -2158,5 +2158,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-07T06:50:00+00:00",
+    "metar": "METAR EFRO 070650Z AUTO 21006KT 9999 BKN047 M03/M04 Q1003",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
