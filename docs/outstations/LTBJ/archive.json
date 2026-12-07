@@ -1718,5 +1718,21 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-07T13:20:00+00:00",
+    "metar": "METAR LTBJ 071320Z 01020KT 9999 BKN035 05/M04 Q1027 NOSIG RMK RWY16 02023KT",
+    "temperature_c": 5,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-07T13:33:00+00:00",
+    "metar": "SPECI LTBJ 071333Z 36017G27KT 9999 BKN035 05/M03 Q1028 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
