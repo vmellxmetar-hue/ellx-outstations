@@ -1430,5 +1430,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-07T02:00:00+00:00",
+    "metar": "METAR LEAM 070200Z AUTO 04010KT 360V080 9999 BKN050 16/09 Q1027",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
