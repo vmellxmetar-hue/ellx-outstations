@@ -1550,5 +1550,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-07T10:00:00+00:00",
+    "metar": "METAR GCFV 071000Z 07012KT 050V110 9999 FEW025 SCT030 21/15 Q1026",
+    "temperature_c": 21,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
