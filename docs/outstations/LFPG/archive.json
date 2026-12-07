@@ -1502,5 +1502,13 @@
     "wind_kt": 3,
     "visibility": 0.25,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-07T06:00:00+00:00",
+    "metar": "METAR LFPG 070600Z AUTO 08003KT 360V140 0400 0350 R27L/0450U R09R/0500N R26R/0550N R08L/0500N R26L/0550N R08R/0600N R27R/0450N R09L/0400N FZFG VV/// M02/M02 Q1039 BECMG 0200 FZFG",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 0.25,
+    "qnh_hpa": 1039
   }
 ]

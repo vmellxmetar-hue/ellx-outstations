@@ -1886,5 +1886,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T05:50:00+00:00",
+    "metar": "METAR LIPE 070550Z AUTO 22005KT 9999 NCD M01/M02 Q1035",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]

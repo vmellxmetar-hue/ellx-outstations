@@ -1486,5 +1486,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-07T05:50:00+00:00",
+    "metar": "METAR EGCC 070550Z COR AUTO 19003KT 130V220 9999 OVC012 08/06 Q1039 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1039
   }
 ]
