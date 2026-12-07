@@ -1622,5 +1622,13 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T14:20:00+00:00",
+    "metar": "METAR LICC 071420Z 07016KT 8000 SCT030 SCT060 13/07 Q1028",
+    "temperature_c": 13,
+    "wind_kt": 16,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]
