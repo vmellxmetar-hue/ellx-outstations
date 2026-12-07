@@ -2406,5 +2406,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-07T22:50:00+00:00",
+    "metar": "METAR EDDB 072250Z AUTO 24013KT 9999 -RADZ BKN007 BKN018 BKN049 02/01 Q1032 BECMG OVC011",
+    "temperature_c": 2,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

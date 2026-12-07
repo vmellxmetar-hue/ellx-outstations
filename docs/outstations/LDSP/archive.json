@@ -1766,5 +1766,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-07T23:00:00+00:00",
+    "metar": "METAR LDSP 072300Z AUTO VRB01KT CAVOK 03/M09 Q1032",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
