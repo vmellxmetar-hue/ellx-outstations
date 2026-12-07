@@ -2262,5 +2262,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-07T16:30:00+00:00",
+    "metar": "METAR OMDW 071630Z 05002KT CAVOK 25/16 Q1015 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-07T17:00:00+00:00",
+    "metar": "METAR OMDW 071700Z 04002KT CAVOK 25/16 Q1015 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

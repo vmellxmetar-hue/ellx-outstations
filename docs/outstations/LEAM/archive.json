@@ -1662,5 +1662,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-07T16:30:00+00:00",
+    "metar": "METAR LEAM 071630Z 02011KT 340V060 9999 FEW040 17/08 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-07T17:00:00+00:00",
+    "metar": "METAR LEAM 071700Z 01008KT 320V050 9999 FEW040 SCT070 17/08 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

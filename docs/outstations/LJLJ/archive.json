@@ -2062,5 +2062,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-07T16:30:00+00:00",
+    "metar": "METAR LJLJ 071630Z 26001KT CAVOK M03/M04 Q1036 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-07T17:00:00+00:00",
+    "metar": "METAR LJLJ 071700Z VRB01KT CAVOK M03/M04 Q1036 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1036
   }
 ]

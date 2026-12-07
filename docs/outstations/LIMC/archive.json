@@ -2046,5 +2046,21 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T16:20:00+00:00",
+    "metar": "METAR LIMC 071620Z VRB01KT 7000 NSC 04/M00 Q1035 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T16:50:00+00:00",
+    "metar": "METAR LIMC 071650Z VRB01KT 7000 NSC 02/M01 Q1035 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1035
   }
 ]

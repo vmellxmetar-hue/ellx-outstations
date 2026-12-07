@@ -1654,5 +1654,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T16:15:00+00:00",
+    "metar": "METAR LMML 071615Z 04012KT 9999 FEW023 BKN045 13/07 Q1028 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T16:45:00+00:00",
+    "metar": "METAR LMML 071645Z 02011KT 9999 BKN045 13/06 Q1028 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

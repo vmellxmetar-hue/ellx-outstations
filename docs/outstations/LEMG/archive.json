@@ -1694,5 +1694,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-07T16:30:00+00:00",
+    "metar": "METAR LEMG 071630Z VRB02KT 9999 FEW040 16/09 Q1030 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-07T17:00:00+00:00",
+    "metar": "METAR LEMG 071700Z VRB02KT 9999 FEW040 15/09 Q1030 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
