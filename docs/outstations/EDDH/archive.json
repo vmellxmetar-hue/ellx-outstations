@@ -1998,5 +1998,13 @@
     "wind_kt": 6,
     "visibility": 0.75,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-07T12:50:00+00:00",
+    "metar": "METAR EDDH 071250Z AUTO 22008KT 3300 1500 BR OVC002 03/03 Q1037 TEMPO 5000",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": 2.05,
+    "qnh_hpa": 1037
   }
 ]

@@ -1998,5 +1998,13 @@
     "wind_kt": 11,
     "visibility": 4.35,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-07T12:50:00+00:00",
+    "metar": "METAR LOWW 071250Z 01009KT 7000 FEW008 M02/M04 Q1038 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 9,
+    "visibility": 4.35,
+    "qnh_hpa": 1038
   }
 ]
