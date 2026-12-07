@@ -1934,5 +1934,13 @@
     "wind_kt": 6,
     "visibility": 1.24,
     "qnh_hpa": 1036
+  },
+  {
+    "utc": "2026-12-07T07:50:00+00:00",
+    "metar": "METAR EKCH 070750Z 26006KT 2800 R22L/P1500N R04L/P1500N R12/P1500U BR BKN003 BKN023 02/02 Q1036 BECMG 7000 NSW SCT004",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 1.74,
+    "qnh_hpa": 1036
   }
 ]
