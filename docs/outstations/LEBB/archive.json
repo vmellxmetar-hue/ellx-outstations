@@ -1446,5 +1446,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T03:00:00+00:00",
+    "metar": "METAR LEBB 070300Z AUTO 12006KT 8000 NCD 05/05 Q1035",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1035
   }
 ]
