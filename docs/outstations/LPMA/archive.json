@@ -1742,5 +1742,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T22:00:00+00:00",
+    "metar": "METAR LPMA 072200Z 02010KT 350V050 9999 SCT014 19/13 Q1028",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-07T22:30:00+00:00",
+    "metar": "METAR LPMA 072230Z 02012KT 340V040 9999 SCT014 19/13 Q1028",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

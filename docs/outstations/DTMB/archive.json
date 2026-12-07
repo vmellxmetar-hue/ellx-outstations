@@ -1742,5 +1742,21 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-07T22:00:00+00:00",
+    "metar": "METAR DTMB 072200Z 23003KT 190V280 8000 SCT026 SCT030 15/10 Q1031",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-07T22:30:00+00:00",
+    "metar": "METAR DTMB 072230Z 32003KT 260V010 8000 SCT026 SCT030 13/12 Q1031",
+    "temperature_c": 13,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
   }
 ]

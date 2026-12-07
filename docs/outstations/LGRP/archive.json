@@ -1710,5 +1710,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-07T21:50:00+00:00",
+    "metar": "METAR LGRP 072150Z 33006KT 280V360 9999 FEW016 08/M06 Q1025 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-07T22:20:00+00:00",
+    "metar": "METAR LGRP 072220Z 01008KT 320V040 9999 FEW016 08/M06 Q1025 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

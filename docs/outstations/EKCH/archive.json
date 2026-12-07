@@ -2158,5 +2158,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T21:50:00+00:00",
+    "metar": "METAR EKCH 072150Z 27014KT 9999 BKN010 07/07 Q1024 BECMG BKN015",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T22:20:00+00:00",
+    "metar": "METAR EKCH 072220Z 28014KT 9999 BKN010 07/07 Q1023 BECMG BKN015",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

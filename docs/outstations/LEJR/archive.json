@@ -1742,5 +1742,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-07T22:00:00+00:00",
+    "metar": "METAR LEJR 072200Z 35005KT CAVOK 09/07 Q1032",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-07T22:30:00+00:00",
+    "metar": "METAR LEJR 072230Z AUTO 35003KT 320V080 CAVOK 10/07 Q1032",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

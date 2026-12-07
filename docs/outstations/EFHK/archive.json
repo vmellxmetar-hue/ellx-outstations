@@ -2142,5 +2142,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-07T21:50:00+00:00",
+    "metar": "METAR EFHK 072150Z 27008KT 9999 FEW012 SCT048 01/00 Q1005 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-07T22:20:00+00:00",
+    "metar": "METAR EFHK 072220Z 27009KT 9999 FEW012 BKN047 02/M00 Q1005 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

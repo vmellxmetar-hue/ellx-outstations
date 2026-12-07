@@ -2142,5 +2142,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-07T21:50:00+00:00",
+    "metar": "METAR EDDH 072150Z AUTO 25010KT 210V280 9999 OVC004 05/05 Q1031 TEMPO 2500 -DZ",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-07T22:20:00+00:00",
+    "metar": "METAR EDDH 072220Z AUTO 25009KT 220V290 5000 BR OVC003 06/05 Q1031 TEMPO 2500 -DZ",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
   }
 ]

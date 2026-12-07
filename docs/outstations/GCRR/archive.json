@@ -1750,5 +1750,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T22:00:00+00:00",
+    "metar": "METAR GCRR 072200Z 05014KT 9999 FEW030 20/14 Q1025",
+    "temperature_c": 20,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-07T22:30:00+00:00",
+    "metar": "METAR GCRR 072230Z 05013KT 9999 FEW032 SCT040 20/14 Q1025",
+    "temperature_c": 20,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

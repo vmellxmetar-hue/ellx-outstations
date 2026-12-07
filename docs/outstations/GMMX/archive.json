@@ -1742,5 +1742,21 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-07T22:00:00+00:00",
+    "metar": "METAR GMMX 072200Z 09005KT 8000 SCT080 12/07 Q1026 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-07T22:30:00+00:00",
+    "metar": "METAR GMMX 072230Z 09005KT CAVOK 11/07 Q1026 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

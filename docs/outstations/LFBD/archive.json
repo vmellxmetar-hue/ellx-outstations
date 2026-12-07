@@ -1750,5 +1750,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-07T22:00:00+00:00",
+    "metar": "METAR LFBD 072200Z AUTO 03003KT 320V110 8000 OVC006 02/01 Q1039 TEMPO SCT010 BECMG 4000 BR",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-07T22:30:00+00:00",
+    "metar": "METAR LFBD 072230Z AUTO 02004KT 330V060 8000 OVC006 02/01 Q1039 BECMG 0300 FG VV///",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1039
   }
 ]

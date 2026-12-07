@@ -2142,5 +2142,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T21:50:00+00:00",
+    "metar": "METAR LIPE 072150Z 21005KT 190V250 CAVOK 02/M01 Q1035",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-07T22:20:00+00:00",
+    "metar": "METAR LIPE 072220Z 21005KT CAVOK 01/M02 Q1035",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]
