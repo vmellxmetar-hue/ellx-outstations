@@ -2006,5 +2006,13 @@
     "wind_kt": 8,
     "visibility": 4.97,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T12:20:00+00:00",
+    "metar": "METAR EKCH 071220Z 24009KT 9999 OVC005 05/05 Q1034 BECMG FEW006 BKN022",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]

@@ -2238,5 +2238,13 @@
     "wind_kt": 8,
     "visibility": 0.87,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-07T12:20:00+00:00",
+    "metar": "METAR EDDB 071220Z AUTO 24006KT 1200 0900 R24R/1900N R24L/1600D BCFG OVC002 01/01 Q1038 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": 0.75,
+    "qnh_hpa": 1038
   }
 ]
