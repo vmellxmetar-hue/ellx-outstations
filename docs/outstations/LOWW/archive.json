@@ -2038,5 +2038,13 @@
     "wind_kt": 8,
     "visibility": 4.35,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-07T15:20:00+00:00",
+    "metar": "METAR LOWW 071520Z 03006KT 7000 SCT006 M04/M06 Q1037 TEMPO BKN006",
+    "temperature_c": -4,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1037
   }
 ]
