@@ -1550,5 +1550,21 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-07T06:12:00+00:00",
+    "metar": "SPECI LTBJ 070612Z 35020G32KT 9999 SCT035 04/M03 Q1027 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-07T06:20:00+00:00",
+    "metar": "METAR LTBJ 070620Z 35022G32KT 9999 SCT035 04/M04 Q1027 NOSIG RMK RWY16 01019KT",
+    "temperature_c": 4,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
