@@ -1686,5 +1686,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-07T18:20:00+00:00",
+    "metar": "METAR LIBP 071820Z AUTO 22007KT 9999 NCD 03/01 Q1035",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1035
   }
 ]
