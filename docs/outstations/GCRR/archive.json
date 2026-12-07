@@ -1470,5 +1470,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-07T04:30:00+00:00",
+    "metar": "METAR GCRR 070430Z AUTO 02009KT CAVOK 17/13 Q1024",
+    "temperature_c": 17,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

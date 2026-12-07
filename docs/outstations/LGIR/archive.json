@@ -1398,5 +1398,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-07T04:20:00+00:00",
+    "metar": "METAR LGIR 070420Z 34020KT 9999 FEW012 BKN020 10/01 Q1026 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
