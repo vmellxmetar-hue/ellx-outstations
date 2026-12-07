@@ -2062,5 +2062,13 @@
     "wind_kt": 2,
     "visibility": 1.62,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-07T00:50:00+00:00",
+    "metar": "METAR EDDM 070050Z AUTO VRB01KT 1700 1000 R08L/1800D R08R/P2000N BR OVC001 M03/M04 Q1038 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": 1.06,
+    "qnh_hpa": 1038
   }
 ]
