@@ -2230,5 +2230,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T03:20:00+00:00",
+    "metar": "METAR LOWW 080320Z 22003KT 1900 1400SW R29/2000U BR FEW001 OVC002 M04/M04 Q1032 TEMPO 1400 BR",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 1.18,
+    "qnh_hpa": 1032
   }
 ]
