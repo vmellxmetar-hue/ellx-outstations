@@ -2470,5 +2470,13 @@
     "wind_kt": 12,
     "visibility": 2.36,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T02:50:00+00:00",
+    "metar": "METAR EDDB 080250Z AUTO 25011KT 6000 -RA BKN004 OVC007 02/02 Q1027 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1027
   }
 ]

@@ -2302,5 +2302,13 @@
     "wind_kt": 6,
     "visibility": 3.73,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T03:00:00+00:00",
+    "metar": "METAR LHBP 080300Z 25007KT 7000 OVC006 M03/M04 Q1032 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 7,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
   }
 ]
