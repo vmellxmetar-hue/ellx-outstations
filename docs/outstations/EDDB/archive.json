@@ -2710,5 +2710,13 @@
     "wind_kt": 6,
     "visibility": 2.61,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-08T17:50:00+00:00",
+    "metar": "METAR EDDB 081750Z AUTO 27006KT 3700 0800 R24R/1400D R24L/P2000N BCFG NCD M00/M01 Q1026 TEMPO 0500 FG",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 2.3,
+    "qnh_hpa": 1026
   }
 ]

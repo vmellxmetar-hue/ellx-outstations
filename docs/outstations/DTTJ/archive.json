@@ -2054,5 +2054,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T18:00:00+00:00",
+    "metar": "METAR DTTJ 081800Z 02007KT 340V040 9999 SCT020 15/08 Q1028",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

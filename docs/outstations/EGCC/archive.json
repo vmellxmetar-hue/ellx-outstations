@@ -2062,5 +2062,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T17:50:00+00:00",
+    "metar": "METAR EGCC 081750Z 21006KT 180V240 4700 -DZRA BKN004 10/10 Q1029 RERA REDZ TEMPO 4000 RADZ",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": 2.92,
+    "qnh_hpa": 1029
   }
 ]
