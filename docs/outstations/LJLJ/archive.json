@@ -2382,5 +2382,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T11:30:00+00:00",
+    "metar": "METAR LJLJ 081130Z VRB01KT 5000 BR FEW001 BKN160 M03/M04 Q1028 BECMG 8000 NSW",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1028
   }
 ]

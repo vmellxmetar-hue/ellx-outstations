@@ -2358,5 +2358,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-08T11:20:00+00:00",
+    "metar": "METAR EFHK 081120Z 30011KT 9999 FEW020 00/M03 Q1001 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
