@@ -1982,5 +1982,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T12:30:00+00:00",
+    "metar": "METAR GCRR 081230Z 05015KT 010V070 9999 FEW025 22/11 Q1024",
+    "temperature_c": 22,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

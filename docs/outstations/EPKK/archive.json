@@ -2382,5 +2382,13 @@
     "wind_kt": 17,
     "visibility": 4.35,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-08T12:30:00+00:00",
+    "metar": "METAR EPKK 081230Z 25017KT 9999 -SN OVC006 01/M00 Q1019",
+    "temperature_c": 1,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

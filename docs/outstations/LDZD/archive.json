@@ -1974,5 +1974,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T12:30:00+00:00",
+    "metar": "METAR LDZD 081230Z 27006KT 240V330 CAVOK 12/00 Q1028 TEMPO 31008KT",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

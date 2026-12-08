@@ -2374,5 +2374,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T12:20:00+00:00",
+    "metar": "METAR EDDH 081220Z AUTO 34005KT 320V020 9999 FEW019 BKN025 OVC035 07/04 Q1028 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
