@@ -2438,5 +2438,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-08T16:00:00+00:00",
+    "metar": "METAR LKPR 081600Z 24016KT 9999 BKN020 00/M01 Q1025 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-08T16:30:00+00:00",
+    "metar": "METAR LKPR 081630Z 24014KT 9999 BKN022 BKN035 00/M01 Q1025 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

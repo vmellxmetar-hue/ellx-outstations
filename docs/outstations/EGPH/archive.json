@@ -2030,5 +2030,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-08T15:50:00+00:00",
+    "metar": "METAR EGPH 081550Z 24015KT 9999 -RA BKN013 10/09 Q1024 REDZ",
+    "temperature_c": 10,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T16:20:00+00:00",
+    "metar": "METAR EGPH 081620Z 24012KT 9999 8000S -DZRA BKN017 10/09 Q1024 REDZ",
+    "temperature_c": 10,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

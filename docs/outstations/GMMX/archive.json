@@ -2030,5 +2030,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T16:00:00+00:00",
+    "metar": "METAR GMMX 081600Z 03005KT 320V080 9999 FEW030 20/06 Q1024 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T16:30:00+00:00",
+    "metar": "METAR GMMX 081630Z 03006KT 320V080 9999 FEW030 19/06 Q1024 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

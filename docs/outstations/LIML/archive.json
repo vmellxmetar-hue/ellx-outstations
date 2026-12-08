@@ -2030,5 +2030,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T15:50:00+00:00",
+    "metar": "METAR LIML 081550Z 28002KT 9999 BKN070 06/01 Q1026 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-08T16:20:00+00:00",
+    "metar": "METAR LIML 081620Z 27002KT 9999 BKN070 06/02 Q1026 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

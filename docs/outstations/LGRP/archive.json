@@ -1990,5 +1990,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-08T15:50:00+00:00",
+    "metar": "METAR LGRP 081550Z 31014KT 9999 FEW018 12/01 Q1022 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-08T16:20:00+00:00",
+    "metar": "METAR LGRP 081620Z 31014KT 280V340 9999 FEW018 12/01 Q1022 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

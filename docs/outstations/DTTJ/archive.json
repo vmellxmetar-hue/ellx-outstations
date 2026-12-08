@@ -2022,5 +2022,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T16:00:00+00:00",
+    "metar": "METAR DTTJ 081600Z 36010KT 9999 SCT020 16/09 Q1028",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T16:30:00+00:00",
+    "metar": "METAR DTTJ 081630Z 01007KT 9999 SCT020 16/07 Q1028",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

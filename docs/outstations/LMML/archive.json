@@ -2030,5 +2030,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T15:45:00+00:00",
+    "metar": "METAR LMML 081545Z 01014KT 8000 -RA FEW006 FEW016TCU BKN030 12/11 Q1027 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T16:15:00+00:00",
+    "metar": "METAR LMML 081615Z COR 03010KT 8000 VCSH FEW008 FEW017TCU BKN030 12/11 Q1027 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]

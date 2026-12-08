@@ -2430,5 +2430,21 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T15:50:00+00:00",
+    "metar": "METAR LIPZ 081550Z VRB01KT 7000 NSC 03/00 Q1027 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T16:20:00+00:00",
+    "metar": "METAR LIPZ 081620Z VRB01KT 8000 NSC 03/00 Q1027 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]
