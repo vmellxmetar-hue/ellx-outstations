@@ -2382,5 +2382,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T13:20:00+00:00",
+    "metar": "METAR LIMC 081320Z 24005KT 220V280 CAVOK 08/00 Q1027 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

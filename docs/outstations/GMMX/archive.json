@@ -1990,5 +1990,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-08T13:30:00+00:00",
+    "metar": "METAR GMMX 081330Z 04005KT 350V090 9999 FEW030 19/07 Q1025 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

@@ -1990,5 +1990,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T13:20:00+00:00",
+    "metar": "METAR EGPH 081320Z 24012KT 9999 8000SW BKN008 10/09 Q1027",
+    "temperature_c": 10,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
