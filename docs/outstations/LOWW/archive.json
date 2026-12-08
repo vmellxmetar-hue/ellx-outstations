@@ -2254,5 +2254,13 @@
     "wind_kt": 3,
     "visibility": 1.86,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T04:50:00+00:00",
+    "metar": "METAR LOWW 080450Z 21004KT 0700 R29/0700D FZFG OVC001 M04/M05 Q1031 TEMPO 0500 FZFG BECMG 1200 BR BKN002",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 0.43,
+    "qnh_hpa": 1031
   }
 ]
