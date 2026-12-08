@@ -2462,5 +2462,13 @@
     "wind_kt": 6,
     "visibility": 0.87,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-08T01:50:00+00:00",
+    "metar": "METAR EDDM 080150Z AUTO 26005KT 230V310 1700 1200 R08L/1900N R08R/1800D BR OVC001 M04/M04 Q1035 TEMPO 1200 BR OVC002",
+    "temperature_c": -4,
+    "wind_kt": 5,
+    "visibility": 1.06,
+    "qnh_hpa": 1035
   }
 ]

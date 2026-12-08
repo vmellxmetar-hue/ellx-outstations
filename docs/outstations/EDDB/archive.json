@@ -2454,5 +2454,13 @@
     "wind_kt": 12,
     "visibility": 2.11,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T01:50:00+00:00",
+    "metar": "METAR EDDB 080150Z AUTO 25011KT 3700 DZ BR OVC004 02/01 Q1028 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 11,
+    "visibility": 2.3,
+    "qnh_hpa": 1028
   }
 ]
