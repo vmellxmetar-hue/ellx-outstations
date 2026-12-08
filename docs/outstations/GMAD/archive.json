@@ -1934,5 +1934,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-08T09:30:00+00:00",
+    "metar": "METAR GMAD 080930Z 04007KT 010V070 CAVOK 16/06 Q1025 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

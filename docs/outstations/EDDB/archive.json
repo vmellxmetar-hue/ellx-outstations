@@ -2574,5 +2574,13 @@
     "wind_kt": 14,
     "visibility": 2.67,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T09:20:00+00:00",
+    "metar": "METAR EDDB 080920Z AUTO 30012KT 2700 DZ BR BKN006 07/06 Q1024 TEMPO 6000 NSW",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": 1.68,
+    "qnh_hpa": 1024
   }
 ]
