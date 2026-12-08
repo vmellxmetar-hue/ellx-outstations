@@ -2414,5 +2414,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-08T13:50:00+00:00",
+    "metar": "METAR EKCH 081350Z AUTO 33011G21KT 300V060 9999 NCD 06/M03 Q1025 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
