@@ -2534,5 +2534,13 @@
     "wind_kt": 14,
     "visibility": 2.61,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T06:50:00+00:00",
+    "metar": "METAR EDDB 080650Z AUTO 27014KT 5000 BR OVC006 06/05 Q1024 REDZ TEMPO 4000 -DZ",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
   }
 ]
