@@ -2678,5 +2678,13 @@
     "wind_kt": 6,
     "visibility": 1.12,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-08T15:20:00+00:00",
+    "metar": "METAR EDDM 081520Z AUTO 25008KT 2900 -SN BR FEW005 SCT027 BKN032 00/M01 Q1031 RESN NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 1.8,
+    "qnh_hpa": 1031
   }
 ]

@@ -2022,5 +2022,13 @@
     "wind_kt": 12,
     "visibility": 3.11,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T15:15:00+00:00",
+    "metar": "METAR LMML 081515Z 05012KT 9999 -RA SCT006 FEW015TCU BKN025 12/11 Q1027 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
