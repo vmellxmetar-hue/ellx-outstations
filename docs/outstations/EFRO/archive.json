@@ -2806,5 +2806,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-08T23:20:00+00:00",
+    "metar": "METAR EFRO 082320Z AUTO 34009KT 9999 SCT002 M06/M07 Q1011",
+    "temperature_c": -6,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
