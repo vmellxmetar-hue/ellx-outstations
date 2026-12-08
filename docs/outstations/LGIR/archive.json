@@ -1782,5 +1782,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T05:20:00+00:00",
+    "metar": "METAR LGIR 080520Z 33014KT 8000 -RA SCT010 BKN018 09/05 Q1028",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

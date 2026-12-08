@@ -1846,5 +1846,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T05:20:00+00:00",
+    "metar": "METAR LGSA 080520Z COR 05010KT 9999 FEW012 BKN025 08/03 Q1028",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
