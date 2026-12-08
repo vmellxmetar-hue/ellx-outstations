@@ -1990,5 +1990,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T13:00:00+00:00",
+    "metar": "METAR EIDW 081300Z 24008KT 220V290 6000 -DZ FEW004 BKN007 BKN010 11/10 Q1031 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": 3.73,
+    "qnh_hpa": 1031
   }
 ]

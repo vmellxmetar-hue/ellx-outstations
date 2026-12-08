@@ -1982,5 +1982,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T12:50:00+00:00",
+    "metar": "METAR EGCC 081250Z AUTO 19003KT 160V260 9999 SCT018 OVC023 09/08 Q1032 TEMPO BKN014",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

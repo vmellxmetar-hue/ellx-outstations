@@ -1982,5 +1982,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-08T13:00:00+00:00",
+    "metar": "METAR LEJR 081300Z 06004KT 010V120 9999 FEW045 20/07 Q1031",
+    "temperature_c": 20,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

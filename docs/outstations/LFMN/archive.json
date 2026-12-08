@@ -1990,5 +1990,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T13:00:00+00:00",
+    "metar": "METAR LFMN 081300Z VRB03KT CAVOK 14/05 Q1029 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

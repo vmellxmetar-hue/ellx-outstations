@@ -1950,5 +1950,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-08T12:50:00+00:00",
+    "metar": "METAR LGRP 081250Z 27013KT 250V310 CAVOK 11/M02 Q1022 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

@@ -1990,5 +1990,13 @@
     "wind_kt": 1,
     "visibility": 5.59,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-08T13:00:00+00:00",
+    "metar": "METAR LFBD 081300Z AUTO VRB02KT 9999 OVC006 02/01 Q1038 BECMG BKN010",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1038
   }
 ]
