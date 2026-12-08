@@ -1806,5 +1806,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T01:30:00+00:00",
+    "metar": "METAR LEAM 080130Z AUTO 35005KT 320V030 9999 BKN055 OVC070 16/08 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
