@@ -2278,5 +2278,13 @@
     "wind_kt": 12,
     "visibility": 2.3,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-08T06:20:00+00:00",
+    "metar": "METAR EDDH 080620Z AUTO 28011KT 3700 -RADZ BR OVC005 08/08 Q1026 TEMPO OVC004",
+    "temperature_c": 8,
+    "wind_kt": 11,
+    "visibility": 2.3,
+    "qnh_hpa": 1026
   }
 ]

@@ -2526,5 +2526,13 @@
     "wind_kt": 14,
     "visibility": 2.55,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T06:20:00+00:00",
+    "metar": "METAR EDDB 080620Z AUTO 27014KT 4200 DZ BR OVC005 05/05 Q1024 TEMPO 6000 NSW",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": 2.61,
+    "qnh_hpa": 1024
   }
 ]
