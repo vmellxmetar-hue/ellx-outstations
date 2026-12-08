@@ -1950,5 +1950,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-08T10:30:00+00:00",
+    "metar": "METAR LEBB 081030Z 00000KT 9999 OVC030 11/08 Q1039 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1039
   }
 ]

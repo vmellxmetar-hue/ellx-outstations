@@ -2598,5 +2598,13 @@
     "wind_kt": 7,
     "visibility": 5.59,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T10:20:00+00:00",
+    "metar": "METAR EDDM 081020Z AUTO 26008KT 9999 OVC005 M02/M03 Q1033 BECMG SCT007",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]

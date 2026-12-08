@@ -2344,11 +2344,35 @@
     "qnh_hpa": 1030
   },
   {
+    "utc": "2026-12-08T09:30:00+00:00",
+    "metar": "METAR LJLJ 080930Z 08002KT 0400 R30/0700D FZFG VV001 M05/M06 Q1030 TEMPO 0600",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.25,
+    "qnh_hpa": 1030
+  },
+  {
     "utc": "2026-12-08T10:00:00+00:00",
     "metar": "METAR LJLJ 081000Z VRB02KT 1200 R30/1400U BR BKN001 M05/M05 Q1029 BEC MG 8000 NSW FEW003",
     "temperature_c": -5,
     "wind_kt": 2,
     "visibility": 0.75,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T10:00:00+00:00",
+    "metar": "METAR LJLJ 081000Z VRB02KT 1200 R30/1400U BR BKN001 M05/M05 Q1029 BECMG 8000 NSW FEW003",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T10:30:00+00:00",
+    "metar": "METAR LJLJ 081030Z 11001KT 3000 BR BKN003 M04/M04 Q1029 BECMG 8000 NSW FEW007",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": 1.86,
     "qnh_hpa": 1029
   }
 ]
