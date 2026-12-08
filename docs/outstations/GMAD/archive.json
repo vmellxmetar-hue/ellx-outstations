@@ -2102,5 +2102,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-08T20:00:00+00:00",
+    "metar": "METAR GMAD 082000Z 15005KT CAVOK 15/09 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
