@@ -1798,5 +1798,13 @@
     "wind_kt": 3,
     "visibility": 0.43,
     "qnh_hpa": 1039
+  },
+  {
+    "utc": "2026-12-08T00:00:00+00:00",
+    "metar": "METAR LFPG 080000Z 17003KT 120V230 1200 R27L/1200U R09R/P2000 R26R/0800D R08L/1000U R26L/0900U R08R/1200D R27R/1400N R09L/P2000 BR VV/// M01/M01 Q1039 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 0.75,
+    "qnh_hpa": 1039
   }
 ]
