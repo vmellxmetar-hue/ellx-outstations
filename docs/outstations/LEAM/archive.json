@@ -1902,5 +1902,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T07:30:00+00:00",
+    "metar": "METAR LEAM 080730Z 03005KT 350V070 9999 FEW025 SCT040 17/08 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
