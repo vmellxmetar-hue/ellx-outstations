@@ -2134,5 +2134,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-08T22:00:00+00:00",
+    "metar": "METAR LFBD 082200Z AUTO 17003KT 7000 BKN006 OVC032 02/00 Q1038 TEMPO 4000 BR BKN002",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1038
   }
 ]

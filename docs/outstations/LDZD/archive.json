@@ -2126,5 +2126,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-08T22:00:00+00:00",
+    "metar": "METAR LDZD 082200Z AUTO 16001KT 9000 NCD M02/M03 Q1026",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 5.59,
+    "qnh_hpa": 1026
   }
 ]

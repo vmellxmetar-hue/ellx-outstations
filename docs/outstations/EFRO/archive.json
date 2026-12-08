@@ -2782,5 +2782,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-08T21:50:00+00:00",
+    "metar": "METAR EFRO 082150Z AUTO 34010KT 1200 R03/1500D -FZRA VV002 M05/M05 Q1011",
+    "temperature_c": -5,
+    "wind_kt": 10,
+    "visibility": 0.75,
+    "qnh_hpa": 1011
   }
 ]
