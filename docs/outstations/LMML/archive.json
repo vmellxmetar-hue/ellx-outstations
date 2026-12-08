@@ -1966,5 +1966,13 @@
     "wind_kt": 15,
     "visibility": 2.49,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T11:45:00+00:00",
+    "metar": "METAR LMML 081145Z 03013KT 6000 RA BKN006 SCT010TCU OVC022 12/10 Q1028 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": 3.73,
+    "qnh_hpa": 1028
   }
 ]
