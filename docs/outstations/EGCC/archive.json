@@ -2078,5 +2078,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T18:50:00+00:00",
+    "metar": "METAR EGCC 081850Z 26010KT 9999 FEW004 BKN009 10/10 Q1028 TEMPO BKN014",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

@@ -2486,5 +2486,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-08T19:00:00+00:00",
+    "metar": "METAR LKPR 081900Z 24013KT 9999 FEW014 BKN022 00/M01 Q1025 TEMPO 5000 -SN",
+    "temperature_c": 0,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
