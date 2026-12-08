@@ -2318,5 +2318,13 @@
     "wind_kt": 1,
     "visibility": 0.09,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-08T08:30:00+00:00",
+    "metar": "METAR LJLJ 080830Z VRB01KT 0150 R30/0400N FZFG VV001 M06/M07 Q1030 TEMPO 0400",
+    "temperature_c": -6,
+    "wind_kt": 1,
+    "visibility": 0.09,
+    "qnh_hpa": 1030
   }
 ]

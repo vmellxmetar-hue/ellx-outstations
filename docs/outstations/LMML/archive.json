@@ -1910,5 +1910,13 @@
     "wind_kt": 14,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T08:15:00+00:00",
+    "metar": "METAR LMML 080815Z 03017KT 7000 -RA BKN006 SCT011TCU OVC016 12/11 Q1028 RERA TEMPO 8000 RA",
+    "temperature_c": 12,
+    "wind_kt": 17,
+    "visibility": 4.35,
+    "qnh_hpa": 1028
   }
 ]
