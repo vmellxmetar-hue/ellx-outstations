@@ -2414,5 +2414,13 @@
     "wind_kt": 9,
     "visibility": 3.11,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-08T10:00:00+00:00",
+    "metar": "METAR LHBP 081000Z 25008KT 210V280 6000 BKN009 OVC100 M02/M04 Q1027 BECMG BKN010",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": 3.73,
+    "qnh_hpa": 1027
   }
 ]

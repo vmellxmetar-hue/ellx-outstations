@@ -774,5 +774,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T09:50:00+00:00",
+    "metar": "METAR LIRI 080950Z VRB01KT CAVOK 11/M01 Q1031",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
