@@ -2142,5 +2142,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T22:50:00+00:00",
+    "metar": "METAR EGCC 082250Z AUTO 26011KT 9999 OVC010 11/10 Q1027 RERA REDZ TEMPO OVC009",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
