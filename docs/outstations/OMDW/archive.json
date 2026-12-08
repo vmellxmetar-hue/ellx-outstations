@@ -2606,5 +2606,13 @@
     "wind_kt": 7,
     "visibility": 4.35,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-08T14:30:00+00:00",
+    "metar": "METAR OMDW 081430Z 02005KT CAVOK 26/17 Q1012 NOSIG",
+    "temperature_c": 26,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

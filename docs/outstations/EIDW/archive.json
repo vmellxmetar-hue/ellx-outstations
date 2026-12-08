@@ -2014,5 +2014,13 @@
     "wind_kt": 8,
     "visibility": 4.35,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T14:30:00+00:00",
+    "metar": "METAR EIDW 081430Z 25009KT 220V280 9999 -DZ FEW004 SCT006 BKN008 11/11 Q1031 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
