@@ -2070,5 +2070,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-08T18:30:00+00:00",
+    "metar": "METAR LEJR 081830Z 15003KT 080V200 9999 SCT050 16/07 Q1030",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
