@@ -1838,5 +1838,13 @@
     "wind_kt": 1,
     "visibility": 1.24,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-08T03:50:00+00:00",
+    "metar": "METAR LIML 080350Z 25002KT 2000 BCFG NSC M02/M02 Q1033 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1033
   }
 ]

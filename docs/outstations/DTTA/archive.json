@@ -1838,5 +1838,13 @@
     "wind_kt": 3,
     "visibility": null,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-08T04:00:00+00:00",
+    "metar": "METAR DTTA 080400Z 18003KT 8000 FEW023 SCT033 10/10 Q1030",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
   }
 ]

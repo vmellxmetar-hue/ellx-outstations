@@ -1838,5 +1838,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T04:00:00+00:00",
+    "metar": "METAR GCFV 080400Z AUTO 07016KT 9999 FEW029 BKN035 BKN045 20/13 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
