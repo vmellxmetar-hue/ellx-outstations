@@ -2566,5 +2566,13 @@
     "wind_kt": 15,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-08T08:50:00+00:00",
+    "metar": "METAR EDDB 080850Z AUTO 29014KT 4300 -RADZ BR BKN007 07/06 Q1024 TEMPO 6000",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": 2.67,
+    "qnh_hpa": 1024
   }
 ]
