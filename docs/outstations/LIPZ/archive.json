@@ -2446,5 +2446,21 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T16:50:00+00:00",
+    "metar": "METAR LIPZ 081650Z 28003KT 260V320 8000 NSC 02/01 Q1027 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T17:20:00+00:00",
+    "metar": "METAR LIPZ 081720Z 26003KT 230V320 8000 NSC 04/00 Q1026 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

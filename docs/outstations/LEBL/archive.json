@@ -2070,5 +2070,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T17:00:00+00:00",
+    "metar": "METAR LEBL 081700Z 32009KT 280V360 9999 SCT024 11/06 Q1031 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T17:30:00+00:00",
+    "metar": "METAR LEBL 081730Z 33009KT 290V030 9999 FEW010 10/06 Q1030 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

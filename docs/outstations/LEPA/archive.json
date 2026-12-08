@@ -2046,5 +2046,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T17:00:00+00:00",
+    "metar": "METAR LEPA 081700Z 05003KT 360V080 CAVOK 11/07 Q1031 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-08T17:30:00+00:00",
+    "metar": "METAR LEPA 081730Z 05003KT 020V080 CAVOK 12/07 Q1031 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

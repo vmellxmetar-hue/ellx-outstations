@@ -2054,5 +2054,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1038
+  },
+  {
+    "utc": "2026-12-08T17:00:00+00:00",
+    "metar": "METAR LFBD 081700Z AUTO 17003KT 130V220 9999 OVC007 01/M00 Q1037 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-08T17:30:00+00:00",
+    "metar": "METAR LFBD 081730Z AUTO 12003KT 100V180 9999 OVC007 02/00 Q1037 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1037
   }
 ]

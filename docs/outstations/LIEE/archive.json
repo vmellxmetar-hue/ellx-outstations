@@ -2014,5 +2014,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T16:50:00+00:00",
+    "metar": "METAR LIEE 081650Z VRB01KT CAVOK 11/07 Q1029",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-08T17:20:00+00:00",
+    "metar": "METAR LIEE 081720Z 02003KT CAVOK 10/07 Q1029",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
