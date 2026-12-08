@@ -1846,5 +1846,13 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-08T04:15:00+00:00",
+    "metar": "METAR LMML 080415Z 04015KT 010V070 8000 SHRA SCT015TCU 12/11 Q1027 TEMPO 5000",
+    "temperature_c": 12,
+    "wind_kt": 15,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]
