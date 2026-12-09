@@ -3166,5 +3166,13 @@
     "wind_kt": 15,
     "visibility": 3.73,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-09T21:50:00+00:00",
+    "metar": "METAR EDDM 092150Z AUTO 26016KT 9999 -SHRA BKN009 OVC014 FEW///TCU 03/02 Q1017",
+    "temperature_c": 3,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

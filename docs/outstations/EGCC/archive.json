@@ -2510,5 +2510,13 @@
     "wind_kt": 7,
     "visibility": 4.35,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T21:50:00+00:00",
+    "metar": "METAR EGCC 092150Z AUTO 25008KT 4000 RADZ OVC003 10/10 Q1021 TEMPO 6000 NSW BKN005",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 2.49,
+    "qnh_hpa": 1021
   }
 ]

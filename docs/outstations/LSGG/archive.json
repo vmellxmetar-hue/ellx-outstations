@@ -2510,5 +2510,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-09T21:50:00+00:00",
+    "metar": "METAR LSGG 092150Z AUTO VRB02KT 7000 -SHRA BKN035 03/01 Q1026 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1026
   }
 ]
