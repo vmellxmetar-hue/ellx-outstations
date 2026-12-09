@@ -2510,5 +2510,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T20:30:00+00:00",
+    "metar": "METAR LFPG 092030Z 29010KT 9999 FEW005 BKN006 11/10 Q1024 TEMPO 3000 -RA",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

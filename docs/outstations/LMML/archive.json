@@ -2486,5 +2486,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-09T20:15:00+00:00",
+    "metar": "METAR LMML 092015Z COR 28004KT 9999 FEW030 10/07 Q1023 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
