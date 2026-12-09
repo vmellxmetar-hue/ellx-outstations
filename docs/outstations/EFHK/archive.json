@@ -2862,5 +2862,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-09T18:50:00+00:00",
+    "metar": "METAR EFHK 091850Z 29003KT 9999 FEW012 M07/M08 Q1007 NOSIG",
+    "temperature_c": -7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-09T19:20:00+00:00",
+    "metar": "METAR EFHK 091920Z 30002KT CAVOK M07/M08 Q1007 NOSIG",
+    "temperature_c": -7,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

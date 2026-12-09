@@ -2406,5 +2406,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-09T18:50:00+00:00",
+    "metar": "METAR LICJ 091850Z 19012KT CAVOK 13/06 Q1021",
+    "temperature_c": 13,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T19:20:00+00:00",
+    "metar": "METAR LICJ 091920Z 19012KT CAVOK 13/06 Q1021",
+    "temperature_c": 13,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

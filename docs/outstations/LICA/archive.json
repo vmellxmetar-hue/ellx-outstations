@@ -2462,5 +2462,21 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T18:50:00+00:00",
+    "metar": "METAR LICA 091850Z AUTO VRB02KT 9999 BKN024/// BKN200/// 10/08 Q1021",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T19:20:00+00:00",
+    "metar": "METAR LICA 091920Z AUTO VRB02KT 9999 BKN025/// BKN040/// 09/08 Q1021",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

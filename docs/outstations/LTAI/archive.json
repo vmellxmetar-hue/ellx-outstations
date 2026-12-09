@@ -2558,5 +2558,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T18:50:00+00:00",
+    "metar": "METAR LTAI 091850Z 31007KT CAVOK 07/M04 Q1020 NOSIG RMK RWY18C VRB02KT RWY36R 30008KT RWY18L 30006KT",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T19:20:00+00:00",
+    "metar": "METAR LTAI 091920Z 30008KT CAVOK 06/M04 Q1021 NOSIG RMK RWY18C 31006KT RWY36R 29007KT RWY18L 31008KT",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

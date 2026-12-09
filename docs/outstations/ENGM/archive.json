@@ -2846,5 +2846,21 @@
     "wind_kt": 5,
     "visibility": 1.55,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-09T18:50:00+00:00",
+    "metar": "METAR ENGM 091850Z 18004KT 1600 1100SW R19R/P2000N R01R/1900D R19L/1700D R01L/1300D -SNRA BR VV003 00/M01 Q0999 TEMPO 1200",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.99,
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-09T19:20:00+00:00",
+    "metar": "METAR ENGM 091920Z 17004KT 140V200 0900 R19R/P2000N R01R/1100D R19L/1200D R01L/1000N -SNRA FG VV002 00/M00 Q0999 TEMPO 2000 BR",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.56,
+    "qnh_hpa": 999
   }
 ]

@@ -1558,5 +1558,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-09T19:00:00+00:00",
+    "metar": "METAR GVAC 091900Z 05013KT 9999 SCT015 24/18 Q1013 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

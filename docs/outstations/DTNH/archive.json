@@ -2430,5 +2430,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-09T19:00:00+00:00",
+    "metar": "METAR DTNH 091900Z 27005KT 9999 SCT033 12/08 Q1023",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-09T19:30:00+00:00",
+    "metar": "METAR DTNH 091930Z COR 25004KT 220V300 9999 SCT033 13/08 Q1023",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

@@ -2478,5 +2478,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T19:00:00+00:00",
+    "metar": "METAR GMAD 091900Z 18007KT CAVOK 15/11 Q1021 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T19:30:00+00:00",
+    "metar": "METAR GMAD 091930Z 16007KT CAVOK 15/11 Q1021 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
