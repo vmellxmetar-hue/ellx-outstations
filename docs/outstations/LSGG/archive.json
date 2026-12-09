@@ -2454,5 +2454,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-09T18:20:00+00:00",
+    "metar": "METAR LSGG 091820Z AUTO 24003KT 200V280 8000 -RASN FEW039 SCT050 03/01 Q1027 RESN TEMPO SHRA",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]

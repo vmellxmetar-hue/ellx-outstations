@@ -3110,5 +3110,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-09T18:20:00+00:00",
+    "metar": "METAR EDDM 091820Z AUTO 26018KT 9999 BKN011 02/01 Q1017 RESHRA TEMPO 4000 RASN BKN009",
+    "temperature_c": 2,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

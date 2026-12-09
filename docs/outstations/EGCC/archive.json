@@ -2454,5 +2454,13 @@
     "wind_kt": 10,
     "visibility": 1.74,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-09T18:20:00+00:00",
+    "metar": "METAR EGCC 091820Z 27010KT 6000 -RADZ BKN004 11/11 Q1022 RERA REDZ NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
   }
 ]
