@@ -2478,5 +2478,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-09T19:50:00+00:00",
+    "metar": "METAR LSGG 091950Z AUTO VRB01KT 7000 BKN035 03/01 Q1027 RERASN TEMPO SHRA",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1027
   }
 ]

@@ -2478,5 +2478,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-09T19:50:00+00:00",
+    "metar": "METAR LIBP 091950Z AUTO 26002KT 9999 FEW140/// BKN160/// 06/02 Q1019",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
