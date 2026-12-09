@@ -2974,5 +2974,13 @@
     "wind_kt": 17,
     "visibility": 2.8,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-09T14:00:00+00:00",
+    "metar": "METAR OMDW 091400Z 32018KT 5000 BLDU NSC 26/19 Q1013 TEMPO 30020G30KT 3000",
+    "temperature_c": 26,
+    "wind_kt": 18,
+    "visibility": 3.11,
+    "qnh_hpa": 1013
   }
 ]
