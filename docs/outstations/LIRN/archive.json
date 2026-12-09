@@ -2406,5 +2406,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T17:50:00+00:00",
+    "metar": "METAR LIRN 091750Z 28002KT CAVOK 10/03 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

@@ -2854,5 +2854,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-09T17:50:00+00:00",
+    "metar": "METAR EKCH 091750Z 24003KT 0800 R22L/P1500N R04L/P1500U R12/P1500N FG BKN003 05/05 Q1005 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 0.5,
+    "qnh_hpa": 1005
   }
 ]
