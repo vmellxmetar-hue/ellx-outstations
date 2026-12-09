@@ -2886,5 +2886,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-09T04:20:00+00:00",
+    "metar": "METAR EFRO 090420Z AUTO VRB02KT 1400 R21/2000N BCFG OVC003 M06/M07 Q1008",
+    "temperature_c": -6,
+    "wind_kt": 2,
+    "visibility": 0.87,
+    "qnh_hpa": 1008
   }
 ]

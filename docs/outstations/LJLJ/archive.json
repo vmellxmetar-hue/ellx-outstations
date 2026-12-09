@@ -2654,5 +2654,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T04:30:00+00:00",
+    "metar": "METAR LJLJ 090430Z 08002KT 4000 BR BKN095 M04/M04 Q1024 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1024
   }
 ]
