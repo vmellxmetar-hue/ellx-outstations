@@ -2406,5 +2406,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-09T15:30:00+00:00",
+    "metar": "METAR LPPR 091530Z 29003KT 260V340 CAVOK 14/08 Q1029",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
