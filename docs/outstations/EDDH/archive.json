@@ -2686,5 +2686,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-09T07:50:00+00:00",
+    "metar": "METAR EDDH 090750Z AUTO 22011KT 9999 SHRA OVC006 FEW///TCU 05/05 Q1012 TEMPO 3500 OVC004",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
