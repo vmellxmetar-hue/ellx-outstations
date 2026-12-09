@@ -2182,5 +2182,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1037
+  },
+  {
+    "utc": "2026-12-09T01:00:00+00:00",
+    "metar": "METAR LFBD 090100Z AUTO 21004KT 190V250 7000 OVC010 02/01 Q1036 TEMPO 2000 BR BECMG FEW006 OVC036",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1036
   }
 ]

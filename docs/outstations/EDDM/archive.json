@@ -2830,5 +2830,13 @@
     "wind_kt": 6,
     "visibility": 2.92,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-09T00:50:00+00:00",
+    "metar": "METAR EDDM 090050Z AUTO 25006KT 4800 -SN BR SCT005 BKN017 OVC027 00/M00 Q1028 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 2.98,
+    "qnh_hpa": 1028
   }
 ]
