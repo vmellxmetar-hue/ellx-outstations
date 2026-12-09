@@ -2238,5 +2238,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-09T05:00:00+00:00",
+    "metar": "METAR GMMX 090500Z 09004KT 06/03 Q1025",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": null,
+    "qnh_hpa": 1025
   }
 ]

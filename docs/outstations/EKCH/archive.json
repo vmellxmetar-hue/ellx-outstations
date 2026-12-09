@@ -2654,5 +2654,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-09T04:50:00+00:00",
+    "metar": "METAR EKCH 090450Z AUTO 19006KT 7000 BKN003/// BKN120/// 02/02 Q1016 TEMPO BKN004",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
   }
 ]
