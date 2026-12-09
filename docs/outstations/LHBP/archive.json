@@ -2990,5 +2990,13 @@
     "wind_kt": 9,
     "visibility": 4.35,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-09T21:00:00+00:00",
+    "metar": "METAR LHBP 092100Z 23010KT 7000 -RASN OVC004 02/01 Q1014 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 10,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
   }
 ]
