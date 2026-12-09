@@ -2990,5 +2990,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-09T11:20:00+00:00",
+    "metar": "METAR EDDB 091120Z AUTO 22010KT 9999 -RA OVC005 04/03 Q1012 TEMPO 4000 -RADZ",
+    "temperature_c": 4,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

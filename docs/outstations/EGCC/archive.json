@@ -2342,5 +2342,13 @@
     "wind_kt": 13,
     "visibility": 1.55,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T11:20:00+00:00",
+    "metar": "METAR EGCC 091120Z 27012KT 220V290 2500 -DZ SCT003 OVC004 11/11 Q1024 TEMPO RADZ",
+    "temperature_c": 11,
+    "wind_kt": 12,
+    "visibility": 1.55,
+    "qnh_hpa": 1024
   }
 ]
