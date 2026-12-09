@@ -2982,5 +2982,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-09T10:20:00+00:00",
+    "metar": "METAR EDDM 091020Z AUTO 25014KT 2100 SN BR FEW007 BKN021 BKN027 01/M01 Q1023 TEMPO BKN008",
+    "temperature_c": 1,
+    "wind_kt": 14,
+    "visibility": 1.3,
+    "qnh_hpa": 1023
   }
 ]

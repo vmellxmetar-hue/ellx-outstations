@@ -2734,5 +2734,13 @@
     "wind_kt": 14,
     "visibility": 1.99,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-09T10:30:00+00:00",
+    "metar": "METAR LKPR 091030Z 23016KT 2800 -SN BR FEW007 SCT012 OVC025 00/M01 Q1017 TEMPO BKN012",
+    "temperature_c": 0,
+    "wind_kt": 16,
+    "visibility": 1.74,
+    "qnh_hpa": 1017
   }
 ]

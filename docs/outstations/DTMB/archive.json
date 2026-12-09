@@ -2326,5 +2326,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-09T10:30:00+00:00",
+    "metar": "METAR DTMB 091030Z AUTO 27008KT NCD 16/08 Q1028",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": null,
+    "qnh_hpa": 1028
   }
 ]

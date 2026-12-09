@@ -2326,5 +2326,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T10:20:00+00:00",
+    "metar": "METAR LIBP 091020Z AUTO 24005KT 210V270 9999 SCT140/// 11/M03 Q1023",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
