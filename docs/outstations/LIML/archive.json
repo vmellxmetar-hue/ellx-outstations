@@ -2350,5 +2350,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T12:20:00+00:00",
+    "metar": "METAR LIML 091220Z 25003KT 200V290 5000 BR NSC 09/03 Q1021 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1021
   }
 ]

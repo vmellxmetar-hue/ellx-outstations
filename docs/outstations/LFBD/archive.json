@@ -2366,5 +2366,13 @@
     "wind_kt": 7,
     "visibility": 2.05,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-09T12:30:00+00:00",
+    "metar": "METAR LFBD 091230Z AUTO 23007KT 2500 -RADZ BR OVC003 07/07 Q1034 TEMPO 3000 RADZ BR BECMG BKN010 BKN030",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 1.55,
+    "qnh_hpa": 1034
   }
 ]

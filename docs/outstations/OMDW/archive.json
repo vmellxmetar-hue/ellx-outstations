@@ -2942,5 +2942,21 @@
     "wind_kt": 19,
     "visibility": 2.8,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-09T12:12:00+00:00",
+    "metar": "METAR OMDW 091212Z 29020KT 8000 NSC 28/21 Q1012 TEMPO 30020G30KT",
+    "temperature_c": 28,
+    "wind_kt": 20,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-09T12:30:00+00:00",
+    "metar": "METAR OMDW 091230Z 29019KT 8000 NSC 27/21 Q1012 TEMPO 30020G30KT",
+    "temperature_c": 27,
+    "wind_kt": 19,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
   }
 ]
