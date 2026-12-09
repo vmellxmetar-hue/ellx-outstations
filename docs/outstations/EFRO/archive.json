@@ -2902,5 +2902,13 @@
     "wind_kt": 2,
     "visibility": 0.75,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-09T05:20:00+00:00",
+    "metar": "METAR EFRO 090520Z AUTO 24003KT 1000 R21/1300U BCFG OVC002 M07/M07 Q1008",
+    "temperature_c": -7,
+    "wind_kt": 3,
+    "visibility": 0.62,
+    "qnh_hpa": 1008
   }
 ]

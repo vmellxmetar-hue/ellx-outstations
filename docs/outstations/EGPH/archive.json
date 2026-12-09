@@ -2246,5 +2246,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T05:20:00+00:00",
+    "metar": "METAR EGPH 090520Z AUTO 25008KT 9999 NCD 09/07 Q1019",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
