@@ -2534,5 +2534,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-09T23:20:00+00:00",
+    "metar": "METAR LSGG 092320Z AUTO 25003KT 220V280 8000 VCSH OVC036 03/02 Q1026 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]
