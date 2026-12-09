@@ -3046,5 +3046,13 @@
     "wind_kt": 10,
     "visibility": 3.73,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-09T14:50:00+00:00",
+    "metar": "METAR EDDB 091450Z AUTO 21007KT 7000 -RADZ BKN005 03/03 Q1008 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 4.35,
+    "qnh_hpa": 1008
   }
 ]
