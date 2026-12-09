@@ -2918,5 +2918,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-09T22:20:00+00:00",
+    "metar": "METAR ESSA 092220Z 18008KT CAVOK M02/M04 Q1001 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

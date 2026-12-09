@@ -2926,5 +2926,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-09T22:20:00+00:00",
+    "metar": "METAR EKCH 092220Z 25005KT 2500 BR BKN003 05/05 Q1004 BECMG 8000",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": 1.55,
+    "qnh_hpa": 1004
   }
 ]

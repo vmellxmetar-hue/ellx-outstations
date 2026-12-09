@@ -2902,5 +2902,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-09T22:20:00+00:00",
+    "metar": "METAR ENGM 092220Z VRB01KT 9999 SCT004 OVC043 M01/M02 Q0998",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]
