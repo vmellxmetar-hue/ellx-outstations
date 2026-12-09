@@ -2278,5 +2278,13 @@
     "wind_kt": 8,
     "visibility": 1.55,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-09T06:00:00+00:00",
+    "metar": "METAR LFPG 090600Z 23008KT 3000 -DZ BKN002 06/05 Q1028 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": 1.86,
+    "qnh_hpa": 1028
   }
 ]
