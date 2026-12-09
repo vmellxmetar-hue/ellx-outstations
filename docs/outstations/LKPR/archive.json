@@ -2782,5 +2782,13 @@
     "wind_kt": 20,
     "visibility": 1.12,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-09T13:30:00+00:00",
+    "metar": "METAR LKPR 091330Z 22019KT 9999 4500W -SN FEW009 BKN036 00/M01 Q1013 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

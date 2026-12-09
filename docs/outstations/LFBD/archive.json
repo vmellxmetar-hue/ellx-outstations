@@ -2382,5 +2382,13 @@
     "wind_kt": 7,
     "visibility": 1.62,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-09T13:30:00+00:00",
+    "metar": "METAR LFBD 091330Z AUTO 24006KT 2700 -DZ BR OVC004 08/07 Q1034 REDZ BECMG 8000 NSW BKN010 BKN030",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 1.68,
+    "qnh_hpa": 1034
   }
 ]
