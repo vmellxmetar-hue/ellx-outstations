@@ -2566,5 +2566,13 @@
     "wind_kt": 4,
     "visibility": 2.05,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-09T00:20:00+00:00",
+    "metar": "METAR EDDH 090020Z AUTO 19004KT 170V230 3700 BR BKN003 06/05 Q1022 TEMPO 2500 RADZ",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 2.3,
+    "qnh_hpa": 1022
   }
 ]

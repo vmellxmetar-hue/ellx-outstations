@@ -2174,5 +2174,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-09T00:30:00+00:00",
+    "metar": "METAR LDSP 090030Z AUTO 34008KT 9999 FEW001/// 06/00 Q1025",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
