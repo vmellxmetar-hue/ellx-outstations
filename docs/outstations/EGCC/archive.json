@@ -2502,5 +2502,13 @@
     "wind_kt": 8,
     "visibility": 1.49,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-09T21:20:00+00:00",
+    "metar": "METAR EGCC 092120Z 26007KT 7000 -RA BKN003 10/10 Q1021 REDZ TEMPO BKN005",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 4.35,
+    "qnh_hpa": 1021
   }
 ]

@@ -2886,5 +2886,13 @@
     "wind_kt": 1,
     "visibility": 0.75,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-09T21:20:00+00:00",
+    "metar": "METAR ENGM 092120Z 34003KT 270V040 0900 0400SW R19R/P2000N R01R/0900N R19L/1100U R01L/0400N PRFG FEW001 BKN004 M01/M02 Q0998 BECMG 7000 NSW SCT005",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 0.56,
+    "qnh_hpa": 998
   }
 ]
