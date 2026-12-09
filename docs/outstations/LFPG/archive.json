@@ -2182,5 +2182,13 @@
     "wind_kt": 7,
     "visibility": 2.49,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-09T00:00:00+00:00",
+    "metar": "METAR LFPG 090000Z 22006KT 4500 BR BKN003 BKN005 03/02 Q1032 TEMPO 2500 BR",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 2.8,
+    "qnh_hpa": 1032
   }
 ]

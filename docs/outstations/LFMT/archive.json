@@ -2166,5 +2166,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-09T00:00:00+00:00",
+    "metar": "METAR LFMT 090000Z AUTO 05005KT CAVOK 02/M00 Q1028 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
