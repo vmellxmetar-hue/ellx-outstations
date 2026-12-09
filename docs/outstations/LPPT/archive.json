@@ -2334,5 +2334,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-09T11:00:00+00:00",
+    "metar": "METAR LPPT 091100Z 09005KT 320V130 CAVOK 12/08 Q1031 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
