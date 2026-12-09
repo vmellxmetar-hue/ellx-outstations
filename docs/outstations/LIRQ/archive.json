@@ -2254,5 +2254,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-09T06:50:00+00:00",
+    "metar": "METAR LIRQ 090650Z 22001KT 8000 BKN030 04/02 Q1025",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

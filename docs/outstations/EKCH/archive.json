@@ -2686,5 +2686,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-09T06:50:00+00:00",
+    "metar": "METAR EKCH 090650Z AUTO 18009KT 9999 FEW010/// OVC039/// 04/03 Q1013 TEMPO BKN012",
+    "temperature_c": 4,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
