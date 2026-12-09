@@ -2318,5 +2318,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-09T09:50:00+00:00",
+    "metar": "METAR LSGG 090950Z 27003KT 230V330 9999 SCT014 BKN072 01/M02 Q1031 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

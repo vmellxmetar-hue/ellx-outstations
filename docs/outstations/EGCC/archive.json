@@ -2318,5 +2318,13 @@
     "wind_kt": 10,
     "visibility": 1.24,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T09:50:00+00:00",
+    "metar": "METAR EGCC 090950Z 27015KT 2500 -DZRA FEW003 BKN004 10/10 Q1024 TEMPO 4000 RADZ BKN004",
+    "temperature_c": 10,
+    "wind_kt": 15,
+    "visibility": 1.55,
+    "qnh_hpa": 1024
   }
 ]

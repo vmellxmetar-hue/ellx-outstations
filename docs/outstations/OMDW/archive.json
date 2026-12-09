@@ -2910,5 +2910,13 @@
     "wind_kt": 15,
     "visibility": 4.97,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-09T10:00:00+00:00",
+    "metar": "METAR OMDW 091000Z 23015KT 7000 FEW040 31/14 Q1011 BECMG 30016KT",
+    "temperature_c": 31,
+    "wind_kt": 15,
+    "visibility": 4.35,
+    "qnh_hpa": 1011
   }
 ]
