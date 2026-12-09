@@ -2934,5 +2934,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T07:20:00+00:00",
+    "metar": "METAR EDDM 090720Z AUTO 26009KT 9999 BKN011 01/M01 Q1024 BECMG 4000 -SN BKN008",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

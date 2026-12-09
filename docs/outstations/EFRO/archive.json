@@ -2934,5 +2934,13 @@
     "wind_kt": 3,
     "visibility": 1.18,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-09T07:20:00+00:00",
+    "metar": "METAR EFRO 090720Z AUTO 17004KT 1100 0550 R21/1600D BCFG VV002 M08/M09 Q1007",
+    "temperature_c": -8,
+    "wind_kt": 4,
+    "visibility": 0.68,
+    "qnh_hpa": 1007
   }
 ]

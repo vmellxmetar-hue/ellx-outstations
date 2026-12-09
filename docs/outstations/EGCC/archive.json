@@ -2278,5 +2278,13 @@
     "wind_kt": 9,
     "visibility": 0.93,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T07:20:00+00:00",
+    "metar": "METAR EGCC 090720Z 26009KT 1800 DZRA FEW003 BKN004 BKN012 10/10 Q1024 REDZ",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": 1.12,
+    "qnh_hpa": 1024
   }
 ]
