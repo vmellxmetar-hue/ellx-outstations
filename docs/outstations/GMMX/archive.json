@@ -2294,5 +2294,13 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-09T08:30:00+00:00",
+    "metar": "METAR GMMX 090830Z 06003KT 8000 NSC 09/05 Q1027 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]
