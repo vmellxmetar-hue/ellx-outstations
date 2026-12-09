@@ -2830,5 +2830,13 @@
     "wind_kt": 9,
     "visibility": 2.8,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-09T15:50:00+00:00",
+    "metar": "METAR EKCH 091550Z 13009KT 3500 BR BKN003 05/05 Q1005 TEMPO 6000",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 2.17,
+    "qnh_hpa": 1005
   }
 ]

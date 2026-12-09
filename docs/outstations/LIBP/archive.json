@@ -2414,5 +2414,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T15:50:00+00:00",
+    "metar": "METAR LIBP 091550Z AUTO VRB02KT 9999 FEW170/// OVC190/// 09/05 Q1020",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

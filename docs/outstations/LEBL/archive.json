@@ -2438,5 +2438,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-09T16:00:00+00:00",
+    "metar": "METAR LEBL 091600Z 33011G21KT 290V350 9999 FEW022 11/04 Q1026 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
