@@ -2878,5 +2878,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-09T14:30:00+00:00",
+    "metar": "METAR LHBP 091430Z 28008KT 9999 -RA BKN020 OVC140 03/00 Q1018 TEMPO FM1500 BKN009 BKN025",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

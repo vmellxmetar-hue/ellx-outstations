@@ -2782,5 +2782,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-09T14:20:00+00:00",
+    "metar": "METAR LIPE 091420Z AUTO 03003KT 350V050 9999 NCD 09/02 Q1019",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

@@ -2390,5 +2390,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-09T14:20:00+00:00",
+    "metar": "METAR EGCC 091420Z 27010KT 3300 -RADZ BKN004 11/11 Q1023 RERA TEMPO RADZ",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": 2.05,
+    "qnh_hpa": 1023
   }
 ]
