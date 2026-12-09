@@ -2350,5 +2350,13 @@
     "wind_kt": 12,
     "visibility": 1.55,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-09T11:50:00+00:00",
+    "metar": "METAR EGCC 091150Z COR AUTO 27013KT 5000 -RA OVC003 11/11 Q1024 TEMPO 4000 RADZ",
+    "temperature_c": 11,
+    "wind_kt": 13,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
   }
 ]
