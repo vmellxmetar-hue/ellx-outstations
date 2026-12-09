@@ -2918,5 +2918,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-09T17:00:00+00:00",
+    "metar": "METAR LHBP 091700Z 23008KT 9999 -RASN FEW012 SCT020 OVC030 02/01 Q1016 TEMPO BKN007 OVC025",
+    "temperature_c": 2,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
