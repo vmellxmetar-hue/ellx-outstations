@@ -2846,5 +2846,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T22:20:00+00:00",
+    "metar": "METAR LIBD 102220Z 18005KT CAVOK 05/02 Q1013",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

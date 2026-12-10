@@ -2910,5 +2910,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-10T22:30:00+00:00",
+    "metar": "METAR LFMT 102230Z AUTO 25009KT 9999 FEW044 OVC200 13/07 Q1016 TEMPO 31017G35KT",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
