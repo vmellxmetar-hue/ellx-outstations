@@ -2806,5 +2806,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-10T16:20:00+00:00",
+    "metar": "METAR EGLC 101620Z AUTO 27013KT 9999 FEW028 SCT034 OVC048 12/07 Q1010",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

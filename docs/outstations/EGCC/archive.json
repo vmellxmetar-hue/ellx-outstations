@@ -2806,5 +2806,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-10T16:20:00+00:00",
+    "metar": "METAR EGCC 101620Z 29014KT 9999 -RA BKN011 10/09 Q1010 RERA TEMPO SHRA",
+    "temperature_c": 10,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

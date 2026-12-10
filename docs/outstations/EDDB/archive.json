@@ -3454,5 +3454,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-10T16:20:00+00:00",
+    "metar": "METAR EDDB 101620Z AUTO 22014KT 7000 RA BKN008 BKN031 BKN039 08/07 Q0994 BECMG NSW",
+    "temperature_c": 8,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 994
   }
 ]

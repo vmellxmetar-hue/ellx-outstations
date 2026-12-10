@@ -2798,5 +2798,13 @@
     "wind_kt": 2,
     "visibility": 1.55,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T16:20:00+00:00",
+    "metar": "METAR LIML 101620Z 12003KT 080V150 1400 R35/P2000N BCFG FEW002 SCT060 04/04 Q1012 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 0.87,
+    "qnh_hpa": 1012
   }
 ]
