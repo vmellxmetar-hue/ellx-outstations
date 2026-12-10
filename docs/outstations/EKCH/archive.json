@@ -3158,5 +3158,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-10T12:50:00+00:00",
+    "metar": "METAR EKCH 101250Z AUTO 28005KT 250V310 9999 BKN110/// 04/01 Q0997 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
