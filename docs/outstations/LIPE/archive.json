@@ -3310,5 +3310,13 @@
     "wind_kt": 2,
     "visibility": 0.99,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T23:20:00+00:00",
+    "metar": "METAR LIPE 102320Z AUTO VRB02KT 1300 R12/P2000N R30/P2000N BR NCD 03/03 Q1008",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.81,
+    "qnh_hpa": 1008
   }
 ]
