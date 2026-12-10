@@ -2638,5 +2638,13 @@
     "wind_kt": 4,
     "visibility": 0.16,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-10T07:50:00+00:00",
+    "metar": "METAR LIEE 100750Z 34006KT 0100 R32/0275N FG OVC005 09/09 Q1018",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 0.06,
+    "qnh_hpa": 1018
   }
 ]
