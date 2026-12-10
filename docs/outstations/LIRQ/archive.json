@@ -2606,5 +2606,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-10T04:50:00+00:00",
+    "metar": "METAR LIRQ 100450Z VRB01KT 9999 BKN025 05/05 Q1017",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
