@@ -2646,5 +2646,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-10T00:20:00+00:00",
+    "metar": "METAR LTAI 100020Z 29002KT CAVOK 03/M03 Q1020 NOSIG RMK RWY18C 32005KT RWY36R 32003KT RWY18L 03005KT",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
