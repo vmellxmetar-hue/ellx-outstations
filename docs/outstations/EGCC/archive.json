@@ -2574,5 +2574,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-10T01:50:00+00:00",
+    "metar": "METAR EGCC 100150Z COR 20007KT 4000 RA BKN010TCU BKN022 OVC045 10/10 Q1015 RERA NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 1015
   }
 ]
