@@ -2862,5 +2862,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-10T19:30:00+00:00",
+    "metar": "METAR LFMT 101930Z AUTO 26007KT 230V290 9999 FEW048 OVC190 14/06 Q1018 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

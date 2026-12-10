@@ -2854,5 +2854,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T19:30:00+00:00",
+    "metar": "METAR LDZD 101930Z 14006KT 4700 BR FEW026 04/03 Q1012 BECMG 13007KT 6000 NSW",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": 2.92,
+    "qnh_hpa": 1012
   }
 ]
