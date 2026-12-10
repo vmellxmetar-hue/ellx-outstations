@@ -3118,5 +3118,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-10T11:50:00+00:00",
+    "metar": "METAR ENGM 101150Z 28004KT 210V330 CAVOK M05/M07 Q0993 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 993
   }
 ]
