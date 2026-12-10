@@ -2782,5 +2782,13 @@
     "wind_kt": 11,
     "visibility": 4.35,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T14:50:00+00:00",
+    "metar": "METAR EGPH 101450Z 06011KT 5000 -RA SCT008 BKN012 06/05 Q1009 RERA",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 3.11,
+    "qnh_hpa": 1009
   }
 ]

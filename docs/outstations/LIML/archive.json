@@ -2774,5 +2774,13 @@
     "wind_kt": 3,
     "visibility": 1.55,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T14:50:00+00:00",
+    "metar": "METAR LIML 101450Z 13003KT 050V180 3000 BR SCT060 05/04 Q1012 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1012
   }
 ]

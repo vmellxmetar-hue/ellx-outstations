@@ -3366,5 +3366,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-10T15:00:00+00:00",
+    "metar": "METAR OMDW 101500Z 27011KT 9999 SCT040 22/12 Q1019 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
