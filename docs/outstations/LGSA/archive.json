@@ -2870,5 +2870,13 @@
     "wind_kt": 15,
     "visibility": 5.59,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-10T21:20:00+00:00",
+    "metar": "METAR LGSA 102120Z COR 33015KT 5000 RA SCT008 FEW018TCU BKN020 OVC070 11/10 Q1014",
+    "temperature_c": 11,
+    "wind_kt": 15,
+    "visibility": 3.11,
+    "qnh_hpa": 1014
   }
 ]

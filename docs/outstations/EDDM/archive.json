@@ -3542,5 +3542,13 @@
     "wind_kt": 25,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-10T21:20:00+00:00",
+    "metar": "METAR EDDM 102120Z AUTO 25025G38KT 9999 -RA BKN019 BKN036 OVC045 07/05 Q1003",
+    "temperature_c": 7,
+    "wind_kt": 25,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
