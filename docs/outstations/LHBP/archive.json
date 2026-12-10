@@ -3054,5 +3054,13 @@
     "wind_kt": 8,
     "visibility": 3.11,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-10T01:00:00+00:00",
+    "metar": "METAR LHBP 100100Z 24007KT 5000 BR BKN003 OVC015 01/01 Q1011 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": 3.11,
+    "qnh_hpa": 1011
   }
 ]

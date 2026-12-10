@@ -2958,5 +2958,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-10T00:50:00+00:00",
+    "metar": "METAR EDDH 100050Z AUTO 28008KT 250V310 4600 -DZ BR BKN007 BKN010 BKN017 08/07 Q1009 TEMPO 2500 DZRA OVC004",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 2.86,
+    "qnh_hpa": 1009
   }
 ]
