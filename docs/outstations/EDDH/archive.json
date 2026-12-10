@@ -3046,5 +3046,13 @@
     "wind_kt": 9,
     "visibility": 2.42,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-10T06:20:00+00:00",
+    "metar": "METAR EDDH 100620Z AUTO 30005KT 3800 -RADZ BR BKN005 07/07 Q1006 RERA TEMPO 2500 DZ BKN004",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 2.36,
+    "qnh_hpa": 1006
   }
 ]

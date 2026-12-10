@@ -3230,5 +3230,13 @@
     "wind_kt": 17,
     "visibility": 4.35,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-10T06:30:00+00:00",
+    "metar": "METAR OMDW 100630Z 29019KT 8000 FEW040 23/13 Q1019 TEMPO 4000 BLDU",
+    "temperature_c": 23,
+    "wind_kt": 19,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]
