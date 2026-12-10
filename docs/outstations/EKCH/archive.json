@@ -3086,5 +3086,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-10T08:20:00+00:00",
+    "metar": "METAR EKCH 100820Z AUTO 27009KT 9999 NCD 04/01 Q1000 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
