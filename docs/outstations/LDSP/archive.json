@@ -2878,5 +2878,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T20:30:00+00:00",
+    "metar": "METAR LDSP 102030Z 35005KT 9999 BKN025 09/07 Q1013 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
