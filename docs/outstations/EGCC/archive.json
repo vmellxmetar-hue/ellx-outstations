@@ -2582,5 +2582,21 @@
     "wind_kt": 7,
     "visibility": 2.49,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-10T02:20:00+00:00",
+    "metar": "METAR EGCC 100220Z AUTO 21007KT 170V230 4100 -DZ BKN003 OVC023 11/11 Q1015 RERA REDZ TEMPO BKN006",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": 2.55,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-10T02:50:00+00:00",
+    "metar": "METAR EGCC 100250Z 22008KT 2500 -DZ OVC003 11/11 Q1013 REDZ TEMPO BKN005",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": 1.55,
+    "qnh_hpa": 1013
   }
 ]

@@ -3230,5 +3230,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T02:20:00+00:00",
+    "metar": "METAR EDDB 100220Z AUTO 27010KT 3500 -RADZ BR SCT006 BKN011 OVC034 07/06 Q1008 REDZ TEMPO BKN006",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": 2.17,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T02:50:00+00:00",
+    "metar": "METAR EDDB 100250Z AUTO 28011KT 6000 BKN007 BKN012 07/06 Q1008 TEMPO BKN006",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1008
   }
 ]

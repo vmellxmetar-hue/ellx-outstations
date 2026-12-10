@@ -2606,5 +2606,21 @@
     "wind_kt": 9,
     "visibility": 2.17,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-10T02:30:00+00:00",
+    "metar": "METAR LFPG 100230Z 28010KT 3000 -DZ BR BKN003 BKN004 11/11 Q1022 TEMPO 3000 -DZ BKN002",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": 1.86,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-10T03:00:00+00:00",
+    "metar": "METAR LFPG 100300Z 26010KT 3500 -DZ BR BKN004 BKN005 11/10 Q1021 TEMPO 3000 -DZ BKN002",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": 2.17,
+    "qnh_hpa": 1021
   }
 ]

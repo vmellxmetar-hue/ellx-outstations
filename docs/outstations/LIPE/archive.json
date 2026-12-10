@@ -2974,5 +2974,21 @@
     "wind_kt": 2,
     "visibility": 2.98,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-10T02:20:00+00:00",
+    "metar": "METAR LIPE 100220Z AUTO 22003KT 4400 BR NCD 00/M00 Q1016",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 2.73,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-10T02:50:00+00:00",
+    "metar": "METAR LIPE 100250Z AUTO VRB02KT 5000 0150W BR NCD M00/M01 Q1016",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
   }
 ]

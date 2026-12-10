@@ -2710,5 +2710,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-10T02:20:00+00:00",
+    "metar": "METAR LTBJ 100220Z VRB01KT 8000 NSC 01/M00 Q1019 NOSIG RMK RWY16 19004KT",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-10T02:50:00+00:00",
+    "metar": "METAR LTBJ 100250Z VRB02KT 8000 NSC 00/M01 Q1019 NOSIG RMK RWY16 20005KT",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]

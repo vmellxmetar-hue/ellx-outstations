@@ -2582,5 +2582,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T02:20:00+00:00",
+    "metar": "METAR EGPH 100220Z 26011KT 9999 SCT014 BKN019 BKN038 11/09 Q1008",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T02:50:00+00:00",
+    "metar": "METAR EGPH 100250Z 26017G27KT 9999 FEW017 SCT044 11/09 Q1007",
+    "temperature_c": 11,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

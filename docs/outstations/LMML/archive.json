@@ -2582,5 +2582,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-10T02:15:00+00:00",
+    "metar": "METAR LMML 100215Z 26009KT 9999 FEW032 SCT045 14/09 Q1020 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-10T02:45:00+00:00",
+    "metar": "METAR LMML 100245Z 26009KT 9999 FEW030 BKN049 14/10 Q1019 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
