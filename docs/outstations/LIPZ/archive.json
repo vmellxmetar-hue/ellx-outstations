@@ -3214,5 +3214,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T16:50:00+00:00",
+    "metar": "METAR LIPZ 101650Z 22002KT 7000 NSC 05/03 Q1012 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1012
   }
 ]
