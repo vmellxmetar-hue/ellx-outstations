@@ -2902,5 +2902,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-10T22:50:00+00:00",
+    "metar": "METAR LIML 102250Z VRB02KT 2000 BCFG SCT035 03/03 Q1008 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1008
   }
 ]

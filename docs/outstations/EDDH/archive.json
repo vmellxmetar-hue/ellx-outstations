@@ -3310,5 +3310,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-10T22:50:00+00:00",
+    "metar": "METAR EDDH 102250Z AUTO 29007KT 9999 FEW041 02/01 Q0998 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

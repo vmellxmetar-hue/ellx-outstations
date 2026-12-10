@@ -3302,5 +3302,13 @@
     "wind_kt": 3,
     "visibility": 0.68,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-10T22:50:00+00:00",
+    "metar": "METAR LIPE 102250Z AUTO 03002KT 1600 1100W BR FEW100/// 03/03 Q1008",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.99,
+    "qnh_hpa": 1008
   }
 ]
