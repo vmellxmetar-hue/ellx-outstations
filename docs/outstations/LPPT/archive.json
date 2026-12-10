@@ -2630,5 +2630,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-10T05:30:00+00:00",
+    "metar": "METAR LPPT 100530Z 00000KT 8000 3500NE FEW004 07/07 Q1026 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

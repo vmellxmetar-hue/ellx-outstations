@@ -3022,5 +3022,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-10T05:20:00+00:00",
+    "metar": "METAR LIPE 100520Z AUTO VRB01KT 5000 BCFG NCD M01/M02 Q1016",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
   }
 ]

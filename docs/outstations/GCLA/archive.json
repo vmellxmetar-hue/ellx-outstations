@@ -2630,5 +2630,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-10T05:30:00+00:00",
+    "metar": "METAR GCLA 100530Z AUTO 02007KT 340V070 9999 FEW034 BKN050 20/13 Q1022",
+    "temperature_c": 20,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

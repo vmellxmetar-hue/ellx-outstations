@@ -3278,5 +3278,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-10T05:20:00+00:00",
+    "metar": "METAR EDDB 100520Z AUTO 27010KT 7000 -SHRA BKN007 BKN012 FEW///TCU 07/06 Q1007 RESHRA TEMPO 4000 -RADZ",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": 4.35,
+    "qnh_hpa": 1007
   }
 ]

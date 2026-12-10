@@ -2630,5 +2630,13 @@
     "wind_kt": 17,
     "visibility": 1.18,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-10T05:20:00+00:00",
+    "metar": "METAR EGCC 100520Z AUTO 27015KT 9999 BKN011 OVC016 12/10 Q1012 TEMPO SHRA",
+    "temperature_c": 12,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
