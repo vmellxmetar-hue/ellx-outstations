@@ -3510,5 +3510,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-10T19:50:00+00:00",
+    "metar": "METAR EDDB 101950Z AUTO 24015KT 6000 -RADZ SCT012 BKN018 BKN029 09/08 Q0990 TEMPO BKN015",
+    "temperature_c": 9,
+    "wind_kt": 15,
+    "visibility": 3.73,
+    "qnh_hpa": 990
   }
 ]

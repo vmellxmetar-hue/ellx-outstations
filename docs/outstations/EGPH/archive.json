@@ -2862,5 +2862,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-10T19:50:00+00:00",
+    "metar": "METAR EGPH 101950Z AUTO 04006KT 010V110 9999 -RA FEW016/// BKN022/// 04/02 Q1015",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
