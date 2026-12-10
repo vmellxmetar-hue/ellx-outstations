@@ -2686,5 +2686,13 @@
     "wind_kt": 5,
     "visibility": 0.19,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-10T09:00:00+00:00",
+    "metar": "METAR LPPT 100900Z 04005KT 3000 1000NE BR VCFG FEW000 SCT001 06/06 Q1028 BECMG 4000 BR SCT004",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1028
   }
 ]

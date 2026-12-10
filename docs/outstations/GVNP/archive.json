@@ -1318,5 +1318,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-10T09:00:00+00:00",
+    "metar": "METAR GVNP 100900Z 02010KT 9999 BKN017 24/19 Q1015 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

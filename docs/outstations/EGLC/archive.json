@@ -2686,5 +2686,13 @@
     "wind_kt": 11,
     "visibility": 4.35,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-10T08:50:00+00:00",
+    "metar": "METAR EGLC 100850Z AUTO 24014KT 9999 BKN008 BKN012 12/11 Q1011 RERA REDZ",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

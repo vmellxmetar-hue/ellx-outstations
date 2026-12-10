@@ -2710,5 +2710,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-10T09:00:00+00:00",
+    "metar": "METAR LEBL 100900Z COR 33018KT CAVOK 09/03 Q1025",
+    "temperature_c": 9,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
