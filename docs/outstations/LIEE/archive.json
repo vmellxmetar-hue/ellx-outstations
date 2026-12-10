@@ -2622,5 +2622,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-10T06:50:00+00:00",
+    "metar": "METAR LIEE 100650Z 34005KT 0500 R32/1700D FG SCT010 SCT035 10/09 Q1018",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 0.31,
+    "qnh_hpa": 1018
   }
 ]
