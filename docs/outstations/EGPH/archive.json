@@ -2598,5 +2598,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-10T03:20:00+00:00",
+    "metar": "METAR EGPH 100320Z 27013KT 240V300 9999 BKN039 11/09 Q1006",
+    "temperature_c": 11,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

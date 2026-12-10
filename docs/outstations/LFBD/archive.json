@@ -2606,5 +2606,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-10T03:30:00+00:00",
+    "metar": "METAR LFBD 100330Z AUTO 23008KT 9999 FEW001 SCT033 OVC040 10/10 Q1029 TEMPO 1500 DZRA OVC002",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
