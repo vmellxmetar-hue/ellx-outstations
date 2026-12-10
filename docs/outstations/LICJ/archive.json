@@ -2718,5 +2718,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-10T14:20:00+00:00",
+    "metar": "METAR LICJ 101420Z 36010KT 9999 SCT025 BKN050 16/10 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

@@ -2766,5 +2766,13 @@
     "wind_kt": 7,
     "visibility": 2.17,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T14:20:00+00:00",
+    "metar": "METAR LIML 101420Z 16003KT 2500 BCFG SCT060 04/04 Q1013 TEMPO 1500 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 1.55,
+    "qnh_hpa": 1013
   }
 ]
