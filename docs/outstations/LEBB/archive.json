@@ -2702,5 +2702,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-10T09:30:00+00:00",
+    "metar": "METAR LEBB 100930Z 09004KT 050V120 9999 SCT030 BKN038 09/07 Q1030 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
