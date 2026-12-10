@@ -2542,5 +2542,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-09T23:45:00+00:00",
+    "metar": "METAR LMML 092345Z 25006KT CAVOK 11/08 Q1021 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
