@@ -3478,5 +3478,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-10T17:20:00+00:00",
+    "metar": "METAR EDDM 101720Z AUTO 24019KT 9999 -RA BKN016 BKN027 OVC038 07/05 Q1005 RERA TEMPO 25015G25KT RA",
+    "temperature_c": 7,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
