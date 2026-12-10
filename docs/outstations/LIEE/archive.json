@@ -2582,5 +2582,13 @@
     "wind_kt": 5,
     "visibility": 2.49,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-10T04:20:00+00:00",
+    "metar": "METAR LIEE 100420Z 07004KT 9999 BKN008 11/11 Q1018 REDZ",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
