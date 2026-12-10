@@ -2630,5 +2630,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-10T04:00:00+00:00",
+    "metar": "METAR LEBL 100400Z 31021KT 280V340 CAVOK 07/03 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
