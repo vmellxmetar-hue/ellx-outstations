@@ -3102,5 +3102,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-10T10:20:00+00:00",
+    "metar": "METAR LIPE 101020Z 02004KT 340V050 CAVOK 07/03 Q1016",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

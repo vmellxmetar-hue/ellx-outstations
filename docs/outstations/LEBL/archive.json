@@ -2734,5 +2734,21 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-10T10:21:00+00:00",
+    "metar": "SPECI LEBL 101021Z 32016G26KT 260V010 CAVOK 10/03 Q1025",
+    "temperature_c": 10,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-10T10:30:00+00:00",
+    "metar": "METAR LEBL 101030Z 32016G26KT CAVOK 11/03 Q1025",
+    "temperature_c": 11,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
