@@ -3574,5 +3574,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-10T23:50:00+00:00",
+    "metar": "METAR EDDB 102350Z AUTO 34015KT 9999 -RA BKN009 03/02 Q0993 TEMPO 34015G25KT 4000 RA BKN008",
+    "temperature_c": 3,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 993
   }
 ]

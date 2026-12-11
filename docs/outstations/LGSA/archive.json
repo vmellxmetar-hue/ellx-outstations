@@ -2902,5 +2902,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-10T23:50:00+00:00",
+    "metar": "METAR LGSA 102350Z COR 29007KT 9999 FEW016 SCT070 13/12 Q1013",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

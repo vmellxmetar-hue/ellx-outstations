@@ -2870,5 +2870,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-10T23:50:00+00:00",
+    "metar": "METAR LICJ 102350Z 18006KT CAVOK 12/08 Q1015 WS R25",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

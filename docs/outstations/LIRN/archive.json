@@ -2878,5 +2878,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-10T23:50:00+00:00",
+    "metar": "METAR LIRN 102350Z 04003KT 010V080 9999 SCT050 08/06 Q1013 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
