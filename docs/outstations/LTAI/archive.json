@@ -3102,5 +3102,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-11T04:20:00+00:00",
+    "metar": "METAR LTAI 110420Z 32005KT 280V350 9999 -SHRA FEW010 FEW020CB BKN030 10/08 Q1015 NOSIG RMK RWY18C VRB04KT RWY36R 31006KT 260V340 RWY18L 28006KT 210V350",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
