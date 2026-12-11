@@ -3414,5 +3414,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-11T05:20:00+00:00",
+    "metar": "METAR EDDH 110520Z AUTO 26009KT 200V290 9999 -RA FEW032 SCT047 03/01 Q1000 TEMPO 30015G25KT 4500 SHRASN BKN012CB",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

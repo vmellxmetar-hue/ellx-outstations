@@ -3422,5 +3422,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-11T05:20:00+00:00",
+    "metar": "METAR EKCH 110520Z AUTO 26005KT 230V290 9999 NCD M02/M03 Q0996 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]
