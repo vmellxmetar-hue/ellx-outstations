@@ -3646,5 +3646,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-11T19:20:00+00:00",
+    "metar": "METAR EKCH 111920Z AUTO 32010KT 9999 BKN033/// 01/M03 Q1008 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

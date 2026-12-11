@@ -3638,5 +3638,13 @@
     "wind_kt": 21,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-11T19:20:00+00:00",
+    "metar": "METAR LOWW 111920Z 29022KT 260V320 9999 FEW036 SCT048 04/M02 Q1007 TEMPO 28025G40KT",
+    "temperature_c": 4,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
