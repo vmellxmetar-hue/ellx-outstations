@@ -3510,5 +3510,13 @@
     "wind_kt": 8,
     "visibility": 1.86,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-11T10:00:00+00:00",
+    "metar": "METAR LROP 111000Z 26007KT 5000 BR FEW003 03/03 Q1007 BECMG 9999 NSW",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 3.11,
+    "qnh_hpa": 1007
   }
 ]

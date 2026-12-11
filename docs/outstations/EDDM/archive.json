@@ -3750,5 +3750,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-11T09:50:00+00:00",
+    "metar": "METAR EDDM 110950Z AUTO 31012KT 280V340 9999 BKN019 BKN025 BKN034 03/M01 Q1009 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
