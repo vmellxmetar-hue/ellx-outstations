@@ -3142,5 +3142,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-11T14:50:00+00:00",
+    "metar": "METAR LGSA 111450Z VRB03KT 9999 SCT025 SCT080 16/12 Q1013",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

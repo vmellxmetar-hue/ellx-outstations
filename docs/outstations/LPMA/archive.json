@@ -3166,5 +3166,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-11T15:00:00+00:00",
+    "metar": "METAR LPMA 111500Z 04008KT 360V070 9999 SCT015 19/11 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

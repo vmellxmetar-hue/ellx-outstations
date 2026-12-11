@@ -3166,5 +3166,13 @@
     "wind_kt": 3,
     "visibility": 1.62,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-11T14:50:00+00:00",
+    "metar": "METAR LICA 111450Z AUTO 04003KT 350V060 8000 RA OVC017/// 12/12 Q1008",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1008
   }
 ]

@@ -3678,5 +3678,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-11T15:00:00+00:00",
+    "metar": "METAR LHBP 111500Z 30020G30KT 9999 FEW031 SCT190 04/M03 Q1004 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
