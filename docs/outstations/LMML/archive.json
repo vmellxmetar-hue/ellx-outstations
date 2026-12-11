@@ -3094,5 +3094,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-11T10:15:00+00:00",
+    "metar": "METAR LMML 111015Z 28019KT 9999 FEW025TCU 16/12 Q1014 RESHRA NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
