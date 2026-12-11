@@ -3542,5 +3542,13 @@
     "wind_kt": 8,
     "visibility": 3.11,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-11T07:00:00+00:00",
+    "metar": "METAR LHBP 110700Z 18003KT 110V250 5000 BR SCT005 BKN045 05/04 Q1000 BECMG 8000 NSW",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1000
   }
 ]

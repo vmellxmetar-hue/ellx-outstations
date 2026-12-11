@@ -3182,5 +3182,21 @@
     "wind_kt": 5,
     "visibility": 0.31,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-11T06:43:00+00:00",
+    "metar": "SPECI LTBJ 110643Z 14004KT 1200 R34/P1500N R16/P1500D BCFG BKN002 08/08 Q1013 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": 0.75,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-11T06:50:00+00:00",
+    "metar": "METAR LTBJ 110650Z 15004KT 4000 BR BKN002 08/08 Q1013 NOSIG RMK RWY16 18005KT",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1013
   }
 ]
