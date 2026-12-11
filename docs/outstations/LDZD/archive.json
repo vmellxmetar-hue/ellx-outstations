@@ -3006,5 +3006,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T05:00:00+00:00",
+    "metar": "METAR LDZD 110500Z AUTO 14007KT 8000 -RA FEW033/// SCT041/// OVC048/// 09/08 Q1006 RERA TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1006
   }
 ]

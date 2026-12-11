@@ -3657,10 +3657,26 @@
   },
   {
     "utc": "2026-12-11T04:20:00+00:00",
+    "metar": "METAR EDDM 110420Z AUTO 26020KT 9999 BKN018 BKN023 BKN032 06/04 Q1002 TEMPO 32025G40KT 3000 TSRAGS BKN014CB",
+    "temperature_c": 6,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-11T04:20:00+00:00",
     "metar": "METAR EDDM 110420Z AUTO 26020KT 9999 BKN018 BKN023 BKN032 06/04 Q1002 TEMPO 32025G40KT 4500 +SHRA BKN014CB",
     "temperature_c": 6,
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-11T04:50:00+00:00",
+    "metar": "METAR EDDM 110450Z AUTO 27019KT 9999 SHRA FEW017 BKN023 BKN037 FEW///CB 06/05 Q1003",
+    "temperature_c": 6,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
