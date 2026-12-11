@@ -3070,5 +3070,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-11T09:00:00+00:00",
+    "metar": "METAR LPPT 110900Z 34003KT 310V010 9999 VCFG FEW002 11/10 Q1025 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

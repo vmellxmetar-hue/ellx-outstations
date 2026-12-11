@@ -3078,5 +3078,13 @@
     "wind_kt": 10,
     "visibility": 3.73,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-11T09:00:00+00:00",
+    "metar": "METAR LEBB 110900Z 28009KT 240V300 5000 -RADZ FEW007 BKN010 BKN033 12/11 Q1026 TEMPO 3000 RADZ",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
   }
 ]

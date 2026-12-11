@@ -3582,5 +3582,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-11T09:00:00+00:00",
+    "metar": "METAR LHBP 110900Z 22005KT 8000 BKN046 06/05 Q1000 BECMG FM1030 30015G25KT",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1000
   }
 ]
