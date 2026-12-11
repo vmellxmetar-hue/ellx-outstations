@@ -3102,5 +3102,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-11T11:00:00+00:00",
+    "metar": "METAR LDZD 111100Z 13003KT 100V190 9999 -RA SCT033 OVC050 11/10 Q1005 TEMPO 24008KT RA",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

@@ -822,5 +822,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-11T11:00:00+00:00",
+    "metar": "METAR GVBA 111100Z 12006KT 9999 DZ SCT014 24/21 Q1017 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

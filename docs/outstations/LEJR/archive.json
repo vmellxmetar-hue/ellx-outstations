@@ -3102,5 +3102,13 @@
     "wind_kt": 1,
     "visibility": 5.59,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-11T11:00:00+00:00",
+    "metar": "METAR LEJR 111100Z 00000KT 9000 4000E NSC 14/07 Q1025",
+    "temperature_c": 14,
+    "wind_kt": 0,
+    "visibility": 5.59,
+    "qnh_hpa": 1025
   }
 ]
