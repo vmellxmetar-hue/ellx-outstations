@@ -3270,5 +3270,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-11T21:00:00+00:00",
+    "metar": "METAR LFBD 112100Z AUTO VRB02KT 9999 BKN045 09/08 Q1024 BECMG 3000 BR BKN002",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
