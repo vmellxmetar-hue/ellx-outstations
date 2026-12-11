@@ -3198,5 +3198,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-11T17:00:00+00:00",
+    "metar": "METAR LDZD 111700Z VRB02KT 0750 R13/1100 R04/0800 FG NSC 04/04 Q1005 TEMPO 1200 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 0.47,
+    "qnh_hpa": 1005
   }
 ]

@@ -3238,5 +3238,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-11T17:00:00+00:00",
+    "metar": "METAR LEMG 111700Z 28015KT CAVOK 18/02 Q1021 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
