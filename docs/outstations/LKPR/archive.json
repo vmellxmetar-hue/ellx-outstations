@@ -3558,5 +3558,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-11T14:00:00+00:00",
+    "metar": "METAR LKPR 111400Z 23019KT 170V250 9999 FEW018 BKN038 02/M03 Q1003 TEMPO 5000 SHSN BKN012",
+    "temperature_c": 2,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
