@@ -3406,5 +3406,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-11T05:50:00+00:00",
+    "metar": "METAR ENGM 110550Z 02009KT 9999 FEW042 BKN049 M03/M06 Q0999 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
