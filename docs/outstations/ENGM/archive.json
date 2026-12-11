@@ -3366,5 +3366,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-11T03:20:00+00:00",
+    "metar": "METAR ENGM 110320Z 04007KT CAVOK M11/M12 Q0996",
+    "temperature_c": -11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]

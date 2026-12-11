@@ -2982,5 +2982,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-11T03:30:00+00:00",
+    "metar": "METAR LDZD 110330Z AUTO 13007KT 110V200 9999 -RA FEW017/// SCT033/// BKN039/// 08/07 Q1006 RERA NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
