@@ -3598,5 +3598,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-11T17:50:00+00:00",
+    "metar": "METAR ENGM 111750Z 01003KT 340V040 9999 BKN035 M04/M07 Q1009 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

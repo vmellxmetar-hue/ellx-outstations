@@ -3214,5 +3214,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-11T17:50:00+00:00",
+    "metar": "METAR LSGG 111750Z AUTO 06005KT 350V120 9999 -RA BKN042 08/03 Q1018 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

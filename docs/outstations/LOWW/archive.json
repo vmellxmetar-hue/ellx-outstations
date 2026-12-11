@@ -3614,5 +3614,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-11T17:50:00+00:00",
+    "metar": "METAR LOWW 111750Z 27014G25KT CAVOK 03/M03 Q1007 TEMPO FM1900 28025G35KT",
+    "temperature_c": 3,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

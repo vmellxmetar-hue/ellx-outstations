@@ -3222,5 +3222,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-11T18:00:00+00:00",
+    "metar": "METAR LDSP 111800Z 31009KT 9999 FEW065 11/07 Q1004 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
