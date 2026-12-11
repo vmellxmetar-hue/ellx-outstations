@@ -3222,5 +3222,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-11T18:20:00+00:00",
+    "metar": "METAR LSGG 111820Z AUTO 03006KT 360V070 9999 -RA FEW019 BKN042 07/05 Q1018 RERA NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
