@@ -3702,5 +3702,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-11T07:50:00+00:00",
+    "metar": "METAR EDDB 110750Z AUTO 26007KT 9999 -SN FEW008 SCT033 BKN042 01/M01 Q1001 TEMPO 2000 -SHSN BKN008 BKN020TCU",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

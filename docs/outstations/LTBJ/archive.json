@@ -3206,5 +3206,13 @@
     "wind_kt": 5,
     "visibility": 2.49,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-11T07:50:00+00:00",
+    "metar": "METAR LTBJ 110750Z 15006KT 5000 BR BKN003 09/08 Q1014 BECMG TL0900 9999 NSW RMK RWY16 19006KT",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1014
   }
 ]

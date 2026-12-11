@@ -3454,5 +3454,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2026-12-11T07:50:00+00:00",
+    "metar": "METAR ESSA 110750Z 34012KT 5000 -SN BKN008 M02/M03 Q0993 TEMPO 3000",
+    "temperature_c": -2,
+    "wind_kt": 12,
+    "visibility": 3.11,
+    "qnh_hpa": 993
   }
 ]

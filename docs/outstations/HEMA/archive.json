@@ -1446,5 +1446,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-11T08:00:00+00:00",
+    "metar": "METAR HEMA 110800Z 31015KT 9999 FEW020 BKN200 20/09 Q1019 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

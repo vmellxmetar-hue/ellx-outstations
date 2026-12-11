@@ -3062,5 +3062,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-11T08:00:00+00:00",
+    "metar": "METAR LFBD 110800Z AUTO 30005KT 9999 FEW004 SCT009 BKN034 11/10 Q1022 REDZ NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
