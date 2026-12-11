@@ -3678,5 +3678,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-11T21:50:00+00:00",
+    "metar": "METAR EFHK 112150Z 03012KT 7000 -SN DRSN BKN011 M04/M05 Q1001 TEMPO 4000 SCT011 BKN017",
+    "temperature_c": -4,
+    "wind_kt": 12,
+    "visibility": 4.35,
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-11T22:20:00+00:00",
+    "metar": "METAR EFHK 112220Z 02011KT 7000 -SN DRSN BKN013 M04/M05 Q1001 TEMPO SCT011 BKN017",
+    "temperature_c": -4,
+    "wind_kt": 11,
+    "visibility": 4.35,
+    "qnh_hpa": 1001
   }
 ]

@@ -3702,5 +3702,21 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": null
+  },
+  {
+    "utc": "2026-12-11T22:00:00+00:00",
+    "metar": "METAR LJLJ 112200Z 00000KT 8000 FEW002 M03/M04 Q1010 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-11T22:30:00+00:00",
+    "metar": "METAR LJLJ 112230Z 29005KT 8000 FEW002 M03/M04 Q1010 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1010
   }
 ]

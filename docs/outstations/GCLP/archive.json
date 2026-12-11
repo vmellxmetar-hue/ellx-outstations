@@ -3286,5 +3286,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-11T22:00:00+00:00",
+    "metar": "METAR GCLP 112200Z 29005KT 250V320 CAVOK 20/15 Q1023 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-11T22:30:00+00:00",
+    "metar": "METAR GCLP 112230Z 29005KT 230V020 CAVOK 19/15 Q1023 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

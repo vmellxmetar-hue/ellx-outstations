@@ -3278,5 +3278,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-11T21:45:00+00:00",
+    "metar": "METAR LMML 112145Z 27014KT 9999 FEW022TCU 16/12 Q1012",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-11T22:15:00+00:00",
+    "metar": "METAR LMML 112215Z 26018KT 230V290 9999 FEW022TCU 16/11 Q1011",
+    "temperature_c": 16,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

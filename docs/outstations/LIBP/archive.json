@@ -3278,5 +3278,21 @@
     "wind_kt": 3,
     "visibility": 2.55,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-11T21:50:00+00:00",
+    "metar": "METAR LIBP 112150Z AUTO VRB02KT 0800 R22/1900D FG NCD 05/05 Q1007",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 0.5,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-11T22:20:00+00:00",
+    "metar": "METAR LIBP 112220Z AUTO VRB02KT 5000 BCFG NCD 04/04 Q1007",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1007
   }
 ]

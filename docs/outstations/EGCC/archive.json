@@ -3278,5 +3278,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-11T21:50:00+00:00",
+    "metar": "METAR EGCC 112150Z COR AUTO VRB02KT 9999 NCD M00/M01 Q1022 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-11T22:20:00+00:00",
+    "metar": "METAR EGCC 112220Z COR AUTO 13003KT 9999 SCT027 M01/M01 Q1022 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

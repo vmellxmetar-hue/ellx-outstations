@@ -3686,5 +3686,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-11T22:00:00+00:00",
+    "metar": "METAR EPKK 112200Z 28009KT 9999 SCT033 M00/M02 Q1005",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-11T22:30:00+00:00",
+    "metar": "METAR EPKK 112230Z 28008KT 9999 BKN010 M00/M03 Q1005",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
