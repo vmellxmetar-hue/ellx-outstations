@@ -3054,5 +3054,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-11T07:30:00+00:00",
+    "metar": "METAR LFBD 110730Z AUTO 32003KT 290V360 9999 2100NE +DZ FEW009 BKN012 BKN017 11/10 Q1022 BECMG NSW SCT020 BKN030",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

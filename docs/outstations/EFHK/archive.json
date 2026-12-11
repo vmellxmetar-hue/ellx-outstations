@@ -3446,5 +3446,13 @@
     "wind_kt": 10,
     "visibility": 1.55,
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2026-12-11T07:20:00+00:00",
+    "metar": "METAR EFHK 110720Z 07009KT 2000 -SN DRSN BKN005 OVC007 M01/M02 Q0993 TEMPO 3000",
+    "temperature_c": -1,
+    "wind_kt": 9,
+    "visibility": 1.24,
+    "qnh_hpa": 993
   }
 ]
