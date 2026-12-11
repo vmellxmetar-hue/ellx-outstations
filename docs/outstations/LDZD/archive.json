@@ -3254,5 +3254,13 @@
     "wind_kt": 1,
     "visibility": 0.62,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T20:00:00+00:00",
+    "metar": "METAR LDZD 112000Z AUTO VRB01KT 0750 R13/1600 R04/1500 FG BCFG FEW000/// 04/04 Q1006",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 0.47,
+    "qnh_hpa": 1006
   }
 ]
