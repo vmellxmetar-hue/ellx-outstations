@@ -3598,5 +3598,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T15:30:00+00:00",
+    "metar": "METAR LROP 111530Z 23004KT CAVOK 04/02 Q1005 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
