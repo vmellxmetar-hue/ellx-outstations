@@ -2950,5 +2950,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-11T01:00:00+00:00",
+    "metar": "METAR LEBB 110100Z AUTO VRB01KT 9999 FEW032 BKN040 OVC047 12/08 Q1026",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
