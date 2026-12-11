@@ -3302,5 +3302,13 @@
     "wind_kt": 5,
     "visibility": 1.3,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-11T23:20:00+00:00",
+    "metar": "METAR LIBP 112320Z AUTO 22005KT 5000 BR NCD 03/03 Q1008",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1008
   }
 ]

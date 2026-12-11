@@ -3310,5 +3310,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-11T23:30:00+00:00",
+    "metar": "METAR GCRR 112330Z 04007KT 010V070 CAVOK 18/14 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

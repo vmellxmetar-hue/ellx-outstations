@@ -3366,5 +3366,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-11T23:30:00+00:00",
+    "metar": "METAR LEMD 112330Z 34002KT CAVOK 05/02 Q1025 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
