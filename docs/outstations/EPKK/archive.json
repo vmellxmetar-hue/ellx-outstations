@@ -3486,5 +3486,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-11T09:30:00+00:00",
+    "metar": "METAR EPKK 110930Z 27014KT 6000 -SNRA SCT015 BKN020 02/00 Q0997",
+    "temperature_c": 2,
+    "wind_kt": 14,
+    "visibility": 3.73,
+    "qnh_hpa": 997
   }
 ]

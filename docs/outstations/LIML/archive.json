@@ -3070,5 +3070,13 @@
     "wind_kt": 9,
     "visibility": 0.75,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T09:20:00+00:00",
+    "metar": "METAR LIML 110920Z 26008KT 0600 R35/0550N FG VV002 02/02 Q1006 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 8,
+    "visibility": 0.37,
+    "qnh_hpa": 1006
   }
 ]
