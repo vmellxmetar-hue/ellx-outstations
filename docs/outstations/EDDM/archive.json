@@ -3958,5 +3958,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-11T22:50:00+00:00",
+    "metar": "METAR EDDM 112250Z AUTO 28012KT 250V310 9999 FEW006 BKN024 OVC040 02/M00 Q1015 RESN TEMPO 28015G25KT 3000 -SHSN BKN020TCU",
+    "temperature_c": 2,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
