@@ -3054,5 +3054,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-11T04:00:00+00:00",
+    "metar": "METAR LEMD 110400Z 33001KT 9000 NSC M02/M02 Q1024 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 5.59,
+    "qnh_hpa": 1024
   }
 ]

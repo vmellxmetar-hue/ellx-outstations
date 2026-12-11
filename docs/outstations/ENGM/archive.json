@@ -3374,5 +3374,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-11T03:50:00+00:00",
+    "metar": "METAR ENGM 110350Z 00000KT CAVOK M09/M10 Q0996",
+    "temperature_c": -9,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]

@@ -2950,5 +2950,13 @@
     "wind_kt": 9,
     "visibility": 4.97,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-11T03:50:00+00:00",
+    "metar": "METAR LGRP 110350Z 23014G28KT 9999 VCTS FEW015CB FEW016TCU SCT020 16/11 Q1010",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

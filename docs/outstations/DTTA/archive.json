@@ -2990,5 +2990,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-11T04:00:00+00:00",
+    "metar": "METAR DTTA 110400Z 27007KT 240V300 8000 -RA SCT023 13/13 Q1016",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1016
   }
 ]
