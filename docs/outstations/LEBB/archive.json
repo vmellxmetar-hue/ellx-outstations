@@ -2942,5 +2942,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-11T00:30:00+00:00",
+    "metar": "METAR LEBB 110030Z AUTO 26003KT 220V320 9999 SCT038 BKN049 BKN057 11/08 Q1026",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
