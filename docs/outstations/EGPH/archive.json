@@ -3030,5 +3030,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-11T06:20:00+00:00",
+    "metar": "METAR EGPH 110620Z 23003KT 140V290 CAVOK M01/M03 Q1019",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

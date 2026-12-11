@@ -3534,5 +3534,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-11T06:30:00+00:00",
+    "metar": "METAR LHBP 110630Z 22008KT 5000 BR BKN005 OVC041 05/04 Q0999 BECMG 8000 NSW SCT008 BKN045",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 999
   }
 ]

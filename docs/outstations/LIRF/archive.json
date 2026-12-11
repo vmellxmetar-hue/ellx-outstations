@@ -3030,5 +3030,13 @@
     "wind_kt": 7,
     "visibility": 2.49,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T06:20:00+00:00",
+    "metar": "METAR LIRF 110620Z 21014KT 170V230 8000 -SHRA SCT015 BKN030 14/12 Q1005 RESHRA NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1005
   }
 ]

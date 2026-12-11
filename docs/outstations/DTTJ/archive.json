@@ -3017,9 +3017,25 @@
   },
   {
     "utc": "2026-12-11T06:00:00+00:00",
+    "metar": "METAR DTTJ 110600Z 27012KT CAVOK110/13 Q1023 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 12,
+    "visibility": null,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-11T06:00:00+00:00",
     "metar": "METAR DTTJ 110600Z COR 27012KT 9999 FEW023 14/09 Q1019",
     "temperature_c": 14,
     "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-11T06:30:00+00:00",
+    "metar": "METAR DTTJ 110630Z 27013KT 9999 FEW023 14/09 Q1019",
+    "temperature_c": 14,
+    "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1019
   }
