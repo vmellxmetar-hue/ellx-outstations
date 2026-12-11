@@ -3358,5 +3358,13 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T02:20:00+00:00",
+    "metar": "METAR LIPE 110220Z AUTO 25003KT 1100 0650N R12/P2000N R30/1900D BR SCT150/// 03/02 Q1006",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1006
   }
 ]

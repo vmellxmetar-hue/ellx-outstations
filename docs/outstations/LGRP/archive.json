@@ -2926,5 +2926,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-11T02:20:00+00:00",
+    "metar": "METAR LGRP 110220Z VRB03KT 9999 FEW015CB FEW016TCU SCT020 14/11 Q1011 TEMPO 3000 TSRA FEW015CB BKN020",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
