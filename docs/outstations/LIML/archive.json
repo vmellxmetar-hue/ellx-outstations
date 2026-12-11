@@ -3222,5 +3222,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-11T18:50:00+00:00",
+    "metar": "METAR LIML 111850Z 22003KT 190V250 CAVOK 02/02 Q1006 BECMG 0800 FG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
