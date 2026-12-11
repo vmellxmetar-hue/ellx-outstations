@@ -3462,5 +3462,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-11T08:20:00+00:00",
+    "metar": "METAR EDDH 110820Z AUTO 26008KT 220V290 9999 -SHRA BKN016 BKN041 FEW///TCU 03/02 Q1000 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
