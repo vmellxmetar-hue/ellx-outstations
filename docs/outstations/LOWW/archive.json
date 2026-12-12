@@ -3870,5 +3870,13 @@
     "wind_kt": 23,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T09:50:00+00:00",
+    "metar": "METAR LOWW 120950Z 31021G36KT 9999 FEW050 05/M04 Q1015 WS ALL RWY NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

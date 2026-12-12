@@ -3478,5 +3478,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T10:00:00+00:00",
+    "metar": "METAR LPFR 121000Z VRB02KT 7000 NSC 14/09 Q1025",
+    "temperature_c": 14,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1025
   }
 ]
