@@ -3558,5 +3558,13 @@
     "wind_kt": 10,
     "visibility": 1.86,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-12T15:00:00+00:00",
+    "metar": "METAR EIDW 121500Z 24008KT 200V280 9999 -RA FEW006 SCT009 BKN011 12/11 Q1011 TEMPO BKN007",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

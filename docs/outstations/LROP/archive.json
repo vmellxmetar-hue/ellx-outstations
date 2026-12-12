@@ -3974,5 +3974,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-12T15:00:00+00:00",
+    "metar": "METAR LROP 121500Z VRB01KT 9999 BKN010 02/01 Q1012 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
