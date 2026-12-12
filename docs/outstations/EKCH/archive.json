@@ -3726,5 +3726,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-12T00:20:00+00:00",
+    "metar": "METAR EKCH 120020Z AUTO 32011KT 9999 BKN033/// 00/M04 Q1010 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
