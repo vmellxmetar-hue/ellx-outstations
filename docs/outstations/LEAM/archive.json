@@ -3574,5 +3574,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T16:00:00+00:00",
+    "metar": "METAR LEAM 121600Z 21004KT 170V260 CAVOK 19/11 Q1021",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

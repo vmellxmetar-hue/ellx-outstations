@@ -3574,5 +3574,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T16:00:00+00:00",
+    "metar": "METAR LFBD 121600Z AUTO 21005KT 9999 OVC034 OVC078 12/08 Q1025 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

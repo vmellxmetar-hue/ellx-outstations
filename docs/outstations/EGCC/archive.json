@@ -3566,5 +3566,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-12T15:50:00+00:00",
+    "metar": "METAR EGCC 121550Z 18006KT 140V220 7000 -RA FEW011 SCT019 BKN023 09/08 Q1012 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1012
   }
 ]
