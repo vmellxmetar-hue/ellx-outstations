@@ -3526,5 +3526,21 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T06:20:00+00:00",
+    "metar": "SPECI LEBB 120620Z 00000KT 2500 -RA BR SCT007 BKN015 12/12 Q1025 TEMPO RADZ BR BKN010",
+    "temperature_c": 12,
+    "wind_kt": 0,
+    "visibility": 1.55,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T06:30:00+00:00",
+    "metar": "METAR LEBB 120630Z VRB01KT 2200 -RA BR SCT009 BKN016 12/11 Q1026 TEMPO RADZ BKN010",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": 1.37,
+    "qnh_hpa": 1026
   }
 ]
