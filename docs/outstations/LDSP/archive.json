@@ -3350,5 +3350,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-12T02:00:00+00:00",
+    "metar": "METAR LDSP 120200Z AUTO 03022G35KT 340V060 9999 FEW046/// OVC055/// 10/M05 Q1009",
+    "temperature_c": 10,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
