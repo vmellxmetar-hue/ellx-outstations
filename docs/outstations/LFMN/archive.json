@@ -3438,5 +3438,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-12T07:30:00+00:00",
+    "metar": "METAR LFMN 120730Z 34010KT CAVOK 08/M02 Q1015 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
