@@ -4174,5 +4174,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-12T12:20:00+00:00",
+    "metar": "METAR EDDM 121220Z AUTO 26012G24KT 9999 -SHRA FEW017 BKN023 BKN042 FEW///CB 03/01 Q1020 TEMPO 4500 SHRASN BKN012TCU",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

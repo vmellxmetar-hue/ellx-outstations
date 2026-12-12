@@ -3518,5 +3518,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-12T12:30:00+00:00",
+    "metar": "METAR GCTS 121230Z 12007KT 080V150 CAVOK 24/14 Q1024 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

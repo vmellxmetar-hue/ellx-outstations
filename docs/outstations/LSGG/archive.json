@@ -3510,5 +3510,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-12T12:20:00+00:00",
+    "metar": "METAR LSGG 121220Z AUTO VRB03KT CAVOK 05/M01 Q1023 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
