@@ -3262,5 +3262,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-12T00:50:00+00:00",
+    "metar": "METAR LIRN 120050Z 33004KT 3000 R05/P2000N R23/0650U MIFG BR NSC 10/10 Q1006 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 1.86,
+    "qnh_hpa": 1006
   }
 ]

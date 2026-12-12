@@ -3974,5 +3974,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-12T00:50:00+00:00",
+    "metar": "METAR EDDB 120050Z AUTO 33011KT 9999 FEW012 SCT021 BKN028 01/M02 Q1012 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
