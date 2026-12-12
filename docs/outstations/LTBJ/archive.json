@@ -3462,5 +3462,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-11T23:50:00+00:00",
+    "metar": "METAR LTBJ 112350Z VRB01KT 8000 SCT030 BKN100 08/07 Q1011 TEMPO 3200 BR RMK RWY16 20005KT",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1011
   }
 ]
