@@ -3398,5 +3398,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-12T05:00:00+00:00",
+    "metar": "METAR GCRR 120500Z AUTO 03008KT CAVOK 16/13 Q1023",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

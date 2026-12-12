@@ -3390,5 +3390,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T05:00:00+00:00",
+    "metar": "METAR GCLA 120500Z AUTO 30008KT 9999 FEW017 SCT025 20/15 Q1021",
+    "temperature_c": 20,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

@@ -3398,5 +3398,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-12T05:00:00+00:00",
+    "metar": "METAR LFBD 120500Z AUTO 26003KT 240V340 9999 1800S BKN044 08/07 Q1024 TEMPO 0500 FG VV///",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

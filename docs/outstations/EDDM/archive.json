@@ -4054,5 +4054,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-12T04:50:00+00:00",
+    "metar": "METAR EDDM 120450Z AUTO 27009KT 7000 SNRA FEW006 BKN017 BKN023 01/00 Q1018 TEMPO -SN BKN012",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 4.35,
+    "qnh_hpa": 1018
   }
 ]
