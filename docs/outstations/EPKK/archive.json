@@ -3934,5 +3934,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-12T13:30:00+00:00",
+    "metar": "METAR EPKK 121330Z 25010KT 7000 -SHSN FEW008 SCT015CB BKN020 M01/M04 Q1011",
+    "temperature_c": -1,
+    "wind_kt": 10,
+    "visibility": 4.35,
+    "qnh_hpa": 1011
   }
 ]

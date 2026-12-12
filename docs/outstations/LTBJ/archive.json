@@ -3726,5 +3726,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-12T13:20:00+00:00",
+    "metar": "METAR LTBJ 121320Z 24016KT 180V270 7000 -SHRA SCT030 BKN090 14/10 Q1008 TEMPO FM1340 4000 TSRA BECMG 16013KT",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": 4.35,
+    "qnh_hpa": 1008
   }
 ]

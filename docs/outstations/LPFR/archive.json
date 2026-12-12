@@ -3534,5 +3534,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-12T13:30:00+00:00",
+    "metar": "METAR LPFR 121330Z 25005KT 210V290 9999 FEW015 16/10 Q1024",
+    "temperature_c": 16,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
