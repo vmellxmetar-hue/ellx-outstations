@@ -3758,5 +3758,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-12T20:00:00+00:00",
+    "metar": "METAR LEBB 122000Z VRB01KT 4500 -DZ BR FEW009 BKN014 12/12 Q1026 TEMPO DZ BKN010",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": 2.8,
+    "qnh_hpa": 1026
   }
 ]
