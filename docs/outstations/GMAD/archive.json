@@ -3686,5 +3686,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T22:30:00+00:00",
+    "metar": "METAR GMAD 122230Z 04005KT 7000 10/10 Q1025",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1025
   }
 ]

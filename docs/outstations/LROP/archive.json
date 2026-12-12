@@ -4094,5 +4094,13 @@
     "wind_kt": 3,
     "visibility": 1.43,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T22:30:00+00:00",
+    "metar": "METAR LROP 122230Z 23006KT 2000 BR FEW002 M02/M02 Q1015 TEMPO 0800 BCFG BKN002",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1015
   }
 ]
