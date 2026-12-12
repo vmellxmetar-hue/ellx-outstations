@@ -3990,5 +3990,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-12T01:20:00+00:00",
+    "metar": "METAR EFRO 120120Z AUTO 05010KT 9999 -SHSN OVC049 M07/M09 Q1016",
+    "temperature_c": -7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

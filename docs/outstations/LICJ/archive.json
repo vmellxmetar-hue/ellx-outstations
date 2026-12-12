@@ -3270,5 +3270,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-12T01:20:00+00:00",
+    "metar": "METAR LICJ 120120Z 25008KT 230V290 9999 SCT030 15/10 Q1008",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
