@@ -3406,5 +3406,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T05:50:00+00:00",
+    "metar": "METAR LSGG 120550Z AUTO 25001KT 9999 FEW034 M00/M01 Q1021 TEMPO 1500 BCFG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

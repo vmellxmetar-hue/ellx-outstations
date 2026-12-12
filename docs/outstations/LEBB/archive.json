@@ -3518,5 +3518,13 @@
     "wind_kt": 3,
     "visibility": 1.55,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T06:00:00+00:00",
+    "metar": "METAR LEBB 120600Z VRB01KT 8000 FEW007 BKN024 11/11 Q1025 TEMPO 3000 RADZ BR BKN010",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]
