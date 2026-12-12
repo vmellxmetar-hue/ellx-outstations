@@ -3894,5 +3894,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-12T11:20:00+00:00",
+    "metar": "METAR LIPZ 121120Z 26006KT CAVOK 08/02 Q1017 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
