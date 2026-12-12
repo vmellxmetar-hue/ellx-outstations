@@ -3630,5 +3630,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T18:30:00+00:00",
+    "metar": "METAR LFPG 121830Z 19010KT 4500 -DZ BR OVC005 06/05 Q1021 BECMG OVC005",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": 2.8,
+    "qnh_hpa": 1021
   }
 ]

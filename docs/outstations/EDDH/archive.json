@@ -4006,5 +4006,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T18:20:00+00:00",
+    "metar": "METAR EDDH 121820Z AUTO VRB01KT 9999 FEW014 01/00 Q1015 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
