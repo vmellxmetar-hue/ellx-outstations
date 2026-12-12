@@ -3374,5 +3374,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-12T03:45:00+00:00",
+    "metar": "METAR LMML 120345Z 28017KT 9999 FEW026 SCT047 14/11 Q1010",
+    "temperature_c": 14,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
