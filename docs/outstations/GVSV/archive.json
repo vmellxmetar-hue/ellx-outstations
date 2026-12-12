@@ -1710,5 +1710,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T09:00:00+00:00",
+    "metar": "METAR GVSV 120900Z 05009KT 9999 FEW017 24/21 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
