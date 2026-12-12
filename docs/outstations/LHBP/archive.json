@@ -4206,5 +4206,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-12T23:30:00+00:00",
+    "metar": "METAR LHBP 122330Z 21005KT 9999 BKN040 M00/M03 Q1016 TEMPO 4000 -SN",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
