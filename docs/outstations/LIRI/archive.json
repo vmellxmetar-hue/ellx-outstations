@@ -1374,5 +1374,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-12T07:50:00+00:00",
+    "metar": "METAR LIRI 120750Z 04012G23KT 360V060 9999 FEW050 11/M00 Q1011",
+    "temperature_c": 11,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

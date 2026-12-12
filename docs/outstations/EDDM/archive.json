@@ -4102,5 +4102,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-12T07:50:00+00:00",
+    "metar": "METAR EDDM 120750Z AUTO 27012KT 240V300 9999 FEW011 BKN018 BKN024 02/00 Q1019 TEMPO BKN012",
+    "temperature_c": 2,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

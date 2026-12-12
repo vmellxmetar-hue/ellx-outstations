@@ -4006,5 +4006,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T08:00:00+00:00",
+    "metar": "METAR OMDW 120800Z 32010KT 280V340 9999 FEW045 25/11 Q1021 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
