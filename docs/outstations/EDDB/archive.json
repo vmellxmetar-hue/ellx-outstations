@@ -4206,5 +4206,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-12T15:20:00+00:00",
+    "metar": "METAR EDDB 121520Z AUTO 25009KT 9999 -RA OVC009 02/02 Q1011 RESHRA TEMPO BKN010",
+    "temperature_c": 2,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

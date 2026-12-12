@@ -4222,5 +4222,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-12T15:20:00+00:00",
+    "metar": "METAR EDDM 121520Z AUTO 27010KT 9999 -SHRA FEW015 SCT034 BKN048 FEW///TCU 03/00 Q1020 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
