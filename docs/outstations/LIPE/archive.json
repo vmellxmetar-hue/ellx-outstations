@@ -3814,5 +3814,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T06:50:00+00:00",
+    "metar": "METAR LIPE 120650Z 28005KT 1500 BR NSC M00/M01 Q1016",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.93,
+    "qnh_hpa": 1016
   }
 ]

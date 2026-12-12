@@ -3422,5 +3422,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T06:50:00+00:00",
+    "metar": "METAR EGPH 120650Z 27001KT 9999 BKN017 02/M00 Q1015",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

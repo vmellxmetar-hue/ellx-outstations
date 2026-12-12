@@ -3422,5 +3422,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-12T06:50:00+00:00",
+    "metar": "METAR LSGG 120650Z AUTO VRB01KT CAVOK M01/M01 Q1022 TEMPO 1500 BCFG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
