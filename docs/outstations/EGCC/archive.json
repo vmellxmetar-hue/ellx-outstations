@@ -3446,5 +3446,13 @@
     "wind_kt": 4,
     "visibility": 5.59,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-12T08:20:00+00:00",
+    "metar": "METAR EGCC 120820Z COR 00000KT 8000 VCFG NSC M01/M01 Q1018 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1018
   }
 ]
