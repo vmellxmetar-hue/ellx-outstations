@@ -3486,5 +3486,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-12T11:00:00+00:00",
+    "metar": "METAR LPPT 121100Z 06006KT 340V100 9999 FEW004 09/07 Q1026 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
