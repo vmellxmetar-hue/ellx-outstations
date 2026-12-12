@@ -4166,5 +4166,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-12T21:00:00+00:00",
+    "metar": "METAR LHBP 122100Z 18006KT CAVOK M00/M03 Q1017 TEMPO 4000 -SHSN",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-12T21:30:00+00:00",
+    "metar": "METAR LHBP 122130Z VRB02KT CAVOK M01/M04 Q1017 TEMPO 4000 -SHSN",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

@@ -4070,5 +4070,21 @@
     "wind_kt": 3,
     "visibility": 1.99,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-12T21:00:00+00:00",
+    "metar": "METAR LROP 122100Z VRB02KT 2000 BR SCT003 M02/M02 Q1014 BECMG 0600 FZFG BKN002",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-12T21:30:00+00:00",
+    "metar": "METAR LROP 122130Z 20003KT 170V240 2500 BCFG BR FEW001 M03/M03 Q1015 BECMG 0350 FZFG BKN002",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.55,
+    "qnh_hpa": 1015
   }
 ]

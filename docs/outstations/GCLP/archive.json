@@ -3654,5 +3654,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-12T21:00:00+00:00",
+    "metar": "METAR GCLP 122100Z 33004KT 290V360 9999 SCT018 19/15 Q1025 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T21:30:00+00:00",
+    "metar": "METAR GCLP 122130Z 32004KT 290V360 9999 SCT019 19/15 Q1025 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

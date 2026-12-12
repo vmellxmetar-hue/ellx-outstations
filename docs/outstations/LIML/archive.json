@@ -3638,5 +3638,21 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-12T20:50:00+00:00",
+    "metar": "METAR LIML 122050Z VRB01KT 5000 BCFG NSC 01/01 Q1020 BECMG 1500 BCFG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-12T21:20:00+00:00",
+    "metar": "METAR LIML 122120Z VRB01KT 3500 R35/1400U BCFG NSC M01/M01 Q1020 BECMG 1500 BCFG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 2.17,
+    "qnh_hpa": 1020
   }
 ]

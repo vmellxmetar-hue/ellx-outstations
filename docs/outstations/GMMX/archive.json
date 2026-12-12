@@ -3646,5 +3646,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T21:00:00+00:00",
+    "metar": "METAR GMMX 122100Z 20003KT 160V230 8000 NSC 15/03 Q1025 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T21:30:00+00:00",
+    "metar": "METAR GMMX 122130Z 18003KT 8000 NSC 14/02 Q1025 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

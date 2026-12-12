@@ -3582,5 +3582,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-12T20:50:00+00:00",
+    "metar": "METAR LGRP 122050Z 15006KT 130V190 9999 -DZ FEW018 SCT025 16/13 Q1010 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-12T21:20:00+00:00",
+    "metar": "METAR LGRP 122120Z 16005KT 110V190 5000 RA SCT012 FEW018TCU BKN020 15/13 Q1010 RERA NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1010
   }
 ]
