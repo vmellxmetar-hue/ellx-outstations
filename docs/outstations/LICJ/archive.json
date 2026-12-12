@@ -3534,5 +3534,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-12T17:50:00+00:00",
+    "metar": "METAR LICJ 121750Z 04008KT CAVOK 16/08 Q1017",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

@@ -3598,5 +3598,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-12T17:50:00+00:00",
+    "metar": "METAR EGCC 121750Z AUTO 20007KT 9999 BKN043 10/10 Q1011 TEMPO RA",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

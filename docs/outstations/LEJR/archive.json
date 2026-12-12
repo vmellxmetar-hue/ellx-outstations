@@ -3598,5 +3598,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-12T18:00:00+00:00",
+    "metar": "METAR LEJR 121800Z 27003KT CAVOK 13/08 Q1024",
+    "temperature_c": 13,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
