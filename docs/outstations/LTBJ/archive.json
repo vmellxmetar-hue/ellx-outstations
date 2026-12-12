@@ -3710,5 +3710,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-12T12:50:00+00:00",
+    "metar": "METAR LTBJ 121250Z 18014KT 9999 SCT030 BKN090 16/11 Q1007 NOSIG RMK RWY16 20016KT",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-12T13:02:00+00:00",
+    "metar": "SPECI LTBJ 121302Z 19015KT 9999 -SHRA SCT030 BKN090 16/10 Q1007 TEMPO FM1330 4000 TSRA",
+    "temperature_c": 16,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

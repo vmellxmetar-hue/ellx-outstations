@@ -4166,5 +4166,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-12T12:50:00+00:00",
+    "metar": "METAR EDDB 121250Z AUTO 25014KT 6000 -SNRA FEW008 BKN017 BKN029 01/M00 Q1012 TEMPO 4000 -SN BKN008",
+    "temperature_c": 1,
+    "wind_kt": 14,
+    "visibility": 3.73,
+    "qnh_hpa": 1012
   }
 ]

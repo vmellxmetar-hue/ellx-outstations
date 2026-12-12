@@ -4182,5 +4182,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-12T12:50:00+00:00",
+    "metar": "METAR EDDM 121250Z AUTO 28013KT 250V310 9999 FEW018 04/00 Q1020 TEMPO 4500 SHRASN BKN012TCU",
+    "temperature_c": 4,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
