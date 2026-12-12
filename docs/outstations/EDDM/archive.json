@@ -4198,5 +4198,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-12T13:50:00+00:00",
+    "metar": "METAR EDDM 121350Z AUTO 28006KT 260V320 9999 FEW020 04/M00 Q1020 RESHRA NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
