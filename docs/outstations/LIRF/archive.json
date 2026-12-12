@@ -3462,5 +3462,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-12T09:20:00+00:00",
+    "metar": "METAR LIRF 120920Z 36006KT 320V030 CAVOK 12/03 Q1014 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

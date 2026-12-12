@@ -3470,5 +3470,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-12T09:30:00+00:00",
+    "metar": "METAR LFMT 120930Z AUTO 34008KT 300V360 9999 FEW015 11/02 Q1022 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
