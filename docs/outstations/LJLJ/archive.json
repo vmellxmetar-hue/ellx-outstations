@@ -4014,5 +4014,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-12T17:30:00+00:00",
+    "metar": "METAR LJLJ 121730Z VRB02KT 9999 MIFG NSC M03/M04 Q1018 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
