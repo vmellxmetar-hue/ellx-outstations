@@ -3462,5 +3462,13 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-12T03:00:00+00:00",
+    "metar": "METAR LEBB 120300Z AUTO 00000KT 7000 -RA BKN012 BKN018 BKN028 12/12 Q1026",
+    "temperature_c": 12,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1026
   }
 ]
