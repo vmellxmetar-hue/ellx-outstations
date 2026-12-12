@@ -3942,5 +3942,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-12T14:20:00+00:00",
+    "metar": "METAR LOWW 121420Z 31013KT 280V340 9999 FEW036 SCT040 BKN050 05/M04 Q1016 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
