@@ -3574,5 +3574,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-12T16:20:00+00:00",
+    "metar": "METAR EGPH 121620Z 23009KT 9999 2000W VCSH BKN018 10/08 Q1004",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
