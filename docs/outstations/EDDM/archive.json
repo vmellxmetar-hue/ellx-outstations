@@ -4246,5 +4246,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-12T16:50:00+00:00",
+    "metar": "METAR EDDM 121650Z AUTO 25011KT CAVOK 02/M01 Q1021 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
