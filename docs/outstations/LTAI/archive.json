@@ -3774,5 +3774,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-12T19:20:00+00:00",
+    "metar": "METAR LTAI 121920Z 19012KT 150V210 9999 BKN023 16/10 Q1013 RESHRA NOSIG RMK RWY18C 16009KT RWY36R 18010KT RWY18L 18008KT 150V210",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-12T19:38:00+00:00",
+    "metar": "SPECI LTAI 121938Z 26006KT 220V330 9999 BKN023 16/11 Q1013 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
