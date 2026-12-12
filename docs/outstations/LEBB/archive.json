@@ -3822,5 +3822,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-12T23:00:00+00:00",
+    "metar": "METAR LEBB 122300Z AUTO 13003KT 080V150 8000 SCT015 BKN024 OVC032 12/12 Q1027",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]

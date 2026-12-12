@@ -4198,5 +4198,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-12T23:00:00+00:00",
+    "metar": "METAR LHBP 122300Z 25007KT 9999 FEW047 00/M04 Q1016 TEMPO FM0000 4000 -SN",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

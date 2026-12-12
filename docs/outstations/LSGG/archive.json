@@ -3678,5 +3678,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-12T22:50:00+00:00",
+    "metar": "METAR LSGG 122250Z AUTO 23002KT 6000 NCD M01/M02 Q1025 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1025
   }
 ]
