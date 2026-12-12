@@ -3742,5 +3742,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-12T19:00:00+00:00",
+    "metar": "METAR LEBB 121900Z 09004KT 040V120 9999 FEW023 SCT038 BKN049 12/12 Q1026 TEMPO 3000 DZ BKN010",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
