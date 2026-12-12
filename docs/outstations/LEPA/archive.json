@@ -3382,5 +3382,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-12T04:30:00+00:00",
+    "metar": "METAR LEPA 120430Z 00000KT 9999 SCT035 08/07 Q1019 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
