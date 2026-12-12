@@ -3646,5 +3646,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-12T10:20:00+00:00",
+    "metar": "METAR LTBJ 121020Z 14011KT 9999 FEW017 BKN025 14/12 Q1008 NOSIG RMK RWY16 15012KT",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-12T10:34:00+00:00",
+    "metar": "SPECI LTBJ 121034Z 15011KT 6000 SHRA FEW017 BKN025 14/12 Q1008 BECMG TL1100 NSW",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1008
   }
 ]
