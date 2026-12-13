@@ -1782,5 +1782,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T03:00:00+00:00",
+    "metar": "METAR HEMA 130300Z 30007KT CAVOK 18/13 Q1016 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

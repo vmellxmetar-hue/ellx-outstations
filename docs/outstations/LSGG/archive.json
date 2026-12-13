@@ -3750,5 +3750,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-13T03:20:00+00:00",
+    "metar": "METAR LSGG 130320Z AUTO 24003KT 210V300 9999 BKN072 M00/M01 Q1023 TEMPO -SNRA",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
