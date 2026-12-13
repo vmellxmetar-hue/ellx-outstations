@@ -4414,5 +4414,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T12:30:00+00:00",
+    "metar": "METAR LHBP 131230Z 24008KT CAVOK 06/M03 Q1014 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
