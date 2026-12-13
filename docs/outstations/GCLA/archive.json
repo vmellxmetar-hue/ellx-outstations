@@ -3886,5 +3886,21 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T11:10:00+00:00",
+    "metar": "SPECI GCLA 131110Z VRB02KT 9000 4000N -SHRA BKN017 FEW020TCU 20/18 Q1026 RESHRA",
+    "temperature_c": 20,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T11:30:00+00:00",
+    "metar": "METAR GCLA 131130Z 31005KT 270V350 8000 -RA BKN018 FEW020TCU 20/18 Q1026 RESHRA",
+    "temperature_c": 20,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]
