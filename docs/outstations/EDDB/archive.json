@@ -4654,5 +4654,13 @@
     "wind_kt": 5,
     "visibility": 3.11,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-13T19:20:00+00:00",
+    "metar": "METAR EDDB 131920Z AUTO 04005KT 4300 -SHRA BR BKN003 BKN019 FEW///TCU 00/00 Q1007 RESHRA TEMPO 2000 -RASN",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 2.67,
+    "qnh_hpa": 1007
   }
 ]
