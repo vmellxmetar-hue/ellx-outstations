@@ -4022,5 +4022,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T18:30:00+00:00",
+    "metar": "METAR LEBL 131830Z 32011KT 280V350 CAVOK 11/06 Q1026 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

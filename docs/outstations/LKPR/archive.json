@@ -4398,5 +4398,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-13T18:30:00+00:00",
+    "metar": "METAR LKPR 131830Z 23018KT 9999 -RA SCT044 04/02 Q1008 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
