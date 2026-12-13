@@ -4142,5 +4142,13 @@
     "wind_kt": 6,
     "visibility": 0.43,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T01:00:00+00:00",
+    "metar": "METAR LROP 130100Z 25005KT 1500 BCFG BR VV001 M03/M03 Q1015 BECMG 3000",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 0.93,
+    "qnh_hpa": 1015
   }
 ]
