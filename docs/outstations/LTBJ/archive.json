@@ -4294,5 +4294,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-13T21:20:00+00:00",
+    "metar": "METAR LTBJ 132120Z 05006KT CAVOK 03/M01 Q1020 BECMG TL2200 35012KT RMK RWY16 01010KT",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

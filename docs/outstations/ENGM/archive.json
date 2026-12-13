@@ -4422,5 +4422,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-13T21:20:00+00:00",
+    "metar": "METAR ENGM 132120Z VRB02KT CAVOK M11/M14 Q1013 NOSIG",
+    "temperature_c": -11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

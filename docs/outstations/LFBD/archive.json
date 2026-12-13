@@ -4046,5 +4046,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-13T21:30:00+00:00",
+    "metar": "METAR LFBD 132130Z AUTO 24007KT 9999 FEW030 SCT041 OVC058 12/11 Q1028 BECMG 3000 BR BKN010",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

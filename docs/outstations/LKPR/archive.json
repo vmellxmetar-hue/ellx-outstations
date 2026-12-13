@@ -4446,5 +4446,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-13T21:30:00+00:00",
+    "metar": "METAR LKPR 132130Z 25016KT 9999 SCT027 04/02 Q1009 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

@@ -4438,5 +4438,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-13T21:20:00+00:00",
+    "metar": "METAR ESSA 132120Z 33007KT 9999 BKN020 M03/M05 Q1009 RESN NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
