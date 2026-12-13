@@ -4198,5 +4198,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T05:00:00+00:00",
+    "metar": "METAR LJLJ 130500Z 26003KT CAVOK M08/M09 Q1019 NOSIG",
+    "temperature_c": -8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
