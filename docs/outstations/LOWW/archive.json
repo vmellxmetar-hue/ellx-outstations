@@ -4246,5 +4246,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-13T09:20:00+00:00",
+    "metar": "METAR LOWW 130920Z 29013KT CAVOK 06/M02 Q1015 BECMG FM1100 23008KT",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

@@ -3846,5 +3846,13 @@
     "wind_kt": 0,
     "visibility": 0.06,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-13T09:30:00+00:00",
+    "metar": "METAR LPPT 130930Z 09003KT 060V120 0100 R02/0375 FG VV001 06/06 Q1028 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1028
   }
 ]
