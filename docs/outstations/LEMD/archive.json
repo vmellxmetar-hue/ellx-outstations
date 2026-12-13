@@ -3902,5 +3902,13 @@
     "wind_kt": 0,
     "visibility": 4.35,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-13T09:00:00+00:00",
+    "metar": "METAR LEMD 130900Z VRB01KT 7000 NSC 01/M00 Q1028 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1028
   }
 ]

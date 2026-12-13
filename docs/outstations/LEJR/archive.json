@@ -3846,5 +3846,13 @@
     "wind_kt": 0,
     "visibility": 0.31,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-13T09:00:00+00:00",
+    "metar": "METAR LEJR 130900Z VRB01KT 2000 BR NSC 06/06 Q1028",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1028
   }
 ]
