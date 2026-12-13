@@ -3806,5 +3806,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-13T06:50:00+00:00",
+    "metar": "METAR LSGG 130650Z AUTO VRB02KT 9999 VCSH BKN042 01/M00 Q1024 RESHSN TEMPO SHSN",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

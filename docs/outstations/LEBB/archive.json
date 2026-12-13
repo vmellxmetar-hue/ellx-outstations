@@ -3950,5 +3950,13 @@
     "wind_kt": 1,
     "visibility": 5.59,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-13T07:00:00+00:00",
+    "metar": "METAR LEBB 130700Z 10002KT 6000 SCT070 10/09 Q1028 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1028
   }
 ]

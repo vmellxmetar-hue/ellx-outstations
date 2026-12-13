@@ -4470,5 +4470,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T06:50:00+00:00",
+    "metar": "METAR EDDM 130650Z AUTO 22007KT 190V260 9999 VCSH FEW038 FEW///TCU 02/M02 Q1016 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

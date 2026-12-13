@@ -4454,5 +4454,13 @@
     "wind_kt": 7,
     "visibility": 2.24,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-13T06:50:00+00:00",
+    "metar": "METAR EDDB 130650Z AUTO 15007KT 4000 SN BR BKN004 BKN007 M00/M01 Q1009 TEMPO 2000 -SN",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 1009
   }
 ]

@@ -4206,5 +4206,13 @@
     "wind_kt": 10,
     "visibility": 3.11,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-13T06:50:00+00:00",
+    "metar": "METAR EDDH 130650Z AUTO 13009KT 110V170 4200 -SNRA BR BKN004 OVC018 01/00 Q1004 RESN TEMPO SNRA BKN005",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 2.61,
+    "qnh_hpa": 1004
   }
 ]
