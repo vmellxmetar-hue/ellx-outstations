@@ -3870,5 +3870,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-13T10:00:00+00:00",
+    "metar": "METAR LDZD 131000Z 13005KT 9999 FEW050 09/00 Q1022 TEMPO 13008KT",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
