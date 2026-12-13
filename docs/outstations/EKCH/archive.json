@@ -4454,5 +4454,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-13T21:50:00+00:00",
+    "metar": "METAR EKCH 132150Z AUTO 31005KT 9999 BKN120/// M03/M06 Q1014 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
