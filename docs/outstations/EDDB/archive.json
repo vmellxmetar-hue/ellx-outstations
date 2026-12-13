@@ -4390,5 +4390,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-13T02:50:00+00:00",
+    "metar": "METAR EDDB 130250Z AUTO 21003KT 170V230 9999 FEW043 M01/M02 Q1014 BECMG 4500 -SN BKN010",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

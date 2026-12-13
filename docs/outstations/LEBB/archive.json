@@ -3886,5 +3886,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-13T03:00:00+00:00",
+    "metar": "METAR LEBB 130300Z AUTO 06003KT 030V100 9999 OVC040 11/11 Q1027",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
