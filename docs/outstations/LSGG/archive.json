@@ -3718,5 +3718,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-13T01:20:00+00:00",
+    "metar": "METAR LSGG 130120Z AUTO 22003KT 8000 BKN091 M01/M02 Q1024 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
   }
 ]
