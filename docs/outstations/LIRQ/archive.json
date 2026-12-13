@@ -4038,5 +4038,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-13T22:20:00+00:00",
+    "metar": "METAR LIRQ 132220Z VRB01KT 8000 FEW034 04/02 Q1019",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]
