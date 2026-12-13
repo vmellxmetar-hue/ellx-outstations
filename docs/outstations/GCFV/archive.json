@@ -3734,5 +3734,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T02:30:00+00:00",
+    "metar": "METAR GCFV 130230Z AUTO 07009KT 9999 SCT026 19/13 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
