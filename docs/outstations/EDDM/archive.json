@@ -4494,5 +4494,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-13T08:20:00+00:00",
+    "metar": "METAR EDDM 130820Z AUTO 24012KT 9999 -SHRA SCT028 BKN037 FEW///TCU 03/M02 Q1015 TEMPO SHRA",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

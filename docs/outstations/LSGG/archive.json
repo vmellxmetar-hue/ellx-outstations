@@ -3830,5 +3830,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-13T08:20:00+00:00",
+    "metar": "METAR LSGG 130820Z AUTO VRB03KT 9999 SCT036 BKN063 02/01 Q1024 RESN TEMPO SHRASN",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

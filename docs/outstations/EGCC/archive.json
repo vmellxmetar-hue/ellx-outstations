@@ -3830,5 +3830,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T08:20:00+00:00",
+    "metar": "METAR EGCC 130820Z COR 27009KT 9999 FEW025 SCT030 08/05 Q1015 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
