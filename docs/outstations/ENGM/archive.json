@@ -4334,5 +4334,29 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR ENGM 131550Z 33003KT CAVOK M12/M14 Q1011 NOSIG",
+    "temperature_c": -12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR ENGM 131620Z 36003KT 320V040 CAVOK M13/M15 Q1012 NOSIG",
+    "temperature_c": -13,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR ENGM 131650Z 33003KT CAVOK M12/M14 Q1012 NOSIG",
+    "temperature_c": -12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

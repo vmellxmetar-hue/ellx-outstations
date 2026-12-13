@@ -3950,5 +3950,29 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T16:00:00+00:00",
+    "metar": "METAR LPPS 131600Z 09007KT 060V120 9999 FEW015 18/12 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T16:30:00+00:00",
+    "metar": "METAR LPPS 131630Z 10008KT 9999 FEW015 18/12 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T17:00:00+00:00",
+    "metar": "METAR LPPS 131700Z 08005KT 050V120 9999 FEW015 18/12 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

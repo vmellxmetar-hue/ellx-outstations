@@ -4358,5 +4358,29 @@
     "wind_kt": 4,
     "visibility": 0.99,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-13T16:00:00+00:00",
+    "metar": "METAR EPKK 131600Z 02003KT 320V050 1400 R25/P2000N SN BR FEW007 OVC012 M02/M02 Q1007",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 0.87,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-13T16:30:00+00:00",
+    "metar": "METAR EPKK 131630Z 03004KT 330V050 2000 SN BR BKN005 OVC011 M02/M02 Q1007",
+    "temperature_c": -2,
+    "wind_kt": 4,
+    "visibility": 1.24,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-13T17:00:00+00:00",
+    "metar": "METAR EPKK 131700Z 03003KT 3000 -SN BR OVC005 M02/M02 Q1006 RESN",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1006
   }
 ]

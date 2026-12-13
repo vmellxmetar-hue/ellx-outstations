@@ -4358,5 +4358,29 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR EKCH 131550Z AUTO 05006KT 9999 NCD M04/M07 Q1010 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR EKCH 131620Z AUTO 04008KT 9999 NCD M03/M07 Q1010 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR EKCH 131650Z AUTO 06007KT 9999 NCD M02/M06 Q1010 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

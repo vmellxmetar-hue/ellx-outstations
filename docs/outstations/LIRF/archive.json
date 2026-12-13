@@ -3950,5 +3950,29 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR LIRF 131550Z AUTO 13009KT 9999 -RA BKN031/// 13/07 Q1020",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR LIRF 131620Z AUTO 14007KT 9999 FEW032/// SCT052/// BKN081/// 12/06 Q1020",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR LIRF 131650Z AUTO 14009KT 9999 SCT069/// BKN082/// BKN240/// 12/06 Q1020",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

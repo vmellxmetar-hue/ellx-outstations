@@ -3982,5 +3982,29 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T16:00:00+00:00",
+    "metar": "METAR LFPG 131600Z 29008KT 9999 SCT025 BKN150 09/07 Q1021 TEMPO 27015G25KT",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T16:30:00+00:00",
+    "metar": "METAR LFPG 131630Z 28007KT 9999 SCT032 BKN160 10/06 Q1021 TEMPO 27015G25KT",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T17:00:00+00:00",
+    "metar": "METAR LFPG 131700Z 27007KT 9999 SCT032 BKN150 09/05 Q1021 TEMPO 27015G25KT",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

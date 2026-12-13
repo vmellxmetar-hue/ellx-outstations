@@ -4190,5 +4190,29 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR LTAI 131550Z 34012KT 9999 SCT030 12/07 Q1010 NOSIG RMK RWY18C 33010KT RWY36R 34010KT RWY18L 34010KT",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR LTAI 131620Z 36011KT 9999 SCT030 11/07 Q1011 NOSIG RMK RWY18C 34009KT RWY36R 35009KT RWY18L 36007KT",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR LTAI 131650Z 36011KT 9999 SCT030 11/06 Q1011 NOSIG RMK RWY18C 35009KT RWY36R 36007KT RWY18L 36007KT",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

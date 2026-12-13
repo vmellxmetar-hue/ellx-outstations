@@ -3958,5 +3958,29 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T16:00:00+00:00",
+    "metar": "METAR LFBD 131600Z AUTO 27006KT 9999 SCT013 BKN027 BKN036 13/12 Q1026 TEMPO 4000 -SHRA BKN010 BKN020TCU",
+    "temperature_c": 13,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T16:30:00+00:00",
+    "metar": "METAR LFBD 131630Z AUTO 26005KT 9999 FEW017 SCT046 BKN060 13/11 Q1026 TEMPO BKN010 BKN020TCU BECMG 3000 BR",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T17:00:00+00:00",
+    "metar": "METAR LFBD 131700Z AUTO 25006KT 9999 FEW002 12/11 Q1027 TEMPO BKN010 BKN020TCU BECMG 3000 BR",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

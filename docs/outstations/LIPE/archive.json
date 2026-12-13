@@ -4302,5 +4302,29 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR LIPE 131550Z 31003KT CAVOK 07/00 Q1018",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR LIPE 131620Z VRB01KT CAVOK 05/00 Q1018",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR LIPE 131650Z VRB01KT CAVOK 04/00 Q1018",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

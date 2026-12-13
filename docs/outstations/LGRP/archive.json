@@ -3886,5 +3886,29 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR LGRP 131550Z 29020KT 9999 FEW018 13/06 Q1013 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR LGRP 131620Z 29020KT 9999 FEW018 13/06 Q1013 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR LGRP 131650Z 29017KT 9999 FEW018 13/06 Q1014 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

@@ -3942,5 +3942,29 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T15:50:00+00:00",
+    "metar": "METAR LIML 131550Z 23003KT 200V260 CAVOK 06/02 Q1017 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T16:20:00+00:00",
+    "metar": "METAR LIML 131620Z 26004KT CAVOK 06/02 Q1017 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T16:50:00+00:00",
+    "metar": "METAR LIML 131650Z VRB02KT CAVOK 05/02 Q1017 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

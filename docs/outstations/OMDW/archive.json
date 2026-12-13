@@ -4510,5 +4510,29 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T16:00:00+00:00",
+    "metar": "METAR OMDW 131600Z 34005KT CAVOK 21/13 Q1017 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T16:30:00+00:00",
+    "metar": "METAR OMDW 131630Z 35003KT CAVOK 21/13 Q1017 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T17:00:00+00:00",
+    "metar": "METAR OMDW 131700Z 34002KT CAVOK 20/13 Q1018 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
