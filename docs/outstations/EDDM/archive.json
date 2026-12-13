@@ -4486,5 +4486,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-13T07:50:00+00:00",
+    "metar": "METAR EDDM 130750Z AUTO 23009KT 9999 -RA FEW027 BKN043 OVC049 02/M02 Q1016 RERA NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

@@ -3814,5 +3814,13 @@
     "wind_kt": 1,
     "visibility": 1.86,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T07:50:00+00:00",
+    "metar": "METAR LIML 130750Z 34002KT 4000 MIFG NSC M01/M01 Q1021 BECMG 9000",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1021
   }
 ]

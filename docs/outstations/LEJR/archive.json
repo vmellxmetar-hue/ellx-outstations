@@ -3830,5 +3830,13 @@
     "wind_kt": 2,
     "visibility": 0.31,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-13T08:00:00+00:00",
+    "metar": "METAR LEJR 130800Z VRB02KT 0450 R20/0650D FG NSC 03/02 Q1027",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.28,
+    "qnh_hpa": 1027
   }
 ]

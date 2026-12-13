@@ -3830,5 +3830,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T08:00:00+00:00",
+    "metar": "METAR LFMN 130800Z 33015KT 9999 FEW033 07/M02 Q1020 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

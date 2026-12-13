@@ -3830,5 +3830,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-13T08:00:00+00:00",
+    "metar": "METAR LFMT 130800Z AUTO 30003KT CAVOK 04/02 Q1024 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
