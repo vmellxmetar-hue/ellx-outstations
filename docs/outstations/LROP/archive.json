@@ -4113,10 +4113,26 @@
   },
   {
     "utc": "2026-12-12T23:30:00+00:00",
+    "metar": "METAR LROP 122330Z 25006KT 2500 BR FEW004 M03/M03 Q1015 TEMPO 0800 BCFG BKN002",
+    "temperature_c": -3,
+    "wind_kt": 6,
+    "visibility": 1.55,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-12T23:30:00+00:00",
     "metar": "METAR LROP 122330Z AUTO 26007KT 3400 BR NCD M02/M02 Q1015 TEMPO 0800 BCFG BKN002",
     "temperature_c": -2,
     "wind_kt": 7,
     "visibility": 2.11,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T00:00:00+00:00",
+    "metar": "METAR LROP 130000Z 26007KT 2500 BR FEW004 FEW005 M03/M03 Q1015 TEMPO 1500 BR",
+    "temperature_c": -3,
+    "wind_kt": 7,
+    "visibility": 1.55,
     "qnh_hpa": 1015
   }
 ]
