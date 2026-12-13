@@ -3790,5 +3790,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T05:30:00+00:00",
+    "metar": "METAR LFBD 130530Z AUTO 24007KT CAVOK 11/10 Q1025 TEMPO 2000 -RADZ BR BKN002",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

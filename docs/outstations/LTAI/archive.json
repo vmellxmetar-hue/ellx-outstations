@@ -3950,5 +3950,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T05:16:00+00:00",
+    "metar": "SPECI LTAI 130516Z 31004KT 4500 -SHRA VCTS FEW015CB BKN023 12/11 Q1011 TEMPO VRB15G25KT 2000 TSRA",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": 2.8,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T05:20:00+00:00",
+    "metar": "METAR LTAI 130520Z 30003KT 220V330 4500 SHRA VCTS FEW015CB BKN023 12/11 Q1011 TEMPO VRB15G25KT 2000 TSRA RMK RWY18C 29003KT 260V320 RWY36R 28005KT 260V320 RWY18L 28005KT",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 2.8,
+    "qnh_hpa": 1011
   }
 ]
