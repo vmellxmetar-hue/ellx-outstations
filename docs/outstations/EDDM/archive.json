@@ -4694,5 +4694,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T20:50:00+00:00",
+    "metar": "METAR EDDM 132050Z COR AUTO 28012KT 250V310 9999 SCT036 06/03 Q1017 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

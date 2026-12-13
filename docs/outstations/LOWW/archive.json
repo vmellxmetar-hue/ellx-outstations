@@ -4430,5 +4430,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T20:50:00+00:00",
+    "metar": "METAR LOWW 132050Z 28014KT CAVOK 07/04 Q1012 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
