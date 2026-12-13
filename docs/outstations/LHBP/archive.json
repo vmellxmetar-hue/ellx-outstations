@@ -4582,5 +4582,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-13T23:00:00+00:00",
+    "metar": "METAR LHBP 132300Z 16003KT 120V240 CAVOK 03/M00 Q1012 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-13T23:30:00+00:00",
+    "metar": "METAR LHBP 132330Z VRB05KT CAVOK 04/01 Q1012 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

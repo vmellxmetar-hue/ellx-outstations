@@ -3902,5 +3902,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T22:50:00+00:00",
+    "metar": "METAR LGIR 132250Z 30013KT 9999 FEW010 SCT020 12/04 Q1021 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T23:20:00+00:00",
+    "metar": "METAR LGIR 132320Z 30014KT 9999 FEW010 SCT020 12/04 Q1021 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

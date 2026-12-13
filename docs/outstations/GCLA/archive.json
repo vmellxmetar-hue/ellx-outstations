@@ -4078,5 +4078,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T23:00:00+00:00",
+    "metar": "METAR GCLA 132300Z 30006KT 9999 -RA FEW020TCU BKN028 19/17 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T23:30:00+00:00",
+    "metar": "METAR GCLA 132330Z AUTO 29005KT 9999 FEW032 BKN044 BKN050 19/17 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

@@ -4014,5 +4014,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T23:00:00+00:00",
+    "metar": "METAR DTNH 132300Z 27007KT 9999 FEW040 10/06 Q1025",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T23:30:00+00:00",
+    "metar": "METAR DTNH 132330Z 24005KT 9999 FEW040 08/06 Q1025",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

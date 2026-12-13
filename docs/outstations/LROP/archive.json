@@ -4494,5 +4494,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T23:00:00+00:00",
+    "metar": "METAR LROP 132300Z 23007KT CAVOK 02/M01 Q1017",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-13T23:30:00+00:00",
+    "metar": "METAR LROP 132330Z COR 23008KT CAVOK 02/M01 Q1017 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

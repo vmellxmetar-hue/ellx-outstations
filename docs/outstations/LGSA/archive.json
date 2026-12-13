@@ -4030,5 +4030,21 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T22:50:00+00:00",
+    "metar": "METAR LGSA 132250Z 00000KT 9999 FEW020 07/02 Q1021",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-13T23:20:00+00:00",
+    "metar": "METAR LGSA 132320Z VRB03KT 9999 FEW020 07/02 Q1021",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

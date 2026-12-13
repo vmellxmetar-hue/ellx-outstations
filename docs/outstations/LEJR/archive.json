@@ -4070,5 +4070,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-13T23:00:00+00:00",
+    "metar": "METAR LEJR 132300Z AUTO 04002KT 6000 NCD 06/05 Q1028",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-13T23:30:00+00:00",
+    "metar": "METAR LEJR 132330Z AUTO 00000KT 7000 NCD 06/05 Q1028",
+    "temperature_c": 6,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1028
   }
 ]

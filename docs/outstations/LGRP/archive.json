@@ -3998,5 +3998,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-13T22:50:00+00:00",
+    "metar": "METAR LGRP 132250Z 30015KT 9999 FEW018 12/06 Q1016 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-13T23:20:00+00:00",
+    "metar": "METAR LGRP 132320Z 29014KT 9999 FEW018 12/06 Q1016 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

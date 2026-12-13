@@ -4470,5 +4470,21 @@
     "wind_kt": 13,
     "visibility": 4.35,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-13T23:00:00+00:00",
+    "metar": "METAR EPKK 132300Z 26014KT 8000 -RASN FEW007 BKN020 02/01 Q1006",
+    "temperature_c": 2,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-13T23:30:00+00:00",
+    "metar": "METAR EPKK 132330Z 28010KT 9999 -RASN SCT010 BKN020 03/01 Q1006",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
