@@ -4318,5 +4318,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-13T13:50:00+00:00",
+    "metar": "METAR LOWW 131350Z 20005KT 160V250 9999 -RA FEW032 BKN036 05/M01 Q1011 BECMG FM1430 27013KT",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
