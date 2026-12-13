@@ -4078,5 +4078,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-13T15:00:00+00:00",
+    "metar": "METAR LEBB 131500Z 29003KT 250V020 CAVOK 17/12 Q1027 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

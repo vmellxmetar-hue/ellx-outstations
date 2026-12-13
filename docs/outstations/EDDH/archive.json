@@ -4334,5 +4334,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-13T14:50:00+00:00",
+    "metar": "METAR EDDH 131450Z AUTO 04005KT 350V070 9999 2900 BR BKN004 02/01 Q1005 TEMPO 3500 DZ BKN005",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

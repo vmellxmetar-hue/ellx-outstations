@@ -3934,5 +3934,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T14:50:00+00:00",
+    "metar": "METAR LIRF 131450Z AUTO 13009KT 9999 SCT038/// BKN067/// 14/08 Q1020",
+    "temperature_c": 14,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

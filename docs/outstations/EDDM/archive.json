@@ -4598,5 +4598,13 @@
     "wind_kt": 21,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-13T14:50:00+00:00",
+    "metar": "METAR EDDM 131450Z AUTO 26018KT 9999 BKN019 OVC033 06/03 Q1013 TEMPO 4000 RADZ OVC010",
+    "temperature_c": 6,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
