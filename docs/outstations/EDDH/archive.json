@@ -4262,5 +4262,13 @@
     "wind_kt": 5,
     "visibility": 2.67,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-13T10:20:00+00:00",
+    "metar": "METAR EDDH 131020Z AUTO 15004KT 3600 -SHRA BR OVC002 SCT///TCU 01/01 Q1002 RESHRA TEMPO 6000 RADZ",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 2.24,
+    "qnh_hpa": 1002
   }
 ]

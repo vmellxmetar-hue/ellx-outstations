@@ -4526,5 +4526,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-13T10:20:00+00:00",
+    "metar": "METAR EDDM 131020Z AUTO 26015KT 9999 -SHRA OVC028 FEW///TCU 05/01 Q1014 RESHRA TEMPO 26020G35KT SHRA",
+    "temperature_c": 5,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
