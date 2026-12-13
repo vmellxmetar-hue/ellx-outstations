@@ -4006,5 +4006,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-13T19:50:00+00:00",
+    "metar": "METAR LIML 131950Z 21003KT CAVOK 03/01 Q1017 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

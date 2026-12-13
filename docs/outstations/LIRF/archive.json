@@ -4014,5 +4014,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-13T19:50:00+00:00",
+    "metar": "METAR LIRF 131950Z AUTO 05005KT 350V130 9999 -RA OVC018/// 11/09 Q1019 RERA",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

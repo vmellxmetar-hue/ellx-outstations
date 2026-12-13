@@ -4022,5 +4022,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-13T20:00:00+00:00",
+    "metar": "METAR GCLP 132000Z 32006KT 270V350 CAVOK 18/14 Q1025 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

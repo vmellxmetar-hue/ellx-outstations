@@ -4678,5 +4678,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-13T19:50:00+00:00",
+    "metar": "METAR EDDM 131950Z AUTO 27014KT 9999 SHRA SCT015 BKN020 BKN032 BKN///TCU 06/04 Q1016 BECMG NSW",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
