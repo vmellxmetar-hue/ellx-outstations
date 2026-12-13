@@ -4374,5 +4374,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-13T07:30:00+00:00",
+    "metar": "METAR OMDW 130730Z 02009KT CAVOK 24/12 Q1020 BECMG 32012KT",
+    "temperature_c": 24,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

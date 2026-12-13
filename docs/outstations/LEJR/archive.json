@@ -3822,5 +3822,13 @@
     "wind_kt": 3,
     "visibility": 0.75,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-13T07:30:00+00:00",
+    "metar": "METAR LEJR 130730Z 01002KT 0500 R20/0750D FG NSC 03/02 Q1027",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.31,
+    "qnh_hpa": 1027
   }
 ]
