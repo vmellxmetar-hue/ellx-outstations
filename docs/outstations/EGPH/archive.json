@@ -3942,5 +3942,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-13T15:20:00+00:00",
+    "metar": "METAR EGPH 131520Z 24008KT 9999 8000W FEW022 BKN033 08/07 Q1012",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

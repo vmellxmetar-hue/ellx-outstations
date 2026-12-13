@@ -3950,5 +3950,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-13T15:30:00+00:00",
+    "metar": "METAR LFBD 131530Z AUTO 27006KT 9999 FEW013 SCT020 BKN029 13/12 Q1026 TEMPO 4000 -SHRA BKN010 BKN020TCU",
+    "temperature_c": 13,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
