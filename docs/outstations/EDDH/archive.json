@@ -4766,5 +4766,13 @@
     "wind_kt": 4,
     "visibility": 3.11,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-14T17:50:00+00:00",
+    "metar": "METAR EDDH 141750Z AUTO 15006KT 4700 -RA BR SCT002 BKN008 OVC017 05/05 Q1017 TEMPO 2500 DZRA OVC003",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": 2.92,
+    "qnh_hpa": 1017
   }
 ]
