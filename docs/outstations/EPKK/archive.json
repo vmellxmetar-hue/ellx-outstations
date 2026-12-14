@@ -4790,5 +4790,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-14T19:00:00+00:00",
+    "metar": "METAR EPKK 141900Z 28007KT 9999 SCT025 OVC035 M02/M07 Q1022",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-14T19:30:00+00:00",
+    "metar": "METAR EPKK 141930Z 28007KT 9999 FEW025 OVC034 M02/M07 Q1022",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

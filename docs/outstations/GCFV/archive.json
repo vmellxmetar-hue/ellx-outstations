@@ -4382,5 +4382,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T19:00:00+00:00",
+    "metar": "METAR GCFV 141900Z 04008KT 9999 FEW025 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T19:30:00+00:00",
+    "metar": "METAR GCFV 141930Z 04010KT 9999 FEW025 19/14 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

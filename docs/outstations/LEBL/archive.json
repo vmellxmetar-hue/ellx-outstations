@@ -4414,5 +4414,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-14T19:00:00+00:00",
+    "metar": "METAR LEBL 141900Z 32008KT 270V360 CAVOK 11/05 Q1027 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-14T19:30:00+00:00",
+    "metar": "METAR LEBL 141930Z 32010KT 280V350 CAVOK 11/05 Q1027 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

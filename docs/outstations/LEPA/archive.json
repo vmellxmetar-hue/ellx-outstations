@@ -4382,5 +4382,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-14T19:00:00+00:00",
+    "metar": "METAR LEPA 141900Z 00000KT CAVOK 09/05 Q1027 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-14T19:30:00+00:00",
+    "metar": "METAR LEPA 141930Z 00000KT CAVOK 07/05 Q1028 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
