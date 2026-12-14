@@ -4974,5 +4974,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-14T14:20:00+00:00",
+    "metar": "METAR EDDM 141420Z AUTO 27012KT 9999 -RA SCT032 06/03 Q1024 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
