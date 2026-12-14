@@ -4734,5 +4734,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T15:20:00+00:00",
+    "metar": "METAR EKCH 141520Z AUTO 17003KT 9999 FEW130/// 00/M03 Q1019 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
