@@ -4398,5 +4398,21 @@
     "wind_kt": 11,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR DTMB 142200Z 30010KT 8000 FEW020 15/09 Q1024",
+    "temperature_c": 15,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T22:30:00+00:00",
+    "metar": "METAR DTMB 142230Z 30008KT 8000 FEW020 15/09 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

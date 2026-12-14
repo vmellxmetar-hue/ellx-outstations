@@ -4862,5 +4862,21 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR LROP 142200Z 11003KT 5000 BR NSC 00/00 Q1017 TEMPO 3000 BR",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-14T22:30:00+00:00",
+    "metar": "METAR LROP 142230Z 08007KT 3500 BR SCT005 00/00 Q1018 TEMPO 1500 BR",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 2.17,
+    "qnh_hpa": 1018
   }
 ]

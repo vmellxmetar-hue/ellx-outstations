@@ -4422,5 +4422,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR LIML 142150Z 06005KT CAVOK 04/02 Q1024 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR LIML 142220Z VRB01KT CAVOK 03/01 Q1024 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

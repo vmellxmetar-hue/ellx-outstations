@@ -5078,5 +5078,21 @@
     "wind_kt": 4,
     "visibility": 3.73,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR EDDB 142150Z AUTO 15004KT 5000 -RA BR OVC003 01/00 Q1021 TEMPO 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR EDDB 142220Z AUTO 14004KT 5000 -RA BR OVC003 01/00 Q1021 TEMPO 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1021
   }
 ]

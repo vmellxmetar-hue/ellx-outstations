@@ -4414,5 +4414,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR LICC 142150Z 05010KT 9999 FEW030 SCT070 15/11 Q1019",
+    "temperature_c": 15,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR LICC 142220Z 04010KT 9999 FEW030 SCT070 14/11 Q1020",
+    "temperature_c": 14,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

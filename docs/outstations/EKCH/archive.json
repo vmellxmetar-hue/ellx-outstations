@@ -4838,5 +4838,21 @@
     "wind_kt": 12,
     "visibility": 4.97,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR EKCH 142150Z 16012KT 9000 -RASN BKN008 OVC024 01/00 Q1019 TEMPO 4000",
+    "temperature_c": 1,
+    "wind_kt": 12,
+    "visibility": 5.59,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR EKCH 142220Z 16013KT 8000 -RASN BKN006 01/00 Q1019 TEMPO 4000",
+    "temperature_c": 1,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]

@@ -5094,5 +5094,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR EDDM 142150Z AUTO 26008KT 9999 -RADZ FEW031 SCT040 BKN047 06/03 Q1026 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR EDDM 142220Z AUTO 26011KT 9999 FEW034 BKN049 06/03 Q1026 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

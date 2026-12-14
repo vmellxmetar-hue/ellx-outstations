@@ -2118,5 +2118,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-14T21:00:00+00:00",
+    "metar": "METAR HEMA 142100Z 27009KT CAVOK 16/08 Q1018 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR HEMA 142200Z 29008KT CAVOK 15/08 Q1017 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

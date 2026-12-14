@@ -4470,5 +4470,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR LEMG 142200Z 31004KT 9999 FEW010 08/06 Q1028 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-14T22:30:00+00:00",
+    "metar": "METAR LEMG 142230Z 30005KT CAVOK 08/06 Q1029 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

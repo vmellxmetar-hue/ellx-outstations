@@ -4438,5 +4438,21 @@
     "wind_kt": 0,
     "visibility": 0.75,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR LFBD 142200Z AUTO 15002KT 0450 0350NE R23/0400D R05/0450N R29/0400D FG FEW002 10/09 Q1030 BECMG 4000 BR OVC002",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 0.28,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-14T22:30:00+00:00",
+    "metar": "METAR LFBD 142230Z AUTO 15001KT 0450 0300NE R23/0400D R05/0650D R29/0450D FG VV/// 09/09 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": 0.28,
+    "qnh_hpa": 1030
   }
 ]

@@ -4438,5 +4438,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR GCLP 142200Z 28005KT 250V350 9999 FEW025 19/14 Q1025 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-14T22:30:00+00:00",
+    "metar": "METAR GCLP 142230Z 30005KT 260V340 9999 FEW030 18/14 Q1025 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

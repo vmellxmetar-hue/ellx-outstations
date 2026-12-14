@@ -4342,5 +4342,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR LIEE 142150Z 02004KT CAVOK 09/08 Q1024",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR LIEE 142220Z 35005KT CAVOK 09/07 Q1025",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

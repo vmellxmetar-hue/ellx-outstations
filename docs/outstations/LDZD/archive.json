@@ -4446,5 +4446,21 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-14T22:00:00+00:00",
+    "metar": "METAR LDZD 142200Z AUTO 16001KT 5000 BR NCD 02/02 Q1024",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T22:30:00+00:00",
+    "metar": "METAR LDZD 142230Z AUTO 13002KT 3900 BR NCD 02/02 Q1024",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 2.42,
+    "qnh_hpa": 1024
   }
 ]

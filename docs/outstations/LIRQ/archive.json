@@ -4406,5 +4406,21 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T21:50:00+00:00",
+    "metar": "METAR LIRQ 142150Z VRB02KT 8000 NSC 02/02 Q1024",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T22:20:00+00:00",
+    "metar": "METAR LIRQ 142220Z VRB01KT 7000 NSC 02/02 Q1024",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1024
   }
 ]
