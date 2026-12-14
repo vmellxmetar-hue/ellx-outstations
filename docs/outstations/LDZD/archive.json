@@ -4270,5 +4270,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T11:00:00+00:00",
+    "metar": "METAR LDZD 141100Z 12003KT 080V180 9999 SCT040 12/06 Q1020 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
