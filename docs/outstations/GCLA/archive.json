@@ -4174,5 +4174,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T05:00:00+00:00",
+    "metar": "METAR GCLA 140500Z AUTO 29005KT 9999 FEW028 OVC050 19/15 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
