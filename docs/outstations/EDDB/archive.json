@@ -5046,5 +5046,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-14T19:50:00+00:00",
+    "metar": "METAR EDDB 141950Z AUTO 14005KT 120V180 5000 -RA BR OVC003 01/00 Q1021 TEMPO 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1021
   }
 ]
