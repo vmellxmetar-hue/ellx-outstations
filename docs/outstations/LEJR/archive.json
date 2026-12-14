@@ -4086,5 +4086,13 @@
     "wind_kt": 0,
     "visibility": 4.35,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-14T00:00:00+00:00",
+    "metar": "METAR LEJR 140000Z AUTO 02001KT 8000 NCD 06/05 Q1028",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

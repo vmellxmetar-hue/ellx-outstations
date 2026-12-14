@@ -4070,5 +4070,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T00:00:00+00:00",
+    "metar": "METAR DTTJ 140000Z 26013KT CAVOK 17/08 Q1024 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

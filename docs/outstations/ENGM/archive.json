@@ -4462,5 +4462,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-13T23:50:00+00:00",
+    "metar": "METAR ENGM 132350Z 00000KT 6000 -SN FEW043 M11/M13 Q1013",
+    "temperature_c": -11,
+    "wind_kt": 0,
+    "visibility": 3.73,
+    "qnh_hpa": 1013
   }
 ]
