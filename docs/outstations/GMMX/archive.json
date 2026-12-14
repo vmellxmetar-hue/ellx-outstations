@@ -4262,5 +4262,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T11:30:00+00:00",
+    "metar": "METAR GMMX 141130Z VRB03KT 8000 NSC 17/06 Q1026 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

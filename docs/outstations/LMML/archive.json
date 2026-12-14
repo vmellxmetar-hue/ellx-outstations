@@ -4262,5 +4262,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T11:15:00+00:00",
+    "metar": "METAR LMML 141115Z 27006KT 230V310 9999 FEW030 16/11 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
