@@ -4166,5 +4166,13 @@
     "wind_kt": 2,
     "visibility": 0.28,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-14T05:20:00+00:00",
+    "metar": "METAR LSGG 140520Z AUTO VRB02KT 0650 R04/0900U R22/0800N FG VV001 02/01 Q1026 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.4,
+    "qnh_hpa": 1026
   }
 ]
