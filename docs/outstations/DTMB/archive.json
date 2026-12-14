@@ -4078,5 +4078,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T02:00:00+00:00",
+    "metar": "METAR DTMB 140200Z 28006KT 9999 FEW033 09/// Q1024",
+    "temperature_c": null,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
