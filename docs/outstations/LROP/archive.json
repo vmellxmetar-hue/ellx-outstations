@@ -4734,5 +4734,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-14T14:00:00+00:00",
+    "metar": "METAR LROP 141400Z 24007KT CAVOK 05/01 Q1015 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

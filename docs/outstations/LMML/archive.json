@@ -4302,5 +4302,13 @@
     "wind_kt": 11,
     "visibility": 4.97,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-14T13:45:00+00:00",
+    "metar": "METAR LMML 141345Z 29014G26KT 260V330 9000 -SHRA FEW010 BKN029TCU 15/13 Q1018 RESHRA",
+    "temperature_c": 15,
+    "wind_kt": 14,
+    "visibility": 5.59,
+    "qnh_hpa": 1018
   }
 ]

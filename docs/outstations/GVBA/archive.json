@@ -1158,5 +1158,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T14:00:00+00:00",
+    "metar": "METAR GVBA 141400Z 14006KT 110V190 9999 BKN014 28/19 Q1015 NOSIG",
+    "temperature_c": 28,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
