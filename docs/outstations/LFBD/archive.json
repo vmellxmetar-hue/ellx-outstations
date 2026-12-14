@@ -4342,5 +4342,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-14T16:00:00+00:00",
+    "metar": "METAR LFBD 141600Z AUTO 09004KT 9999 FEW012 SCT019 OVC032 14/11 Q1029",
+    "temperature_c": 14,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
