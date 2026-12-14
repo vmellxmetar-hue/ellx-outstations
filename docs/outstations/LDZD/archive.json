@@ -4294,5 +4294,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T12:30:00+00:00",
+    "metar": "METAR LDZD 141230Z 19003KT 170V230 9999 FEW065 12/05 Q1019 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
