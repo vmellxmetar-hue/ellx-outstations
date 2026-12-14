@@ -4462,5 +4462,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T23:00:00+00:00",
+    "metar": "METAR GCLA 142300Z 28008KT CAVOK 18/12 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
