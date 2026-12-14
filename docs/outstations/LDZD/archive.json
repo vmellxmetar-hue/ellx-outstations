@@ -4470,5 +4470,13 @@
     "wind_kt": 2,
     "visibility": 0.68,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T23:30:00+00:00",
+    "metar": "METAR LDZD 142330Z AUTO VRB01KT 1200 R13/1400 R04/P2000 BR BCFG SCT000/// 02/02 Q1024",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 0.75,
+    "qnh_hpa": 1024
   }
 ]
