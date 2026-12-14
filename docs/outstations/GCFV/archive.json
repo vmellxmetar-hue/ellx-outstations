@@ -4142,5 +4142,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-14T04:00:00+00:00",
+    "metar": "METAR GCFV 140400Z AUTO 06008KT 9999 FEW029 19/12 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

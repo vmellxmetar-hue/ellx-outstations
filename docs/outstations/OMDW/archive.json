@@ -4694,5 +4694,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-14T04:00:00+00:00",
+    "metar": "METAR OMDW 140400Z 16004KT 7000 NSC 16/12 Q1018 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1018
   }
 ]
