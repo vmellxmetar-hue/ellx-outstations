@@ -4342,5 +4342,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-14T16:20:00+00:00",
+    "metar": "METAR LIBP 141620Z AUTO VRB01KT 9999 SCT140/// BKN170/// 10/08 Q1021",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

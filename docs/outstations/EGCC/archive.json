@@ -4342,5 +4342,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-14T16:20:00+00:00",
+    "metar": "METAR EGCC 141620Z COR AUTO 20006KT 160V230 9999 OVC023 12/10 Q1015 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

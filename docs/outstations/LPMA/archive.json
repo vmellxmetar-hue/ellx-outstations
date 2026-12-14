@@ -4342,5 +4342,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T16:30:00+00:00",
+    "metar": "METAR LPMA 141630Z 16007KT 110V210 9999 VCSH SCT015 FEW018CB 19/16 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
