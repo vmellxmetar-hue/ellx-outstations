@@ -4158,5 +4158,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-14T04:30:00+00:00",
+    "metar": "METAR LFBD 140430Z AUTO 20003KT CAVOK 11/10 Q1028 TEMPO 0500 FG VV///",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

@@ -4294,5 +4294,21 @@
     "wind_kt": 3,
     "visibility": 0.37,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-14T04:16:00+00:00",
+    "metar": "SPECI LEBB 140416Z 11003KT 080V160 2000 BR SCT001 07/07 Q1029 TEMPO 0350 FG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-14T04:30:00+00:00",
+    "metar": "METAR LEBB 140430Z VRB02KT 0600 R30/1200U R12/0750D FG BKN001 07/07 Q1029 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 0.37,
+    "qnh_hpa": 1029
   }
 ]
