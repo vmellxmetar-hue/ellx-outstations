@@ -5030,5 +5030,13 @@
     "wind_kt": 5,
     "visibility": 1.74,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T18:20:00+00:00",
+    "metar": "METAR EFRO 141820Z AUTO 05005KT 1000 0700 R21/1300N BR VV003 M12/M13 Q1016",
+    "temperature_c": -12,
+    "wind_kt": 5,
+    "visibility": 0.62,
+    "qnh_hpa": 1016
   }
 ]
