@@ -4758,5 +4758,21 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-14T20:20:00+00:00",
+    "metar": "METAR LIPE 142020Z VRB01KT 7000 NSC 01/00 Q1024",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T20:50:00+00:00",
+    "metar": "METAR LIPE 142050Z VRB02KT CAVOK 01/M00 Q1024",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

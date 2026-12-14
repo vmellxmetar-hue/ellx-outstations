@@ -4406,5 +4406,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T20:15:00+00:00",
+    "metar": "METAR LMML 142015Z 29010KT 9999 FEW028TCU 14/11 Q1019 TEMPO 8000 SHRA",
+    "temperature_c": 14,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T20:45:00+00:00",
+    "metar": "METAR LMML 142045Z 30011KT 9999 FEW025TCU 14/11 Q1019 TEMPO 9000 SHRA",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

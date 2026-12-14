@@ -4414,5 +4414,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-14T20:30:00+00:00",
+    "metar": "METAR LPFR 142030Z 02007KT CAVOK 12/09 Q1027",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-14T21:00:00+00:00",
+    "metar": "METAR LPFR 142100Z 36004KT 270V020 CAVOK 11/08 Q1027",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

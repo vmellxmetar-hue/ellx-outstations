@@ -4798,5 +4798,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T20:20:00+00:00",
+    "metar": "METAR ESSA 142020Z 30004KT 7000 OVC005 M04/M04 Q1016 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T20:50:00+00:00",
+    "metar": "METAR ESSA 142050Z 29005KT 9999 OVC005 M04/M05 Q1017 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

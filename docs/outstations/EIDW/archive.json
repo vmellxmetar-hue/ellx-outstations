@@ -4414,5 +4414,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-14T20:30:00+00:00",
+    "metar": "METAR EIDW 142030Z 24006KT 210V280 9999 FEW015 SCT044 11/09 Q1014 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-14T21:00:00+00:00",
+    "metar": "METAR EIDW 142100Z 24005KT 200V280 9999 FEW018 11/09 Q1014 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

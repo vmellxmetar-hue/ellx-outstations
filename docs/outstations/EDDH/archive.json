@@ -4806,5 +4806,21 @@
     "wind_kt": 5,
     "visibility": 2.67,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-14T20:20:00+00:00",
+    "metar": "METAR EDDH 142020Z AUTO 16005KT 6000 -RA BKN006 07/06 Q1017 RERA TEMPO 4500 OVC004",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-14T20:50:00+00:00",
+    "metar": "METAR EDDH 142050Z AUTO 17005KT 6000 -RA OVC005 07/07 Q1017 TEMPO 4500 OVC004",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
   }
 ]
