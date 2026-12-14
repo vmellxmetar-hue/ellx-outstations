@@ -4806,5 +4806,13 @@
     "wind_kt": 0,
     "visibility": 2.17,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-14T21:20:00+00:00",
+    "metar": "METAR ENGM 142120Z VRB01KT 2700 -SN SCT010 BKN013 M07/M08 Q1013 TEMPO 4000 BKN008",
+    "temperature_c": -7,
+    "wind_kt": 1,
+    "visibility": 1.68,
+    "qnh_hpa": 1013
   }
 ]
