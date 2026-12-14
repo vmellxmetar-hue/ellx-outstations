@@ -4246,5 +4246,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-14T01:30:00+00:00",
+    "metar": "METAR LEBB 140130Z AUTO 11003KT 080V140 4500 BR FEW001 08/08 Q1029",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 2.8,
+    "qnh_hpa": 1029
   }
 ]

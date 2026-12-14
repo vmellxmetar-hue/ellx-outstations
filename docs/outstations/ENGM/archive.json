@@ -4486,5 +4486,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-14T01:20:00+00:00",
+    "metar": "METAR ENGM 140120Z VRB01KT 9999 -SN NSC M10/M12 Q1014",
+    "temperature_c": -10,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

@@ -4502,5 +4502,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T01:20:00+00:00",
+    "metar": "METAR EDDH 140120Z AUTO 22001KT CAVOK 01/00 Q1016 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
