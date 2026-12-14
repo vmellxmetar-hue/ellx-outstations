@@ -4854,5 +4854,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-14T06:50:00+00:00",
+    "metar": "METAR EDDM 140650Z AUTO 27009KT 9999 SCT046 05/02 Q1021 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

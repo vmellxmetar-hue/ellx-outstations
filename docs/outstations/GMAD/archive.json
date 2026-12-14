@@ -4200,11 +4200,27 @@
     "qnh_hpa": 1024
   },
   {
+    "utc": "2026-12-14T06:00:00+00:00",
+    "metar": "METAR GMAD 140600Z COR 06005KT CAVOK 08/07 Q1024 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
     "utc": "2026-12-14T06:30:00+00:00",
     "metar": "METAR GMAD 140630Z 07004KT CAVOK 07/07 Q1024",
     "temperature_c": 7,
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-14T07:00:00+00:00",
+    "metar": "METAR GMAD 140700Z 10004KT CAVOK 07/07 Q1025",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

@@ -4166,5 +4166,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T06:50:00+00:00",
+    "metar": "METAR LIRQ 140650Z 33002KT 9999 R05/0900N MIFG NSC 00/00 Q1020",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

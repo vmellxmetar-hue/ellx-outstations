@@ -4190,5 +4190,13 @@
     "wind_kt": 1,
     "visibility": 0.22,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T06:50:00+00:00",
+    "metar": "METAR LSGG 140650Z AUTO 28002KT 0300 R04/0550U R22/0400N FG VV001 02/02 Q1026 BECMG 1000 PRFG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.19,
+    "qnh_hpa": 1026
   }
 ]
