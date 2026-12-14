@@ -4278,5 +4278,13 @@
     "wind_kt": 4,
     "visibility": 0.19,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-14T03:30:00+00:00",
+    "metar": "METAR LEBB 140330Z AUTO 07003KT 1200 1000NW R30/1700U R12/1500U BR VV001 08/08 Q1030",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 0.75,
+    "qnh_hpa": 1030
   }
 ]

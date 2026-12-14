@@ -4150,5 +4150,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T03:30:00+00:00",
+    "metar": "METAR LDZD 140330Z AUTO 08003KT 9999 -RA OVC041/// 07/05 Q1019 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
