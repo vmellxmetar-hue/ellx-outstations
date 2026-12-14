@@ -4502,5 +4502,13 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-14T02:20:00+00:00",
+    "metar": "METAR ENGM 140220Z 22002KT 8000 -SN SCT039 M10/M12 Q1014",
+    "temperature_c": -10,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1014
   }
 ]

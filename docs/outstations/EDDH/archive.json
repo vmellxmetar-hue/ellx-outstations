@@ -4518,5 +4518,13 @@
     "wind_kt": 2,
     "visibility": 5.59,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T02:20:00+00:00",
+    "metar": "METAR EDDH 140220Z AUTO 23002KT 9999 FEW011 01/00 Q1017 BECMG BKN012",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
