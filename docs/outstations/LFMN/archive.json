@@ -4302,5 +4302,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T13:00:00+00:00",
+    "metar": "METAR LFMN 141300Z 23005KT 210V270 CAVOK 15/09 Q1019 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T13:30:00+00:00",
+    "metar": "METAR LFMN 141330Z 21006KT CAVOK 15/09 Q1019 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

@@ -4198,5 +4198,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T12:50:00+00:00",
+    "metar": "METAR LIEE 141250Z 34015KT 9999 SCT040 17/08 Q1020",
+    "temperature_c": 17,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-14T13:20:00+00:00",
+    "metar": "METAR LIEE 141320Z 34016KT 9999 SCT045 17/08 Q1020",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

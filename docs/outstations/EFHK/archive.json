@@ -4686,5 +4686,21 @@
     "wind_kt": 9,
     "visibility": 1.86,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-14T12:50:00+00:00",
+    "metar": "METAR EFHK 141250Z 01008KT 2800 -SN VV020 M08/M09 Q1011 TEMPO 5000",
+    "temperature_c": -8,
+    "wind_kt": 8,
+    "visibility": 1.74,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-14T13:20:00+00:00",
+    "metar": "METAR EFHK 141320Z 01009KT 2500 -SN VV016 M08/M09 Q1011 BECMG 3000",
+    "temperature_c": -8,
+    "wind_kt": 9,
+    "visibility": 1.55,
+    "qnh_hpa": 1011
   }
 ]

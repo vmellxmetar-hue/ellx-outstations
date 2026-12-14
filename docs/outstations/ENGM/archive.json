@@ -4670,5 +4670,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T12:50:00+00:00",
+    "metar": "METAR ENGM 141250Z 00000KT 9999 OVC006 M08/M09 Q1016 TEMPO 4000 -SN",
+    "temperature_c": -8,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T13:20:00+00:00",
+    "metar": "METAR ENGM 141320Z VRB01KT 9999 FEW005 OVC007 M08/M09 Q1016 TEMPO 4000 -SN",
+    "temperature_c": -8,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

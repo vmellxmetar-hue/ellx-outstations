@@ -4694,5 +4694,21 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T12:50:00+00:00",
+    "metar": "METAR EKCH 141250Z AUTO 00000KT 9999 NCD 00/M04 Q1019 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T13:20:00+00:00",
+    "metar": "METAR EKCH 141320Z AUTO 20001KT 9999 NCD 00/M04 Q1020 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

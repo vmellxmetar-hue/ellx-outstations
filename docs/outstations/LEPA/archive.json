@@ -4286,5 +4286,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T13:00:00+00:00",
+    "metar": "METAR LEPA 141300Z 34009KT 300V360 9999 FEW030 17/07 Q1026 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T13:30:00+00:00",
+    "metar": "METAR LEPA 141330Z 34010KT 310V030 9999 FEW030 17/08 Q1026 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
