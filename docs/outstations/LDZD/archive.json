@@ -4198,5 +4198,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-14T06:30:00+00:00",
+    "metar": "METAR LDZD 140630Z 11004KT 9999 FEW030 BKN052 06/06 Q1019 RERA NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
