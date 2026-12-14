@@ -4206,5 +4206,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-14T08:00:00+00:00",
+    "metar": "METAR LPPT 140800Z 34002KT 9999 4000NE VCFG FEW003 06/06 Q1028 TEMPO 1200 PRFG BKN003",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

@@ -4206,5 +4206,13 @@
     "wind_kt": 2,
     "visibility": 0.28,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-14T07:50:00+00:00",
+    "metar": "METAR LSGG 140750Z 22003KT 190V270 1800 0500SW R04/0900U R22/0800U BCFG SCT001 02/01 Q1027 BECMG CAVOK",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 1.12,
+    "qnh_hpa": 1027
   }
 ]
