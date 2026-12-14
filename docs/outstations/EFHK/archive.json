@@ -4622,5 +4622,13 @@
     "wind_kt": 7,
     "visibility": 1.74,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-14T08:50:00+00:00",
+    "metar": "METAR EFHK 140850Z 01009KT 2500 -SN FEW015 BKN028 M07/M09 Q1010 BECMG 4000",
+    "temperature_c": -7,
+    "wind_kt": 9,
+    "visibility": 1.55,
+    "qnh_hpa": 1010
   }
 ]
