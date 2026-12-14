@@ -4638,5 +4638,13 @@
     "wind_kt": 9,
     "visibility": 0.87,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-14T09:50:00+00:00",
+    "metar": "METAR EFHK 140950Z 02010KT 1400 R04L/1300N R15/1500U R22L/1300U R22R/1400N SN VV010 M07/M09 Q1010 BECMG 4000",
+    "temperature_c": -7,
+    "wind_kt": 10,
+    "visibility": 0.87,
+    "qnh_hpa": 1010
   }
 ]

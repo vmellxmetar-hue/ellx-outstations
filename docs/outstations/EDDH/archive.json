@@ -4638,5 +4638,13 @@
     "wind_kt": 6,
     "visibility": 2.42,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-14T09:50:00+00:00",
+    "metar": "METAR EDDH 140950Z AUTO 14007KT 4200 -RA BR OVC003 02/01 Q1018 REDZ NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": 2.61,
+    "qnh_hpa": 1018
   }
 ]
