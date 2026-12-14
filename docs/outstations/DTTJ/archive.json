@@ -4246,5 +4246,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-14T12:00:00+00:00",
+    "metar": "METAR DTTJ 141200Z 29012KT CAVOK 18/07 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

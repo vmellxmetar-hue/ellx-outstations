@@ -4438,5 +4438,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-14T12:00:00+00:00",
+    "metar": "METAR LEBB 141200Z 08003KT 330V120 CAVOK 14/09 Q1030 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
