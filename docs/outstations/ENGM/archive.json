@@ -5014,5 +5014,13 @@
     "wind_kt": 4,
     "visibility": 0.28,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T10:50:00+00:00",
+    "metar": "METAR ENGM 151050Z 17003KT 130V200 3500 0900E R19R/P2000N R01R/P2000N R19L/1200U R01L/P2000N PRFG FEW002 OVC005 M00/M01 Q1007 TEMPO 6000 NSW",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 2.17,
+    "qnh_hpa": 1007
   }
 ]
