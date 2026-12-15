@@ -4910,5 +4910,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T17:30:00+00:00",
+    "metar": "METAR LEBB 151730Z 11003KT 080V140 CAVOK 09/07 Q1027 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T18:00:00+00:00",
+    "metar": "METAR LEBB 151800Z 10003KT 070V140 CAVOK 11/07 Q1027 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

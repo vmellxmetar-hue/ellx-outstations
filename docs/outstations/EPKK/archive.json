@@ -5150,5 +5150,21 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T17:30:00+00:00",
+    "metar": "METAR EPKK 151730Z 24003KT 5000 BR FEW008 OVC013 01/M02 Q1026",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T18:00:00+00:00",
+    "metar": "METAR EPKK 151800Z 24003KT 5000 BR OVC012 01/M01 Q1026",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
   }
 ]

@@ -4758,5 +4758,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T17:30:00+00:00",
+    "metar": "METAR GCLA 151730Z 36006KT 330V030 9999 FEW018 21/17 Q1024",
+    "temperature_c": 21,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T18:00:00+00:00",
+    "metar": "METAR GCLA 151800Z 36006KT 330V030 9999 FEW020 21/17 Q1024",
+    "temperature_c": 21,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
