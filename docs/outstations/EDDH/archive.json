@@ -4910,5 +4910,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-15T02:50:00+00:00",
+    "metar": "METAR EDDH 150250Z AUTO 26007KT 230V290 9000 -DZ OVC006 10/09 Q1018 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 5.59,
+    "qnh_hpa": 1018
   }
 ]
