@@ -4454,5 +4454,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T00:50:00+00:00",
+    "metar": "METAR LIRQ 150050Z VRB01KT 7000 R05/1300U NSC 01/01 Q1025",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1025
   }
 ]
