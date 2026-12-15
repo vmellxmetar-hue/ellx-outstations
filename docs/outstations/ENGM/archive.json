@@ -5038,5 +5038,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-15T12:20:00+00:00",
+    "metar": "METAR ENGM 151220Z VRB02KT 2000 0900SW PRFG BKN002 M01/M01 Q1007 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1007
   }
 ]
