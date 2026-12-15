@@ -4830,5 +4830,13 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T22:50:00+00:00",
+    "metar": "METAR LSGG 152250Z AUTO 25001KT 4700 1400 R04/P2000N R22/P2000N BR NCD 01/M00 Q1029 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 2.92,
+    "qnh_hpa": 1029
   }
 ]

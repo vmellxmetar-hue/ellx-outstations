@@ -5478,5 +5478,13 @@
     "wind_kt": 10,
     "visibility": 2.42,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T22:50:00+00:00",
+    "metar": "METAR EDDB 152250Z AUTO 25010KT 4800 BR BKN006 BKN010 10/09 Q1024 REDZ TEMPO 5000 NSW BKN004",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": 2.98,
+    "qnh_hpa": 1024
   }
 ]
