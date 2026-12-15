@@ -5022,5 +5022,13 @@
     "wind_kt": 11,
     "visibility": 2.49,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T09:20:00+00:00",
+    "metar": "METAR EKCH 150920Z 21008KT 1500 -DZ BR OVC002 05/05 Q1016 TEMPO 1200",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": 0.93,
+    "qnh_hpa": 1016
   }
 ]

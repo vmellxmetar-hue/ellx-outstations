@@ -5262,5 +5262,13 @@
     "wind_kt": 6,
     "visibility": 1.55,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-15T09:20:00+00:00",
+    "metar": "METAR EDDB 150920Z AUTO 24009KT 1500 1300 R24R/1800N R24L/P2000N -RADZ BR BKN004 08/08 Q1022 TEMPO 1400 BKN005",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": 0.93,
+    "qnh_hpa": 1022
   }
 ]
