@@ -4694,5 +4694,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T14:00:00+00:00",
+    "metar": "METAR LFBD 151400Z AUTO 12007KT CAVOK 14/08 Q1028 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
