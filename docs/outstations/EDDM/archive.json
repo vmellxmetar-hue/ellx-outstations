@@ -5166,5 +5166,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T02:20:00+00:00",
+    "metar": "METAR EDDM 150220Z AUTO 25014KT 9999 -RADZ SCT025 BKN031 BKN038 05/04 Q1027 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

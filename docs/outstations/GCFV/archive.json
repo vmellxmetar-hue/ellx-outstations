@@ -4502,5 +4502,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T02:30:00+00:00",
+    "metar": "METAR GCFV 150230Z AUTO 07008KT CAVOK 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

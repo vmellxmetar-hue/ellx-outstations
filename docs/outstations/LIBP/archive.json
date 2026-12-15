@@ -4502,5 +4502,13 @@
     "wind_kt": 5,
     "visibility": 3.11,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T02:20:00+00:00",
+    "metar": "METAR LIBP 150220Z AUTO 21006KT 4300 BR NCD 01/01 Q1026",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": 2.67,
+    "qnh_hpa": 1026
   }
 ]
