@@ -4998,5 +4998,13 @@
     "wind_kt": 8,
     "visibility": 5.59,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-15T08:20:00+00:00",
+    "metar": "METAR EDDH 150820Z AUTO 25008KT 220V290 9999 OVC004 10/10 Q1020 TEMPO 5000 -RADZ OVC005",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

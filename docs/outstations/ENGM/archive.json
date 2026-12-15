@@ -4974,5 +4974,13 @@
     "wind_kt": 3,
     "visibility": 1.74,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T08:20:00+00:00",
+    "metar": "METAR ENGM 150820Z VRB01KT 1200 0900E R19R/P2000N R01R/1400N R19L/1200D R01L/1700D PRFG VV003 M02/M03 Q1007 TEMPO 2000 -FZDZ",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 0.75,
+    "qnh_hpa": 1007
   }
 ]
