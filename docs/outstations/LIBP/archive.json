@@ -4462,5 +4462,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-14T23:50:00+00:00",
+    "metar": "METAR LIBP 142350Z AUTO 24003KT 3400 BR NCD 03/03 Q1025",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 2.11,
+    "qnh_hpa": 1025
   }
 ]

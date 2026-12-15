@@ -4478,5 +4478,13 @@
     "wind_kt": 1,
     "visibility": 0.75,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T00:00:00+00:00",
+    "metar": "METAR LDZD 150000Z AUTO 17003KT 0350 R13/0800 R04/1600 FG BKN000/// 01/01 Q1024",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 0.22,
+    "qnh_hpa": 1024
   }
 ]

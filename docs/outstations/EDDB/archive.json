@@ -5110,5 +5110,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-14T23:50:00+00:00",
+    "metar": "METAR EDDB 142350Z COR AUTO 13003KT 4500 -RA BR OVC002 01/01 Q1020 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 2.8,
+    "qnh_hpa": 1020
   }
 ]

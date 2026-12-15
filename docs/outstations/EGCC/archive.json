@@ -4462,5 +4462,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-14T23:50:00+00:00",
+    "metar": "METAR EGCC 142350Z COR AUTO 20006KT 9999 -RA OVC017 13/12 Q1017 TEMPO RA",
+    "temperature_c": 13,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
