@@ -4782,5 +4782,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T19:00:00+00:00",
+    "metar": "METAR LDZD 151900Z 10003KT CAVOK 02/02 Q1030 BECMG 3000 BR MIFG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
