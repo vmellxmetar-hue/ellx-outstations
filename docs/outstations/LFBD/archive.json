@@ -4614,5 +4614,13 @@
     "wind_kt": 3,
     "visibility": 1.06,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T09:00:00+00:00",
+    "metar": "METAR LFBD 150900Z AUTO 15003KT 130V190 9999 VV/// 07/07 Q1031 BECMG SCT010",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
