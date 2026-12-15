@@ -5238,5 +5238,13 @@
     "wind_kt": 8,
     "visibility": 2.36,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-15T07:50:00+00:00",
+    "metar": "METAR EDDB 150750Z AUTO 24007KT 3300 BR OVC005 07/07 Q1021 TEMPO 1200 RADZ BR OVC004",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 2.05,
+    "qnh_hpa": 1021
   }
 ]

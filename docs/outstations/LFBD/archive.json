@@ -4598,5 +4598,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T08:00:00+00:00",
+    "metar": "METAR LFBD 150800Z AUTO 12003KT 040V150 0600 0450S R23/1400U R05/0600N R29/0800N FG VV/// 06/06 Q1030 TEMPO VV///",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.37,
+    "qnh_hpa": 1030
   }
 ]
