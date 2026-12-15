@@ -5142,5 +5142,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-15T01:50:00+00:00",
+    "metar": "METAR EDDB 150150Z AUTO 12002KT 4200 -RA BR SCT002 BKN006 OVC010 01/01 Q1020 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 2.61,
+    "qnh_hpa": 1020
   }
 ]

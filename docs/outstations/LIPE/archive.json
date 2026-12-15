@@ -4846,5 +4846,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T01:50:00+00:00",
+    "metar": "METAR LIPE 150150Z AUTO 25004KT 8000 BKN110/// 00/M01 Q1026",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

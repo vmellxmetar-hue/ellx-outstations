@@ -4494,5 +4494,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T02:00:00+00:00",
+    "metar": "METAR LPPS 150200Z 15004KT 090V190 9999 VCSH BKN011 17/16 Q1024",
+    "temperature_c": 17,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
