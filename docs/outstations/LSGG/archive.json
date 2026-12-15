@@ -4566,5 +4566,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR LSGG 150620Z AUTO VRB02KT 9999 NCD 03/02 Q1030 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR LSGG 150650Z AUTO 26003KT CAVOK 02/02 Q1030 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

@@ -4974,5 +4974,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-15T06:30:00+00:00",
+    "metar": "METAR LKPR 150630Z 24014KT 9999 BKN027 OVC036 06/05 Q1023 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-15T07:00:00+00:00",
+    "metar": "METAR LKPR 150700Z 23014KT 9999 FEW015 OVC026 06/05 Q1024 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

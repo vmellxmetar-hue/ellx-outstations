@@ -4734,5 +4734,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T06:30:00+00:00",
+    "metar": "METAR LEBB 150630Z 09003KT 050V150 CAVOK 06/04 Q1029 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T07:00:00+00:00",
+    "metar": "METAR LEBB 150700Z 10004KT 080V140 CAVOK 05/04 Q1029 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

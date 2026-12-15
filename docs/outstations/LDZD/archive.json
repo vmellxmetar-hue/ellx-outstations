@@ -4582,5 +4582,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:30:00+00:00",
+    "metar": "METAR LDZD 150630Z AUTO VRB01KT CAVOK 00/M00 Q1027 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T07:00:00+00:00",
+    "metar": "METAR LDZD 150700Z AUTO VRB01KT CAVOK 00/00 Q1027 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

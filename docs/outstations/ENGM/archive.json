@@ -4942,5 +4942,21 @@
     "wind_kt": 2,
     "visibility": 2.42,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR ENGM 150620Z VRB02KT 3200 -FZDZ BR BKN002 M02/M03 Q1008 TEMPO 2000",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 1.99,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR ENGM 150650Z VRB02KT 3100 -FZDZ BR BKN002 M03/M03 Q1008 TEMPO 2000",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 1.93,
+    "qnh_hpa": 1008
   }
 ]

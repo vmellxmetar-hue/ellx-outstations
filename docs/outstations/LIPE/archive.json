@@ -4918,5 +4918,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR LIPE 150620Z 24003KT CAVOK 00/M01 Q1027",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR LIPE 150650Z 26004KT CAVOK M00/M02 Q1028",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

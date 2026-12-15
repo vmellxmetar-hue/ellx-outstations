@@ -5214,5 +5214,21 @@
     "wind_kt": 6,
     "visibility": 2.24,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR EDDB 150620Z AUTO 24009KT 3400 DZ BR OVC005 06/06 Q1020 TEMPO 1200 RADZ BR OVC004",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": 2.11,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR EDDB 150650Z AUTO 24009KT 3700 BR OVC005 06/06 Q1020 REDZ TEMPO 1200 RADZ BR OVC004",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": 2.3,
+    "qnh_hpa": 1020
   }
 ]

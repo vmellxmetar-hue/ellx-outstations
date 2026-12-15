@@ -4558,5 +4558,21 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR LIML 150620Z VRB01KT 8000 NSC 00/00 Q1027 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR LIML 150650Z 19003KT 5000 BR NSC 00/00 Q1028 TEMPO 1200 BCFG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1028
   }
 ]

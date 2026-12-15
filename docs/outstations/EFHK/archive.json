@@ -4966,5 +4966,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR EFHK 150620Z VRB02KT 9999 FEW010 BKN014 BKN020 M08/M09 Q1016 TEMPO BKN015",
+    "temperature_c": -8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR EFHK 150650Z VRB01KT 9999 FEW010 BKN016 BKN024 M07/M08 Q1016 NOSIG",
+    "temperature_c": -7,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

@@ -4574,5 +4574,21 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T06:30:00+00:00",
+    "metar": "METAR LEJR 150630Z 02003KT 8000 FEW026 05/05 Q1028",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T07:00:00+00:00",
+    "metar": "METAR LEJR 150700Z 02003KT 8000 FEW032 05/05 Q1028",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

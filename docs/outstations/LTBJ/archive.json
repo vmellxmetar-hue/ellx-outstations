@@ -4822,5 +4822,21 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR LTBJ 150620Z VRB02KT 7000 NSC 01/M00 Q1016 NOSIG RMK RWY16 00000KT",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR LTBJ 150650Z VRB02KT 7000 NSC 02/01 Q1016 NOSIG RMK RWY16 00000KT",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
   }
 ]

@@ -4974,5 +4974,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T06:30:00+00:00",
+    "metar": "METAR EPKK 150630Z 04003KT 330V040 8000 NSC M07/M08 Q1024",
+    "temperature_c": -7,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T07:00:00+00:00",
+    "metar": "METAR EPKK 150700Z 05003KT 8000 BKN018 M06/M07 Q1025",
+    "temperature_c": -6,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

@@ -4566,5 +4566,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-15T06:20:00+00:00",
+    "metar": "METAR EGPH 150620Z 24012KT CAVOK 09/07 Q1012",
+    "temperature_c": 9,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-15T06:50:00+00:00",
+    "metar": "METAR EGPH 150650Z 22009KT CAVOK 09/06 Q1012",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
