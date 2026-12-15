@@ -4814,5 +4814,13 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T21:50:00+00:00",
+    "metar": "METAR LSGG 152150Z AUTO VRB01KT 6000 0800 R04/P2000N R22/P2000N NCD 02/02 Q1029 BECMG 4000 BR",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1029
   }
 ]

@@ -4814,5 +4814,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-15T21:50:00+00:00",
+    "metar": "METAR EGCC 152150Z AUTO 26010KT 3400 DZ SCT014 OVC020 11/10 Q1014 RERA TEMPO BKN010",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": 2.11,
+    "qnh_hpa": 1014
   }
 ]

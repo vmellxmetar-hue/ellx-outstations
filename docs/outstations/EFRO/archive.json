@@ -5470,5 +5470,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-15T21:50:00+00:00",
+    "metar": "METAR EFRO 152150Z AUTO 13008KT 6000 -SN FEW016 OVC047 M10/M12 Q1002",
+    "temperature_c": -10,
+    "wind_kt": 8,
+    "visibility": 3.73,
+    "qnh_hpa": 1002
   }
 ]
