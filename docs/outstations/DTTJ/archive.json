@@ -4502,5 +4502,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T04:00:00+00:00",
+    "metar": "METAR DTTJ 150400Z 32015KT 9999 FEW030 17/09 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

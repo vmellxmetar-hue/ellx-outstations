@@ -4526,5 +4526,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T04:00:00+00:00",
+    "metar": "METAR LPMA 150400Z 26005KT 9999 SCT015 17/14 Q1024",
+    "temperature_c": 17,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
