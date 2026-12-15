@@ -4966,5 +4966,13 @@
     "wind_kt": 11,
     "visibility": 1.86,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T05:50:00+00:00",
+    "metar": "METAR EKCH 150550Z 18012KT 5000 BR OVC003 04/04 Q1016 BECMG 1200",
+    "temperature_c": 4,
+    "wind_kt": 12,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
   }
 ]
