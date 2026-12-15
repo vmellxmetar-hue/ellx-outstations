@@ -4798,5 +4798,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR EGLC 152050Z AUTO 21009KT 9999 NCD 12/10 Q1020",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR EGLC 152120Z AUTO 21008KT 180V240 9999 NCD 12/10 Q1019",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

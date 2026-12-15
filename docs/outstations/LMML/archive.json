@@ -4798,5 +4798,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T20:45:00+00:00",
+    "metar": "METAR LMML 152045Z 03010KT 9999 FEW030 BKN044 14/07 Q1029",
+    "temperature_c": 14,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T21:15:00+00:00",
+    "metar": "METAR LMML 152115Z 02009KT 9999 FEW028 BKN044 15/07 Q1029",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

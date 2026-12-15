@@ -4798,5 +4798,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR LICA 152050Z AUTO 08005KT 040V100 9999 NCD 05/03 Q1029",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR LICA 152120Z AUTO 10006KT 9999 NCD 05/03 Q1029",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

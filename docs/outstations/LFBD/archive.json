@@ -4806,5 +4806,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T21:00:00+00:00",
+    "metar": "METAR LFBD 152100Z AUTO 13007KT CAVOK 07/07 Q1027 TEMPO 0400 FG VV///",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T21:30:00+00:00",
+    "metar": "METAR LFBD 152130Z AUTO 14005KT CAVOK 07/06 Q1027 TEMPO 0400 FG VV///",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

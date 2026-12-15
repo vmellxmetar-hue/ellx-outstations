@@ -4798,5 +4798,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR EGCC 152050Z AUTO 21013KT 180V240 9999 FEW024 BKN028 OVC034 12/09 Q1013 TEMPO BKN010",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR EGCC 152120Z AUTO 22014G26KT 9999 -RA BKN019/// OVC027/// //////TCU 12/09 Q1014 TEMPO RA BKN010",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

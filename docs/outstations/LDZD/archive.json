@@ -4814,5 +4814,21 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T21:00:00+00:00",
+    "metar": "METAR LDZD 152100Z AUTO 17003KT 0300 R13/0500 R04/0275 FG BCFG VV000 01/01 Q1031",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 0.19,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T21:30:00+00:00",
+    "metar": "METAR LDZD 152130Z AUTO VRB02KT 0800 R13/1400 R04/1400 FG BCFG VV000 01/01 Q1031",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.5,
+    "qnh_hpa": 1031
   }
 ]

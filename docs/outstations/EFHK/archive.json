@@ -5198,5 +5198,21 @@
     "wind_kt": 11,
     "visibility": 1.55,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR EFHK 152050Z 18009KT 3500 -SN DRSN FEW003 BKN004 00/00 Q1008 BECMG 5000 -DZ",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": 2.17,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR EFHK 152120Z 19010KT 6000 -SNRA FEW003 BKN004 01/01 Q1007 TEMPO 8000 -DZ",
+    "temperature_c": 1,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 1007
   }
 ]

@@ -5198,5 +5198,21 @@
     "wind_kt": 7,
     "visibility": 4.35,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR LOWW 152050Z 18005KT 160V220 7000 NSC 04/03 Q1029 TEMPO FM2200 1200 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR LOWW 152120Z 17005KT 9999 4500E BR FEW040 03/02 Q1029 TEMPO FM2200 1200 BCFG",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

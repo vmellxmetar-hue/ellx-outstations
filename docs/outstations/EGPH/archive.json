@@ -4798,5 +4798,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR EGPH 152050Z 26004KT 230V300 CAVOK 09/07 Q1008",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR EGPH 152120Z 23006KT 9999 FEW046 08/06 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

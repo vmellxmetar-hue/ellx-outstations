@@ -4798,5 +4798,21 @@
     "wind_kt": 2,
     "visibility": 5.59,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR LIRF 152050Z 08003KT 8000 R16L/1000D R16R/P2000N R25/P2000N R34R/P2000N BCFG NSC 06/06 Q1030 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR LIRF 152120Z 07004KT 8000 BCFG NSC 06/06 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
   }
 ]

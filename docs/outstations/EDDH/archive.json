@@ -5198,5 +5198,21 @@
     "wind_kt": 11,
     "visibility": 3.73,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-15T20:50:00+00:00",
+    "metar": "METAR EDDH 152050Z AUTO 23011KT 9000 BKN006 10/10 Q1021 BECMG SCT006 BKN012",
+    "temperature_c": 10,
+    "wind_kt": 11,
+    "visibility": 5.59,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-15T21:20:00+00:00",
+    "metar": "METAR EDDH 152120Z AUTO 23011KT 9999 BKN009 OVC013 10/09 Q1021 BECMG BKN012",
+    "temperature_c": 10,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

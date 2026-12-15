@@ -4734,5 +4734,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T21:00:00+00:00",
+    "metar": "METAR DTNH 152100Z 36006KT 9999 FEW026 11/09 Q1031",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T21:30:00+00:00",
+    "metar": "METAR DTNH 152130Z 32006KT 280V340 9999 FEW026 11/10 Q1031",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

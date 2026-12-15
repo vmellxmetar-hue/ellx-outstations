@@ -4750,5 +4750,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T21:00:00+00:00",
+    "metar": "METAR DTMB 152100Z 02011KT 9999 FEW040 17/12 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T21:30:00+00:00",
+    "metar": "METAR DTMB 152130Z 02010KT 9999 FEW040 17/12 Q1031",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
