@@ -4510,5 +4510,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T04:30:00+00:00",
+    "metar": "METAR DTTJ 150430Z AUTO 33016KT NCD 17/10 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": null,
+    "qnh_hpa": 1025
   }
 ]

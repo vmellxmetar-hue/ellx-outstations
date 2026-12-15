@@ -4534,5 +4534,13 @@
     "wind_kt": 4,
     "visibility": 0.25,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T04:20:00+00:00",
+    "metar": "METAR LIRF 150420Z 03005KT 0150 R16L/P2000N R16R/P2000N R25/1400U R34R/1700U FG NSC 05/05 Q1026 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": 0.09,
+    "qnh_hpa": 1026
   }
 ]
