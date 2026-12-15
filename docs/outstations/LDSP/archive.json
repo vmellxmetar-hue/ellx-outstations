@@ -4742,5 +4742,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T17:00:00+00:00",
+    "metar": "METAR LDSP 151700Z 30004KT 280V340 CAVOK 11/03 Q1030 TEMPO 01008KT",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

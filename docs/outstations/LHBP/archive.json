@@ -5262,5 +5262,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T17:00:00+00:00",
+    "metar": "METAR LHBP 151700Z 16003KT 1800 -DZ BR OVC002 02/01 Q1030 TEMPO 1200 DZ BCFG BR OVC001",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 1.12,
+    "qnh_hpa": 1030
   }
 ]
