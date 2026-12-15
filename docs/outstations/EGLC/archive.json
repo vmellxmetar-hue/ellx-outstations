@@ -4726,5 +4726,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-15T16:20:00+00:00",
+    "metar": "METAR EGLC 151620Z AUTO 21010KT 180V240 9999 BKN017 OVC046 13/10 Q1020",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
