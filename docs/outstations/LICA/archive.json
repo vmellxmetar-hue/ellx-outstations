@@ -4518,5 +4518,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-15T03:20:00+00:00",
+    "metar": "METAR LICA 150320Z AUTO 22006KT 180V340 9999 NCD 12/04 Q1021",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

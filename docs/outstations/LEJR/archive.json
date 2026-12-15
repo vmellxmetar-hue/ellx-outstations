@@ -4526,5 +4526,13 @@
     "wind_kt": 0,
     "visibility": 4.35,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T03:30:00+00:00",
+    "metar": "METAR LEJR 150330Z AUTO 00000KT 0750 R20/1600N R02///// FG VV/// 05/05 Q1027",
+    "temperature_c": 5,
+    "wind_kt": 0,
+    "visibility": 0.47,
+    "qnh_hpa": 1027
   }
 ]
