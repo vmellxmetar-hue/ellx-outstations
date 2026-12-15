@@ -5166,5 +5166,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T18:30:00+00:00",
+    "metar": "METAR EPKK 151830Z 23005KT 5000 BR OVC012 01/M01 Q1026",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
   }
 ]

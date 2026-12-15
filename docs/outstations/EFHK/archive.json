@@ -5158,5 +5158,13 @@
     "wind_kt": 14,
     "visibility": 0.56,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-15T18:20:00+00:00",
+    "metar": "METAR EFHK 151820Z 17014KT 1600 SN DRSN BKN004 OVC005 M00/M00 Q1008 BECMG 3000 -SN",
+    "temperature_c": 0,
+    "wind_kt": 14,
+    "visibility": 0.99,
+    "qnh_hpa": 1008
   }
 ]
