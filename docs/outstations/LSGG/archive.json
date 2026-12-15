@@ -4838,5 +4838,13 @@
     "wind_kt": 1,
     "visibility": 2.92,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T23:20:00+00:00",
+    "metar": "METAR LSGG 152320Z AUTO VRB02KT 8000 3900SW NCD 01/00 Q1029 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1029
   }
 ]

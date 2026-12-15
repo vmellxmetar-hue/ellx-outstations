@@ -4878,5 +4878,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T23:30:00+00:00",
+    "metar": "METAR LFPG 152330Z 19008G19KT 180V290 CAVOK 09/08 Q1026 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
