@@ -4550,5 +4550,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T05:00:00+00:00",
+    "metar": "METAR LEAM 150500Z 35007KT CAVOK 11/04 Q1028",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T05:30:00+00:00",
+    "metar": "METAR LEAM 150530Z 35006KT CAVOK 10/04 Q1028",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

@@ -4942,5 +4942,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T04:50:00+00:00",
+    "metar": "METAR LIPZ 150450Z 32003KT 310V030 CAVOK 01/01 Q1026 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T05:20:00+00:00",
+    "metar": "METAR LIPZ 150520Z 34002KT CAVOK M00/M01 Q1027 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

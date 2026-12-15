@@ -4534,5 +4534,21 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T04:50:00+00:00",
+    "metar": "METAR LIML 150450Z VRB01KT 5000 BR NSC M01/M01 Q1026 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-15T05:20:00+00:00",
+    "metar": "METAR LIML 150520Z 18002KT 5000 BR NSC M01/M01 Q1026 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
   }
 ]

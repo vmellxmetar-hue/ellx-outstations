@@ -4542,5 +4542,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T05:00:00+00:00",
+    "metar": "METAR GCFV 150500Z AUTO 06007KT CAVOK 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T05:30:00+00:00",
+    "metar": "METAR GCFV 150530Z AUTO 07007KT 9999 FEW021 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

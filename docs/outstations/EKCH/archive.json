@@ -4950,5 +4950,21 @@
     "wind_kt": 12,
     "visibility": 3.11,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T04:50:00+00:00",
+    "metar": "METAR EKCH 150450Z 17012KT 3000 BR BKN002 04/04 Q1016 BECMG 1200",
+    "temperature_c": 4,
+    "wind_kt": 12,
+    "visibility": 1.86,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T05:20:00+00:00",
+    "metar": "METAR EKCH 150520Z 18011KT 3000 BR BKN002 04/04 Q1016 BECMG 1200",
+    "temperature_c": 4,
+    "wind_kt": 11,
+    "visibility": 1.86,
+    "qnh_hpa": 1016
   }
 ]

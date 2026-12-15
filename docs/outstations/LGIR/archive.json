@@ -4350,5 +4350,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-15T04:50:00+00:00",
+    "metar": "METAR LGIR 150450Z COR 17007KT 9999 SCT025 08/06 Q1015 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-15T05:20:00+00:00",
+    "metar": "METAR LGIR 150520Z 17007KT 9999 SCT025 08/06 Q1015 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

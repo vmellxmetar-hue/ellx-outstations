@@ -4974,5 +4974,21 @@
     "wind_kt": 18,
     "visibility": 1.86,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-15T05:00:00+00:00",
+    "metar": "METAR LROP 150500Z 08017KT 2500 SN BR BKN009 OVC018 M00/M01 Q1024 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 17,
+    "visibility": 1.55,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-15T05:30:00+00:00",
+    "metar": "METAR LROP 150530Z COR 08017KT 8000 -SN FEW007 OVC034 M00/M01 Q1024 RESN NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 17,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
   }
 ]
