@@ -5310,5 +5310,21 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T20:00:00+00:00",
+    "metar": "METAR LHBP 152000Z 10004KT 0800 R31L/1800U R31R/1900N -DZ FG OVC001 02/01 Q1031 TEMPO 0600",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.5,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T20:30:00+00:00",
+    "metar": "METAR LHBP 152030Z 10003KT 0700 R31L/1400D R31R/1900N FG OVC001 02/02 Q1031 TEMPO 0500",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 0.43,
+    "qnh_hpa": 1031
   }
 ]

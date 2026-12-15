@@ -5438,5 +5438,21 @@
     "wind_kt": 7,
     "visibility": 2.61,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR EFRO 151950Z AUTO 16008KT 3100 -SN OVC019 M10/M11 Q1002",
+    "temperature_c": -10,
+    "wind_kt": 8,
+    "visibility": 1.93,
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR EFRO 152020Z AUTO 16008KT 2900 -SN OVC021 M10/M12 Q1002",
+    "temperature_c": -10,
+    "wind_kt": 8,
+    "visibility": 1.8,
+    "qnh_hpa": 1002
   }
 ]

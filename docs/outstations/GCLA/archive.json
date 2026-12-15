@@ -4798,5 +4798,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T20:00:00+00:00",
+    "metar": "METAR GCLA 152000Z 30007KT CAVOK 19/11 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-15T20:30:00+00:00",
+    "metar": "METAR GCLA 152030Z 30008KT CAVOK 19/13 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

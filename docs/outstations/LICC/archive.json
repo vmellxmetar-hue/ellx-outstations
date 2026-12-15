@@ -4766,5 +4766,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR LICC 151950Z 24006KT 220V280 CAVOK 10/04 Q1028",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR LICC 152020Z 23009KT CAVOK 12/04 Q1028",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

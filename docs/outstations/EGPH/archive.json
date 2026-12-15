@@ -4782,5 +4782,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR EGPH 151950Z AUTO 25004KT 220V280 9999 -RA FEW041/// 08/07 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR EGPH 152020Z 26004KT CAVOK 08/07 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

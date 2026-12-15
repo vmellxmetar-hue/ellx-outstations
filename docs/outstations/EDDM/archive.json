@@ -5446,5 +5446,21 @@
     "wind_kt": 1,
     "visibility": 5.59,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR EDDM 151950Z AUTO 07001KT 1300 1000 R26R/1900U R26L/P2000N BR NCD 02/02 Q1028 TEMPO 3000",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 0.81,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR EDDM 152020Z AUTO 05001KT 1200 0600 R26R/0900D R26L/P2000N BCFG NCD 01/00 Q1028 TEMPO 2000",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 0.75,
+    "qnh_hpa": 1028
   }
 ]

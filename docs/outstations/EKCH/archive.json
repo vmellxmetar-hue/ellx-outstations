@@ -5198,5 +5198,21 @@
     "wind_kt": 7,
     "visibility": 0.37,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR EKCH 151950Z 23008KT 0400 R22L/0800D R04L/1100N R12/0700N FG OVC002 07/07 Q1018 TEMPO 1200 BR",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": 0.25,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR EKCH 152020Z 24007KT 0400 R22L/1000N R04L/P1500U R12/0750N FG OVC002 07/07 Q1018 TEMPO 1200 BR",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 0.25,
+    "qnh_hpa": 1018
   }
 ]

@@ -5182,5 +5182,21 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR LIPZ 151950Z 34004KT 320V020 7000 NSC 04/02 Q1031 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR LIPZ 152020Z VRB02KT 7000 NSC 02/02 Q1031 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1031
   }
 ]

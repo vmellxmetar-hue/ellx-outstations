@@ -4782,5 +4782,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR EGCC 151950Z AUTO 21014G25KT 9999 OVC024 13/09 Q1014 TEMPO BKN010",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR EGCC 152020Z AUTO 21014KT 9999 BKN024 OVC033 13/09 Q1014 TEMPO BKN010",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

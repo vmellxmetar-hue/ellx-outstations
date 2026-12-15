@@ -5158,5 +5158,21 @@
     "wind_kt": 3,
     "visibility": 0.56,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-15T19:50:00+00:00",
+    "metar": "METAR ENGM 151950Z 22005KT 2200 0400NW R19R/0650U R01R/P2000N R19L/2000U R01L/0600D PRFG SCT001 M03/M04 Q1010 TEMPO 0800 FZFG VV001",
+    "temperature_c": -3,
+    "wind_kt": 5,
+    "visibility": 1.37,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-15T20:20:00+00:00",
+    "metar": "METAR ENGM 152020Z 23003KT 9999 1200SW R19R/P2000N R01R/P2000N R19L/P2000N R01L/1200D PRFG FEW001 M03/M04 Q1010 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
