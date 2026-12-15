@@ -2310,5 +2310,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-15T12:00:00+00:00",
+    "metar": "METAR GVSV 151200Z 06013KT 9999 BKN022 26/21 Q1017 REDZ NOSIG",
+    "temperature_c": 26,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

@@ -4654,5 +4654,21 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-15T11:30:00+00:00",
+    "metar": "METAR EIDW 151130Z VRB02KT 3000 -RADZ FEW003 SCT007 OVC013 09/09 Q1012 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 1.86,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-15T12:00:00+00:00",
+    "metar": "METAR EIDW 151200Z VRB01KT 3500 -RADZ FEW003 SCT007 BKN010 10/09 Q1012 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": 2.17,
+    "qnh_hpa": 1012
   }
 ]

@@ -4558,5 +4558,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR LIRN 151120Z 34005KT CAVOK 15/04 Q1029 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR LIRN 151150Z 34005KT 280V010 CAVOK 15/04 Q1029 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

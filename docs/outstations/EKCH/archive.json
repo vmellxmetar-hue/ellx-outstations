@@ -5054,5 +5054,21 @@
     "wind_kt": 12,
     "visibility": 3.73,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR EKCH 151120Z 24012KT 6000 OVC003 07/07 Q1016 TEMPO 1200 BR",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": 3.73,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR EKCH 151150Z 24014KT 5000 OVC003 07/07 Q1016 TEMPO 1200 BR",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
   }
 ]

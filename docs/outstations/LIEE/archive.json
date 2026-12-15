@@ -4550,5 +4550,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR LIEE 151120Z 33008KT 300V360 CAVOK 17/10 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR LIEE 151150Z 33008KT CAVOK 17/10 Q1030",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

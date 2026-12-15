@@ -4654,5 +4654,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T11:30:00+00:00",
+    "metar": "METAR GCRR 151130Z 08008KT 9999 FEW018 21/16 Q1027",
+    "temperature_c": 21,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-15T12:00:00+00:00",
+    "metar": "METAR GCRR 151200Z 08009KT 9999 FEW018 21/16 Q1027",
+    "temperature_c": 21,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

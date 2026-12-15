@@ -4686,5 +4686,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-15T11:30:00+00:00",
+    "metar": "METAR LEMG 151130Z VRB02KT CAVOK 15/07 Q1030 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T12:00:00+00:00",
+    "metar": "METAR LEMG 151200Z VRB01KT CAVOK 16/07 Q1030 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

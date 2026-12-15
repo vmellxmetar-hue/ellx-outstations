@@ -5046,5 +5046,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR EDDH 151120Z AUTO 24008KT 210V280 9999 OVC005 11/10 Q1021 TEMPO 4500 -DZ OVC004",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR EDDH 151150Z AUTO 24008KT 210V270 4300 BR OVC004 11/10 Q1021 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": 2.67,
+    "qnh_hpa": 1021
   }
 ]

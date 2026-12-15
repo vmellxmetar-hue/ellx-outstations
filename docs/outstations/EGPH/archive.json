@@ -4646,5 +4646,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR EGPH 151120Z 23006KT 210V270 CAVOK 11/06 Q1012",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR EGPH 151150Z AUTO 25007KT 210V290 9999 NCD 11/06 Q1011",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

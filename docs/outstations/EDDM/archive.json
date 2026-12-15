@@ -5310,5 +5310,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR EDDM 151120Z AUTO 27009KT 240V300 9999 FEW026 10/05 Q1029 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR EDDM 151150Z AUTO 27008KT 240V300 9999 FEW025 10/05 Q1029 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

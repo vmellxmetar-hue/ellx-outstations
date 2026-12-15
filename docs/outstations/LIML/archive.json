@@ -4638,5 +4638,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR LIML 151120Z 13003KT 100V170 8000 NSC 08/02 Q1030 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR LIML 151150Z VRB02KT 8000 NSC 08/03 Q1030 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
   }
 ]

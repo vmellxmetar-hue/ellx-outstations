@@ -4646,5 +4646,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T11:20:00+00:00",
+    "metar": "METAR EGCC 151120Z 20008KT 9999 SCT012 BKN019 14/12 Q1016 TEMPO BKN012",
+    "temperature_c": 14,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T11:50:00+00:00",
+    "metar": "METAR EGCC 151150Z 19006KT 160V230 9999 SCT013 BKN018 14/13 Q1015 TEMPO BKN012",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
