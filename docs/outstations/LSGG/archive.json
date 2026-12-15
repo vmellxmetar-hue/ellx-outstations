@@ -4582,5 +4582,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-15T07:20:00+00:00",
+    "metar": "METAR LSGG 150720Z AUTO 26003KT 9000 NCD 02/01 Q1030 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1030
   }
 ]

@@ -4574,5 +4574,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T07:20:00+00:00",
+    "metar": "METAR LIML 150720Z VRB01KT 3000 BR NSC 00/00 Q1028 TEMPO 1200 BCFG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 1.86,
+    "qnh_hpa": 1028
   }
 ]

@@ -4974,5 +4974,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-15T07:20:00+00:00",
+    "metar": "METAR ESSA 150720Z 18010KT 7000 -SN VV029 M03/M05 Q1014 TEMPO 4000",
+    "temperature_c": -3,
+    "wind_kt": 10,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
   }
 ]
