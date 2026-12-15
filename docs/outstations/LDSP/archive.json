@@ -4686,5 +4686,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-15T13:30:00+00:00",
+    "metar": "METAR LDSP 151330Z 33008KT CAVOK 15/01 Q1028 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

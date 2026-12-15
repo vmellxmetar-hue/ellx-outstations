@@ -5086,5 +5086,13 @@
     "wind_kt": 10,
     "visibility": 0.75,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-15T13:20:00+00:00",
+    "metar": "METAR EKCH 151320Z 24011KT 1200 R22L/P1500N R04L/P1500D R12/P1500D BR OVC002 07/07 Q1016 TEMPO 5000 NSW",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": 0.75,
+    "qnh_hpa": 1016
   }
 ]
