@@ -5086,5 +5086,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T11:00:00+00:00",
+    "metar": "METAR LEMD 161100Z 35001KT CAVOK 06/01 Q1028 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
