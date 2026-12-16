@@ -5470,5 +5470,13 @@
     "wind_kt": 9,
     "visibility": 1.74,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-16T13:50:00+00:00",
+    "metar": "METAR EFHK 161350Z 17009KT 0200 R04L/1200D R15/1000D R22L/1100D R22R/0800N -RA FG VV002 02/02 Q1006 TEMPO 0400",
+    "temperature_c": 2,
+    "wind_kt": 9,
+    "visibility": 0.12,
+    "qnh_hpa": 1006
   }
 ]

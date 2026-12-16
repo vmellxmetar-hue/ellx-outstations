@@ -5078,5 +5078,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T14:00:00+00:00",
+    "metar": "METAR LEJR 161400Z 17005KT 120V210 CAVOK 19/10 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
