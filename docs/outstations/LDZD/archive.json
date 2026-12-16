@@ -4910,5 +4910,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T03:00:00+00:00",
+    "metar": "METAR LDZD 160300Z AUTO 09002KT 9999 R04/0700 NCD 00/00 Q1031",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

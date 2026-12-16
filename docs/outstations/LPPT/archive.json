@@ -4894,5 +4894,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T03:00:00+00:00",
+    "metar": "METAR LPPT 160300Z 06003KT 6000 FEW006 SCT030 10/10 Q1027 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1027
   }
 ]
