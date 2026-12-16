@@ -5118,5 +5118,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T16:00:00+00:00",
+    "metar": "METAR LDZD 161600Z 36002KT 5000 BR NSC 08/07 Q1029 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1029
   }
 ]

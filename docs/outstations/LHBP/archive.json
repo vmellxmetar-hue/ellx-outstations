@@ -5654,5 +5654,21 @@
     "wind_kt": 3,
     "visibility": 0.81,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T15:50:00+00:00",
+    "metar": "SPECI LHBP 161550Z 03003KT 360V060 2200 BR OVC002 03/03 Q1028 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 1.37,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T16:00:00+00:00",
+    "metar": "METAR LHBP 161600Z 04002KT 2500 BR OVC002 03/03 Q1028 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1028
   }
 ]

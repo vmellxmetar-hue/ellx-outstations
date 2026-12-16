@@ -4990,5 +4990,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T15:50:00+00:00",
+    "metar": "METAR LIBP 161550Z AUTO VRB01KT 2300 BR OVC003/// 09/09 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": 1.43,
+    "qnh_hpa": 1030
   }
 ]
