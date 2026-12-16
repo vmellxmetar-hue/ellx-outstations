@@ -4910,5 +4910,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-16T03:50:00+00:00",
+    "metar": "METAR EGCC 160350Z AUTO 18007KT 140V230 9999 SCT030/// //////TCU 11/09 Q1008",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

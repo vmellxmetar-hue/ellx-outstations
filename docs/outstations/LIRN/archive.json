@@ -4822,5 +4822,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T03:50:00+00:00",
+    "metar": "METAR LIRN 160350Z AUTO 30003KT 260V320 9999 NCD 06/03 Q1031",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
