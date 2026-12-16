@@ -5502,5 +5502,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T15:00:00+00:00",
+    "metar": "METAR LJLJ 161500Z 00000KT CAVOK 03/01 Q1026 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

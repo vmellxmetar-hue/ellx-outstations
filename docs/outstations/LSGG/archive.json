@@ -5086,5 +5086,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-16T14:50:00+00:00",
+    "metar": "METAR LSGG 161450Z AUTO 24006KT 190V270 CAVOK 11/06 Q1024 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

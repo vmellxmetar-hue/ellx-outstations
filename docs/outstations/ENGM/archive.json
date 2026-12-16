@@ -5462,5 +5462,13 @@
     "wind_kt": 4,
     "visibility": 1.24,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-16T14:50:00+00:00",
+    "metar": "METAR ENGM 161450Z 00000KT 2300 0900E PRFG FEW001 BKN003 00/M00 Q1002 TEMPO 1200",
+    "temperature_c": 0,
+    "wind_kt": 0,
+    "visibility": 1.43,
+    "qnh_hpa": 1002
   }
 ]
