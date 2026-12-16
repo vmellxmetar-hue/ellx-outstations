@@ -4894,5 +4894,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T08:50:00+00:00",
+    "metar": "METAR LIBP 160850Z AUTO VRB02KT 9999 // NCD 07/03 Q1032",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T09:50:00+00:00",
+    "metar": "METAR LIBP 160950Z AUTO VRB02KT 9999 NCD 10/05 Q1032",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

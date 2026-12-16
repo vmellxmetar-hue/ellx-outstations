@@ -5534,5 +5534,13 @@
     "wind_kt": 5,
     "visibility": 0.28,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T10:00:00+00:00",
+    "metar": "METAR LHBP 161000Z 11005KT 0350 R13R/0550N R13L/0600N FG VV001 03/03 Q1031 BECMG 0600 FG OVC003",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 0.22,
+    "qnh_hpa": 1031
   }
 ]
