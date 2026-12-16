@@ -4934,5 +4934,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-16T05:20:00+00:00",
+    "metar": "METAR EGCC 160520Z AUTO 28013KT 2800 +RA SCT003/// BKN009/// OVC013/// //////TCU 08/08 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 13,
+    "visibility": 1.74,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-16T05:50:00+00:00",
+    "metar": "METAR EGCC 160550Z 29013KT 3600 RA SCT004TCU OVC017 07/07 Q1009 RERA TEMPO BKN004",
+    "temperature_c": 7,
+    "wind_kt": 13,
+    "visibility": 2.24,
+    "qnh_hpa": 1009
   }
 ]

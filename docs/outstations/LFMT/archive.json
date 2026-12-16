@@ -4942,5 +4942,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR LFMT 160530Z AUTO 04006KT 9999 BKN020 BKN025 BKN031 09/06 Q1029 TEMPO BKN010",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR LFMT 160600Z AUTO 03008KT 9999 OVC019 OVC037 09/06 Q1029 TEMPO BKN010",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

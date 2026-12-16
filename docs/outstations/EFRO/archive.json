@@ -5590,5 +5590,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-16T05:20:00+00:00",
+    "metar": "METAR EFRO 160520Z AUTO 15006KT 9999 -SHSN OVC007 M08/M09 Q1000 REFZRA",
+    "temperature_c": -8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-16T05:50:00+00:00",
+    "metar": "METAR EFRO 160550Z AUTO 13006KT 9999 OVC005 M08/M09 Q0999 REFZDZ",
+    "temperature_c": -8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

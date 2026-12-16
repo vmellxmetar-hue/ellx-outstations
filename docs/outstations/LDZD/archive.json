@@ -4950,5 +4950,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR LDZD 160530Z AUTO 13001KT 4600 R04/0750 BR NCD M00/M00 Q1032 TEMPO 1200 BCFG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 2.86,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR LDZD 160600Z AUTO 11002KT 6000 NCD M01/M01 Q1031 TEMPO 1200 BCFG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1031
   }
 ]

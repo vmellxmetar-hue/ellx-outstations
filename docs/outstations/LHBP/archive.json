@@ -5462,5 +5462,21 @@
     "wind_kt": 3,
     "visibility": 0.31,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR LHBP 160530Z 07002KT 0400 R13R/0550N R13L/0600N FG VV002 02/02 Q1031 TEMPO 0200",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.25,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR LHBP 160600Z 12004KT 0400 R13R/0550N R13L/0700N FG VV002 02/02 Q1031 TEMPO 0200",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.25,
+    "qnh_hpa": 1031
   }
 ]

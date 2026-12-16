@@ -5582,5 +5582,21 @@
     "wind_kt": 11,
     "visibility": 4.97,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-16T05:20:00+00:00",
+    "metar": "METAR EDDB 160520Z AUTO 23009KT 9999 FEW007 BKN027 08/07 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-16T05:50:00+00:00",
+    "metar": "METAR EDDB 160550Z AUTO 22007KT 9999 OVC030 08/07 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

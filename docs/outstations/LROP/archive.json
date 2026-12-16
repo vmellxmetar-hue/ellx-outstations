@@ -5366,5 +5366,21 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR LROP 160530Z 26008KT 5000 BR OVC004 M01/M02 Q1032 TEMPO 3000 BR",
+    "temperature_c": -1,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR LROP 160600Z 27008KT 4000 BR OVC004 M01/M01 Q1032 TEMPO 3000 BR",
+    "temperature_c": -1,
+    "wind_kt": 8,
+    "visibility": 2.49,
+    "qnh_hpa": 1032
   }
 ]

@@ -4942,5 +4942,21 @@
     "wind_kt": 10,
     "visibility": 0.62,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR LFBD 160530Z AUTO 13009KT 0900 0800E R23/1200N R05/1100N R29/1100N FG VV/// 05/05 Q1025 TEMPO 0400 FG VV///",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 0.56,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR LFBD 160600Z AUTO 14009KT 1600 BR VV/// 05/05 Q1025 TEMPO 0600 FG VV///",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 0.99,
+    "qnh_hpa": 1025
   }
 ]

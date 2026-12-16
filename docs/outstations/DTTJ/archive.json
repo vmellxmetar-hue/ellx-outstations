@@ -4910,5 +4910,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR DTTJ 160530Z 02009KT 9999 FEW023 16/12 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR DTTJ 160600Z 02010KT 9999 FEW020 16/12 Q1031 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

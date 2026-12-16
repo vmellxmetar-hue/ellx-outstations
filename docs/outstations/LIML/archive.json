@@ -4926,5 +4926,21 @@
     "wind_kt": 1,
     "visibility": 2.49,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T05:20:00+00:00",
+    "metar": "METAR LIML 160520Z VRB01KT 4000 BR SCT040 02/02 Q1032 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T05:50:00+00:00",
+    "metar": "METAR LIML 160550Z VRB01KT 6000 BKN040 02/02 Q1032 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1032
   }
 ]

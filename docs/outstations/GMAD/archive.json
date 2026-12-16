@@ -4958,5 +4958,21 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T05:30:00+00:00",
+    "metar": "METAR GMAD 160530Z 07006KT 8000 NSC 08/03 Q1027 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T06:00:00+00:00",
+    "metar": "METAR GMAD 160600Z 08006KT 8000 NSC 09/03 Q1027 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]
