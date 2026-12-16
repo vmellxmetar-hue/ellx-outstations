@@ -5222,5 +5222,13 @@
     "wind_kt": 5,
     "visibility": 3.11,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-16T23:00:00+00:00",
+    "metar": "METAR LEJR 162300Z AUTO 13009KT 090V170 8000 NSC 14/12 Q1021",
+    "temperature_c": 14,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 1021
   }
 ]
