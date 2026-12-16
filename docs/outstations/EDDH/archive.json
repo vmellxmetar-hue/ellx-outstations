@@ -5358,5 +5358,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-16T06:50:00+00:00",
+    "metar": "METAR EDDH 160650Z AUTO 23009KT 9999 FEW006 OVC013 09/08 Q1018 RERA TEMPO 4500 BKN009",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

@@ -5390,5 +5390,13 @@
     "wind_kt": 8,
     "visibility": 2.49,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T07:00:00+00:00",
+    "metar": "METAR LROP 160700Z 23007KT 190V250 3000 BR OVC003 M01/M01 Q1031 TEMPO OVC002",
+    "temperature_c": -1,
+    "wind_kt": 7,
+    "visibility": 1.86,
+    "qnh_hpa": 1031
   }
 ]
