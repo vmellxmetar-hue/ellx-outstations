@@ -5262,5 +5262,13 @@
     "wind_kt": 1,
     "visibility": 0.62,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-16T02:20:00+00:00",
+    "metar": "METAR ENGM 160220Z VRB01KT 3700 1100W -FZRA BR OVC002 M01/M02 Q1006",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 2.3,
+    "qnh_hpa": 1006
   }
 ]
