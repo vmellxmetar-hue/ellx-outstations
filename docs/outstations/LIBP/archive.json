@@ -5070,5 +5070,13 @@
     "wind_kt": 4,
     "visibility": 0.09,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T20:50:00+00:00",
+    "metar": "METAR LIBP 162050Z AUTO 24004KT 1400 R22/1300U -RA BCFG VV002 06/06 Q1030",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.87,
+    "qnh_hpa": 1030
   }
 ]

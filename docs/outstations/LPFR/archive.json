@@ -5190,5 +5190,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-16T21:00:00+00:00",
+    "metar": "METAR LPFR 162100Z 22016KT 6000 RA FEW006 SCT022 16/15 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 16,
+    "visibility": 3.73,
+    "qnh_hpa": 1021
   }
 ]
