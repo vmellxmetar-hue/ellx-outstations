@@ -5182,5 +5182,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-16T20:30:00+00:00",
+    "metar": "METAR LFMT 162030Z AUTO 11014KT 9999 SCT029 BKN035 OVC043 14/12 Q1024 BECMG 12015G25KT",
+    "temperature_c": 14,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

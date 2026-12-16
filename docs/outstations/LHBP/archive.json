@@ -5734,5 +5734,21 @@
     "wind_kt": 6,
     "visibility": 0.68,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T20:18:00+00:00",
+    "metar": "SPECI LHBP 162018Z 11007KT 0750 R13R/1100D R13L/0800D FG OVC001 03/03 Q1027 BECMG 0500 FG",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 0.47,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T20:30:00+00:00",
+    "metar": "METAR LHBP 162030Z 11006KT 0600 R13R/0800D R13L/0900D FG OVC002 03/02 Q1027 BECMG 0300 FG VV001",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 0.37,
+    "qnh_hpa": 1027
   }
 ]

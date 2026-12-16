@@ -5190,5 +5190,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T20:30:00+00:00",
+    "metar": "METAR LDZD 162030Z AUTO 16003KT 2700 R04/0400 BR BCFG FEW022/// 02/02 Q1029",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 1.68,
+    "qnh_hpa": 1029
   }
 ]
