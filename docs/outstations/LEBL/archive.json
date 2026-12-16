@@ -5014,5 +5014,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T08:00:00+00:00",
+    "metar": "METAR LEBL 160800Z 32009KT 250V340 9999 FEW020 SCT027 06/03 Q1029 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

@@ -4974,5 +4974,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T07:50:00+00:00",
+    "metar": "METAR LSGG 160750Z AUTO VRB02KT 7000 NCD 00/M01 Q1028 TEMPO 3000 BCFG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1028
   }
 ]

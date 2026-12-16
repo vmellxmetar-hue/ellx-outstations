@@ -4982,5 +4982,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T08:00:00+00:00",
+    "metar": "METAR LEJR 160800Z 00000KT 8000 NSC 07/06 Q1029",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1029
   }
 ]

@@ -5342,5 +5342,13 @@
     "wind_kt": 8,
     "visibility": 1.37,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-16T07:50:00+00:00",
+    "metar": "METAR ESSA 160750Z 17009KT 6000 -RA VV002 01/01 Q1007 BECMG 2000 -RA",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 3.73,
+    "qnh_hpa": 1007
   }
 ]

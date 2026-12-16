@@ -1982,5 +1982,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T07:50:00+00:00",
+    "metar": "METAR LIRI 160750Z 17003KT 110V260 CAVOK 10/05 Q1031",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
