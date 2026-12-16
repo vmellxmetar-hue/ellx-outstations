@@ -5318,5 +5318,13 @@
     "wind_kt": 8,
     "visibility": 0.16,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-16T06:20:00+00:00",
+    "metar": "METAR ESSA 160620Z 17008KT 0450 R01L/1500U R19R/1600U R01R/1500N R19L/P2000N FG VV002 01/00 Q1008 BECMG 2000 -RA",
+    "temperature_c": 1,
+    "wind_kt": 8,
+    "visibility": 0.28,
+    "qnh_hpa": 1008
   }
 ]

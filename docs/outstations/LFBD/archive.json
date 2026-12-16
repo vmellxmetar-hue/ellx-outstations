@@ -4958,5 +4958,13 @@
     "wind_kt": 9,
     "visibility": 0.99,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T06:30:00+00:00",
+    "metar": "METAR LFBD 160630Z AUTO 14008KT 2400 BR VV/// 05/05 Q1025 TEMPO 0600 FG VV///",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": 1.49,
+    "qnh_hpa": 1025
   }
 ]
