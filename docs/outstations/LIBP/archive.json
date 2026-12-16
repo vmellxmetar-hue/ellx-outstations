@@ -4950,5 +4950,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T12:50:00+00:00",
+    "metar": "METAR LIBP 161250Z AUTO 05007KT 010V080 9999 NCD 13/09 Q1030",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
