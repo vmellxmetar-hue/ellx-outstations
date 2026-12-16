@@ -5574,5 +5574,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-16T12:00:00+00:00",
+    "metar": "METAR OMDW 161200Z 35010KT CAVOK 27/19 Q1015 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

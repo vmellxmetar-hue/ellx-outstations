@@ -5078,5 +5078,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-16T12:00:00+00:00",
+    "metar": "METAR LFPG 161200Z 18013KT CAVOK 10/06 Q1020 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
