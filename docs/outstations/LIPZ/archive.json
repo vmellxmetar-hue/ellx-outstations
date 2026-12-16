@@ -5254,5 +5254,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T00:20:00+00:00",
+    "metar": "METAR LIPZ 160020Z 06002KT 5000 BR MIFG NSC 01/01 Q1032 BECMG 2000 BCFG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
   }
 ]

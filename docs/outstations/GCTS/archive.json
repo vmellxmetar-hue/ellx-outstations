@@ -4862,5 +4862,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T00:30:00+00:00",
+    "metar": "METAR GCTS 160030Z VRB01KT CAVOK 19/06 Q1026 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
