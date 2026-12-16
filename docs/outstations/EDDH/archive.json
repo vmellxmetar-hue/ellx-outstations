@@ -5566,5 +5566,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-16T19:50:00+00:00",
+    "metar": "METAR EDDH 161950Z AUTO 20012KT 9999 OVC034 10/06 Q1013 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

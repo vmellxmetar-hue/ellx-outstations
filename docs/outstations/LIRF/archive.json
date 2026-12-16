@@ -5166,5 +5166,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T19:50:00+00:00",
+    "metar": "METAR LIRF 161950Z AUTO 09004KT 9999 OVC032/// 09/08 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

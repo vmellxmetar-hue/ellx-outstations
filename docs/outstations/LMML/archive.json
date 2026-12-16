@@ -5166,5 +5166,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T19:45:00+00:00",
+    "metar": "METAR LMML 161945Z VRB01KT 9999 FEW020 10/08 Q1031",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

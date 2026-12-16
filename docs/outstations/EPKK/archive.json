@@ -5574,5 +5574,13 @@
     "wind_kt": 0,
     "visibility": 3.11,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-16T20:00:00+00:00",
+    "metar": "METAR EPKK 162000Z VRB01KT 3000 MIFG BR NSC 03/03 Q1022",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 1.86,
+    "qnh_hpa": 1022
   }
 ]

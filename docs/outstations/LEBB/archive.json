@@ -5334,5 +5334,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-16T20:00:00+00:00",
+    "metar": "METAR LEBB 162000Z 16007KT 130V230 CAVOK 16/06 Q1019 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
