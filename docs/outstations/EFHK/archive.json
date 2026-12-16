@@ -5430,5 +5430,13 @@
     "wind_kt": 5,
     "visibility": 0.16,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-16T11:20:00+00:00",
+    "metar": "METAR EFHK 161120Z 16005KT 090V230 0800 R04L/1100U R15/P2000N R22L/0900U R22R/0800U FG VV002 01/01 Q1009 BECMG 4000 BR",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.5,
+    "qnh_hpa": 1009
   }
 ]
