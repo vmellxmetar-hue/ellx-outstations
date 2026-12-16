@@ -4918,5 +4918,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T03:30:00+00:00",
+    "metar": "METAR GCLA 160330Z AUTO 30006KT CAVOK 18/14 Q1027",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
