@@ -4998,5 +4998,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-16T09:00:00+00:00",
+    "metar": "METAR LFBD 160900Z AUTO 13008KT 9999 OVC004 06/05 Q1024 BECMG NSC",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

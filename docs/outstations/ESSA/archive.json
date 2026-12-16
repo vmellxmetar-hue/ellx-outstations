@@ -5358,5 +5358,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-16T08:50:00+00:00",
+    "metar": "METAR ESSA 160850Z 16010KT 6000 -RA VV003 01/01 Q1006 TEMPO 2000 RADZ",
+    "temperature_c": 1,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 1006
   }
 ]
