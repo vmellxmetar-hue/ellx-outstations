@@ -5278,5 +5278,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T00:00:00+00:00",
+    "metar": "METAR LROP 160000Z 23004KT CAVOK M03/M03 Q1032 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
