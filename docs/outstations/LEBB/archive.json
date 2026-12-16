@@ -5374,5 +5374,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-16T22:30:00+00:00",
+    "metar": "METAR LEBB 162230Z 18007KT 120V250 CAVOK 15/06 Q1019 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
