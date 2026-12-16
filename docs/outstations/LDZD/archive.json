@@ -5158,5 +5158,13 @@
     "wind_kt": 2,
     "visibility": 0.75,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T18:30:00+00:00",
+    "metar": "METAR LDZD 161830Z 14002KT 0750 R13/1700 R04/0300 BCFG FEW020 03/03 Q1029 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.47,
+    "qnh_hpa": 1029
   }
 ]

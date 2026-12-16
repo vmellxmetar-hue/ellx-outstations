@@ -5542,5 +5542,13 @@
     "wind_kt": 11,
     "visibility": 2.49,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-16T18:20:00+00:00",
+    "metar": "METAR EFHK 161820Z 17012KT 4000 -DZ FEW002 OVC003 02/02 Q1001 TEMPO 2500 BR",
+    "temperature_c": 2,
+    "wind_kt": 12,
+    "visibility": 2.49,
+    "qnh_hpa": 1001
   }
 ]

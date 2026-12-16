@@ -5030,5 +5030,13 @@
     "wind_kt": 2,
     "visibility": 0.03,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T18:20:00+00:00",
+    "metar": "METAR LIBP 161820Z AUTO 21002KT 0050 R22/0375N FG VV002 08/08 Q1030",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.03,
+    "qnh_hpa": 1030
   }
 ]
