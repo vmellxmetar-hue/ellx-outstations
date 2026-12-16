@@ -5126,5 +5126,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-16T17:00:00+00:00",
+    "metar": "METAR LFBD 161700Z AUTO 17009KT CAVOK 12/06 Q1020 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-16T17:30:00+00:00",
+    "metar": "METAR LFBD 161730Z AUTO 16008KT CAVOK 11/06 Q1020 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

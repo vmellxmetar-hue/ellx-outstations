@@ -5134,5 +5134,21 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T17:00:00+00:00",
+    "metar": "METAR LDZD 161700Z 31002KT 4000 BR NSC 06/06 Q1029 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T17:30:00+00:00",
+    "metar": "METAR LDZD 161730Z VRB02KT 1200 R13/P2000 R04/0450 BCFG NSC 05/05 Q1029 TEMPO 2000",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1029
   }
 ]

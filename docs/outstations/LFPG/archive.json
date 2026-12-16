@@ -5158,5 +5158,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-16T17:00:00+00:00",
+    "metar": "METAR LFPG 161700Z 18007KT CAVOK 07/05 Q1017 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-16T17:30:00+00:00",
+    "metar": "METAR LFPG 161730Z 17010KT CAVOK 07/05 Q1017 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

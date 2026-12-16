@@ -4910,5 +4910,21 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T16:50:00+00:00",
+    "metar": "METAR LGIR 161650Z 34018KT 9999 FEW012 BKN020 12/07 Q1026 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T17:20:00+00:00",
+    "metar": "METAR LGIR 161720Z 34018KT 9999 BKN020 12/07 Q1026 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

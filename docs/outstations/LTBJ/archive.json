@@ -5374,5 +5374,21 @@
     "wind_kt": 25,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T16:50:00+00:00",
+    "metar": "METAR LTBJ 161650Z 36026KT CAVOK 06/M02 Q1025 NOSIG RMK RWY16 01020KT",
+    "temperature_c": 6,
+    "wind_kt": 26,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T17:20:00+00:00",
+    "metar": "METAR LTBJ 161720Z 35023KT CAVOK 06/M02 Q1026 NOSIG RMK RWY16 01014KT",
+    "temperature_c": 6,
+    "wind_kt": 23,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

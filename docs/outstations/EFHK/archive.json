@@ -5518,5 +5518,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-16T16:50:00+00:00",
+    "metar": "METAR EFHK 161650Z 16010KT 4000 -RA OVC002 02/02 Q1003 TEMPO 2500 BR",
+    "temperature_c": 2,
+    "wind_kt": 10,
+    "visibility": 2.49,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-16T17:20:00+00:00",
+    "metar": "METAR EFHK 161720Z 16012KT 8000 -DZ OVC003 03/03 Q1002 TEMPO 6000",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1002
   }
 ]

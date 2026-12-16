@@ -5134,5 +5134,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T17:00:00+00:00",
+    "metar": "METAR GCLA 161700Z 36008KT 320V050 CAVOK 22/17 Q1027",
+    "temperature_c": 22,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T17:30:00+00:00",
+    "metar": "METAR GCLA 161730Z 36013KT 330V030 CAVOK 21/16 Q1028",
+    "temperature_c": 21,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

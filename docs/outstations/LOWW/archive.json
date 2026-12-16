@@ -5518,5 +5518,21 @@
     "wind_kt": 4,
     "visibility": 2.3,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T16:50:00+00:00",
+    "metar": "METAR LOWW 161650Z 18004KT 2000 1400W R16/P2000D R29/P2000D BR BKN001 03/03 Q1026 BECMG 1000 BCFG VV001",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 1.24,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T17:20:00+00:00",
+    "metar": "METAR LOWW 161720Z 16003KT 1300 R16/1500D R29/P2000U BCFG FEW000 BKN001 03/03 Q1026 TEMPO VV002",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 0.81,
+    "qnh_hpa": 1026
   }
 ]
