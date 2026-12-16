@@ -2486,5 +2486,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-16T07:00:00+00:00",
+    "metar": "METAR HEGN 160700Z 32010KT 9999 FEW025 18/02 Q1016 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

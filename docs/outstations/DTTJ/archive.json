@@ -4942,5 +4942,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T07:30:00+00:00",
+    "metar": "METAR DTTJ 160730Z 01008KT 9999 FEW020 17/12 Q1031 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

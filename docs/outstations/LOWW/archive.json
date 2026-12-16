@@ -5366,5 +5366,13 @@
     "wind_kt": 6,
     "visibility": 0.81,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T07:20:00+00:00",
+    "metar": "METAR LOWW 160720Z 14006KT 1800 1400W R11/1700N R16/P2000U BR VV002 02/02 Q1028 TEMPO 3000 BR BKN003",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 1.12,
+    "qnh_hpa": 1028
   }
 ]
