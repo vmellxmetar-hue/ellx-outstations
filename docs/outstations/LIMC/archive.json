@@ -5478,5 +5478,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T16:20:00+00:00",
+    "metar": "METAR LIMC 161620Z VRB01KT 8000 SCT040 07/03 Q1028 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]
