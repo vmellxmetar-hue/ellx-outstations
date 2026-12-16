@@ -5646,5 +5646,13 @@
     "wind_kt": 4,
     "visibility": 0.68,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T15:30:00+00:00",
+    "metar": "METAR LHBP 161530Z 04003KT 010V070 1300 R13R/P2000N R13L/P2000N BR OVC002 03/03 Q1028 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 0.81,
+    "qnh_hpa": 1028
   }
 ]
