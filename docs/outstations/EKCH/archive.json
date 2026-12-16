@@ -5278,5 +5278,21 @@
     "wind_kt": 10,
     "visibility": 0.93,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-16T00:51:00+00:00",
+    "metar": "METAR EKCH 160051Z 23010KT 2500 -DZ BR OVC003 08/08 Q1017 TEMPO 3000",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": 1.55,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-16T01:20:00+00:00",
+    "metar": "METAR EKCH 160120Z 23009KT 2500 BR OVC003 08/08 Q1017 TEMPO 3000",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": 1.55,
+    "qnh_hpa": 1017
   }
 ]

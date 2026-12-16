@@ -4862,5 +4862,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T01:00:00+00:00",
+    "metar": "METAR LPPS 160100Z VRB02KT 9999 SCT012 18/16 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T01:30:00+00:00",
+    "metar": "METAR LPPS 160130Z VRB02KT 9999 SCT012 18/16 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

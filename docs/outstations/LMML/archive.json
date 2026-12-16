@@ -4862,5 +4862,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T00:45:00+00:00",
+    "metar": "METAR LMML 160045Z 01007KT CAVOK 13/07 Q1029",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T01:15:00+00:00",
+    "metar": "METAR LMML 160115Z 02007KT CAVOK 13/07 Q1029",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

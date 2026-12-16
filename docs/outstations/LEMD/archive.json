@@ -4926,5 +4926,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T01:00:00+00:00",
+    "metar": "METAR LEMD 160100Z VRB02KT CAVOK 00/M00 Q1030 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T01:30:00+00:00",
+    "metar": "METAR LEMD 160130Z 35002KT CAVOK M00/M01 Q1029 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

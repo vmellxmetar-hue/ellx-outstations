@@ -4886,5 +4886,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T01:00:00+00:00",
+    "metar": "METAR LEAL 160100Z 28005KT CAVOK 06/03 Q1030 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T01:30:00+00:00",
+    "metar": "METAR LEAL 160130Z VRB02KT CAVOK 06/03 Q1030 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

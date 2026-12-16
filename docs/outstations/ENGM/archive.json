@@ -5238,5 +5238,21 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-16T00:50:00+00:00",
+    "metar": "METAR ENGM 160050Z VRB02KT 4000 BR BKN002 M02/M03 Q1008",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-16T01:20:00+00:00",
+    "metar": "METAR ENGM 160120Z 00000KT 1700 0700SW R19R/P2000N R01R/1200D R19L/P2000N R01L/0900D -FZRA PRFG VV002 M02/M03 Q1007",
+    "temperature_c": -2,
+    "wind_kt": 0,
+    "visibility": 1.06,
+    "qnh_hpa": 1007
   }
 ]

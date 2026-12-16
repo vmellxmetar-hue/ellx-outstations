@@ -4782,5 +4782,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T00:50:00+00:00",
+    "metar": "METAR LIBD 160050Z 28005KT 250V320 CAVOK 08/05 Q1031",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T01:20:00+00:00",
+    "metar": "METAR LIBD 160120Z 30005KT 260V340 CAVOK 07/05 Q1031",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

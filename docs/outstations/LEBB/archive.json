@@ -5030,5 +5030,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T01:00:00+00:00",
+    "metar": "METAR LEBB 160100Z AUTO VRB03KT CAVOK 11/02 Q1025",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T01:30:00+00:00",
+    "metar": "METAR LEBB 160130Z AUTO 19008KT 130V240 CAVOK 09/02 Q1025",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

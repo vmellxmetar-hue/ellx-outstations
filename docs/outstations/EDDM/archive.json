@@ -5526,5 +5526,21 @@
     "wind_kt": 1,
     "visibility": 0.34,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T00:50:00+00:00",
+    "metar": "METAR EDDM 160050Z AUTO 23002KT 0600 0500 R26R/0600D R26L/1600D FZFG VV009 M02/M02 Q1027 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 0.37,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T01:20:00+00:00",
+    "metar": "METAR EDDM 160120Z AUTO VRB01KT 0900 0500 R26R/1500U R26L/1800N FZFG VV007 M03/M03 Q1027 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": 0.56,
+    "qnh_hpa": 1027
   }
 ]
