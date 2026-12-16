@@ -5158,5 +5158,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T19:30:00+00:00",
+    "metar": "METAR GCFV 161930Z 32003KT 260V010 CAVOK 20/11 Q1027",
+    "temperature_c": 20,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

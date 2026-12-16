@@ -5070,5 +5070,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T19:20:00+00:00",
+    "metar": "METAR LIRN 161920Z AUTO VRB02KT 9999 NCD 09/05 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

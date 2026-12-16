@@ -5590,5 +5590,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-16T19:20:00+00:00",
+    "metar": "METAR EKCH 161920Z 22016KT CAVOK 08/07 Q1011 TEMPO BKN012",
+    "temperature_c": 8,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
