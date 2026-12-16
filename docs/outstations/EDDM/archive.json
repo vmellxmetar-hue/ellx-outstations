@@ -5862,5 +5862,13 @@
     "wind_kt": 1,
     "visibility": 0.37,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-16T21:50:00+00:00",
+    "metar": "METAR EDDM 162150Z AUTO VRB01KT 0500 0300 R26R/0600N R26L/1400D FZFG VV003 M02/M02 Q1021 TEMPO 0700 SCT004",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 0.31,
+    "qnh_hpa": 1021
   }
 ]

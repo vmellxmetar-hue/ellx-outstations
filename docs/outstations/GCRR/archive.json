@@ -5206,5 +5206,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T22:00:00+00:00",
+    "metar": "METAR GCRR 162200Z 01005KT 340V040 CAVOK 18/12 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

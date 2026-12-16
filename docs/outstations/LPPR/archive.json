@@ -5198,5 +5198,13 @@
     "wind_kt": 0,
     "visibility": 5.59,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-16T22:00:00+00:00",
+    "metar": "METAR LPPR 162200Z VRB02KT 8000 3000N BCFG MIFG FEW001 SCT024 09/08 Q1021",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1021
   }
 ]
