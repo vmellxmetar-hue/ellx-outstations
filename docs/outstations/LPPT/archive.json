@@ -5014,5 +5014,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-16T10:30:00+00:00",
+    "metar": "METAR LPPT 161030Z 03004KT 350V070 2000 BR SCT001 BKN003 12/12 Q1026 TEMPO 1200 DZRA PRFG BKN002",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": 1.24,
+    "qnh_hpa": 1026
   }
 ]
