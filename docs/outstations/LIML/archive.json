@@ -4910,5 +4910,13 @@
     "wind_kt": 1,
     "visibility": 2.49,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-16T04:20:00+00:00",
+    "metar": "METAR LIML 160420Z 02002KT 4000 BR SCT040 02/02 Q1032 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1032
   }
 ]

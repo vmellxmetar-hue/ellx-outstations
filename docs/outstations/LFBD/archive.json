@@ -4926,5 +4926,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-16T04:30:00+00:00",
+    "metar": "METAR LFBD 160430Z AUTO 13009KT 5000 2300E BR BKN002 04/04 Q1025 TEMPO 0400 FG VV///",
+    "temperature_c": 4,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1025
   }
 ]

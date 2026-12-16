@@ -5318,5 +5318,29 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-16T03:30:00+00:00",
+    "metar": "METAR LJLJ 160330Z VRB01KT 9999 MIFG FEW003 M04/M05 Q1030 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T04:00:00+00:00",
+    "metar": "METAR LJLJ 160400Z VRB01KT 9999 MIFG FEW003 M05/M06 Q1030 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-16T04:30:00+00:00",
+    "metar": "METAR LJLJ 160430Z 33002KT 9999 MIFG FEW003 M05/M06 Q1030 NOSIG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

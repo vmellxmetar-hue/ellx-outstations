@@ -5294,5 +5294,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-16T04:20:00+00:00",
+    "metar": "METAR ENGM 160420Z VRB01KT 2600 -FZRA BR OVC002 M00/M01 Q1004",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 1.62,
+    "qnh_hpa": 1004
   }
 ]
