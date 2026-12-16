@@ -4934,5 +4934,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T05:00:00+00:00",
+    "metar": "METAR LFMT 160500Z AUTO 02007KT 9999 SCT020 OVC038 09/06 Q1029 TEMPO BKN010",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

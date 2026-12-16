@@ -5590,5 +5590,13 @@
     "wind_kt": 1,
     "visibility": 0.47,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-16T04:50:00+00:00",
+    "metar": "METAR EDDM 160450Z AUTO 33003KT 0750 0650 R26R/1300U R26L/1000U FZFG FEW010 M02/M02 Q1027 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 0.47,
+    "qnh_hpa": 1027
   }
 ]
