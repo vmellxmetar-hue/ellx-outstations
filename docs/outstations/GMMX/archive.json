@@ -5046,5 +5046,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-16T12:30:00+00:00",
+    "metar": "METAR GMMX 161230Z 34003KT 260V040 CAVOK 22/06 Q1028 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

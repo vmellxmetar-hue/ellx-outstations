@@ -5086,5 +5086,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-16T12:30:00+00:00",
+    "metar": "METAR LEBL 161230Z 30003KT 240V350 9999 FEW018 BKN021 BKN025 15/09 Q1027 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
