@@ -5342,5 +5342,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T06:30:00+00:00",
+    "metar": "METAR LFBD 170630Z AUTO 15003KT CAVOK 09/08 Q1015 TEMPO 4000 -SHRA BKN010 BKN040TCU",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

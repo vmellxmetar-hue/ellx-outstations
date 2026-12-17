@@ -5910,5 +5910,21 @@
     "wind_kt": 2,
     "visibility": 1.62,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T06:30:00+00:00",
+    "metar": "METAR LHBP 170630Z 09005KT 1300 R13R/P2000N R13L/1900D BR OVC001 M00/M00 Q1024 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.81,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T06:39:00+00:00",
+    "metar": "SPECI LHBP 170639Z 09006KT 0800 R31L/1800D R31R/1000D FZFG OVC001 M00/M00 Q1024 TEMPO 0600 FZFG",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 0.5,
+    "qnh_hpa": 1024
   }
 ]

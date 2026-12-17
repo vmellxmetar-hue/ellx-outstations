@@ -5374,5 +5374,13 @@
     "wind_kt": 8,
     "visibility": 2.8,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T06:30:00+00:00",
+    "metar": "METAR LFPG 170630Z 25006KT 4000 -DZ BKN004 BKN009 OVC013 09/08 Q1013 TEMPO 4500 -DZ BKN004",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 2.49,
+    "qnh_hpa": 1013
   }
 ]
