@@ -5430,5 +5430,29 @@
     "wind_kt": 13,
     "visibility": 5.59,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T11:24:00+00:00",
+    "metar": "SPECI GCRR 171124Z 34006KT 300V020 5000 RA FEW015 SCT025 BKN040 20/18 Q1026",
+    "temperature_c": 20,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T11:29:00+00:00",
+    "metar": "SPECI GCRR 171129Z 36011KT 300V020 3000 +RA FEW015 SCT025 BKN040 19/17 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 11,
+    "visibility": 1.86,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T11:30:00+00:00",
+    "metar": "METAR GCRR 171130Z 36012KT 330V030 6000 -RA FEW015 SCT025 BKN040 19/17 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": 3.73,
+    "qnh_hpa": 1026
   }
 ]

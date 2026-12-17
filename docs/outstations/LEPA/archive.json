@@ -5406,5 +5406,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T11:30:00+00:00",
+    "metar": "METAR LEPA 171130Z VRB02KT 9999 BKN024 15/12 Q1016 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
