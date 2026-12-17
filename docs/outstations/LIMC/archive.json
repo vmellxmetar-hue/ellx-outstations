@@ -5630,5 +5630,13 @@
     "wind_kt": 0,
     "visibility": 1.86,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T01:50:00+00:00",
+    "metar": "METAR LIMC 170150Z 21002KT 2000 -RA BR SCT003 BKN010 06/05 Q1026 REDZ BECMG 1200 BR",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1026
   }
 ]

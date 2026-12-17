@@ -5262,5 +5262,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T02:00:00+00:00",
+    "metar": "METAR LPPT 170200Z 27004KT 230V300 9999 FEW020 10/09 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
