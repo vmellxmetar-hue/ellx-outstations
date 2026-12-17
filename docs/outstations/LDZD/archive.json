@@ -5382,5 +5382,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T08:30:00+00:00",
+    "metar": "METAR LDZD 170830Z 13003KT 9999 SCT020 BKN032 08/07 Q1026 BECMG 13008KT",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

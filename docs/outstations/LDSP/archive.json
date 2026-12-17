@@ -5374,5 +5374,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T08:30:00+00:00",
+    "metar": "METAR LDSP 170830Z VRB02KT CAVOK 10/07 Q1027 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
