@@ -5478,5 +5478,13 @@
     "wind_kt": 0,
     "visibility": 1.55,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-17T09:00:00+00:00",
+    "metar": "METAR LEMD 170900Z 20003KT 140V270 5000 BR FEW008 BKN070 08/07 Q1015 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1015
   }
 ]

@@ -5398,5 +5398,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T08:50:00+00:00",
+    "metar": "SPECI LEAL 170850Z 21006KT 190V250 9999 RA FEW015 SCT023 BKN027 10/09 Q1017 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T09:00:00+00:00",
+    "metar": "METAR LEAL 170900Z 23007KT 200V260 9999 RA FEW018 SCT021 BKN025 10/09 Q1017 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
