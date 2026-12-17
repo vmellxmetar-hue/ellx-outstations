@@ -5870,5 +5870,13 @@
     "wind_kt": 6,
     "visibility": 4.97,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T14:30:00+00:00",
+    "metar": "METAR LKPR 171430Z 12006KT 060V140 3500 R24/P2000N R30/1200D BR BCFG BKN002 01/01 Q1016 BECMG 1200 BR",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": 2.17,
+    "qnh_hpa": 1016
   }
 ]

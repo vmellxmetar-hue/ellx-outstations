@@ -5510,5 +5510,21 @@
     "wind_kt": 12,
     "visibility": 1.55,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T14:20:00+00:00",
+    "metar": "SPECI LEBL 171420Z 12011KT 090V150 2000 +SHRA FEW010 FEW018TCU BKN021 BKN024 14/12 Q1010 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": 1.24,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-17T14:30:00+00:00",
+    "metar": "METAR LEBL 171430Z 12012KT 2000 +RA FEW008 BKN015 BKN020 14/12 Q1010 BECMG 6000 NSW",
+    "temperature_c": 14,
+    "wind_kt": 12,
+    "visibility": 1.24,
+    "qnh_hpa": 1010
   }
 ]
