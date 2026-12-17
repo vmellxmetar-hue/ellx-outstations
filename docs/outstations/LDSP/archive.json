@@ -5310,5 +5310,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T04:30:00+00:00",
+    "metar": "METAR LDSP 170430Z AUTO 36003KT 330V030 9999 FEW001/// 06/05 Q1027 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

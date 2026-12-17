@@ -5702,5 +5702,13 @@
     "wind_kt": 4,
     "visibility": 2.49,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-17T04:20:00+00:00",
+    "metar": "METAR EFHK 170420Z 23004KT 1000 R04L/P2000N R15/P2000N R22L/P2000N R22R/1800D -DZRA BR BKN002 02/02 Q1001 BECMG 4000 RA",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1001
   }
 ]

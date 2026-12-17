@@ -5710,5 +5710,13 @@
     "wind_kt": 5,
     "visibility": 0.31,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-17T04:30:00+00:00",
+    "metar": "METAR LKPR 170430Z 16005KT 0600 R24/1000U R30/0650U FG VV002 01/01 Q1018 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.37,
+    "qnh_hpa": 1018
   }
 ]
