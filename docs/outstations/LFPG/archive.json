@@ -5398,5 +5398,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T08:00:00+00:00",
+    "metar": "METAR LFPG 170800Z 26004KT 230V290 6000 BKN004 OVC008 09/08 Q1014",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1014
   }
 ]
