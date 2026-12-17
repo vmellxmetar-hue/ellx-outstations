@@ -5294,5 +5294,13 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T04:00:00+00:00",
+    "metar": "METAR LPPR 170400Z 12009KT 1500 0400S BR PRFG BKN002 07/07 Q1019",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 0.93,
+    "qnh_hpa": 1019
   }
 ]

@@ -5302,5 +5302,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T04:00:00+00:00",
+    "metar": "METAR GCRR 170400Z AUTO 02004KT 280V080 CAVOK 18/15 Q1026",
+    "temperature_c": 18,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

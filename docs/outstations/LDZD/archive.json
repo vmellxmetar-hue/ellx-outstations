@@ -5310,5 +5310,13 @@
     "wind_kt": 2,
     "visibility": 1.99,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T04:00:00+00:00",
+    "metar": "METAR LDZD 170400Z AUTO 12004KT 1200 R13/1300 R04/1900 BR BCFG NCD 03/03 Q1027",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 0.75,
+    "qnh_hpa": 1027
   }
 ]

@@ -5342,5 +5342,13 @@
     "wind_kt": 3,
     "visibility": 2.49,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T04:00:00+00:00",
+    "metar": "METAR LEMG 170400Z 00000KT 4000 -RA SCT015 BKN035 11/11 Q1019 RERA NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": 2.49,
+    "qnh_hpa": 1019
   }
 ]
