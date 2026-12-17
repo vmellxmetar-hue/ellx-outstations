@@ -5838,5 +5838,13 @@
     "wind_kt": 6,
     "visibility": 1.37,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T12:50:00+00:00",
+    "metar": "METAR LOWW 171250Z 11005KT 080V140 1500 R16/1600U R29/1700D -DZ BR FEW001 SCT002 OVC003 02/02 Q1021 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 0.93,
+    "qnh_hpa": 1021
   }
 ]
