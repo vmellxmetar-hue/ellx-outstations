@@ -5406,5 +5406,13 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T07:05:00+00:00",
+    "metar": "SPECI LEMG 170705Z 31004KT 1500 BR FEW001 BKN020 11/11 Q1019 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 0.93,
+    "qnh_hpa": 1019
   }
 ]

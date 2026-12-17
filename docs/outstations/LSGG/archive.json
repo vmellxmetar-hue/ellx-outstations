@@ -5342,5 +5342,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T06:50:00+00:00",
+    "metar": "METAR LSGG 170650Z AUTO 02003KT 340V050 CAVOK 02/01 Q1020 TEMPO 3000 BCFG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
