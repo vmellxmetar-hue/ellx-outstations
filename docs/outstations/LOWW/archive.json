@@ -5782,5 +5782,13 @@
     "wind_kt": 6,
     "visibility": 0.99,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T09:20:00+00:00",
+    "metar": "METAR LOWW 170920Z 12006KT 2000 1400S R16/P2000N R29/1800U -DZ BR SCT002 OVC003 02/02 Q1022 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
   }
 ]

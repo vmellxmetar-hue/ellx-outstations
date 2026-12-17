@@ -5782,5 +5782,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-17T09:20:00+00:00",
+    "metar": "METAR EFHK 170920Z 05005KT 9999 -RA FEW004 BKN007 BKN011 01/01 Q0999 TEMPO BKN002",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

@@ -5382,5 +5382,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T09:30:00+00:00",
+    "metar": "METAR GMMX 170930Z 18003KT 140V260 8000 SCT023 15/05 Q1025 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

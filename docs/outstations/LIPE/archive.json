@@ -5726,5 +5726,13 @@
     "wind_kt": 3,
     "visibility": 1.12,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T09:20:00+00:00",
+    "metar": "METAR LIPE 170920Z VRB02KT 2000 BR SCT007 04/03 Q1025",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1025
   }
 ]

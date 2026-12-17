@@ -5454,5 +5454,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T09:30:00+00:00",
+    "metar": "METAR LEVC 170930Z VRB02KT 9999 -RA FEW045 OVC060 08/07 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
