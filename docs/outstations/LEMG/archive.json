@@ -5574,5 +5574,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-17T16:00:00+00:00",
+    "metar": "METAR LEMG 171600Z 30005KT 270V330 9999 SCT070 15/06 Q1018 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

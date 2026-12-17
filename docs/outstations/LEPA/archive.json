@@ -5494,5 +5494,21 @@
     "wind_kt": 19,
     "visibility": 1.86,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T15:59:00+00:00",
+    "metar": "SPECI LEPA 171559Z 19005KT 150V230 8000 FEW020CB BKN028 OVC038 13/10 Q1012 RERA NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T16:00:00+00:00",
+    "metar": "METAR LEPA 171600Z 19005KT 150V230 8000 FEW020CB BKN028 OVC038 13/10 Q1012 RERA NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
   }
 ]
