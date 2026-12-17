@@ -5230,5 +5230,13 @@
     "wind_kt": 2,
     "visibility": 0.68,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T00:00:00+00:00",
+    "metar": "METAR LPPR 170000Z VRB02KT 1100 0200E R17/P2000 -SHRA BR BCFG BKN001 FEW022TCU 09/08 Q1021",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1021
   }
 ]

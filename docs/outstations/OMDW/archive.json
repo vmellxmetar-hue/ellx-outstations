@@ -5758,5 +5758,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T00:00:00+00:00",
+    "metar": "METAR OMDW 170000Z 11003KT 6000 NSC 17/16 Q1015 BECMG 4000 HZ",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1015
   }
 ]

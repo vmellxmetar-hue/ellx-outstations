@@ -5646,5 +5646,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T00:00:00+00:00",
+    "metar": "METAR LJLJ 170000Z 29003KT 250V320 9999 BKN036 M02/M02 Q1025 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

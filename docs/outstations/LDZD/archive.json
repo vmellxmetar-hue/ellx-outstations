@@ -5246,5 +5246,13 @@
     "wind_kt": 1,
     "visibility": 1.62,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-17T00:00:00+00:00",
+    "metar": "METAR LDZD 170000Z AUTO VRB01KT 3600 BR OVC021/// 04/04 Q1028",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 2.24,
+    "qnh_hpa": 1028
   }
 ]

@@ -5638,5 +5638,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T00:00:00+00:00",
+    "metar": "METAR LKPR 170000Z 17005KT 6000 FEW002 BKN006 03/03 Q1020 TEMPO 4000 BR BKN003",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1020
   }
 ]
