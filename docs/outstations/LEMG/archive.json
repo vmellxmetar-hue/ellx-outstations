@@ -5326,5 +5326,21 @@
     "wind_kt": 0,
     "visibility": 3.73,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T03:19:00+00:00",
+    "metar": "SPECI LEMG 170319Z 30003KT 5000 RA SCT015 BKN035 12/12 Q1019 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T03:30:00+00:00",
+    "metar": "METAR LEMG 170330Z 30003KT 4000 RA SCT015 BKN035 11/11 Q1019 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1019
   }
 ]

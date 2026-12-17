@@ -5950,5 +5950,13 @@
     "wind_kt": 1,
     "visibility": 2.49,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T03:20:00+00:00",
+    "metar": "METAR EDDM 170320Z AUTO 09002KT 4700 0700 R26R/1300D R26L/P2000N BCFG NCD M04/M04 Q1019 TEMPO 0600 FZFG",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": 2.92,
+    "qnh_hpa": 1019
   }
 ]
