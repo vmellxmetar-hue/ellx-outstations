@@ -5206,5 +5206,45 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-17T00:45:00+00:00",
+    "metar": "METAR LMML 170045Z 21002KT CAVOK 09/08 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-17T01:15:00+00:00",
+    "metar": "METAR LMML 170115Z 26001KT CAVOK 09/08 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-17T01:45:00+00:00",
+    "metar": "METAR LMML 170145Z 00000KT CAVOK 09/07 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-17T02:15:00+00:00",
+    "metar": "METAR LMML 170215Z 16001KT 9999 FEW020 09/08 Q1030",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-17T02:45:00+00:00",
+    "metar": "METAR LMML 170245Z 15002KT 9999 FEW020 09/07 Q1029",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

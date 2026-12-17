@@ -2,22 +2,21 @@
   "schema_version": 1,
   "metar": {
     "status": "partial",
-    "attempted_utc": "2026-12-17T02:40:19.740771+00:00",
-    "completed_utc": "2026-12-17T02:40:20.685252+00:00",
+    "attempted_utc": "2026-12-17T03:10:23.115736+00:00",
+    "completed_utc": "2026-12-17T03:10:24.021008+00:00",
     "last_success_utc": "2026-12-16T21:10:20.964047+00:00",
     "expected_airports": 78,
-    "covered_airports": 75,
+    "covered_airports": 76,
     "missing_airports": [
       "GVBA",
-      "LIRI",
-      "LMML"
+      "LIRI"
     ],
     "reports_received": 400,
     "reports_by_airport": {
       "LEAL": 6,
       "LEMG": 6,
-      "HEMA": 3,
-      "HEGN": 3,
+      "HEMA": 2,
+      "HEGN": 2,
       "GCTS": 6,
       "LTAI": 5,
       "LEVC": 6,
@@ -38,7 +37,7 @@
       "LIEE": 4,
       "LIBD": 5,
       "LICJ": 5,
-      "LICC": 5,
+      "LICC": 4,
       "LIRN": 4,
       "LIRI": 0,
       "GCLA": 5,
@@ -53,10 +52,10 @@
       "DTMB": 6,
       "DTNH": 6,
       "GMMX": 6,
-      "LMML": 0,
+      "LMML": 5,
       "GMAD": 6,
       "LEBB": 6,
-      "LEBL": 6,
+      "LEBL": 5,
       "LPPT": 6,
       "LPPR": 6,
       "LEMD": 8,
@@ -64,7 +63,7 @@
       "EGLC": 5,
       "EGPH": 5,
       "EIDW": 6,
-      "EFHK": 6,
+      "EFHK": 5,
       "EKCH": 5,
       "LKPR": 6,
       "ENGM": 5,
@@ -93,7 +92,7 @@
       "EDDH": 5,
       "EDDM": 5
     },
-    "error": "Missing METAR airports: GVBA, LIRI, LMML",
+    "error": "Missing METAR airports: GVBA, LIRI",
     "provider": "AWC"
   },
   "taf": {

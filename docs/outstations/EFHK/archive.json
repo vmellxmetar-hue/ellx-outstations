@@ -5678,5 +5678,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-17T02:50:00+00:00",
+    "metar": "METAR EFHK 170250Z 23005KT 9999 FEW004 BKN005 02/02 Q1001 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

@@ -5286,5 +5286,13 @@
     "wind_kt": 5,
     "visibility": 5.59,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T03:00:00+00:00",
+    "metar": "METAR LEJR 170300Z AUTO 29012KT 250V330 9999 SCT014 BKN020 14/13 Q1019",
+    "temperature_c": 14,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
