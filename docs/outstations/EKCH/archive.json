@@ -5966,5 +5966,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-17T16:50:00+00:00",
+    "metar": "METAR EKCH 171650Z 24004KT 9999 R22L/P1500N R04L/0700D R12/P1500N BCFG NSC 03/03 Q1011 TEMPO 0300 BCFG",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

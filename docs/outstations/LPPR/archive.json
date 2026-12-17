@@ -5502,5 +5502,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T17:00:00+00:00",
+    "metar": "METAR LPPR 171700Z 20008KT 9999 VCSH FEW020 SCT030 13/09 Q1013",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

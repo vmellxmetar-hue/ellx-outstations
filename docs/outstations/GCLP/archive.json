@@ -5510,5 +5510,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T17:00:00+00:00",
+    "metar": "METAR GCLP 171700Z 36010KT 9999 4000W -RA FEW012 BKN030 20/17 Q1022 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T17:09:00+00:00",
+    "metar": "SPECI GCLP 171709Z 36011KT 6000 RA SCT010 BKN020 20/17 Q1022 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
   }
 ]

@@ -5510,5 +5510,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T17:00:00+00:00",
+    "metar": "METAR LPFR 171700Z 27004KT 9999 FEW020 14/11 Q1018",
+    "temperature_c": 14,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

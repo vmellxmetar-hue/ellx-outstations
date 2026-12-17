@@ -5878,5 +5878,13 @@
     "wind_kt": 3,
     "visibility": 0.56,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-17T16:50:00+00:00",
+    "metar": "METAR ENGM 171650Z COR 31003KT 280V340 0900 R19R/1800D R01R/1500D R19L/0800N R01L/1200N -FZDZ FZFG VV003 M05/M05 Q1005",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 0.56,
+    "qnh_hpa": 1005
   }
 ]
