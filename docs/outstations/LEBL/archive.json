@@ -5470,5 +5470,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-17T12:00:00+00:00",
+    "metar": "METAR LEBL 171200Z VRB05KT 6000 -RA FEW015TCU BKN020 BKN025 12/10 Q1014 TEMPO 3000 SHRA",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1014
   }
 ]

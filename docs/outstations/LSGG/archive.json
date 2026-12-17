@@ -5422,5 +5422,13 @@
     "wind_kt": 1,
     "visibility": 2.05,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-17T11:50:00+00:00",
+    "metar": "METAR LSGG 171150Z VRB02KT 8000 SCT002 05/05 Q1017 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1017
   }
 ]

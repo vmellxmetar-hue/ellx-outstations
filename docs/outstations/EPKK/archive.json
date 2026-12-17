@@ -5830,5 +5830,13 @@
     "wind_kt": 1,
     "visibility": 0.06,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-17T12:00:00+00:00",
+    "metar": "METAR EPKK 171200Z VRB01KT 0200 R25/0225N FG SCT000 01/01 Q1018",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 0.12,
+    "qnh_hpa": 1018
   }
 ]
