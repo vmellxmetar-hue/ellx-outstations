@@ -5318,5 +5318,13 @@
     "wind_kt": 3,
     "visibility": 2.17,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-17T05:30:00+00:00",
+    "metar": "METAR LPPR 170530Z 12008KT 7000 VCSH SCT003 FEW022TCU BKN032 08/07 Q1018 RESHRA",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1018
   }
 ]

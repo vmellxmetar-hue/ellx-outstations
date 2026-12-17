@@ -5726,5 +5726,13 @@
     "wind_kt": 3,
     "visibility": 0.06,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T05:30:00+00:00",
+    "metar": "METAR EPKK 170530Z VRB01KT 0100 R25/0400N FZFG VV000 M01/M02 Q1019",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": 0.06,
+    "qnh_hpa": 1019
   }
 ]

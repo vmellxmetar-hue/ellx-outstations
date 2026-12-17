@@ -5334,5 +5334,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T05:30:00+00:00",
+    "metar": "METAR LDZD 170530Z AUTO 07002KT 4600 BR BKN018/// OVC042/// 04/04 Q1027 TEMPO 1000 BCFG BKN014",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 2.86,
+    "qnh_hpa": 1027
   }
 ]

@@ -5670,5 +5670,13 @@
     "wind_kt": 6,
     "visibility": 2.11,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-17T05:20:00+00:00",
+    "metar": "METAR ESSA 170520Z 31005KT 4700 -DZ OVC003 02/02 Q1000 TEMPO 5000 RADZ BKN006",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 2.92,
+    "qnh_hpa": 1000
   }
 ]
