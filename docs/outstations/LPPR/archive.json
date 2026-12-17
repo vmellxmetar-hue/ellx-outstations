@@ -5270,5 +5270,13 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T02:30:00+00:00",
+    "metar": "METAR LPPR 170230Z 12004KT 7000 3400W BCFG SCT002 FEW022TCU SCT030 07/07 Q1020",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1020
   }
 ]

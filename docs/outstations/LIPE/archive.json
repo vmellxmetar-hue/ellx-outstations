@@ -5622,5 +5622,13 @@
     "wind_kt": 0,
     "visibility": 1.55,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T02:20:00+00:00",
+    "metar": "METAR LIPE 170220Z 13001KT 2500 R12/0225D R30/P2000N BR NSC 00/M00 Q1027",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 1.55,
+    "qnh_hpa": 1027
   }
 ]
