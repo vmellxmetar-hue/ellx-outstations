@@ -5878,5 +5878,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-17T15:00:00+00:00",
+    "metar": "METAR EPKK 171500Z 25002KT 4700 BR NSC 03/02 Q1018",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 2.92,
+    "qnh_hpa": 1018
   }
 ]

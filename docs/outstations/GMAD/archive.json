@@ -5486,5 +5486,13 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T15:00:00+00:00",
+    "metar": "METAR GMAD 171500Z 25012KT 8000 BKN020 18/13 Q1020 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1020
   }
 ]

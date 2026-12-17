@@ -5462,5 +5462,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T14:56:00+00:00",
+    "metar": "SPECI LEPA 171456Z 24021KT 210V280 9999 RA FEW020TCU BKN028 OVC038 13/11 Q1012 TEMPO 3000 TS FEW020CB",
+    "temperature_c": 13,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T15:00:00+00:00",
+    "metar": "METAR LEPA 171500Z 25023G33KT 210V280 6000 RA FEW020TCU BKN028 OVC038 13/11 Q1012 TEMPO 3000 TS FEW020CB",
+    "temperature_c": 13,
+    "wind_kt": 23,
+    "visibility": 3.73,
+    "qnh_hpa": 1012
   }
 ]

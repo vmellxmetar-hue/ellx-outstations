@@ -5446,5 +5446,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T15:00:00+00:00",
+    "metar": "METAR DTTJ 171500Z 16010KT CAVOK 20/06 Q1023",
+    "temperature_c": 20,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
