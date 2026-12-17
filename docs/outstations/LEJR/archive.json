@@ -5318,5 +5318,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T05:00:00+00:00",
+    "metar": "METAR LEJR 170500Z 27006KT 230V300 9999 FEW013 12/11 Q1020",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

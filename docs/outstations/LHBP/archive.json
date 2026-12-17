@@ -5886,5 +5886,13 @@
     "wind_kt": 5,
     "visibility": 0.99,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T05:00:00+00:00",
+    "metar": "METAR LHBP 170500Z 06002KT 2200 0900NW R13R/1000D R13L/P2000N BCFG BR OVC001 M00/M00 Q1024 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 1.37,
+    "qnh_hpa": 1024
   }
 ]

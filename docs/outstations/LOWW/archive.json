@@ -5710,5 +5710,13 @@
     "wind_kt": 7,
     "visibility": 0.31,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T04:50:00+00:00",
+    "metar": "METAR LOWW 170450Z 12007KT 0550 R11/0600N R16/0600N -DZ FG FEW000 BKN001 02/02 Q1021 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": 0.34,
+    "qnh_hpa": 1021
   }
 ]

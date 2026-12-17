@@ -5318,5 +5318,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T05:00:00+00:00",
+    "metar": "METAR GCTS 170500Z 02008KT CAVOK 17/07 Q1027 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
