@@ -5414,5 +5414,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T10:56:00+00:00",
+    "metar": "SPECI GCRR 171056Z 35014KT 8000 RA FEW015 SCT025 BKN040 20/17 Q1026",
+    "temperature_c": 20,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-17T11:00:00+00:00",
+    "metar": "METAR GCRR 171100Z 33013KT 300V360 9000 -RA FEW015 SCT025 BKN040 20/17 Q1026",
+    "temperature_c": 20,
+    "wind_kt": 13,
+    "visibility": 5.59,
+    "qnh_hpa": 1026
   }
 ]

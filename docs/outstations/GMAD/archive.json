@@ -5422,5 +5422,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T11:00:00+00:00",
+    "metar": "METAR GMAD 171100Z 31003KT 260V360 8000 NSC 18/08 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
   }
 ]
