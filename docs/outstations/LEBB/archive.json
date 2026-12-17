@@ -5406,5 +5406,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T00:30:00+00:00",
+    "metar": "METAR LEBB 170030Z AUTO 05004KT 9999 BKN040 OVC046 14/07 Q1019",
+    "temperature_c": 14,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

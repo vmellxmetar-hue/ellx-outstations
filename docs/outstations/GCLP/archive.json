@@ -5246,5 +5246,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-17T00:30:00+00:00",
+    "metar": "METAR GCLP 170030Z 36012KT CAVOK 19/07 Q1027 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
