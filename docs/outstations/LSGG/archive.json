@@ -5246,5 +5246,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T00:50:00+00:00",
+    "metar": "METAR LSGG 170050Z AUTO VRB01KT 2700 BR NCD 01/01 Q1021 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 1.68,
+    "qnh_hpa": 1021
   }
 ]

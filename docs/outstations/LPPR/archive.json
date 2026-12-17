@@ -5246,5 +5246,13 @@
     "wind_kt": 2,
     "visibility": 1.24,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T01:00:00+00:00",
+    "metar": "METAR LPPR 170100Z 12006KT 2500 1200W BR BCFG BKN002 FEW022TCU BKN040 08/07 Q1020",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 1.55,
+    "qnh_hpa": 1020
   }
 ]

@@ -5318,5 +5318,13 @@
     "wind_kt": 1,
     "visibility": 1.18,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T01:00:00+00:00",
+    "metar": "METAR LEMD 170100Z 00000KT 1600 1100NE -RA SCT016 BKN030 OVC050 07/06 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 0.99,
+    "qnh_hpa": 1018
   }
 ]
