@@ -2,9 +2,9 @@
   "schema_version": 1,
   "metar": {
     "status": "success",
-    "attempted_utc": "2026-12-17T17:37:58.915028+00:00",
-    "completed_utc": "2026-12-17T17:37:59.958862+00:00",
-    "last_success_utc": "2026-12-17T17:37:59.958862+00:00",
+    "attempted_utc": "2026-12-17T17:39:23.308889+00:00",
+    "completed_utc": "2026-12-17T17:39:24.323987+00:00",
+    "last_success_utc": "2026-12-17T17:39:24.323987+00:00",
     "expected_airports": 78,
     "covered_airports": 78,
     "missing_airports": [],
@@ -94,8 +94,8 @@
   },
   "taf": {
     "status": "partial",
-    "attempted_utc": "2026-12-17T17:38:00.019386+00:00",
-    "completed_utc": "2026-12-17T17:38:01.769714+00:00",
+    "attempted_utc": "2026-12-17T17:39:24.397186+00:00",
+    "completed_utc": "2026-12-17T17:39:25.556943+00:00",
     "last_success_utc": "2026-12-17T16:40:28.420293+00:00",
     "expected_airports": 78,
     "covered_airports": 55,
