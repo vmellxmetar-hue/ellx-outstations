@@ -5414,5 +5414,21 @@
     "wind_kt": 4,
     "visibility": 0.93,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T07:19:00+00:00",
+    "metar": "SPECI LEMG 170719Z 29004KT 0800 R31/P2000 R12/1900N R13/P2000 FG FEW001 BKN020 11/11 Q1019 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 0.5,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T07:30:00+00:00",
+    "metar": "METAR LEMG 170730Z 31004KT 0800 R31/P2000 R12/1900N R13/P2000 FG FEW001 BKN020 11/11 Q1019 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 0.5,
+    "qnh_hpa": 1019
   }
 ]

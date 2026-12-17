@@ -5454,5 +5454,13 @@
     "wind_kt": 3,
     "visibility": 1.86,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T07:30:00+00:00",
+    "metar": "METAR LEMD 170730Z 31005KT 3500 1500 BR BCFG BKN006 BKN015 07/06 Q1015 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 2.17,
+    "qnh_hpa": 1015
   }
 ]

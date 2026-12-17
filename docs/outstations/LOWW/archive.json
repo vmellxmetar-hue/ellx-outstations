@@ -5750,5 +5750,13 @@
     "wind_kt": 5,
     "visibility": 0.87,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T07:20:00+00:00",
+    "metar": "METAR LOWW 170720Z 12007KT 1400 R16/P2000D R29/P2000N -DZ BR BKN001 OVC002 02/02 Q1022 TEMPO 0700 -DZ FG BECMG FM0800 2000 BR OVC002",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": 0.87,
+    "qnh_hpa": 1022
   }
 ]

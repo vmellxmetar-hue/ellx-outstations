@@ -5358,5 +5358,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T07:30:00+00:00",
+    "metar": "METAR LFMT 170730Z AUTO 15011KT 9999 FEW012/// BKN020/// BKN030/// ///CB 14/13 Q1019 TEMPO BECMG 12015G25KT SCT011 BKN035",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
