@@ -5510,5 +5510,21 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T16:24:00+00:00",
+    "metar": "SPECI LEPA 171624Z 17003KT 120V230 8000 FEW020 BKN028 12/10 Q1011 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T16:30:00+00:00",
+    "metar": "METAR LEPA 171630Z 17003KT 120V230 9999 FEW020 BKN048 12/10 Q1011 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

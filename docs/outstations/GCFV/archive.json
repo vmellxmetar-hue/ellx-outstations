@@ -5518,5 +5518,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T16:30:00+00:00",
+    "metar": "METAR GCFV 171630Z 05012KT 9999 -RA SCT018 BKN025 19/16 Q1022",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T16:35:00+00:00",
+    "metar": "SPECI GCFV 171635Z 05011KT 8000 RA SCT018 BKN025 19/17 Q1022",
+    "temperature_c": 19,
+    "wind_kt": 11,
+    "visibility": 4.97,
+    "qnh_hpa": 1022
   }
 ]
