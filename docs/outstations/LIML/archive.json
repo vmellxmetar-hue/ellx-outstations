@@ -5422,5 +5422,13 @@
     "wind_kt": 3,
     "visibility": 0.68,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T13:20:00+00:00",
+    "metar": "METAR LIML 171320Z 09004KT 060V120 0900 R35/1100N -DZ FG SCT003 OVC011 07/07 Q1023 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 0.56,
+    "qnh_hpa": 1023
   }
 ]

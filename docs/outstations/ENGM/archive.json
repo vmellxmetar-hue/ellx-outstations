@@ -5822,5 +5822,13 @@
     "wind_kt": 2,
     "visibility": 0.25,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-17T13:20:00+00:00",
+    "metar": "METAR ENGM 171320Z VRB02KT 0450 0250E R19R/0700D R01R/0450D R19L/0400N R01L/0550N FZFG VV002 M04/M05 Q1003 NOSIG",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": 0.28,
+    "qnh_hpa": 1003
   }
 ]

@@ -5486,5 +5486,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T13:30:00+00:00",
+    "metar": "METAR LFPG 171330Z VRB06KT 9999 FEW011 BKN083 BKN260 11/08 Q1010 BECMG BKN017",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
