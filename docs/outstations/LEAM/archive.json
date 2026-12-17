@@ -5398,5 +5398,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T10:00:00+00:00",
+    "metar": "METAR LEAM 171000Z 26007KT 230V330 9999 FEW015 16/12 Q1017",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

@@ -5406,5 +5406,13 @@
     "wind_kt": 8,
     "visibility": 5.59,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-17T10:00:00+00:00",
+    "metar": "METAR GCLA 171000Z 32009KT 280V350 7000 -RA VCSH FEW012 SCT027 FEW030TCU BKN040 19/17 Q1028",
+    "temperature_c": 19,
+    "wind_kt": 9,
+    "visibility": 4.35,
+    "qnh_hpa": 1028
   }
 ]

@@ -5390,5 +5390,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-17T09:50:00+00:00",
+    "metar": "METAR EGLC 170950Z AUTO 17007KT 110V200 9999 NCD 08/06 Q1010",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
