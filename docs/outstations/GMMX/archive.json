@@ -5526,5 +5526,21 @@
     "wind_kt": 2,
     "visibility": 1.24,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T17:18:00+00:00",
+    "metar": "SPECI GMMX 171718Z 25003KT 200V290 4000 -RA SCT008 BKN023 14/12 Q1021 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T17:30:00+00:00",
+    "metar": "METAR GMMX 171730Z 26004KT 220V300 4000 -RA SCT008 BKN023 13/12 Q1021 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1021
   }
 ]

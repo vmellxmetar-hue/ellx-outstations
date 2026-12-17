@@ -5526,5 +5526,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T17:30:00+00:00",
+    "metar": "METAR LFMN 171730Z 08019KT 9999 SCT053 OVC080 16/11 Q1017 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

@@ -5518,5 +5518,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-17T17:30:00+00:00",
+    "metar": "METAR LFBD 171730Z AUTO 23005KT 9999 -RA FEW005 SCT056 OVC067 10/10 Q1009",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

@@ -5910,5 +5910,13 @@
     "wind_kt": 3,
     "visibility": 0.43,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T17:20:00+00:00",
+    "metar": "METAR LOWW 171720Z 13004KT 0700 R16/0800N R29/0900N -DZ FG OVC001 02/02 Q1020 TEMPO 0800 FG",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.43,
+    "qnh_hpa": 1020
   }
 ]

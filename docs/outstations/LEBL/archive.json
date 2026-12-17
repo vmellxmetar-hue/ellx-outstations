@@ -5590,5 +5590,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-17T17:18:00+00:00",
+    "metar": "SPECI LEBL 171718Z 24009KT 6000 RA FEW008 BKN020 BKN025 13/12 Q1009 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 3.73,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-17T17:30:00+00:00",
+    "metar": "METAR LEBL 171730Z 23007KT 5000 RA FEW008 BKN015 BKN020 13/12 Q1009 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 3.11,
+    "qnh_hpa": 1009
   }
 ]

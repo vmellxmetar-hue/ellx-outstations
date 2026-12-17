@@ -5526,5 +5526,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T17:12:00+00:00",
+    "metar": "SPECI GCTS 171712Z 07014KT 9999 4500SW RA SCT012 BKN030 20/18 Q1023 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T17:30:00+00:00",
+    "metar": "METAR GCTS 171730Z 06010KT 030V090 9999 DZ SCT012 BKN030 20/18 Q1023 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

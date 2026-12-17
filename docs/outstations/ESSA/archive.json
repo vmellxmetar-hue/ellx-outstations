@@ -5862,5 +5862,13 @@
     "wind_kt": 8,
     "visibility": 0.25,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-17T17:20:00+00:00",
+    "metar": "METAR ESSA 171720Z 25010KT 2800 BR VV003 00/00 Q1005 TEMPO 0300 FZFG",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": 1.74,
+    "qnh_hpa": 1005
   }
 ]

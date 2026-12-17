@@ -5510,5 +5510,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T17:30:00+00:00",
+    "metar": "METAR LPPT 171730Z 23005KT 9999 FEW015 SCT040 12/11 Q1017 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
