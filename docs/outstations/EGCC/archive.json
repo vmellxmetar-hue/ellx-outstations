@@ -5430,5 +5430,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-17T12:20:00+00:00",
+    "metar": "METAR EGCC 171220Z COR 18008KT 110V230 9999 FEW020 08/05 Q1001 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
