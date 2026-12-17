@@ -5398,5 +5398,13 @@
     "wind_kt": 2,
     "visibility": 0.34,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T10:20:00+00:00",
+    "metar": "METAR LSGG 171020Z AUTO VRB02KT 0450 0300NE R04/0800N R22/0450N FG VV001 04/04 Q1019 TEMPO 1500 PRFG BKN002 BECMG FM1100 9999 NSW FEW002",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 0.28,
+    "qnh_hpa": 1019
   }
 ]
