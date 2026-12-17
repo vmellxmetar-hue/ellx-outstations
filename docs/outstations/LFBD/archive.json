@@ -5334,5 +5334,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T06:00:00+00:00",
+    "metar": "METAR LFBD 170600Z AUTO 15003KT 9999 -RA NSC 09/08 Q1015 TEMPO 4000 -SHRA BKN010 BKN040TCU",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
