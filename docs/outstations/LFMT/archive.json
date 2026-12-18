@@ -5926,5 +5926,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T19:00:00+00:00",
+    "metar": "METAR LFMT 181900Z AUTO 05003KT 1300 0600E R30R/3400D BR BCFG NSC 09/08 Q1007",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": 0.81,
+    "qnh_hpa": 1007
   }
 ]

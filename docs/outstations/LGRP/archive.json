@@ -5846,5 +5846,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T18:50:00+00:00",
+    "metar": "METAR LGRP 181850Z 13004KT CAVOK 13/10 Q1025 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

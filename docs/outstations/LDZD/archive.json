@@ -5934,5 +5934,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T19:00:00+00:00",
+    "metar": "METAR LDZD 181900Z 14017KT 9999 FEW030 SCT065 14/10 Q1015 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
