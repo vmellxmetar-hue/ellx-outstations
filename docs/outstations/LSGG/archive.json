@@ -5774,5 +5774,13 @@
     "wind_kt": 5,
     "visibility": 2.8,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T09:50:00+00:00",
+    "metar": "METAR LSGG 180950Z VRB02KT 5000 BR BKN003 05/04 Q1005 BECMG 7000 BKN006",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
   }
 ]

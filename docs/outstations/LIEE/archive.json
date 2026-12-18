@@ -5646,5 +5646,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T09:50:00+00:00",
+    "metar": "METAR LIEE 180950Z VRB01KT 9999 SCT045 16/14 Q1018",
+    "temperature_c": 16,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

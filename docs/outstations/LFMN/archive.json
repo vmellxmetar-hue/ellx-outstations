@@ -5790,5 +5790,13 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T10:00:00+00:00",
+    "metar": "METAR LFMN 181000Z 33010KT 290V070 9999 SCT011 FEW018CB BKN026 11/09 Q1011 RESHRA WS R04R WS R04L TEMPO 4500 -SHRA BKN015 SCT025CB",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
