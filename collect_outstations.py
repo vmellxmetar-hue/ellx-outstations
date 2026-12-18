@@ -1,11 +1,15 @@
+
 import argparse, json, re, urllib.request, urllib.parse
+import time
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from reference_taf import resolve
+
 UTC=timezone.utc
 AIRPORTS=('LEAL', 'LEMG', 'HEMA', 'HEGN', 'GCTS', 'LTAI', 'LEVC', 'LEPA', 'LPFR', 'DTTJ', 'GCLP', 'GCRR', 'GCFV', 'GVAC', 'GVNP', 'GVBA', 'GVSV', 'DTTA', 'GOBD', 'EFRO', 'LICA', 'LIEE', 'LIBD', 'LICJ', 'LICC', 'LIRN', 'LIRI', 'GCLA', 'LEJR', 'LEAM', 'LPPS', 'LPMA', 'LGRP', 'LTBJ', 'LGIR', 'LGSA', 'DTMB', 'DTNH', 'GMMX', 'LMML', 'GMAD', 'LEBB', 'LEBL', 'LPPT', 'LPPR', 'LEMD', 'EGCC', 'EGLC', 'EGPH', 'EIDW', 'EFHK', 'EKCH', 'LKPR', 'ENGM', 'LJLJ', 'EPKK', 'ESSA', 'LHBP', 'LIML', 'LIRQ', 'LIPZ', 'LIRF', 'LIPE', 'LIBP', 'LIMC', 'LOWW', 'LDZD', 'LDSP', 'LFPG', 'LFBD', 'LFMT', 'LFMN', 'LSGG', 'LROP', 'OMDW', 'EDDB', 'EDDH', 'EDDM')
 ROOT=Path('docs/outstations')
+
 class Reports(HTMLParser):
     def __init__(self):
         super().__init__(); self.active=False; self.parts=[]; self.reports=[]
@@ -104,10 +108,33 @@ def main():
             print('TAF failed:',e); failures.append('TAF'); error=str(e)
         finally:
             if not args.sample: publish_status('taf',started,counts,error,nil_reports)
+
     if not args.sample and args.source in ('metar','both'):
         started=datetime.now(UTC).isoformat(); counts={}; error=None
         try:
-            incoming=json.loads(get('https://aviationweather.gov/api/data/metar',dict(ids=','.join(AIRPORTS),format='json',hours=24)))
+            # TEMPORARY 24-HOUR BATCHED METAR RECOVERY
+            incoming=[]
+            for i in range(0,len(AIRPORTS),10):
+                batch=AIRPORTS[i:i+10]
+                if i:
+                    time.sleep(65)
+                reports=json.loads(get(
+                    'https://aviationweather.gov/api/data/metar',
+                    dict(ids=','.join(batch),format='json',hours=24)
+                ))
+                incoming.extend(reports)
+                times=[
+                    datetime.fromtimestamp(x['obsTime'],UTC)
+                    if isinstance(x['obsTime'],(int,float))
+                    else datetime.fromisoformat(x['obsTime'].replace('Z','+00:00')).astimezone(UTC)
+                    for x in reports if x.get('obsTime') is not None
+                ]
+                print(f'Batch {i//10+1}: {len(reports)} METARs received',flush=True)
+                if times:
+                    print('Observation range:',min(times).isoformat(),'to',max(times).isoformat(),flush=True)
+            print(f'Total METARs received: {len(incoming)}',flush=True)
+            # END TEMPORARY RECOVERY
+
             missing=[]
             for a in AIRPORTS:
                 rows=[]
@@ -117,6 +144,8 @@ def main():
                     rows.append(dict(utc=t.isoformat(),metar=x['rawOb'],temperature_c=x.get('temp'),wind_kt=x.get('wspd'),visibility=x.get('visib'),qnh_hpa=x.get('altim')))
                 merge(a,'archive.json',rows,('utc','metar'))
                 counts[a]=len(rows)
+                if rows:
+                    print(a,'Observation range:',min(r['utc'] for r in rows),'to',max(r['utc'] for r in rows))
                 if not rows: missing.append(a)
             print(f'METAR coverage: {len(AIRPORTS)-len(missing)}/{len(AIRPORTS)}')
             if missing: raise ValueError('Missing METAR airports: '+', '.join(missing))
@@ -125,4 +154,5 @@ def main():
         finally:
             publish_status('metar',started,counts,error)
     if failures: raise SystemExit('Failed sources: '+', '.join(failures))
+
 if __name__=='__main__': main()
