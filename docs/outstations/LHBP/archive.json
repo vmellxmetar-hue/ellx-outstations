@@ -6574,5 +6574,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T21:00:00+00:00",
+    "metar": "METAR LHBP 182100Z VRB02KT CAVOK 08/03 Q1013 WS ALL RWY NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
