@@ -5910,5 +5910,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T23:00:00+00:00",
+    "metar": "METAR DTMB 182300Z 19005KT 6000 NSC 12/05 Q1019",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1019
   }
 ]

@@ -5998,5 +5998,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T23:00:00+00:00",
+    "metar": "METAR LFMN 182300Z 03010KT 9999 -RA FEW033TCU SCT050 BKN060 10/08 Q1008 TEMPO 4500 SHRA BKN015 SCT025TCU",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

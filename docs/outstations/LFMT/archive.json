@@ -5990,5 +5990,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T23:00:00+00:00",
+    "metar": "METAR LFMT 182300Z AUTO 09005KT 3500 BR FEW001 OVC012 OVC240 08/08 Q1007",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 2.17,
+    "qnh_hpa": 1007
   }
 ]
