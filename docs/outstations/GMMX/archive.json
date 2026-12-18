@@ -5862,5 +5862,21 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T09:30:00+00:00",
+    "metar": "METAR GMMX 180930Z VRB01KT 4000 BR BKN008 12/11 Q1022 BECMG 6000 SCT015 SCT023",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T09:32:00+00:00",
+    "metar": "SPECI GMMX 180932Z VRB01KT 6000 BKN008 12/12 Q1022 BECMG SCT015 SCT023",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
   }
 ]

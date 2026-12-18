@@ -6182,5 +6182,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T09:30:00+00:00",
+    "metar": "METAR LJLJ 180930Z VRB01KT 6000 -RA MIFG FEW003 BKN015 OVC035 05/05 Q1015 BECMG 4000 BKN010",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1015
   }
 ]
