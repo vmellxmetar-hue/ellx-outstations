@@ -6310,5 +6310,13 @@
     "wind_kt": 2,
     "visibility": 0.37,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T20:20:00+00:00",
+    "metar": "METAR LIMC 182020Z 03003KT 1500 -RA BCFG BKN003 OVC015 06/06 Q1011 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.93,
+    "qnh_hpa": 1011
   }
 ]

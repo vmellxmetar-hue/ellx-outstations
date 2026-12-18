@@ -5942,5 +5942,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T20:30:00+00:00",
+    "metar": "METAR LPPT 182030Z 22009KT 5000 -DZ BR BKN004 15/15 Q1014 TEMPO 3000 BR",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1014
   }
 ]

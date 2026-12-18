@@ -5910,5 +5910,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T20:20:00+00:00",
+    "metar": "METAR LIRQ 182020Z 14004KT 100V240 9999 SCT050 11/11 Q1012",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
