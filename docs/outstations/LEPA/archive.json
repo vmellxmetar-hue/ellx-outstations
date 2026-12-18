@@ -5910,5 +5910,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T14:00:00+00:00",
+    "metar": "METAR LEPA 181400Z 26022KT 230V290 9999 -RA FEW020TCU BKN045 15/07 Q1011 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

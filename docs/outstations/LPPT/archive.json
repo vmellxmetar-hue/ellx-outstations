@@ -5838,5 +5838,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T14:00:00+00:00",
+    "metar": "METAR LPPT 181400Z 29008KT 250V320 9999 4000N -SHRA SCT020 16/13 Q1013 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

@@ -5846,5 +5846,13 @@
     "wind_kt": 13,
     "visibility": 1.86,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T14:00:00+00:00",
+    "metar": "METAR LPFR 181400Z 23013KT 9000 -DZRA SCT006 SCT012 BKN025 17/16 Q1015",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": 5.59,
+    "qnh_hpa": 1015
   }
 ]
