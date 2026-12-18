@@ -6510,5 +6510,13 @@
     "wind_kt": 12,
     "visibility": 0.43,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T14:50:00+00:00",
+    "metar": "METAR EFRO 181450Z AUTO 21011KT 0700 R21/1500N -SHSN VV002 M01/M01 Q1006 REFZRA REFZDZ",
+    "temperature_c": -1,
+    "wind_kt": 11,
+    "visibility": 0.43,
+    "qnh_hpa": 1006
   }
 ]

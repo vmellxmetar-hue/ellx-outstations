@@ -5822,5 +5822,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T14:50:00+00:00",
+    "metar": "METAR LIRQ 181450Z 16005KT 120V190 7000 RA SCT025 OVC060 12/11 Q1012",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1012
   }
 ]

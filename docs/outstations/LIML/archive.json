@@ -5830,5 +5830,13 @@
     "wind_kt": 4,
     "visibility": 0.87,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T14:50:00+00:00",
+    "metar": "METAR LIML 181450Z 23004KT 200V260 1400 R35/P2000N -RA BR SCT003 BKN012 06/06 Q1012 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.87,
+    "qnh_hpa": 1012
   }
 ]
