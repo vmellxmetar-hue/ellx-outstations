@@ -5862,5 +5862,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T16:00:00+00:00",
+    "metar": "METAR GMAD 181600Z 27008KT 9999 FEW020 BKN200 20/10 Q1019 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

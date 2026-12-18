@@ -5622,5 +5622,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-18T15:50:00+00:00",
+    "metar": "METAR LGIR 181550Z 20003KT CAVOK 12/08 Q1026 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
