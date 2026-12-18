@@ -5998,5 +5998,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T12:00:00+00:00",
+    "metar": "METAR LEBB 181200Z 04003KT 360V120 9999 -RA SCT042 BKN055 11/10 Q1007 TEMPO RA",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

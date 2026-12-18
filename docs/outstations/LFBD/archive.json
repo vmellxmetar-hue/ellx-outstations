@@ -5814,5 +5814,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T12:00:00+00:00",
+    "metar": "METAR LFBD 181200Z AUTO 24012KT 210V270 9999 FEW022/// SCT036/// OVC056/// ///CB 12/09 Q1003 RERA",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
