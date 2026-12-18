@@ -6510,5 +6510,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-18T14:20:00+00:00",
+    "metar": "METAR EDDM 181420Z AUTO VRB02KT 9999 FEW006 02/01 Q1004 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
