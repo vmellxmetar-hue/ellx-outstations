@@ -5552,6 +5552,206 @@
     "qnh_hpa": 1013
   },
   {
+    "utc": "2026-12-17T18:00:00+00:00",
+    "metar": "METAR LEAL 171800Z 26010KT CAVOK 14/04 Q1014 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-17T18:30:00+00:00",
+    "metar": "METAR LEAL 171830Z 27010KT CAVOK 13/04 Q1014 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-17T19:00:00+00:00",
+    "metar": "METAR LEAL 171900Z 25008KT 210V280 CAVOK 14/04 Q1015 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T19:30:00+00:00",
+    "metar": "METAR LEAL 171930Z 23008KT 200V260 CAVOK 14/04 Q1015 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T20:00:00+00:00",
+    "metar": "METAR LEAL 172000Z 26008KT CAVOK 13/04 Q1015 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T20:30:00+00:00",
+    "metar": "METAR LEAL 172030Z 26006KT 210V280 CAVOK 13/04 Q1015 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T21:00:00+00:00",
+    "metar": "METAR LEAL 172100Z VRB02KT CAVOK 11/04 Q1015 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T21:30:00+00:00",
+    "metar": "METAR LEAL 172130Z 22004KT 170V290 CAVOK 13/03 Q1015 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T22:00:00+00:00",
+    "metar": "METAR LEAL 172200Z 23006KT CAVOK 11/04 Q1015 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T22:30:00+00:00",
+    "metar": "METAR LEAL 172230Z 24007KT CAVOK 11/04 Q1015 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T23:00:00+00:00",
+    "metar": "METAR LEAL 172300Z 25006KT CAVOK 11/04 Q1015 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T23:30:00+00:00",
+    "metar": "METAR LEAL 172330Z 28006KT 260V320 CAVOK 10/04 Q1015 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T00:00:00+00:00",
+    "metar": "METAR LEAL 180000Z 28003KT CAVOK 10/04 Q1015 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T00:30:00+00:00",
+    "metar": "METAR LEAL 180030Z VRB02KT CAVOK 09/03 Q1015 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T01:00:00+00:00",
+    "metar": "METAR LEAL 180100Z 21004KT CAVOK 09/04 Q1015 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T01:30:00+00:00",
+    "metar": "METAR LEAL 180130Z 28004KT CAVOK 08/04 Q1014 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T02:00:00+00:00",
+    "metar": "METAR LEAL 180200Z 22005KT CAVOK 09/04 Q1014 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T02:30:00+00:00",
+    "metar": "METAR LEAL 180230Z 25006KT CAVOK 10/04 Q1014 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T03:00:00+00:00",
+    "metar": "METAR LEAL 180300Z VRB01KT CAVOK 09/03 Q1014 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T03:30:00+00:00",
+    "metar": "METAR LEAL 180330Z 23004KT CAVOK 08/03 Q1014 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T04:00:00+00:00",
+    "metar": "METAR LEAL 180400Z 25005KT CAVOK 08/03 Q1014 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T04:30:00+00:00",
+    "metar": "METAR LEAL 180430Z 29007KT CAVOK 08/04 Q1014 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T05:00:00+00:00",
+    "metar": "METAR LEAL 180500Z 28007KT CAVOK 08/03 Q1014 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T05:30:00+00:00",
+    "metar": "METAR LEAL 180530Z 26005KT CAVOK 07/03 Q1014 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T06:00:00+00:00",
+    "metar": "METAR LEAL 180600Z 24005KT 200V270 CAVOK 07/03 Q1014 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
     "utc": "2026-12-18T06:30:00+00:00",
     "metar": "METAR LEAL 180630Z 26005KT CAVOK 06/03 Q1014 NOSIG",
     "temperature_c": 6,

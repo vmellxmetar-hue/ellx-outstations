@@ -3080,6 +3080,110 @@
     "qnh_hpa": 1014
   },
   {
+    "utc": "2026-12-17T18:00:00+00:00",
+    "metar": "METAR GVAC 171800Z 05020KT CAVOK 26/18 Q1014 NOSIG",
+    "temperature_c": 26,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-17T19:00:00+00:00",
+    "metar": "METAR GVAC 171900Z 05020KT CAVOK 25/17 Q1015 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T20:00:00+00:00",
+    "metar": "METAR GVAC 172000Z 06018KT CAVOK 25/17 Q1015 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-17T21:00:00+00:00",
+    "metar": "METAR GVAC 172100Z 05016KT CAVOK 25/17 Q1016 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T22:00:00+00:00",
+    "metar": "METAR GVAC 172200Z 05018KT CAVOK 25/18 Q1016 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T23:00:00+00:00",
+    "metar": "METAR GVAC 172300Z 04017KT CAVOK 24/18 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T00:00:00+00:00",
+    "metar": "METAR GVAC 180000Z 05019KT CAVOK 24/17 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T01:00:00+00:00",
+    "metar": "METAR GVAC 180100Z 05016KT CAVOK 24/18 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T02:00:00+00:00",
+    "metar": "METAR GVAC 180200Z 05018KT CAVOK 24/17 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T03:00:00+00:00",
+    "metar": "METAR GVAC 180300Z 05016KT 9999 FEW013 24/17 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T04:00:00+00:00",
+    "metar": "METAR GVAC 180400Z 05017KT 9999 FEW013 24/17 Q1015 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T05:00:00+00:00",
+    "metar": "METAR GVAC 180500Z 05019KT 9999 FEW013 24/16 Q1015 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T06:00:00+00:00",
+    "metar": "METAR GVAC 180600Z 06018KT 9999 FEW013 24/16 Q1015 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
     "utc": "2026-12-18T07:00:00+00:00",
     "metar": "METAR GVAC 180700Z COR 05017KT CAVOK FEW013 24/18 Q1015 NOSIG",
     "temperature_c": 24,

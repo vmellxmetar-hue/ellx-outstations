@@ -5544,6 +5544,254 @@
     "qnh_hpa": 1022
   },
   {
+    "utc": "2026-12-17T18:00:00+00:00",
+    "metar": "METAR GCLP 171800Z 02012KT 340V040 9999 3000W SCT010 BKN020 19/16 Q1022 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T18:09:00+00:00",
+    "metar": "SPECI GCLP 171809Z 01016KT 4000 -RA SCT008 BKN015 18/16 Q1023 TEMPO NSW",
+    "temperature_c": 18,
+    "wind_kt": 16,
+    "visibility": 2.49,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T18:30:00+00:00",
+    "metar": "METAR GCLP 171830Z 02019KT 350V050 7000 -RA SCT008 BKN015 18/16 Q1023 TEMPO NSW",
+    "temperature_c": 18,
+    "wind_kt": 19,
+    "visibility": 4.35,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:00:00+00:00",
+    "metar": "METAR GCLP 171900Z 03019KT 7000 -RA SCT010 BKN020 19/16 Q1023 TEMPO NSW",
+    "temperature_c": 19,
+    "wind_kt": 19,
+    "visibility": 4.35,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "SPECI GCLP 171920Z 03019KT 7000 3000S RA SCT010 BKN018 18/16 Q1023 TEMPO NSW",
+    "temperature_c": 18,
+    "wind_kt": 19,
+    "visibility": 4.35,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:30:00+00:00",
+    "metar": "METAR GCLP 171930Z 03020KT 8000 3000S RA SCT010 BKN018 18/16 Q1023 TEMPO NSW",
+    "temperature_c": 18,
+    "wind_kt": 20,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:41:00+00:00",
+    "metar": "SPECI GCLP 171941Z 03019G29KT 360V060 4500 2000S RA FEW007 SCT010 BKN018 18/16 Q1024 TEMPO NSW",
+    "temperature_c": 18,
+    "wind_kt": 19,
+    "visibility": 2.8,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T20:00:00+00:00",
+    "metar": "METAR GCLP 172000Z 01021KT 2500 RA FEW010 SCT018 BKN020 17/15 Q1024 TEMPO NSW",
+    "temperature_c": 17,
+    "wind_kt": 21,
+    "visibility": 1.55,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T20:30:00+00:00",
+    "metar": "METAR GCLP 172030Z 01018KT 2500 -RA FEW007 SCT010 BKN020 17/15 Q1024 RERA TEMPO NSW",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": 1.55,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T20:47:00+00:00",
+    "metar": "SPECI GCLP 172047Z 36014KT 9000 -DZ FEW015 SCT020 BKN035 17/15 Q1024 TEMPO RA",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": 5.59,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T21:00:00+00:00",
+    "metar": "METAR GCLP 172100Z 34010KT 300V010 9999 -DZ FEW020 SCT025 BKN035 17/15 Q1024 TEMPO RA",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T21:30:00+00:00",
+    "metar": "METAR GCLP 172130Z 34011KT 9999 FEW030 SCT045 18/14 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T22:00:00+00:00",
+    "metar": "METAR GCLP 172200Z 35009KT 9999 FEW025 SCT045 18/14 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T22:30:00+00:00",
+    "metar": "METAR GCLP 172230Z 34011KT 9999 FEW025 BKN045 18/14 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T23:00:00+00:00",
+    "metar": "METAR GCLP 172300Z 35008KT 9999 FEW025 SCT030 18/14 Q1023 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T23:30:00+00:00",
+    "metar": "METAR GCLP 172330Z 35008KT 9999 FEW030 SCT035 18/14 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T00:00:00+00:00",
+    "metar": "METAR GCLP 180000Z 34006KT 270V040 9999 SCT030 18/14 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T00:30:00+00:00",
+    "metar": "METAR GCLP 180030Z 33005KT 300V360 9999 FEW030 SCT040 18/14 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T01:00:00+00:00",
+    "metar": "METAR GCLP 180100Z 33007KT 300V360 9999 FEW030 18/13 Q1023 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T01:30:00+00:00",
+    "metar": "METAR GCLP 180130Z 34007KT 9999 FEW030 18/13 Q1023 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T02:00:00+00:00",
+    "metar": "METAR GCLP 180200Z 34007KT 300V360 9999 FEW030 18/13 Q1022 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T02:30:00+00:00",
+    "metar": "METAR GCLP 180230Z 34009KT 9999 FEW030 SCT040 17/13 Q1022 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T02:46:00+00:00",
+    "metar": "SPECI GCLP 180246Z 34008KT 310V010 8000 RA SCT030 BKN045 18/13 Q1022 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T03:00:00+00:00",
+    "metar": "METAR GCLP 180300Z 36010KT 9999 SCT025 BKN030 17/14 Q1022 RERA NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T03:30:00+00:00",
+    "metar": "METAR GCLP 180330Z 34007KT 9999 FEW025 SCT030 17/13 Q1022 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T04:00:00+00:00",
+    "metar": "METAR GCLP 180400Z 34009KT 9999 FEW035 17/13 Q1022 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T04:30:00+00:00",
+    "metar": "METAR GCLP 180430Z 33009KT 9999 FEW050 18/13 Q1022 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T05:00:00+00:00",
+    "metar": "METAR GCLP 180500Z 33007KT 9999 FEW035 17/13 Q1022 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T05:17:00+00:00",
+    "metar": "SPECI GCLP 180517Z 35014KT 6000 2500S RA BKN035 17/14 Q1022 BECMG NSW",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T05:30:00+00:00",
+    "metar": "METAR GCLP 180530Z 34007KT 9999 FEW020 SCT030 BKN040 17/14 Q1022 RERA NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T06:00:00+00:00",
+    "metar": "METAR GCLP 180600Z 33009KT 9999 FEW028 SCT030 BKN040 18/14 Q1022 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
     "utc": "2026-12-18T06:30:00+00:00",
     "metar": "METAR GCLP 180630Z 32008KT 9999 FEW030 BKN040 17/13 Q1022 NOSIG",
     "temperature_c": 17,

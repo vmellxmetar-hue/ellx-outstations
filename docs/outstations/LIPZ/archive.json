@@ -5920,6 +5920,214 @@
     "qnh_hpa": 1022
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LIPZ 171750Z 03001KT 9000 BKN060 07/06 Q1022 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR LIPZ 171820Z VRB02KT 9000 SCT030 BKN060 08/06 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LIPZ 171850Z 36005KT 8000 BKN035 08/06 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR LIPZ 171920Z 02005KT 9999 BKN035 08/05 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LIPZ 171950Z 03006KT 9999 BKN035 08/05 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR LIPZ 172020Z 36005KT 9999 -RA BKN040 07/05 Q1021 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LIPZ 172050Z 02006KT 9000 -RA BKN035 08/05 Q1021 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 5.59,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR LIPZ 172120Z 03006KT 6000 -RA BKN040 07/05 Q1021 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LIPZ 172150Z 01004KT 6000 -RA FEW015 BKN040 07/05 Q1021 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR LIPZ 172220Z 02006KT 6000 -RA SCT015 BKN040 07/06 Q1021 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LIPZ 172250Z 02007KT 6000 -RA BKN015 07/06 Q1021 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 3.73,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR LIPZ 172320Z 02005KT 5000 -RA BR BKN015 07/06 Q1020 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR LIPZ 172350Z 02006KT 5000 -RA BR SCT015 BKN060 07/06 Q1020 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR LIPZ 180020Z 03006KT 4000 -RA BR BKN015 07/06 Q1020 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 2.49,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR LIPZ 180050Z 03005KT 4000 -RA BR BKN015 07/07 Q1019 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 2.49,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR LIPZ 180120Z 03007KT 2000 -RA BR SCT015 BKN060 07/07 Q1019 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR LIPZ 180150Z 04006KT 2000 -RA BR SCT015 BKN040 07/07 Q1019 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR LIPZ 180220Z 04005KT 2000 -RA BR BKN030 07/07 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR LIPZ 180250Z 02007KT 2000 -RA BR SCT010 BKN035 07/07 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR LIPZ 180320Z 03007KT 2000 -RA BR SCT003 BKN015 07/07 Q1017 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR LIPZ 180350Z 04008KT 1800 -RA BR SCT003 BKN015 07/07 Q1017 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": 1.12,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR LIPZ 180420Z 04008KT 1800 -RA BR SCT003 BKN007 08/08 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 1.12,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR LIPZ 180450Z 05007KT 1800 -RA BR SCT003 BKN020 08/07 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 1.12,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR LIPZ 180520Z 05008KT 2000 -RA BR SCT002 BKN020 08/08 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 1.24,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LIPZ 180550Z 08005KT 050V120 2000 -RA BR SCT002 BKN020 08/08 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR LIPZ 180620Z 05007KT 2000 -RA BR SCT002 BKN020 08/08 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1016
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LIPZ 180650Z 02007KT 1500 RA BR FEW002 SCT012 BKN020 08/08 Q1015 NOSIG",
     "temperature_c": 8,
@@ -5957,6 +6165,14 @@
     "temperature_c": 9,
     "wind_kt": 7,
     "visibility": 1.24,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T09:20:00+00:00",
+    "metar": "METAR LIPZ 180920Z 03007KT 5000 -RA BR SCT008 SCT016 09/09 Q1015 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": 3.11,
     "qnh_hpa": 1015
   }
 ]

@@ -5552,6 +5552,246 @@
     "qnh_hpa": 1011
   },
   {
+    "utc": "2026-12-17T17:58:00+00:00",
+    "metar": "SPECI LEPA 171758Z 20010KT 160V250 6000 TSRA FEW020CB BKN048 13/11 Q1011 BECMG NSW NSC",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T18:00:00+00:00",
+    "metar": "METAR LEPA 171800Z 25012KT 6000 TSRA FEW020CB BKN048 13/11 Q1010 BECMG NSW NSC",
+    "temperature_c": 13,
+    "wind_kt": 12,
+    "visibility": 3.73,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-17T18:26:00+00:00",
+    "metar": "SPECI LEPA 171826Z 29008KT 9999 TS FEW020CB BKN048 12/10 Q1011 RERA BECMG NSW NSC",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T18:30:00+00:00",
+    "metar": "METAR LEPA 171830Z 29008KT 260V320 9999 TS FEW020CB BKN048 12/10 Q1011 RERA BECMG NSW NSC",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T18:41:00+00:00",
+    "metar": "SPECI LEPA 171841Z 28008KT 9999 FEW020CB BKN048 12/10 Q1011 RETS NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T18:46:00+00:00",
+    "metar": "SPECI LEPA 171846Z 28008KT 250V310 9999 FEW020 BKN048 12/10 Q1011 RETS NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T19:00:00+00:00",
+    "metar": "METAR LEPA 171900Z 26007KT 9999 FEW020 BKN048 12/10 Q1011 RETS NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T19:30:00+00:00",
+    "metar": "METAR LEPA 171930Z 25009KT 200V270 9999 FEW020 BKN048 13/11 Q1011 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T20:00:00+00:00",
+    "metar": "METAR LEPA 172000Z 26016KT 9999 FEW020 FEW025TCU BKN040 14/09 Q1011 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T20:30:00+00:00",
+    "metar": "METAR LEPA 172030Z 26021KT 9000 -RA FEW020 FEW025TCU BKN040 13/10 Q1011 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 21,
+    "visibility": 5.59,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T21:00:00+00:00",
+    "metar": "METAR LEPA 172100Z 26016KT 9999 -RA FEW020 FEW025TCU BKN040 14/10 Q1011 BECMG NSC",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T21:30:00+00:00",
+    "metar": "METAR LEPA 172130Z 27018KT 9999 VCSH FEW020 FEW025TCU SCT050 13/09 Q1011 BECMG NSC",
+    "temperature_c": 13,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T21:51:00+00:00",
+    "metar": "SPECI LEPA 172151Z 27015KT 9999 FEW020 SCT050 13/10 Q1011 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T22:00:00+00:00",
+    "metar": "METAR LEPA 172200Z 27015KT 9999 FEW020 SCT050 13/09 Q1011 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T22:30:00+00:00",
+    "metar": "METAR LEPA 172230Z 27012KT 9999 FEW020 13/10 Q1012 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T23:00:00+00:00",
+    "metar": "METAR LEPA 172300Z 28010KT 250V320 9999 FEW020 SCT065 13/09 Q1012 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T23:30:00+00:00",
+    "metar": "METAR LEPA 172330Z 28008KT 9999 FEW020 SCT065 13/09 Q1012 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T00:00:00+00:00",
+    "metar": "METAR LEPA 180000Z 27005KT 9999 FEW020 SCT050 12/09 Q1012 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T00:30:00+00:00",
+    "metar": "METAR LEPA 180030Z 25005KT 220V280 9999 FEW020 12/09 Q1012 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T01:00:00+00:00",
+    "metar": "METAR LEPA 180100Z 26014KT 9999 FEW020 14/09 Q1012 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T01:30:00+00:00",
+    "metar": "METAR LEPA 180130Z 27014KT 9999 FEW020 13/09 Q1012 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T02:00:00+00:00",
+    "metar": "METAR LEPA 180200Z 26015KT 9999 FEW020 14/08 Q1012 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T02:30:00+00:00",
+    "metar": "METAR LEPA 180230Z 26016KT 9999 FEW020 14/08 Q1012 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T03:00:00+00:00",
+    "metar": "METAR LEPA 180300Z 26018KT 9999 FEW035 14/08 Q1011 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T03:30:00+00:00",
+    "metar": "METAR LEPA 180330Z 26021KT 9999 FEW035 14/07 Q1011 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T04:00:00+00:00",
+    "metar": "METAR LEPA 180400Z 26021KT 9999 FEW035 14/07 Q1011 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T04:30:00+00:00",
+    "metar": "METAR LEPA 180430Z 26020KT 9999 FEW035 14/08 Q1011 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T05:00:00+00:00",
+    "metar": "METAR LEPA 180500Z 26022KT 9999 FEW035 14/07 Q1011 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T05:30:00+00:00",
+    "metar": "METAR LEPA 180530Z 26022KT 9999 FEW035 14/06 Q1012 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T06:00:00+00:00",
+    "metar": "METAR LEPA 180600Z 26021G32KT 9999 FEW035 14/07 Q1012 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
     "utc": "2026-12-18T06:30:00+00:00",
     "metar": "METAR LEPA 180630Z 25019KT 9999 FEW035 14/07 Q1012 NOSIG",
     "temperature_c": 14,

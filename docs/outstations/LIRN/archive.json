@@ -5416,6 +5416,214 @@
     "qnh_hpa": 1023
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LIRN 171750Z VRB01KT 9999 FEW040 12/07 Q1023 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR LIRN 171820Z 08001KT 9999 FEW040 12/07 Q1023 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LIRN 171850Z 04003KT 9999 FEW040 11/08 Q1023 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR LIRN 171920Z 06003KT 9999 FEW040 11/07 Q1023 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LIRN 171950Z 30003KT 260V350 9999 FEW040 09/06 Q1023 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR LIRN 172020Z VRB02KT 9999 FEW040 10/07 Q1023 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LIRN 172050Z 30002KT 9999 FEW040 08/06 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR LIRN 172120Z VRB02KT 9999 FEW040 11/07 Q1023 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LIRN 172150Z 07003KT 9999 FEW040 10/07 Q1022 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR LIRN 172220Z 05004KT CAVOK 09/07 Q1022 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LIRN 172250Z 33002KT CAVOK 08/06 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR LIRN 172320Z VRB02KT CAVOK 09/06 Q1022 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR LIRN 172350Z VRB01KT CAVOK 08/06 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR LIRN 180020Z VRB02KT CAVOK 09/07 Q1022 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR LIRN 180050Z VRB02KT CAVOK 10/07 Q1022 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR LIRN 180120Z VRB02KT CAVOK 10/07 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR LIRN 180150Z VRB02KT CAVOK 09/07 Q1021 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR LIRN 180220Z 05002KT CAVOK 10/07 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR LIRN 180250Z VRB02KT CAVOK 10/08 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR LIRN 180320Z VRB02KT CAVOK 11/08 Q1020 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR LIRN 180350Z 20004KT CAVOK 12/09 Q1020 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR LIRN 180420Z 22005KT CAVOK 12/09 Q1020 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR LIRN 180450Z 24005KT 200V270 9999 FEW040 12/09 Q1020 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR LIRN 180520Z 21003KT 160V270 9999 SCT035 13/09 Q1020 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LIRN 180550Z VRB02KT 9999 -RA SCT030 SCT060 13/09 Q1020 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR LIRN 180620Z VRB02KT 9999 SCT040 SCT060 13/09 Q1020 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LIRN 180650Z VRB03KT 9999 SCT035 SCT060 13/10 Q1020 NOSIG",
     "temperature_c": 13,

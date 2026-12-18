@@ -5520,6 +5520,214 @@
     "qnh_hpa": 997
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR EGCC 171750Z COR 16011KT 090V210 9999 FEW023 09/06 Q0996 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR EGCC 171820Z COR 16009KT 090V240 9999 FEW024 09/06 Q0996 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR EGCC 171850Z COR 16008KT 090V220 9999 FEW024 SCT031 09/05 Q0995 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR EGCC 171920Z COR AUTO 17008G18KT 120V250 9999 BKN024 09/05 Q0995 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR EGCC 171950Z COR AUTO 17008G19KT 110V260 9999 BKN023 09/05 Q0995 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR EGCC 172020Z COR 16009KT 110V240 9999 SCT023 09/05 Q0994 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR EGCC 172050Z COR AUTO 16009KT 110V230 9999 BKN023 09/06 Q0994 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR EGCC 172120Z COR AUTO 15009KT 110V210 9999 BKN022 BKN038 09/06 Q0993 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 993
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR EGCC 172150Z COR AUTO 16009KT 090V240 9999 BKN021 BKN027 09/06 Q0993 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 993
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR EGCC 172220Z COR AUTO 16009G19KT 100V230 9999 BKN021 OVC027 09/06 Q0992 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR EGCC 172250Z COR AUTO 16009KT 110V260 9999 FEW018 BKN023 BKN030 09/06 Q0992 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR EGCC 172320Z AUTO 15009G19KT 100V220 9999 BKN031 09/06 Q0992 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR EGCC 172350Z AUTO 14009G19KT 090V200 9999 -RA BKN023 BKN029 09/07 Q0991 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR EGCC 180020Z AUTO 17010KT 120V240 9999 -RA BKN018 OVC023 09/07 Q0991 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR EGCC 180050Z AUTO VRB09KT 9999 OVC018/// //////TCU 09/07 Q0990",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR EGCC 180120Z AUTO 16010KT 100V240 9999 BKN018/// BKN025/// //////TCU 10/07 Q0989 TEMPO RA",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR EGCC 180150Z AUTO 16010G22KT 100V200 9999 SCT019 BKN027 09/07 Q0989 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR EGCC 180220Z AUTO 16009G19KT 090V220 9999 SCT018 BKN038 09/07 Q0989 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR EGCC 180250Z AUTO 16010G21KT 100V210 6000 -RA FEW020 SCT037 09/07 Q0989 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR EGCC 180320Z AUTO VRB07KT 6000 -RA BKN015/// BKN025/// OVC049/// //////TCU 09/08 Q0989 TEMPO 3000 RA BKN012",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": 3.73,
+    "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR EGCC 180350Z AUTO 16007KT 120V220 9999 -RA BKN014/// BKN023/// //////TCU 09/08 Q0988 TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR EGCC 180420Z AUTO 17004KT 120V230 6000 -RA FEW011/// SCT026/// OVC039/// //////CB 08/07 Q0988 RESHGR RERA TEMPO RA BKN012",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR EGCC 180450Z AUTO 16004KT 100V190 9999 -RA BKN040/// OVC048/// //////CB 07/07 Q0988",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR EGCC 180520Z AUTO 16004KT 100V230 9999 -RA BKN044/// //////TCU 07/07 Q0988 TEMPO RA",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR EGCC 180550Z COR AUTO 16003KT 100V210 9999 -RA BKN027 BKN032 07/07 Q0988 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR EGCC 180620Z COR AUTO 17003KT 110V230 9999 SCT027 BKN033 07/07 Q0988 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 988
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR EGCC 180650Z COR AUTO 19005KT 150V220 9999 SCT042 07/06 Q0988 NOSIG",
     "temperature_c": 7,

@@ -5496,6 +5496,214 @@
     "qnh_hpa": 1021
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LIML 171750Z 08004KT 0900 R35/1400N -DZ FG SCT003 BKN010 06/06 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.56,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR LIML 171820Z 08004KT 040V100 0900 R35/1500N -DZ FG SCT003 BKN010 06/06 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.56,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LIML 171850Z 10004KT 050V140 0900 R35/1600D -DZ FG SCT003 BKN010 06/06 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.56,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR LIML 171920Z 09004KT 1000 R35/1500N -RA BKN004 BKN010 06/06 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LIML 171950Z 07004KT 040V100 1000 R35/1500N -RA BR BKN003 BKN010 06/06 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR LIML 172020Z 06004KT 1000 R35/1600D -DZ BR BKN004 BKN018 06/06 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LIML 172050Z 08004KT 050V110 1000 R35/1700N -DZ BR BKN004 BKN018 06/06 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR LIML 172120Z 07004KT 040V100 1000 R35/1700N -RADZ BR OVC004 06/06 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LIML 172150Z 06004KT 1000 R35/1700N -RA BR OVC004 06/06 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR LIML 172220Z 06003KT 020V100 1100 R35/1700N -RA BR OVC004 06/06 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LIML 172250Z 04003KT 020V090 1100 R35/1600D -RA BR OVC004 06/06 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR LIML 172320Z 06004KT 1100 R35/1500N -RA BR OVC004 06/06 Q1019 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.68,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR LIML 172350Z 06004KT 1100 R35/1600N -RA BR OVC004 06/06 Q1018 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.68,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR LIML 180020Z 09004KT 1100 R35/1800U -RA BR OVC003 06/06 Q1018 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.68,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR LIML 180050Z 10004KT 1100 R35/P2000N -RA BR OVC003 06/06 Q1018 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.68,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR LIML 180120Z 10003KT 060V140 1100 R35/P2000N -RA BR OVC003 06/06 Q1017 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR LIML 180150Z 07003KT 030V110 1100 R35/P2000N -RA BR OVC003 06/06 Q1017 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR LIML 180220Z 05003KT 1100 R35/1900U -RA BR OVC003 06/06 Q1016 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR LIML 180250Z 04003KT 1100 R35/P2000N -RA BR OVC003 06/06 Q1016 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR LIML 180320Z 06003KT 1100 R35/P2000N -RA BR OVC003 06/06 Q1015 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR LIML 180350Z 05002KT 1100 R35/1800D -RA BR OVC003 06/06 Q1015 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR LIML 180420Z VRB01KT 1100 R35/1900U -RA BR OVC003 06/06 Q1014 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 0.68,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR LIML 180450Z 03003KT 1100 R35/P2000N -RA BR OVC003 06/06 Q1014 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR LIML 180520Z 03003KT 1100 R35/P2000N -RA BR OVC003 06/06 Q1014 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LIML 180550Z 07003KT 040V100 1100 R35/P2000N -RA BR OVC003 06/06 Q1013 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR LIML 180620Z VRB02KT 1800 RA BR OVC003 06/06 Q1014 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 1.12,
+    "qnh_hpa": 1014
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LIML 180650Z 28003KT 230V320 2500 RA BR SCT004 BKN008 06/06 Q1013 NOSIG",
     "temperature_c": 6,

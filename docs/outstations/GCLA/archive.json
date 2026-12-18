@@ -5536,6 +5536,206 @@
     "qnh_hpa": 1024
   },
   {
+    "utc": "2026-12-17T18:00:00+00:00",
+    "metar": "METAR GCLA 171800Z 36015G25KT 340V050 9999 FEW025 SCT042 20/14 Q1023",
+    "temperature_c": 20,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T18:30:00+00:00",
+    "metar": "METAR GCLA 171830Z 01015KT 340V050 9999 FEW025 SCT043 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T19:00:00+00:00",
+    "metar": "METAR GCLA 171900Z 36015KT 330V050 9999 FEW025 BKN045 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T19:30:00+00:00",
+    "metar": "METAR GCLA 171930Z 36016KT 330V030 9999 FEW025 BKN045 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T20:00:00+00:00",
+    "metar": "METAR GCLA 172000Z 36014G24KT 320V030 9999 -DZ FEW025 BKN043 19/15 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T20:30:00+00:00",
+    "metar": "METAR GCLA 172030Z 32008KT 280V360 9999 FEW025 SCT043 18/14 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T21:00:00+00:00",
+    "metar": "METAR GCLA 172100Z 35017KT 300V010 9999 FEW022 SCT040 19/14 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T21:30:00+00:00",
+    "metar": "METAR GCLA 172130Z 36015KT 300V030 9999 FEW022 SCT040 19/14 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T22:00:00+00:00",
+    "metar": "METAR GCLA 172200Z 35015KT 320V020 9999 FEW025 SCT045 18/13 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T22:30:00+00:00",
+    "metar": "METAR GCLA 172230Z 34016KT 9999 FEW025 SCT045 17/14 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T23:00:00+00:00",
+    "metar": "METAR GCLA 172300Z 33012KT 9999 FEW025 SCT047 18/13 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-17T23:30:00+00:00",
+    "metar": "METAR GCLA 172330Z 33010KT 9999 FEW025 SCT047 18/13 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T00:00:00+00:00",
+    "metar": "METAR GCLA 180000Z AUTO 34008KT 300V030 9999 BKN060 19/13 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T00:30:00+00:00",
+    "metar": "METAR GCLA 180030Z AUTO 03015KT 360V070 9999 BKN047 OVC058 19/14 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T01:00:00+00:00",
+    "metar": "METAR GCLA 180100Z AUTO 01011KT 330V060 9999 SCT034 BKN043 BKN049 18/14 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T01:30:00+00:00",
+    "metar": "METAR GCLA 180130Z AUTO 33010KT 300V360 9999 ////// 18/13 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T02:00:00+00:00",
+    "metar": "METAR GCLA 180200Z AUTO 33009KT 9999 SCT031 BKN050 BKN060 18/13 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T02:30:00+00:00",
+    "metar": "METAR GCLA 180230Z AUTO 36007KT 310V060 9999 SCT034 BKN048 BKN050 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T03:00:00+00:00",
+    "metar": "METAR GCLA 180300Z AUTO 34010KT 9999 BKN050 OVC058 18/14 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T03:30:00+00:00",
+    "metar": "METAR GCLA 180330Z AUTO 34008KT 9999 FEW057 18/13 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T04:00:00+00:00",
+    "metar": "METAR GCLA 180400Z AUTO 34008KT 300V010 9999 SCT058 18/12 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T04:30:00+00:00",
+    "metar": "METAR GCLA 180430Z AUTO 30005KT CAVOK 18/12 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T05:00:00+00:00",
+    "metar": "METAR GCLA 180500Z AUTO 32008KT 290V350 9999 SCT050 18/13 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T05:30:00+00:00",
+    "metar": "METAR GCLA 180530Z AUTO 33009KT 270V010 9999 FEW028 OVC056 18/13 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T06:00:00+00:00",
+    "metar": "METAR GCLA 180600Z 30007KT 270V330 9999 SCT030 18/13 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
     "utc": "2026-12-18T06:30:00+00:00",
     "metar": "METAR GCLA 180630Z 30007KT 9999 FEW040 18/13 Q1023",
     "temperature_c": 18,

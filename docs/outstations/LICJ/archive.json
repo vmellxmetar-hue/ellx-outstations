@@ -5424,6 +5424,214 @@
     "qnh_hpa": 1022
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LICJ 171750Z 22009KT 9999 FEW050 15/10 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR LICJ 171820Z 19007KT 150V230 9999 FEW050 16/09 Q1022",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LICJ 171850Z 17005KT 070V240 9999 FEW050 15/08 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR LICJ 171920Z 17012KT 140V200 9999 FEW050 16/08 Q1022",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LICJ 171950Z 17009KT 130V190 9999 FEW050 16/08 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR LICJ 172020Z 17009KT 130V190 9999 FEW050 16/08 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LICJ 172050Z 17009KT CAVOK 16/09 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR LICJ 172120Z 17013G25KT 140V200 CAVOK 17/08 Q1021",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LICJ 172150Z 18013KT 140V210 CAVOK 17/09 Q1021",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR LICJ 172220Z 19015KT 150V210 CAVOK 17/09 Q1021",
+    "temperature_c": 17,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LICJ 172250Z 18015G25KT CAVOK 17/09 Q1021",
+    "temperature_c": 17,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR LICJ 172320Z 18009KT CAVOK 16/10 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR LICJ 172350Z 19013G26KT 160V220 CAVOK 16/10 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR LICJ 180020Z 19012KT CAVOK 16/10 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR LICJ 180050Z 19011KT 140V210 CAVOK 16/09 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR LICJ 180120Z 19013KT CAVOK 16/08 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR LICJ 180150Z 19010KT 170V230 9999 SCT050 16/08 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR LICJ 180220Z 18011G21KT 140V210 9999 FEW050 16/09 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR LICJ 180250Z 19010KT 140V220 9999 SCT060 16/08 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR LICJ 180320Z 19010KT 150V210 CAVOK 16/08 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR LICJ 180350Z 18012KT 140V230 9999 SCT050 16/09 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR LICJ 180420Z 18014KT 140V200 9999 SCT020 16/09 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR LICJ 180450Z 17015KT 9999 SCT050 16/08 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR LICJ 180520Z 18015KT 9999 SCT050 16/08 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LICJ 180550Z 18013KT 9999 SCT050 16/08 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR LICJ 180620Z 18011KT 150V210 9999 SCT050 16/08 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LICJ 180650Z 19012KT 150V210 9999 SCT050 16/08 Q1020",
     "temperature_c": 16,

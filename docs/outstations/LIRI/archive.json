@@ -2216,6 +2216,70 @@
     "qnh_hpa": 1023
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LIRI 171750Z 05005KT CAVOK 09/07 Q1024",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LIRI 171850Z 06006KT 9999 FEW040 09/07 Q1023",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LIRI 171950Z 06006KT 9999 FEW040 09/07 Q1023",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LIRI 172050Z 05005KT 9999 FEW040 09/06 Q1023",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LIRI 172150Z 03005KT CAVOK 09/06 Q1023",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LIRI 172250Z 06003KT CAVOK 08/06 Q1023",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T04:54:00+00:00",
+    "metar": "SPECI LIRI 180454Z 09003KT 020V140 CAVOK 10/07 Q1020",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LIRI 180550Z VRB02KT CAVOK 10/08 Q1021",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LIRI 180650Z 07004KT 9999 SCT060 10/08 Q1021",
     "temperature_c": 10,

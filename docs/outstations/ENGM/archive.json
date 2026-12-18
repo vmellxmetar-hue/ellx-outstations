@@ -5896,6 +5896,214 @@
     "qnh_hpa": 1005
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR ENGM 171750Z VRB02KT 0900 0600E R19R/P2000N R01R/1100D R19L/0900U R01L/1300N FZFG VV003 M05/M06 Q1005 TEMPO 0500 VV001",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR ENGM 171820Z 32002KT 0900 0650E R19R/2000D R01R/1200D R19L/1000U R01L/1400U FZFG VV003 M05/M06 Q1006 TEMPO 0500 VV001",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR ENGM 171850Z 33003KT 300V360 1300 0650E R19R/P2000N R01R/1400D R19L/1000U R01L/1800D -FZDZ BR VV003 M05/M06 Q1006 TEMPO 0700 FZFG",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 0.81,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR ENGM 171920Z 35002KT 1100 0600E R19R/1400D R01R/1500U R19L/1100U R01L/1100D -FZDZ BR VV003 M05/M06 Q1006 TEMPO 0700 FZFG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR ENGM 171950Z 35002KT 1100 0800E R19R/1600N R01R/1200D R19L/1100U R01L/1500U -FZDZ BR VV003 M05/M06 Q1006 TEMPO 0700 FZFG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR ENGM 172020Z 35002KT 1100 0600E R19R/1500N R01R/1500U R19L/0900D R01L/1300U -FZDZ BR VV003 M05/M06 Q1006 TEMPO 0700 FZFG",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR ENGM 172050Z VRB02KT 1300 0750E R19R/1900U R01R/1500U R19L/1300N R01L/1700U -FZDZ BR SCT002 OVC005 M05/M06 Q1006 TEMPO 0700 FZFG VV002",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.81,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR ENGM 172120Z 34003KT 1600 0650E R19R/2000U R01R/1700D R19L/1000D R01L/1800U -FZDZ BR VV003 M05/M06 Q1007 TEMPO 0800 FZFG",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 0.99,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR ENGM 172150Z VRB01KT 1400 0650E R19R/P2000N R01R/1600N R19L/1000D R01L/1700D -FZDZ BR VV003 M05/M06 Q1007 TEMPO 1500",
+    "temperature_c": -5,
+    "wind_kt": 1,
+    "visibility": 0.87,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR ENGM 172220Z 00000KT 1300 0650E R19R/P2000N R01R/1500D R19L/0900N R01L/1400N -FZDZ BR VV003 M05/M06 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 0,
+    "visibility": 0.81,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR ENGM 172250Z 00000KT 1100 0500E R19R/P2000N R01R/1000U R19L/0800N R01L/1300N BR VV003 M05/M05 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 0,
+    "visibility": 0.68,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR ENGM 172320Z VRB01KT 1000 0600E R19R/1300U R01R/1500D R19L/0700D R01L/0900U BR VV003 M05/M05 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 1,
+    "visibility": 0.62,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR ENGM 172350Z 33002KT 1300 0650E R19R/P2000N R01R/1600D R19L/0750N R01L/1300U BR VV003 M04/M05 Q1007",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": 0.81,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR ENGM 180020Z 35002KT 0750 0500E R19R/1400D R01R/0750N R19L/0600N R01L/1400U FZFG VV002 M05/M06 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.47,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR ENGM 180050Z 03002KT 0650 0450E R19R/1000D R01R/1100D R19L/0550N R01L/0700N FZFG VV002 M05/M06 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.4,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR ENGM 180120Z 35002KT 0600 R19R/1400D R01R/0600N R19L/0550N R01L/0700D FZFG VV002 M05/M06 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.37,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR ENGM 180150Z 31003KT 280V340 0650 0450E R19R/1100D R01R/0900U R19L/0550N R01L/0800D FZFG VV002 M05/M06 Q1008",
+    "temperature_c": -5,
+    "wind_kt": 3,
+    "visibility": 0.4,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR ENGM 180220Z VRB02KT 0550 R19R/0900U R01R/0650N R19L/0500N R01L/0800U FZFG VV002 M05/M05 Q1008",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.34,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR ENGM 180250Z VRB02KT 0600 R19R/1000U R01R/0700N R19L/0550N R01L/0900N FZFG VV002 M05/M05 Q1008",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.37,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR ENGM 180320Z 01002KT 0600 R19R/0800D R01R/0700D R19L/0500N R01L/0700N FZFG VV002 M05/M05 Q1007",
+    "temperature_c": -5,
+    "wind_kt": 2,
+    "visibility": 0.37,
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR ENGM 180350Z 00000KT 0600 R19R/1000U R01R/0700U R19L/0750N R01L/0700N FZFG VV002 M04/M05 Q1008",
+    "temperature_c": -4,
+    "wind_kt": 0,
+    "visibility": 0.37,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR ENGM 180420Z 33002KT 0700 R19R/1500D R01R/0800N R19L/0600N R01L/1000U FZFG VV003 M04/M05 Q1008",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": 0.43,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR ENGM 180450Z COR 01002KT 0900 R19R/1700U R01R/1000N R19L/1000U R01L/1200U FZFG VV003 M04/M05 Q1008 TEMPO 1200 -FZDZ BR",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR ENGM 180520Z VRB01KT 0900 R19R/1800N R01R/1200N R19L/0750N R01L/1400N FZFG VV003 M04/M05 Q1008 TEMPO 1500 -FZDZ BR",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": 0.56,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR ENGM 180550Z 00000KT 0900 R19R/1900D R01R/1100N R19L/0800N R01L/1400D FZFG VV004 M04/M05 Q1008 TEMPO 1500 -FZDZ BR",
+    "temperature_c": -4,
+    "wind_kt": 0,
+    "visibility": 0.56,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR ENGM 180620Z 02003KT 340V080 1100 0600E R19R/1700U R01R/1300U R19L/0900U R01L/1200U -FZDZ PRFG VV003 M04/M04 Q1007 TEMPO 0700 -FZRA FZFG",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1007
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR ENGM 180650Z VRB01KT 1600 0650E R19R/P2000N R01R/1700U R19L/0900U R01L/1800U -FZRA BCFG VV005 M04/M04 Q1008 REFZDZ TEMPO 1200 -FZRA BCFG BKN003",
     "temperature_c": -4,

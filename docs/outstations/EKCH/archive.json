@@ -5984,6 +5984,214 @@
     "qnh_hpa": 1011
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR EKCH 171750Z 27005KT 7000 BCFG MIFG SCT033 04/04 Q1011 TEMPO 0300 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR EKCH 171820Z 27005KT 7000 MIFG SCT033 04/04 Q1012 TEMPO 0300 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR EKCH 171850Z 26004KT 8000 BKN032 04/04 Q1012 TEMPO 0300 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR EKCH 171920Z AUTO 25004KT 220V280 9999 BKN031/// 04/04 Q1012 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR EKCH 171950Z AUTO 24004KT 9999 BKN033/// 04/04 Q1012 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR EKCH 172020Z AUTO 25004KT 9999 BKN031/// 03/03 Q1012 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR EKCH 172050Z AUTO 25002KT 7000 BKN030/// 03/03 Q1013 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR EKCH 172120Z AUTO 26003KT 4400 R22L/P1500N R04L/0700N R12/P1500N BR FEW029/// 03/03 Q1013 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 2.73,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR EKCH 172150Z 17002KT 1000 R22L/P1500N R04L/0400N R12/P1500U BCFG MIFG NSC 02/02 Q1013 TEMPO 0500 FG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.62,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR EKCH 172220Z 16003KT 0500 R22L/0500D R04L/0650U R12/0500U FG NSC 03/03 Q1013 TEMPO 0300",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 0.31,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR EKCH 172250Z 16003KT 0200 R22L/0600N R04L/0500N R12/1400U BCFG NSC 04/04 Q1013 BECMG 6000 NSW",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 0.12,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR EKCH 172320Z 15003KT 0150 R22L/0450N R04L/0400N R12/0375N FG NSC 01/01 Q1013 BECMG 6000 NSW",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 0.09,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR EKCH 172350Z 16004KT 0100 R22L/0325D R04L/0450N R12/0300D BCFG NSC 01/01 Q1013 BECMG 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T00:18:00+00:00",
+    "metar": "METAR EKCH 180018Z 17004KT 0100 R22L/0400N R04L/0375N R12/0300N FG NSC 02/02 Q1013 BECMG 3000 BR",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR EKCH 180050Z 16004KT 0100 R22L/0450N R04L/0700N R12/0450N FG VV002 03/03 Q1013 BECMG 3000 BR",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR EKCH 180120Z 16003KT 0100 R22L/0375N R04L/0375N R12/0300N FG VV002 03/03 Q1013 TEMPO 2000 BR",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR EKCH 180150Z 15004KT 0100 R22L/0500N R04L/0700N R12/0400U FG VV002 03/03 Q1013 TEMPO 2000 BR",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR EKCH 180220Z 14004KT 0100 R22L/0650N R04L/0650N R12/0550N FG VV002 03/03 Q1013 TEMPO 2000 BR",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR EKCH 180250Z 11002KT 0100 R22L/0600N R04L/0700N R12/0450N FG VV002 02/02 Q1013 TEMPO 2000 BR",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR EKCH 180320Z 09003KT 0100 R22L/0600N R04L/0700N R12/0500N FG VV002 02/02 Q1013 TEMPO 2000 BR",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR EKCH 180350Z 08004KT 0100 R22L/0750N R04L/0700N R12/0550N FG VV002 02/02 Q1012 TEMPO 2000 BR",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR EKCH 180420Z 08005KT 0100 R22L/0650U R04L/0800D R12/0550N FG VV002 02/02 Q1012 TEMPO 2000 BR",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 0.06,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR EKCH 180450Z 08006KT 0150 R22L/0650N R04L/0900N R12/0600D FG VV002 02/02 Q1012 TEMPO 2000 BR",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 0.09,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR EKCH 180520Z 12006G16KT 2500 R22L/P1500N R04L/1100U R12/P1500N BR BKN003 03/03 Q1012 TEMPO 2000 VV002",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 1.55,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR EKCH 180550Z 11009KT 0500 R22L/P1500N R04L/1400U R12/P1500N FG BKN002 02/02 Q1012 TEMPO 0200 VV001",
+    "temperature_c": 2,
+    "wind_kt": 9,
+    "visibility": 0.31,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR EKCH 180620Z 09007KT 9999 FEW014 03/03 Q1011 TEMPO 2000 BKN014",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR EKCH 180650Z 09008KT 9999 OVC014 03/03 Q1011 TEMPO 2000 BKN015",
     "temperature_c": 3,
@@ -6021,6 +6229,14 @@
     "temperature_c": 5,
     "wind_kt": 13,
     "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T09:20:00+00:00",
+    "metar": "METAR EKCH 180920Z 12013KT 3000 BR OVC004 05/05 Q1010 TEMPO 6000 NSW BKN005",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": 1.86,
     "qnh_hpa": 1010
   }
 ]

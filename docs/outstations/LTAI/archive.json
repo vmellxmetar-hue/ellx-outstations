@@ -5832,6 +5832,214 @@
     "qnh_hpa": 1020
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LTAI 171750Z 34008KT 280V020 CAVOK 10/M05 Q1021 NOSIG RMK RWY18C 03009KT RWY36R 01010KT RWY18L 03009KT",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR LTAI 171820Z 32008KT CAVOK 11/M05 Q1022 NOSIG RMK RWY18C 32007KT 280V010 RWY36R 29004KT 240V320 RWY18L 02008KT",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LTAI 171850Z 33006KT CAVOK 10/M05 Q1022 NOSIG RMK RWY18C 29006KT 220V330 RWY36R 34008KT RWY18L 36008KT",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR LTAI 171920Z 33008KT CAVOK 10/M05 Q1022 NOSIG RMK RWY18C 32006KT RWY36R 33007KT RWY18L 36007KT 330V030",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LTAI 171950Z 33009KT CAVOK 10/M05 Q1022 NOSIG RMK RWY18C 30008KT RWY36R 34003KT 290V030 RWY18L 01006KT 340V050",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR LTAI 172020Z 33010KT CAVOK 11/M06 Q1023 NOSIG RMK RWY18C 30008KT RWY36R VRB02KT RWY18L 35011KT",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LTAI 172050Z 33007KT 300V360 CAVOK 10/M05 Q1023 NOSIG RMK RWY18C 34010KT RWY36R 36006KT RWY18L 35009KT",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR LTAI 172120Z 32004KT CAVOK 10/M06 Q1023 NOSIG RMK RWY18C 31008KT RWY36R 32006KT 290V350 RWY18L 35008KT 310V010",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LTAI 172150Z 02006KT CAVOK 10/M06 Q1023 NOSIG RMK RWY18C 35005KT 320V030 RWY36R 35006KT RWY18L 02004KT",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR LTAI 172220Z 36009KT CAVOK 08/M05 Q1023 NOSIG RMK RWY18C 01003KT 330V050 RWY36R 36005KT RWY18L 02006KT 350V050",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LTAI 172250Z 35005KT 330V030 CAVOK 10/M06 Q1023 NOSIG RMK RWY18C 33006KT 290V350 RWY36R 30006KT RWY18L 35003KT 310V020",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR LTAI 172320Z 36010KT CAVOK 09/M05 Q1023 NOSIG RMK RWY18C 33006KT RWY36R 01006KT RWY18L 35006KT",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR LTAI 172350Z 34010KT CAVOK 10/M06 Q1023 NOSIG RMK RWY18C 32011KT RWY36R 34006KT RWY18L 33007KT",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR LTAI 180020Z 35012KT CAVOK 10/M05 Q1023 NOSIG RMK RWY18C 34011KT RWY36R 36007KT RWY18L 35009KT",
+    "temperature_c": 10,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR LTAI 180050Z 35011KT CAVOK 09/M05 Q1023 NOSIG RMK RWY18C 34009KT RWY36R 35008KT RWY18L 01007KT",
+    "temperature_c": 9,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR LTAI 180120Z 35008KT CAVOK 08/M05 Q1023 NOSIG RMK RWY18C 34009KT RWY36R 36006KT RWY18L 36008KT 330V040",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR LTAI 180150Z 01006KT CAVOK 09/M05 Q1023 NOSIG RMK RWY18C 33009KT RWY36R 35008KT RWY18L 01006KT 340V040",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR LTAI 180220Z 35008KT CAVOK 07/M04 Q1023 NOSIG RMK RWY18C 33005KT 300V360 RWY36R 35009KT RWY18L 35006KT",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR LTAI 180250Z 36008KT CAVOK 07/M05 Q1023 NOSIG RMK RWY18C 35007KT RWY36R 36006KT RWY18L 01004KT 330V040",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR LTAI 180320Z 35008KT CAVOK 08/M05 Q1023 NOSIG RMK RWY18C 33008KT RWY36R 36006KT RWY18L 35008KT",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR LTAI 180350Z 35008KT CAVOK 08/M05 Q1023 NOSIG RMK RWY18C 34008KT RWY36R 35007KT RWY18L 36006KT 320V030",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR LTAI 180420Z 34006KT CAVOK 08/M06 Q1024 NOSIG RMK RWY18C 33007KT RWY36R 35006KT RWY18L 35008KT 320V030",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR LTAI 180450Z 35003KT 300V050 CAVOK 08/M06 Q1024 NOSIG RMK RWY18C 31007KT RWY36R 33004KT 280V010 RWY18L 01004KT 240V050",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR LTAI 180520Z 35004KT CAVOK 09/M06 Q1024 NOSIG RMK RWY18C 30006KT RWY36R 32006KT RWY18L 28004KT 260V330",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LTAI 180550Z 01004KT 340V040 CAVOK 08/M05 Q1024 NOSIG RMK RWY18C 30008KT RWY36R 33004KT RWY18L VRB02KT",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR LTAI 180620Z 35005KT CAVOK 10/M05 Q1024 NOSIG RMK RWY18C 32007KT RWY36R 31005KT RWY18L 30004KT 270V330",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LTAI 180650Z 36008KT CAVOK 11/M03 Q1025 NOSIG RMK RWY18C 33009KT RWY36R 35007KT RWY18L 36005KT 320V050",
     "temperature_c": 11,

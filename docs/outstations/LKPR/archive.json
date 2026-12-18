@@ -5928,6 +5928,206 @@
     "qnh_hpa": 1017
   },
   {
+    "utc": "2026-12-17T18:00:00+00:00",
+    "metar": "METAR LKPR 171800Z VRB01KT 9000 FEW004 00/M00 Q1017 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 5.59,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T18:30:00+00:00",
+    "metar": "METAR LKPR 171830Z 14003KT 100V190 8000 FEW003 00/00 Q1017 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T19:00:00+00:00",
+    "metar": "METAR LKPR 171900Z 15004KT 070V180 8000 FEW003 00/00 Q1017 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-17T19:30:00+00:00",
+    "metar": "METAR LKPR 171930Z VRB02KT 7000 FEW003 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T20:00:00+00:00",
+    "metar": "METAR LKPR 172000Z VRB01KT 7000 NSC 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T20:30:00+00:00",
+    "metar": "METAR LKPR 172030Z 35004KT 4500 1500W R24/1100D R30/P2000N BR BCFG SCT003 BKN005 M01/M01 Q1016 TEMPO BKN003",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": 2.8,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T21:00:00+00:00",
+    "metar": "METAR LKPR 172100Z VRB02KT 0800 R24/1300U R30/P2000N FZFG SCT002 BKN003 M00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 0.5,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T21:30:00+00:00",
+    "metar": "METAR LKPR 172130Z 08003KT 030V120 1000 R24/P2000N R30/1300D BR BCFG VV003 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 0.62,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T22:00:00+00:00",
+    "metar": "METAR LKPR 172200Z 14003KT 110V170 0700 R24/P2000N R30/0800N FZFG VV002 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 0.43,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T22:30:00+00:00",
+    "metar": "METAR LKPR 172230Z 15005KT 0600 R24/1100N R30/0500D FZFG VV002 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.37,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T23:00:00+00:00",
+    "metar": "METAR LKPR 172300Z 12003KT 090V150 0400 R24/0750N R30/0550N FZFG VV002 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 0.25,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-17T23:30:00+00:00",
+    "metar": "METAR LKPR 172330Z 14004KT 110V200 0300 R24/0650N R30/0550N FZFG VV002 00/M00 Q1016 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.19,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T00:00:00+00:00",
+    "metar": "METAR LKPR 180000Z 11005KT 0400 R24/0600N R30/0500N FZFG VV002 00/M00 Q1015 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T00:30:00+00:00",
+    "metar": "METAR LKPR 180030Z 12005KT 070V150 0400 R24/0700U R30/0600N FG VV002 00/M00 Q1015 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T01:00:00+00:00",
+    "metar": "METAR LKPR 180100Z 13004KT 0400 R24/0600N R30/0500N FG VV002 00/M00 Q1015 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.25,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T01:30:00+00:00",
+    "metar": "METAR LKPR 180130Z 13004KT 0300 R24/0650N R30/0550N FZFG VV002 M00/M00 Q1015 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.19,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T02:00:00+00:00",
+    "metar": "METAR LKPR 180200Z 13005KT 0400 R24/0650N R30/0650U FZFG VV002 M00/M00 Q1014 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T02:30:00+00:00",
+    "metar": "METAR LKPR 180230Z 14005KT 0400 R24/0900U R30/0600U FZFG VV002 M00/M00 Q1014 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T03:00:00+00:00",
+    "metar": "METAR LKPR 180300Z 13004KT 0500 R24/0900U R30/0700N FZFG VV002 M00/M01 Q1014 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.31,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T03:30:00+00:00",
+    "metar": "METAR LKPR 180330Z 09004KT 0500 R24/0700D R30/1500D FZFG VV002 M00/M01 Q1014 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.31,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T04:00:00+00:00",
+    "metar": "METAR LKPR 180400Z 14006KT 1000 R24/1700U R30/1200N -FZDZ BR VV002 M00/M00 Q1013 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 0.62,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T04:30:00+00:00",
+    "metar": "METAR LKPR 180430Z 11005KT 1300 R24/P2000N R30/P2000U -FZDZ BR VV002 M00/M00 Q1013 TEMPO 0800 FZFG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 0.81,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T05:00:00+00:00",
+    "metar": "METAR LKPR 180500Z 11005KT 1800 BR VV002 M00/M00 Q1013 REFZDZ TEMPO 0800 FZFG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 1.12,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T05:30:00+00:00",
+    "metar": "METAR LKPR 180530Z 09008KT 2200 BR OVC002 M00/M01 Q1012 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": 1.37,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T06:00:00+00:00",
+    "metar": "METAR LKPR 180600Z 12007KT 5000 BR BKN002 OVC005 M00/M01 Q1012 BECMG BKN005",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 3.11,
+    "qnh_hpa": 1012
+  },
+  {
     "utc": "2026-12-18T06:30:00+00:00",
     "metar": "METAR LKPR 180630Z 11006KT 5000 BR OVC002 M00/M00 Q1012 NOSIG",
     "temperature_c": 0,

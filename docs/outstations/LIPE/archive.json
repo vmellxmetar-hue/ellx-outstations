@@ -5864,6 +5864,174 @@
     "qnh_hpa": 1022
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR LIPE 171750Z 02002KT 2000 -RA BR FEW050 SCT070 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR LIPE 171820Z VRB01KT 2000 -RA BR SCT050 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR LIPE 171850Z VRB02KT 1800 -RA BR SCT012 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 1.12,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR LIPE 171920Z VRB01KT 2000 -RA BR SCT010 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR LIPE 171950Z VRB01KT 2000 -RA BR SCT011 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR LIPE 172020Z 00000KT 1500 RA BR SCT009 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 0,
+    "visibility": 0.93,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR LIPE 172050Z 04002KT 1400 R12/1400U R30/1900U RA BR SCT009 06/05 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 0.87,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR LIPE 172120Z 06003KT 1400 R12/1800N R30/1900U -DZ BR SCT007 06/05 Q1020 RERA",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.87,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR LIPE 172150Z 09004KT 1400 R12/P2000N R30/1900D BR BKN005 06/05 Q1020",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.87,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR LIPE 172220Z 12003KT 1500 -RA BR BKN004 06/06 Q1020",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.93,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR LIPE 172250Z 08003KT 050V110 1400 R12/1800N R30/1700D -RA BR BKN005 06/06 Q1019",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.87,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR LIPE 172320Z 10003KT 1200 R12/1600D R30/1500N BR BKN005 06/06 Q1019",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.75,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR LIPE 172350Z VRB02KT 1200 R12/1400U R30/1700N BR BKN005 06/06 Q1019",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR LIPE 180020Z 07003KT 0900 R12/P2000N R30/P2000N FG BKN005 07/07 Q1018",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 0.56,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR LIPE 180050Z 07003KT 0900 R12/P2000N R30/1900N FG BKN004 07/06 Q1018",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 0.56,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR LIPE 180120Z 09005KT 0900 R12/P2000N R30/1900N FG BKN005 07/06 Q1017",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 0.56,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR LIPE 180220Z 09005KT 0900 R12/1500N R30/1400N FG BKN004 07/06 Q1017",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 0.56,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR LIPE 180420Z 07003KT 040V100 0900 R12/1400U R30/1600N FG BKN003 07/06 Q1015",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 0.56,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR LIPE 180450Z 07005KT 1000 R12/1600D R30/1900N BR BKN003 07/06 Q1014",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 0.62,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR LIPE 180550Z 10004KT 1000 R12/1600N R30/1600N BR BKN002 07/06 Q1014",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR LIPE 180620Z 10003KT 060V140 1000 R12/P2000U R30/1900N -RA BR BKN002 07/07 Q1013",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 0.62,
+    "qnh_hpa": 1013
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR LIPE 180650Z 09003KT 070V140 0800 R12/1900D R30/1900D -RA FG BKN003 07/06 Q1013",
     "temperature_c": 7,
@@ -5902,5 +6070,13 @@
     "wind_kt": 5,
     "visibility": 0.31,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T09:20:00+00:00",
+    "metar": "METAR LIPE 180920Z 27009KT 1200 R12/1800U R30/1600U -RA BR BKN003 07/06 Q1014",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 0.75,
+    "qnh_hpa": 1014
   }
 ]

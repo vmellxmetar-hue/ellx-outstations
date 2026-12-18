@@ -6176,6 +6176,214 @@
     "qnh_hpa": 998
   },
   {
+    "utc": "2026-12-17T17:50:00+00:00",
+    "metar": "METAR EFRO 171750Z AUTO VRB02KT 9999 -SHSN OVC009 M04/M05 Q0998 REFZRA",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-17T18:20:00+00:00",
+    "metar": "METAR EFRO 171820Z AUTO 10004KT 9999 -SHSN OVC011 M04/M05 Q0999",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-17T18:50:00+00:00",
+    "metar": "METAR EFRO 171850Z AUTO VRB02KT 9999 -SHSN OVC009 M04/M05 Q0999",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-17T19:20:00+00:00",
+    "metar": "METAR EFRO 171920Z AUTO 11003KT 090V220 7000 -SN OVC009 M04/M05 Q0999",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-17T19:50:00+00:00",
+    "metar": "METAR EFRO 171950Z AUTO VRB02KT 9999 -SHSN OVC011 M04/M05 Q1000",
+    "temperature_c": -4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-17T20:20:00+00:00",
+    "metar": "METAR EFRO 172020Z AUTO 18003KT 130V200 9999 -SHSN OVC011 M04/M05 Q1000",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-17T20:50:00+00:00",
+    "metar": "METAR EFRO 172050Z AUTO VRB01KT 9999 OVC010 M04/M05 Q1000",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-17T21:20:00+00:00",
+    "metar": "METAR EFRO 172120Z AUTO 19004KT 9999 -SN OVC009 M04/M05 Q1000",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-17T21:50:00+00:00",
+    "metar": "METAR EFRO 172150Z AUTO 18004KT 5000 -SN OVC009 M04/M05 Q1001",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-17T22:20:00+00:00",
+    "metar": "METAR EFRO 172220Z AUTO 19004KT 9999 -SN OVC009 M04/M05 Q1001",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-17T22:50:00+00:00",
+    "metar": "METAR EFRO 172250Z AUTO 21003KT 9999 3100 -SN OVC008 M04/M05 Q1001",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-17T23:20:00+00:00",
+    "metar": "METAR EFRO 172320Z AUTO 20003KT 9000 -SN OVC010 M04/M05 Q1001",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-17T23:50:00+00:00",
+    "metar": "METAR EFRO 172350Z AUTO 18004KT 9999 -SHSN OVC008 M04/M04 Q1001",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-18T00:20:00+00:00",
+    "metar": "METAR EFRO 180020Z AUTO 19005KT 170V230 9999 -SN OVC007 M04/M04 Q1001",
+    "temperature_c": -4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-18T00:50:00+00:00",
+    "metar": "METAR EFRO 180050Z AUTO 18004KT 9999 -SN OVC006 M04/M04 Q1002",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T01:20:00+00:00",
+    "metar": "METAR EFRO 180120Z AUTO 20004KT 9999 -SHSN OVC006 M04/M04 Q1002",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T01:50:00+00:00",
+    "metar": "METAR EFRO 180150Z AUTO 22004KT 7000 -SN OVC007 M04/M04 Q1002",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T02:20:00+00:00",
+    "metar": "METAR EFRO 180220Z AUTO 17003KT 9999 -SN OVC008 M04/M04 Q1002",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T02:50:00+00:00",
+    "metar": "METAR EFRO 180250Z AUTO 14003KT 9999 -SN OVC007 M04/M05 Q1003",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T03:20:00+00:00",
+    "metar": "METAR EFRO 180320Z AUTO 17004KT 6000 -SN OVC006 M04/M05 Q1003",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T03:50:00+00:00",
+    "metar": "METAR EFRO 180350Z AUTO 18004KT 150V220 6000 -SN OVC006 M04/M05 Q1003",
+    "temperature_c": -4,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T04:20:00+00:00",
+    "metar": "METAR EFRO 180420Z AUTO 19006KT 6000 -SN OVC005 M04/M05 Q1003",
+    "temperature_c": -4,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T04:50:00+00:00",
+    "metar": "METAR EFRO 180450Z AUTO 21007KT 9999 -SN OVC004 M04/M05 Q1003",
+    "temperature_c": -4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T05:20:00+00:00",
+    "metar": "METAR EFRO 180520Z AUTO 21007KT 9999 -SN OVC003 M04/M05 Q1003",
+    "temperature_c": -4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T05:50:00+00:00",
+    "metar": "METAR EFRO 180550Z AUTO 20006KT 9999 -SN OVC004 M04/M05 Q1004",
+    "temperature_c": -4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-18T06:20:00+00:00",
+    "metar": "METAR EFRO 180620Z AUTO 20007KT 9999 -SHSN OVC003 M04/M05 Q1004",
+    "temperature_c": -4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1004
+  },
+  {
     "utc": "2026-12-18T06:50:00+00:00",
     "metar": "METAR EFRO 180650Z AUTO 19007KT 4000 -SHSN OVC002 M04/M05 Q1004",
     "temperature_c": -4,
