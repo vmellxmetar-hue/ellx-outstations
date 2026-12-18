@@ -6206,5 +6206,13 @@
     "wind_kt": 1,
     "visibility": 0.68,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T13:20:00+00:00",
+    "metar": "METAR ENGM 181320Z 36002KT 2800 0450E R19R/P2000N R01R/1600U R19L/0800N R01L/P2000N -FZRA PRFG OVC002 M01/M01 Q1006 TEMPO 6000 NSW",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 1.74,
+    "qnh_hpa": 1006
   }
 ]

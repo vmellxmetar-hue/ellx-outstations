@@ -5798,5 +5798,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T13:20:00+00:00",
+    "metar": "METAR LIRQ 181320Z 22014G25KT 190V260 5000 SHRA BKN035 OVC070 13/11 Q1013",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1013
   }
 ]
