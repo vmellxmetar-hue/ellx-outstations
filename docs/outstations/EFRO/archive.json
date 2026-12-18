@@ -6582,5 +6582,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T19:20:00+00:00",
+    "metar": "METAR EFRO 181920Z AUTO 18012KT 8000 -SN OVC004 M02/M02 Q1006",
+    "temperature_c": -2,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1006
   }
 ]

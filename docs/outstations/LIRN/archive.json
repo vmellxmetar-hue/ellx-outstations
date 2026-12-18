@@ -5822,5 +5822,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T19:20:00+00:00",
+    "metar": "METAR LIRN 181920Z 18006KT 150V210 9999 -RA SCT030 15/12 Q1018 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

@@ -6574,5 +6574,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T19:20:00+00:00",
+    "metar": "METAR EDDB 181920Z AUTO 12005KT 090V170 9999 BKN008 03/01 Q1003 TEMPO SCT008",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

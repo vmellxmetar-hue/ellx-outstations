@@ -5966,5 +5966,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-18T19:30:00+00:00",
+    "metar": "METAR LFPG 181930Z 20010KT 9999 BKN012 SCT053 09/07 Q0998 TEMPO BKN012",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

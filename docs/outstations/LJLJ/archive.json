@@ -6342,5 +6342,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T19:30:00+00:00",
+    "metar": "METAR LJLJ 181930Z 28003KT 190V340 9999 -RA FEW005 BKN027 OVC050 08/07 Q1012 RERA NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
