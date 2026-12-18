@@ -5934,5 +5934,21 @@
     "wind_kt": 16,
     "visibility": 4.35,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T18:30:00+00:00",
+    "metar": "METAR LEJR 181830Z 20015KT 5000 DZ OVC007 16/15 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 15,
+    "visibility": 3.11,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T18:40:00+00:00",
+    "metar": "SPECI LEJR 181840Z 20014KT 3000 DZ OVC007 16/15 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": 1.86,
+    "qnh_hpa": 1016
   }
 ]
