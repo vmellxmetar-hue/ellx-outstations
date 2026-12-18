@@ -5942,5 +5942,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T22:20:00+00:00",
+    "metar": "METAR LIRQ 182220Z AUTO 09005KT 9999 SCT073/// SCT087/// BKN110/// 11/10 Q1011",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

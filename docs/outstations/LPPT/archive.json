@@ -5974,5 +5974,13 @@
     "wind_kt": 8,
     "visibility": 4.35,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T22:30:00+00:00",
+    "metar": "METAR LPPT 182230Z 26006KT 240V300 9999 FEW006 BKN012 16/15 Q1014 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
