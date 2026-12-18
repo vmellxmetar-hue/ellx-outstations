@@ -6006,5 +6006,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T20:00:00+00:00",
+    "metar": "METAR LEVC 182000Z 24009KT 210V270 9999 SCT046 15/10 Q1011 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
