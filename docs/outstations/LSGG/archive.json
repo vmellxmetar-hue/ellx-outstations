@@ -5886,5 +5886,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR LSGG 181650Z AUTO 24012KT 9999 -RA BKN032 08/06 Q1006 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR LSGG 181720Z AUTO 20008KT 9999 VCSH FEW040 SCT049 08/05 Q1006 RERA NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

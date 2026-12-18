@@ -6350,5 +6350,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR EKCH 181650Z AUTO 13014KT 9999 BKN039/// BKN086/// 06/05 Q1005 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR EKCH 181720Z AUTO 14012KT 9999 OVC038/// 06/05 Q1005 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

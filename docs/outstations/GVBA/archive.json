@@ -1598,5 +1598,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR GVBA 181700Z 05017KT CAVOK 27/17 Q1013 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

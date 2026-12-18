@@ -5990,5 +5990,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR LEMD 181700Z 22009G22KT 160V250 9999 FEW020 OVC060 11/09 Q1011 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR LEMD 181730Z 23008G18KT 200V270 9999 FEW020 OVC055 11/09 Q1011 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

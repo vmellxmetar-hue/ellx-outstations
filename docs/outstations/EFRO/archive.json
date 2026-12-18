@@ -6542,5 +6542,21 @@
     "wind_kt": 15,
     "visibility": 3.11,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR EFRO 181650Z AUTO 20012KT 9999 -FZRA OVC004 M01/M01 Q1006",
+    "temperature_c": -1,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR EFRO 181720Z AUTO 19012KT 9999 -SHSN OVC006 M01/M01 Q1006",
+    "temperature_c": -1,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

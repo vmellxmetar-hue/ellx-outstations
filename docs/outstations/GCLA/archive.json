@@ -5902,5 +5902,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR GCLA 181700Z 01006KT 330V080 9999 FEW040 21/14 Q1022",
+    "temperature_c": 21,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR GCLA 181730Z 01008KT 330V060 9999 FEW040 21/14 Q1022",
+    "temperature_c": 21,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

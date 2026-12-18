@@ -5782,5 +5782,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR LIRN 181650Z 19009KT 140V250 9999 -RA SCT030 16/11 Q1018 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR LIRN 181720Z 18006KT 140V210 9999 SCT030 16/11 Q1018 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

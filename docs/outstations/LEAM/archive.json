@@ -5894,5 +5894,21 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR LEAM 181700Z 25018KT 220V280 9999 FEW015 17/12 Q1014",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR LEAM 181730Z 25018KT 9999 FEW015 16/12 Q1014",
+    "temperature_c": 16,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

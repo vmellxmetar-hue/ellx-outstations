@@ -6294,5 +6294,21 @@
     "wind_kt": 6,
     "visibility": 3.73,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR EPKK 181700Z 04006KT 010V070 7000 SCT047 03/02 Q1009",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR EPKK 181730Z 05005KT 7000 SCT050 03/02 Q1009",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1009
   }
 ]

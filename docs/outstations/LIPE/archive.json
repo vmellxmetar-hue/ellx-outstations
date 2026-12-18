@@ -6190,5 +6190,21 @@
     "wind_kt": 4,
     "visibility": 1.86,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR LIPE 181650Z 09004KT 030V130 2500 BR SCT005 07/07 Q1011",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 1.55,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR LIPE 181720Z VRB02KT 2500 BR NSC 08/07 Q1011",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1011
   }
 ]

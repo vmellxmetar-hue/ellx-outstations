@@ -5846,5 +5846,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR DTTA 181700Z 13002KT 9999 FEW023 15/08 Q1018",
+    "temperature_c": 15,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR DTTA 181730Z 11003KT 090V170 9999 FEW023 15/10 Q1018",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

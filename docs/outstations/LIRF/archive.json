@@ -5878,5 +5878,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR LIRF 181650Z 18006KT 9999 FEW015 16/14 Q1015 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR LIRF 181720Z 18006KT 9999 -RA FEW015 16/14 Q1015 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

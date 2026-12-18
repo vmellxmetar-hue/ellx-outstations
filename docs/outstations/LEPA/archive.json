@@ -5958,5 +5958,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR LEPA 181700Z 25017KT 9999 FEW020TCU BKN045 15/10 Q1011 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR LEPA 181730Z 25018G29KT 9999 FEW020TCU BKN045 15/10 Q1011 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

@@ -5894,5 +5894,21 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T17:00:00+00:00",
+    "metar": "METAR LFMT 181700Z AUTO 30003KT 270V330 CAVOK 11/10 Q1007",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T17:30:00+00:00",
+    "metar": "METAR LFMT 181730Z AUTO VRB02KT 8000 3600E NSC 10/09 Q1007",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1007
   }
 ]

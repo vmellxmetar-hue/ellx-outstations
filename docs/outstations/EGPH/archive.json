@@ -5886,5 +5886,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-18T16:50:00+00:00",
+    "metar": "METAR EGPH 181650Z 23007KT 190V250 9999 SCT021 SCT026 07/05 Q0980",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-18T17:20:00+00:00",
+    "metar": "METAR EGPH 181720Z 24007KT 9999 FEW037 07/05 Q0980",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 980
   }
 ]
