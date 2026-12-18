@@ -5750,5 +5750,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T15:20:00+00:00",
+    "metar": "METAR LIBP 181520Z AUTO 21007KT 9999 FEW081/// SCT240/// 15/09 Q1015",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

@@ -5886,5 +5886,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T15:30:00+00:00",
+    "metar": "METAR LEJR 181530Z 21018KT 4000 -RA BR BKN021 BKN033 17/13 Q1016",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": 2.49,
+    "qnh_hpa": 1016
   }
 ]
