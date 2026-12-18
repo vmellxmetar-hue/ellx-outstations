@@ -5606,5 +5606,45 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LEMG 180700Z 30007KT 9999 FEW040 06/05 Q1018 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LEMG 180730Z 29008KT 9999 FEW040 07/06 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LEMG 180800Z 30004KT 270V330 9999 FEW050 07/06 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LEMG 180830Z 30006KT 9999 FEW050 07/07 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LEMG 180900Z 29008KT 9999 FEW050 08/07 Q1019 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

@@ -5398,5 +5398,45 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR LIEE 180650Z VRB02KT 9000 FEW020 08/07 Q1016",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR LIEE 180720Z VRB02KT 9000 FEW020 SCT050 10/09 Q1017",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR LIEE 180750Z 35008KT 320V030 8000 RA FEW020 SCT030 10/09 Q1017",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR LIEE 180820Z 09005KT 040V130 9000 -RA SCT030 SCT040 11/11 Q1017 RERA",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 5.59,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR LIEE 180850Z 05004KT 360V080 9999 FEW030 SCT050 12/12 Q1017",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

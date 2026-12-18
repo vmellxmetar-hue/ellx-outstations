@@ -5526,5 +5526,61 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LEJR 180700Z 00000KT 9999 SCT036 BKN045 09/08 Q1017",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T07:06:00+00:00",
+    "metar": "SPECI LEJR 180706Z VRB02KT 0800 R20/P2000 -RA SCT036 BKN045 09/09 Q1018",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 0.5,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T07:21:00+00:00",
+    "metar": "SPECI LEJR 180721Z 00000KT 7000 SCT036 BKN045 09/09 Q1018",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LEJR 180730Z 00000KT 8000 FEW034 BKN040 09/09 Q1018",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LEJR 180800Z VRB02KT 9999 FEW033 SCT043 09/08 Q1018",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LEJR 180830Z VRB01KT 9999 FEW028 SCT040 10/10 Q1018",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LEJR 180900Z 18004KT 150V220 9999 FEW030 SCT048 11/11 Q1018",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

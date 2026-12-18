@@ -5526,5 +5526,53 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-18T06:30:00+00:00",
+    "metar": "METAR LFBD 180630Z AUTO 19010KT 9999 FEW043 BKN050 OVC066 09/08 Q1001",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LFBD 180700Z AUTO 20011KT 9999 FEW008/// OVC056/// OVC072/// ///CB 09/08 Q1001",
+    "temperature_c": 9,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LFBD 180730Z AUTO 23011KT 190V270 6000 RA FEW012/// SCT023/// BKN040/// ///CB 09/08 Q1002 RERA",
+    "temperature_c": 9,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LFBD 180800Z AUTO 20007KT 9999 -RA FEW025/// SCT045/// BKN071/// ///TCU 09/08 Q1002 RERA",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LFBD 180830Z AUTO 19008KT 9999 SCT028/// BKN038/// BKN048/// ///TCU 09/08 Q1002",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LFBD 180900Z AUTO 18009KT 9999 SCT034/// SCT046/// BKN064/// ///TCU 09/08 Q1002",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]

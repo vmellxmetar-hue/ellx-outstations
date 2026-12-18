@@ -5486,5 +5486,45 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR LICC 180650Z 25006KT 8000 SCT060 08/07 Q1023",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR LICC 180720Z 24005KT 9999 SCT065 09/08 Q1023",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR LICC 180750Z 23005KT 9999 SCT060 10/09 Q1023",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR LICC 180820Z 23006KT 9999 SCT060 10/09 Q1023",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR LICC 180850Z 22005KT 9999 BKN050 11/09 Q1024",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

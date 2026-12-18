@@ -5702,5 +5702,53 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T06:30:00+00:00",
+    "metar": "METAR LEBB 180630Z COR 24005KT 180V290 9999 -RA SCT045 SCT056 12/07 Q1005 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LEBB 180700Z 23006KT 200V290 9999 SCT070 12/07 Q1005 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LEBB 180730Z 26003KT 220V300 9999 FEW058 11/07 Q1005 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LEBB 180800Z 15003KT 050V210 9999 FEW055 10/07 Q1005 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LEBB 180830Z 06003KT 020V090 9999 -RA BKN049 11/08 Q1006 TEMPO RA",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LEBB 180900Z 12003KT 9999 SCT048 11/08 Q1006 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

@@ -2670,5 +2670,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR HEMA 180700Z 31012KT 9999 SCT020 18/06 Q1024 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR HEMA 180800Z 32014KT 9999 SCT020 19/06 Q1024 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

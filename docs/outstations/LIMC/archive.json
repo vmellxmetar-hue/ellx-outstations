@@ -5886,5 +5886,45 @@
     "wind_kt": 2,
     "visibility": 0.62,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR LIMC 180650Z 36007KT 8000 RA BKN015 06/05 Q1013 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR LIMC 180720Z 01006KT 6000 RA OVC015 06/05 Q1014 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR LIMC 180750Z 03005KT 6000 RA OVC015 06/05 Q1013 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR LIMC 180820Z 03005KT 7000 RA BKN015 06/05 Q1013 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR LIMC 180850Z 05003KT 020V080 7000 RA BKN012 06/06 Q1013 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1013
   }
 ]

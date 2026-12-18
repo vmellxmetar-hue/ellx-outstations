@@ -5606,5 +5606,45 @@
     "wind_kt": 7,
     "visibility": 3.11,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LEBL 180700Z VRB03KT 9999 FEW020 08/03 Q1009 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LEBL 180730Z VRB02KT 9999 SCT030 09/04 Q1010 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LEBL 180800Z VRB01KT 9999 FEW010 SCT030 09/04 Q1010 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LEBL 180830Z VRB03KT 9999 FEW020 SCT061 10/05 Q1010 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LEBL 180900Z 34004KT 9999 FEW020 BKN057 13/05 Q1010 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

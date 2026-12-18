@@ -5894,5 +5894,45 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR ENGM 180650Z VRB01KT 1600 0650E R19R/P2000N R01R/1700U R19L/0900U R01L/1800U -FZRA BCFG VV005 M04/M04 Q1008 REFZDZ TEMPO 1200 -FZRA BCFG BKN003",
+    "temperature_c": -4,
+    "wind_kt": 1,
+    "visibility": 0.99,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR ENGM 180720Z 34002KT 2000 0750E R19R/P2000N R01R/P2000N R19L/1200U R01L/P2000N -FZDZ BCFG OVC002 M03/M04 Q1008 REFZRA TEMPO 1400 -FZDZ BCFG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR ENGM 180750Z 35003KT 290V010 2600 0750E R19R/P2000N R01R/P2000N R19L/1200N R01L/P2000N VCSH BCFG OVC002 M03/M04 Q1008 REFZDZ TEMPO 1400 -FZDZ BCFG",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.62,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR ENGM 180820Z VRB02KT 1500 0600E R19R/P2000N R01R/1500D R19L/0800D R01L/P2000N -FZRA BCFG BKN002 M03/M04 Q1008 TEMPO 1200 -FZFRA BCFG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 0.93,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR ENGM 180850Z VRB01KT 1100 0450E R19R/1600N R01R/1300U R19L/0700N R01L/1400N -FZRA BCFG VV005 M03/M04 Q1008 TEMPO 1500 -FZFRA BCFG VV004",
+    "temperature_c": -3,
+    "wind_kt": 1,
+    "visibility": 0.68,
+    "qnh_hpa": 1008
   }
 ]

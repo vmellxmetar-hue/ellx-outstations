@@ -3078,5 +3078,29 @@
     "wind_kt": 22,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR GVAC 180700Z COR 05017KT CAVOK FEW013 24/18 Q1015 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR GVAC 180800Z 05017KT CAVOK FEW013 24/18 Q1015 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR GVAC 180900Z 06019KT CAVOK 24/17 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

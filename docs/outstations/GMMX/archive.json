@@ -5542,5 +5542,85 @@
     "wind_kt": 4,
     "visibility": 2.49,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR GMMX 180700Z 33003KT 9999 SCT040 11/10 Q1021 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T07:11:00+00:00",
+    "metar": "SPECI GMMX 180711Z 35004KT 320V030 1500 BR SCT008 SCT040 11/10 Q1021 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 0.93,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T07:16:00+00:00",
+    "metar": "SPECI GMMX 180716Z 35004KT 320V020 0400 FG BKN005 SCT040 10/09 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 0.25,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T07:23:00+00:00",
+    "metar": "SPECI GMMX 180723Z 35004KT 320V020 0100 FG OVC004 10/09 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR GMMX 180730Z 33004KT 280V020 0100 FG OVC004 10/09 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR GMMX 180800Z 32004KT 280V360 0100 FG OVC004 10/10 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T08:09:00+00:00",
+    "metar": "SPECI GMMX 180809Z 33004KT 290V010 0300 FG OVC003 11/10 Q1021 TEMPO 1500 BR BKN006",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 0.19,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-18T08:18:00+00:00",
+    "metar": "SPECI GMMX 180818Z 34005KT 290V020 2000 BR BKN006 11/10 Q1022 TEMPO 4000 BR BKN010",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR GMMX 180830Z 34005KT 290V030 2000 BR BKN006 11/10 Q1022 TEMPO 4000 BR BKN010",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR GMMX 180900Z 02003KT 350V050 2000 BR BKN005 11/10 Q1022 TEMPO 4000 BR BKN010",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
   }
 ]

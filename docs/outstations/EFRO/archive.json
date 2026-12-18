@@ -6174,5 +6174,45 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR EFRO 180650Z AUTO 19007KT 4000 -SHSN OVC002 M04/M05 Q1004",
+    "temperature_c": -4,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR EFRO 180720Z AUTO 20006KT 9000 4400 -SN OVC002 M05/M05 Q1004",
+    "temperature_c": -5,
+    "wind_kt": 6,
+    "visibility": 5.59,
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR EFRO 180750Z AUTO 20008KT 1500 1000 R21/P2000D -SN OVC002 M05/M05 Q1005 RESHSN",
+    "temperature_c": -5,
+    "wind_kt": 8,
+    "visibility": 0.93,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR EFRO 180820Z AUTO 19007KT 3600 -SHSN OVC001 M05/M05 Q1005",
+    "temperature_c": -5,
+    "wind_kt": 7,
+    "visibility": 2.24,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR EFRO 180850Z AUTO 19007KT 2400 -SN OVC002 M05/M05 Q1005",
+    "temperature_c": -5,
+    "wind_kt": 7,
+    "visibility": 1.49,
+    "qnh_hpa": 1005
   }
 ]

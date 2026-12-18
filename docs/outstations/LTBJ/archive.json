@@ -5774,5 +5774,45 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR LTBJ 180650Z 00000KT 6000 NSC 04/01 Q1025 NOSIG RMK RWY16 VRB01KT",
+    "temperature_c": 4,
+    "wind_kt": 0,
+    "visibility": 3.73,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR LTBJ 180720Z 16003KT 140V220 7000 NSC 06/02 Q1025 NOSIG RMK RWY16 19004KT 160V230",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR LTBJ 180750Z 16004KT 8000 NSC 07/02 Q1026 NOSIG RMK RWY16 17005KT",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR LTBJ 180820Z 15004KT 8000 NSC 09/02 Q1026 NOSIG RMK RWY16 18005KT",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR LTBJ 180850Z 15005KT 9000 NSC 10/01 Q1026 NOSIG RMK RWY16 17007KT",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 5.59,
+    "qnh_hpa": 1026
   }
 ]

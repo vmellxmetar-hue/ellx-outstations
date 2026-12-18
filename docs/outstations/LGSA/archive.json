@@ -5486,5 +5486,45 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR LGSA 180650Z 00000KT 9999 FEW020 11/07 Q1025",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR LGSA 180720Z 00000KT 9999 FEW020 13/09 Q1025",
+    "temperature_c": 13,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR LGSA 180750Z 00000KT 9999 FEW020 14/09 Q1026",
+    "temperature_c": 14,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR LGSA 180820Z 00000KT 9999 FEW020 14/09 Q1026",
+    "temperature_c": 14,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR LGSA 180850Z 00000KT 9999 FEW020 14/08 Q1026",
+    "temperature_c": 14,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

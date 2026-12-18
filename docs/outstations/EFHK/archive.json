@@ -5918,5 +5918,45 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR EFHK 180650Z 24005KT 0500 R04L/1600U R15/1500D R22L/1500N R22R/1800D FZFG VV002 M01/M01 Q1012 TEMPO 0900",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 0.31,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR EFHK 180720Z 23005KT 200V260 0600 R04L/1300U R15/1300N R22L/1500D R22R/1200N FZFG VV002 M01/M01 Q1013 TEMPO 0900",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 0.37,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR EFHK 180750Z 22005KT 0650 R04L/1400U R15/1100U R22L/1100U R22R/1000N FZFG VV002 M01/M01 Q1013 TEMPO 0900",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": 0.4,
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR EFHK 180820Z 25006KT 0600 R04L/1400U R15/1200U R22L/1000U R22R/1300D FZFG VV002 M01/M01 Q1014 TEMPO 0900",
+    "temperature_c": -1,
+    "wind_kt": 6,
+    "visibility": 0.37,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR EFHK 180850Z 26006KT 230V290 0600 R04L/1400D R15/1500U R22L/1400D R22R/1000N FZFG VV002 M01/M01 Q1014 TEMPO 0900",
+    "temperature_c": -1,
+    "wind_kt": 6,
+    "visibility": 0.37,
+    "qnh_hpa": 1014
   }
 ]

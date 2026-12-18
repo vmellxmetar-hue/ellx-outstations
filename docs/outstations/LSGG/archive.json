@@ -5518,5 +5518,45 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR LSGG 180650Z AUTO VRB02KT 0450 R04/0450N R22/0550N FG VV001 02/02 Q1006 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.28,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR LSGG 180720Z VRB02KT 2700 R04/0550N R22/0700U BCFG SCT001 02/02 Q1006 TEMPO 0500 FG VV002",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 1.68,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR LSGG 180750Z VRB02KT 2500 1000SW R04/1100U R22/P2000N BCFG FEW001 02/02 Q1006 TEMPO 0700 FG VV003",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR LSGG 180820Z VRB01KT 3500 BCFG FEW001 03/03 Q1006 TEMPO 1000 PRFG BKN001",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 2.17,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR LSGG 180850Z VRB01KT 5000 BR BKN003 04/04 Q1006 TEMPO 1000 PRFG BKN001",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1006
   }
 ]

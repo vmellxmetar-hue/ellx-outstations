@@ -6166,5 +6166,45 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T06:50:00+00:00",
+    "metar": "METAR EDDB 180650Z AUTO 13005KT 9999 SCT037 04/02 Q1011 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T07:20:00+00:00",
+    "metar": "METAR EDDB 180720Z AUTO 13008KT CAVOK 03/02 Q1010 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T07:50:00+00:00",
+    "metar": "METAR EDDB 180750Z AUTO 13009KT CAVOK 03/02 Q1010 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T08:20:00+00:00",
+    "metar": "METAR EDDB 180820Z AUTO 13006KT CAVOK 03/02 Q1010 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T08:50:00+00:00",
+    "metar": "METAR EDDB 180850Z AUTO 14006KT CAVOK 04/02 Q1010 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

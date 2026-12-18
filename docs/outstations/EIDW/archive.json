@@ -5526,5 +5526,45 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR EIDW 180700Z 24009KT 210V280 9999 FEW008 SCT012 08/06 Q0984 TEMPO BKN012",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 984
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR EIDW 180730Z 25009KT 210V290 9999 FEW008 SCT011 BKN014 08/07 Q0985 TEMPO BKN012",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR EIDW 180800Z 25009KT 220V280 9999 FEW008 SCT013 BKN017 08/06 Q0985 TEMPO BKN012",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR EIDW 180830Z 25009KT 200V280 9999 FEW010 BKN015 08/06 Q0985 BECMG FEW012 BKN020",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR EIDW 180900Z 25010KT 210V290 9999 BKN012 08/06 Q0985 BECMG FEW012 BKN020",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

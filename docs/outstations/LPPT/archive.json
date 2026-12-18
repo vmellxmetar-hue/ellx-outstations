@@ -5518,5 +5518,53 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T06:30:00+00:00",
+    "metar": "METAR LPPT 180630Z 23012KT 6000 RADZ FEW002 BKN008 15/15 Q1011 TEMPO 3000",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": 3.73,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LPPT 180700Z 27008KT 240V310 9000 -RADZ FEW006 BKN010 15/15 Q1012 RERA REDZ TEMPO 4000",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": 5.59,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LPPT 180730Z 27007KT 250V310 6000 DZRA FEW004 BKN010 15/15 Q1012 BECMG 9999 NSW BKN018",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": 3.73,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LPPT 180800Z 29005KT 240V320 9999 VCSH FEW008 BKN012 15/15 Q1012 REDZ BECMG BKN018",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LPPT 180830Z 30006KT 280V350 9999 -RADZ SCT012 BKN018 15/14 Q1013 BECMG BKN030",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LPPT 180900Z 28003KT 220V330 9999 FEW012 SCT033 15/14 Q1013 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

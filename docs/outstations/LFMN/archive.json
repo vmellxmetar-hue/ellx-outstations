@@ -5534,5 +5534,45 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-18T07:00:00+00:00",
+    "metar": "METAR LFMN 180700Z 01009KT 9999 SCT022 FEW040CB BKN053 10/08 Q1010 TEMPO 6000 SHRA BKN015 BKN040CB",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T07:30:00+00:00",
+    "metar": "METAR LFMN 180730Z 02004KT 9999 FEW022 FEW026TCU BKN033 10/08 Q1010 TEMPO 6000 SHRA BKN015 BKN040CB",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T08:00:00+00:00",
+    "metar": "METAR LFMN 180800Z 01004KT 290V040 7000 FEW025 FEW030TCU BKN033 10/08 Q1010 TEMPO 6000 SHRA BKN015 BKN040CB",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T08:30:00+00:00",
+    "metar": "METAR LFMN 180830Z 33008KT 6000 FEW023 FEW026CB BKN033 10/08 Q1010 TEMPO 6000 SHRA BKN015 BKN040CB",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 3.73,
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-18T09:00:00+00:00",
+    "metar": "METAR LFMN 180900Z 34008KT 2500 SHRA BR SCT016 FEW026CB BKN033 10/08 Q1010 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 1.55,
+    "qnh_hpa": 1010
   }
 ]
