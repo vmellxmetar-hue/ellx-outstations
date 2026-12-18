@@ -5966,5 +5966,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T10:27:00+00:00",
+    "metar": "SPECI LEBB 181027Z 00000KT 8000 RA FEW038 BKN045 11/10 Q1008 TEMPO NSW",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T10:30:00+00:00",
+    "metar": "METAR LEBB 181030Z 00000KT 7000 RA SCT043 BKN052 11/10 Q1008 TEMPO NSW",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1008
   }
 ]
