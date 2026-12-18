@@ -6342,5 +6342,13 @@
     "wind_kt": 2,
     "visibility": 2.67,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-18T21:50:00+00:00",
+    "metar": "METAR ENGM 182150Z VRB03KT 2600 -SN BKN004 00/M00 Q0999 TEMPO 1200 SN",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 1.62,
+    "qnh_hpa": 999
   }
 ]

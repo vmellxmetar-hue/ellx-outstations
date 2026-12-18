@@ -5966,5 +5966,13 @@
     "wind_kt": 10,
     "visibility": 3.73,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T22:00:00+00:00",
+    "metar": "METAR LPPT 182200Z 24008KT 7000 -RADZ FEW004 BKN008 15/15 Q1014 TEMPO BKN004",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
   }
 ]

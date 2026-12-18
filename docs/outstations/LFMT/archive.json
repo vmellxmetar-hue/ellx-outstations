@@ -5974,5 +5974,13 @@
     "wind_kt": 5,
     "visibility": 0.62,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T22:00:00+00:00",
+    "metar": "METAR LFMT 182200Z AUTO 28002KT 0900 0550SE R30R/0650D FG FEW008 SCT015 08/07 Q1007",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1007
   }
 ]

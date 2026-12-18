@@ -6158,5 +6158,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-18T22:00:00+00:00",
+    "metar": "METAR LEBB 182200Z 21013G24KT 150V280 9999 -RA FEW020 SCT070 16/08 Q1002 TEMPO RA",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]
