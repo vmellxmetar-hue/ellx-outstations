@@ -5990,5 +5990,13 @@
     "wind_kt": 9,
     "visibility": 5.59,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-18T23:30:00+00:00",
+    "metar": "METAR LPPR 182330Z 22009KT 170V250 4500 -RADZ BR FEW001 BKN002 15/15 Q1009 RERA",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": 2.8,
+    "qnh_hpa": 1009
   }
 ]
