@@ -5982,5 +5982,13 @@
     "wind_kt": 0,
     "visibility": 4.35,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-18T11:00:00+00:00",
+    "metar": "METAR LEBB 181100Z VRB01KT 9000 -RA FEW042 BKN056 11/10 Q1008 RERA TEMPO RA",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": 5.59,
+    "qnh_hpa": 1008
   }
 ]

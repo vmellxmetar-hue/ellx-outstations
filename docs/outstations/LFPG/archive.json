@@ -5830,5 +5830,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-18T11:00:00+00:00",
+    "metar": "METAR LFPG 181100Z 18014KT 9999 SCT019 SCT260 11/06 Q0999 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
