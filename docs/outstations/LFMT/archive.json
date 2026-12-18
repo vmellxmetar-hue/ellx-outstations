@@ -5830,5 +5830,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-18T13:00:00+00:00",
+    "metar": "METAR LFMT 181300Z AUTO 01002KT 9999 SCT072/// OVC084/// ///CB 11/10 Q1007",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

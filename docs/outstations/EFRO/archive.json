@@ -6478,5 +6478,13 @@
     "wind_kt": 9,
     "visibility": 0.5,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-18T12:50:00+00:00",
+    "metar": "METAR EFRO 181250Z AUTO 21008KT 0900 0700 R21/1900U -SN VV002 M02/M02 Q1006 REFZRA",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": 0.56,
+    "qnh_hpa": 1006
   }
 ]
