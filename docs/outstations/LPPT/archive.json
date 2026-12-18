@@ -5958,5 +5958,13 @@
     "wind_kt": 7,
     "visibility": 2.17,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-18T21:30:00+00:00",
+    "metar": "METAR LPPT 182130Z 23010KT 6000 -DZ FEW003 BKN004 15/15 Q1014 REDZ TEMPO 3000 BR",
+    "temperature_c": 15,
+    "wind_kt": 10,
+    "visibility": 3.73,
+    "qnh_hpa": 1014
   }
 ]
