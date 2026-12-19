@@ -6358,5 +6358,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LFMN 192100Z 33010KT 9999 -RA FEW011 FEW016TCU BKN021 BKN029 10/09 Q1000 TEMPO 4000 SHRA BKN008",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LFMN 192130Z 33009KT 9999 -DZ FEW013 BKN015 BKN022 10/10 Q0999 TEMPO 4000 SHRA BKN008 FEW010TCU",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

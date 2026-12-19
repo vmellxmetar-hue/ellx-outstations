@@ -6414,5 +6414,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LEVC 192100Z 26017KT 9999 FEW060 15/06 Q1004 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LEVC 192130Z 26016KT 230V290 9999 FEW058 14/05 Q1005 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

@@ -6342,5 +6342,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LFMT 192100Z AUTO 26005KT 9999 BKN089/// OVC110/// ///TCU 10/08 Q0997",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LFMT 192130Z AUTO 25008KT CAVOK 10/08 Q0997",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]

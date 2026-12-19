@@ -6310,5 +6310,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR DTTJ 192100Z 24010KT CAVOK 16/08 Q1019 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR DTTJ 192130Z 24009KT CAVOK 13/09 Q1019 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

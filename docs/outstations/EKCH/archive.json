@@ -6806,5 +6806,21 @@
     "wind_kt": 12,
     "visibility": 2.8,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T20:50:00+00:00",
+    "metar": "METAR EKCH 192050Z 11011KT 6000 -RA BKN045 05/05 Q0997 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T21:20:00+00:00",
+    "metar": "METAR EKCH 192120Z 11012KT 5000 -RA BKN045 05/05 Q0997 TEMPO 4000 BKN004",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": 3.11,
+    "qnh_hpa": 997
   }
 ]

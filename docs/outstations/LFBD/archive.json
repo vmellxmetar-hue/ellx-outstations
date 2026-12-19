@@ -6342,5 +6342,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LFBD 192100Z AUTO 22017KT 190V250 9999 BKN042 BKN053 OVC073 10/07 Q0992",
+    "temperature_c": 10,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LFBD 192130Z AUTO 23020G31KT 9999 SCT041 OVC056 12/06 Q0991",
+    "temperature_c": 12,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

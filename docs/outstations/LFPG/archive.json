@@ -6390,5 +6390,21 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LFPG 192100Z 18017KT CAVOK 09/05 Q0986 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 986
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LFPG 192130Z 18016KT 9999 FEW023 SCT220 08/05 Q0985 TEMPO 17018G30KT",
+    "temperature_c": 8,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

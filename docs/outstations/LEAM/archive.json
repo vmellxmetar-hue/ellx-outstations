@@ -6334,5 +6334,21 @@
     "wind_kt": 31,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LEAM 192100Z 25028G39KT 9999 FEW015 17/14 Q1008",
+    "temperature_c": 17,
+    "wind_kt": 28,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LEAM 192130Z 26021G32KT CAVOK 17/13 Q1008",
+    "temperature_c": 17,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

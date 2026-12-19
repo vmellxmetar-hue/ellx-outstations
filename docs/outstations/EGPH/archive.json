@@ -6334,5 +6334,21 @@
     "wind_kt": 3,
     "visibility": 5.59,
     "qnh_hpa": 982
+  },
+  {
+    "utc": "2026-12-19T20:50:00+00:00",
+    "metar": "METAR EGPH 192050Z 25003KT 9000 FEW007 SCT010 OVC024 06/06 Q0982",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 982
+  },
+  {
+    "utc": "2026-12-19T21:20:00+00:00",
+    "metar": "METAR EGPH 192120Z 26003KT 9999 SCT008 BKN013 OVC025 06/06 Q0983",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 983
   }
 ]

@@ -6334,5 +6334,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LPPT 192100Z 31013G23KT 270V340 9999 VCSH FEW025 FEW030TCU SCT035 12/07 Q1016 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LPPT 192130Z 31010G24KT 260V360 9999 4500N SHRA FEW020 FEW022CB SCT030 11/08 Q1017 RETS NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

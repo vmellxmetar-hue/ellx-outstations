@@ -6334,5 +6334,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LPPR 192100Z 31013KT 9999 FEW020CB BKN030 13/07 Q1010",
+    "temperature_c": 13,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LPPR 192130Z 32013G25KT 8000 -SHRA FEW025CB BKN030 12/08 Q1011",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1011
   }
 ]

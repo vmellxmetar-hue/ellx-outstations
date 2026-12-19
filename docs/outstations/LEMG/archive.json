@@ -6422,5 +6422,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T21:00:00+00:00",
+    "metar": "METAR LEMG 192100Z 30015KT 9999 FEW045 14/07 Q1013 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T21:30:00+00:00",
+    "metar": "METAR LEMG 192130Z 29016G31KT 260V320 9999 SCT045 15/07 Q1013 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
