@@ -6326,5 +6326,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T20:20:00+00:00",
+    "metar": "METAR LSGG 192020Z AUTO VRB03KT 6000 RA FEW004 BKN025 07/06 Q0998 TEMPO 4500 +RA BKN004",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 998
   }
 ]

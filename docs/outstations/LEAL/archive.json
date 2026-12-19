@@ -6366,5 +6366,13 @@
     "wind_kt": 23,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-19T20:30:00+00:00",
+    "metar": "METAR LEAL 192030Z 31026G39KT 9999 -SHRA FEW065TCU 16/09 Q1005 RESHRA WS R28 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 26,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
