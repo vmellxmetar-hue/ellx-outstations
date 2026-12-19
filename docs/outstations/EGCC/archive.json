@@ -6302,5 +6302,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T18:50:00+00:00",
+    "metar": "METAR EGCC 191850Z COR AUTO 07003KT 9999 NCD 06/04 Q0980 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T19:20:00+00:00",
+    "metar": "METAR EGCC 191920Z COR AUTO 07003KT 9999 NCD 04/03 Q0981 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 981
   }
 ]

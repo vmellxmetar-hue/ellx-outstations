@@ -6310,5 +6310,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR EIDW 191900Z 34010KT 9999 FEW006 SCT010 07/06 Q0980 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR EIDW 191930Z 33010KT 9999 FEW006 SCT025 06/05 Q0981 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 981
   }
 ]

@@ -6734,5 +6734,21 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR LROP 191900Z 24007KT 4000 BR NSC 04/03 Q1015 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR LROP 191930Z 25006KT 5000 BR NSC 02/02 Q1015 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1015
   }
 ]

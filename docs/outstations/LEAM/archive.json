@@ -6302,5 +6302,21 @@
     "wind_kt": 23,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR LEAM 191900Z 25021G31KT 9999 BKN010 17/15 Q1007",
+    "temperature_c": 17,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR LEAM 191930Z 25026G36KT 210V270 9999 BKN011 17/15 Q1006",
+    "temperature_c": 17,
+    "wind_kt": 26,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

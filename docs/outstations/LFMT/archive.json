@@ -6310,5 +6310,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR LFMT 191900Z AUTO 31008KT 280V350 9999 -RA OVC059/// OVC070/// ///CB 12/08 Q0997",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR LFMT 191930Z AUTO 25006KT 9999 -RA BKN065/// OVC084/// ///TCU 11/08 Q0998 RERA",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

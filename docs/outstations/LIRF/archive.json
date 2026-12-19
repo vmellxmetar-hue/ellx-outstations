@@ -6294,5 +6294,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-19T18:50:00+00:00",
+    "metar": "METAR LIRF 191850Z 15011KT 8000 -DZ SCT015 SCT040 16/15 Q1009 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": 4.97,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-19T19:20:00+00:00",
+    "metar": "METAR LIRF 191920Z 16009KT 8000 -DZ BKN015 16/15 Q1009 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 1009
   }
 ]

@@ -6334,5 +6334,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR LEAL 191900Z 20004KT 170V250 CAVOK 15/12 Q1003 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR LEAL 191930Z 20005KT 170V250 9999 FEW065 15/12 Q1003 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

@@ -6382,5 +6382,21 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR LEVC 191900Z 25017G28KT 210V280 9999 FEW030TCU BKN055 15/10 Q1003 BECMG NSC",
+    "temperature_c": 15,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR LEVC 191930Z 25015KT 9999 BKN053 15/10 Q1004 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

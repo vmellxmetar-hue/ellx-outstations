@@ -6502,5 +6502,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR LEBB 191900Z VRB02KT 9999 FEW065 09/05 Q0997 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR LEBB 191930Z 22009KT 170V280 9999 FEW065 12/03 Q0997 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]

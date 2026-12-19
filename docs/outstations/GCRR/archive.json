@@ -6334,5 +6334,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR GCRR 191900Z VRB03KT 9999 BKN025 20/16 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR GCRR 191930Z 31003KT 250V010 9999 FEW024 BKN029 20/15 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

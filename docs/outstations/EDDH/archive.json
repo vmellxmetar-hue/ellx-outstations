@@ -6702,5 +6702,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-19T18:50:00+00:00",
+    "metar": "METAR EDDH 191850Z AUTO 14011KT 120V180 9999 BKN010 BKN016 OVC021 07/06 Q0992 TEMPO SHRA BKN009 BKN014CB",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-19T19:20:00+00:00",
+    "metar": "METAR EDDH 191920Z AUTO 15011KT 8000 -SHRA SCT011 BKN021 BKN028 SCT///TCU 07/06 Q0992 TEMPO SHRA BKN009",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": 4.97,
+    "qnh_hpa": 992
   }
 ]

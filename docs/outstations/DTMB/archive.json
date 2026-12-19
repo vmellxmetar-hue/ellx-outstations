@@ -6222,5 +6222,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-19T19:00:00+00:00",
+    "metar": "METAR DTMB 191900Z 20010KT CAVOK 16/06 Q1015",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-19T19:30:00+00:00",
+    "metar": "METAR DTMB 191930Z 20013KT CAVOK 16/06 Q1015",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

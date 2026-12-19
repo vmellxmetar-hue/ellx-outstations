@@ -6966,5 +6966,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T18:50:00+00:00",
+    "metar": "METAR EDDM 191850Z AUTO VRB02KT CAVOK 01/00 Q0998 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T19:20:00+00:00",
+    "metar": "METAR EDDM 191920Z AUTO 34003KT 320V030 8000 NSC 00/M00 Q0998 BECMG 3000 BR",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 998
   }
 ]

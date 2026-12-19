@@ -6278,5 +6278,21 @@
     "wind_kt": 1,
     "visibility": 1.86,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-19T18:50:00+00:00",
+    "metar": "METAR LIML 191850Z VRB01KT 2000 RA BR SCT004 BKN020 08/08 Q1004 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": 1.24,
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-19T19:20:00+00:00",
+    "metar": "METAR LIML 191920Z 03003KT 2000 RA BR SCT004 BKN020 08/08 Q1004 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 1004
   }
 ]

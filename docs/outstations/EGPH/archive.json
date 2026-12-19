@@ -6302,5 +6302,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T18:50:00+00:00",
+    "metar": "METAR EGPH 191850Z 19001KT 9999 MIFG BKN006 BKN012 05/05 Q0980",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T19:20:00+00:00",
+    "metar": "METAR EGPH 191920Z COR 25003KT 9999 BKN013 06/06 Q0981",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 981
   }
 ]
