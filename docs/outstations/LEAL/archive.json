@@ -6310,5 +6310,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T17:30:00+00:00",
+    "metar": "METAR LEAL 191730Z 21007KT 170V250 9999 SCT070 17/13 Q1003 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

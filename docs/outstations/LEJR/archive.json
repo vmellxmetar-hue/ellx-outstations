@@ -6318,5 +6318,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T17:27:00+00:00",
+    "metar": "SPECI LEJR 191727Z 24018G30KT 1200 R20/P2000 RA BR SCT015 BKN021 OVC048 17/14 Q1014",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": 0.75,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-19T17:30:00+00:00",
+    "metar": "METAR LEJR 191730Z 24017G27KT 1200 R20/P2000 RA BR BKN021 BKN026 OVC048 17/14 Q1013",
+    "temperature_c": 17,
+    "wind_kt": 17,
+    "visibility": 0.75,
+    "qnh_hpa": 1013
   }
 ]
