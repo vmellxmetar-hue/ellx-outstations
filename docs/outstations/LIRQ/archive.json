@@ -6022,5 +6022,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-19T03:20:00+00:00",
+    "metar": "METAR LIRQ 190320Z AUTO 21003KT 120V290 3400 1100W RA BKN019/// 12/12 Q1007",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 2.11,
+    "qnh_hpa": 1007
   }
 ]
