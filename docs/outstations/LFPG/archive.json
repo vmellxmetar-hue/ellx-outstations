@@ -6206,5 +6206,21 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-19T10:30:00+00:00",
+    "metar": "METAR LFPG 191030Z 22017G27KT 4000 SHRA BKN010TCU BKN020 10/08 Q0987 TEMPO 20020G30KT 4000 SHRA SCT012CB",
+    "temperature_c": 10,
+    "wind_kt": 17,
+    "visibility": 2.49,
+    "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-19T10:34:00+00:00",
+    "metar": "METAR LFPG 191034Z 23014KT 200V260 8000 -SHRA BKN010TCU BKN020 10/08 Q0987 TEMPO 20020G30KT 4000 SHRA SCT012CB",
+    "temperature_c": 10,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 987
   }
 ]
