@@ -6110,5 +6110,13 @@
     "wind_kt": 12,
     "visibility": 3.11,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T13:20:00+00:00",
+    "metar": "METAR LIRN 191320Z 20013KT 170V230 3000 -RA FEW010 SCT020 OVC060 16/14 Q1013 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": 1.86,
+    "qnh_hpa": 1013
   }
 ]
