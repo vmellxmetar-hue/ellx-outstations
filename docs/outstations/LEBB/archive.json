@@ -6422,5 +6422,13 @@
     "wind_kt": 8,
     "visibility": 4.97,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T14:00:00+00:00",
+    "metar": "METAR LEBB 191400Z 24005KT 160V280 9999 -RA FEW030 BKN055 10/07 Q0998 RERA NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]
