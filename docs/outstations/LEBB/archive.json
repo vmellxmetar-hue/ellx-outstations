@@ -6398,5 +6398,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T13:00:00+00:00",
+    "metar": "METAR LEBB 191300Z 30023G38KT 9999 FEW030TCU BKN048 11/07 Q0999 TEMPO 3000 SHRA SCT035TCU",
+    "temperature_c": 11,
+    "wind_kt": 23,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

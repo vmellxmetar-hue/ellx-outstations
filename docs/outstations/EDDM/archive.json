@@ -6870,5 +6870,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T12:50:00+00:00",
+    "metar": "METAR EDDM 191250Z AUTO VRB03KT 7000 SCT002 01/01 Q0998 TEMPO 4000 BR BKN002",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 998
   }
 ]
