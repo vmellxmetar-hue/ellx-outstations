@@ -6246,5 +6246,13 @@
     "wind_kt": 12,
     "visibility": 3.11,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-19T08:30:00+00:00",
+    "metar": "METAR LEMD 190830Z 21013KT 180V250 7000 0700N R18L/1000N R18R/P2000 -RA BCFG BKN010 BKN018 11/10 Q1007 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 13,
+    "visibility": 4.35,
+    "qnh_hpa": 1007
   }
 ]
