@@ -6630,5 +6630,13 @@
     "wind_kt": 6,
     "visibility": 2.42,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T15:50:00+00:00",
+    "metar": "METAR ENGM 191550Z 11006KT 6000 -RA BKN002 02/02 Q0997 TEMPO 4000 BR",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 997
   }
 ]
