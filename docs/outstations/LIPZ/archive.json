@@ -6750,5 +6750,13 @@
     "wind_kt": 10,
     "visibility": 1.86,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-19T21:50:00+00:00",
+    "metar": "METAR LIPZ 192150Z 05008KT 2500 -RA BR BKN005 09/09 Q1005 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": 1.55,
+    "qnh_hpa": 1005
   }
 ]

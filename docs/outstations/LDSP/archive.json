@@ -6358,5 +6358,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-19T22:00:00+00:00",
+    "metar": "METAR LDSP 192200Z AUTO 12009KT 090V150 9999 FEW036/// BKN045/// OVC054/// 16/12 Q1011",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

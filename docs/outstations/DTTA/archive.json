@@ -6286,5 +6286,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T22:00:00+00:00",
+    "metar": "METAR DTTA 192200Z 19003KT 9999 FEW023 14/08 Q1013",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
