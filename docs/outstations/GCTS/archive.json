@@ -6342,5 +6342,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-19T20:00:00+00:00",
+    "metar": "METAR GCTS 192000Z 00000KT 9999 FEW028 BKN045 21/16 Q1025 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

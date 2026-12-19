@@ -6374,5 +6374,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-19T20:00:00+00:00",
+    "metar": "METAR LEJR 192000Z 28012G22KT 240V320 9999 SCT042 SCT050 BKN060 15/11 Q1016",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
