@@ -6262,5 +6262,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T15:30:00+00:00",
+    "metar": "METAR LFMN 191530Z 01008KT 9999 -RA BKN022 10/09 Q1003 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T15:40:00+00:00",
+    "metar": "METAR LFMN 191540Z COR 02008KT 9999 -RA FEW014 BKN026 10/09 Q1003 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
