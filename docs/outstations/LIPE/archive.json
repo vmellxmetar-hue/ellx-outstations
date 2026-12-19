@@ -6454,5 +6454,13 @@
     "wind_kt": 5,
     "visibility": 0.37,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-19T09:20:00+00:00",
+    "metar": "METAR LIPE 190920Z 27007KT 240V320 1000 R12/P2000U R30/1900N BR BKN002 07/07 Q1007",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 0.62,
+    "qnh_hpa": 1007
   }
 ]
