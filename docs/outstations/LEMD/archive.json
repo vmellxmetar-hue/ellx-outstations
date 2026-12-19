@@ -6302,5 +6302,13 @@
     "wind_kt": 22,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-19T12:00:00+00:00",
+    "metar": "METAR LEMD 191200Z 22023G39KT 9999 BKN025 14/09 Q1005 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 23,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

@@ -6566,5 +6566,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T11:50:00+00:00",
+    "metar": "METAR ENGM 191150Z 10004KT 340V150 9000 2000SW -RA SCT002 BKN004 02/02 Q0997 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 5.59,
+    "qnh_hpa": 997
   }
 ]
