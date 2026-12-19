@@ -6758,5 +6758,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-19T07:30:00+00:00",
+    "metar": "METAR LHBP 190730Z 12005KT 100V160 9999 FEW043 SCT070 BKN120 06/04 Q1010 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

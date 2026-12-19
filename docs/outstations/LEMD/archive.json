@@ -6222,5 +6222,21 @@
     "wind_kt": 7,
     "visibility": 3.11,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-19T07:17:00+00:00",
+    "metar": "SPECI LEMD 190717Z 18009KT 2600 0700N -DZ BR BCFG BKN005 BKN012 10/10 Q1008 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": 1.62,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-19T07:30:00+00:00",
+    "metar": "METAR LEMD 190730Z 19009KT 3200 0600N DZ BR BCFG BKN005 BKN012 10/10 Q1007 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": 1.99,
+    "qnh_hpa": 1007
   }
 ]

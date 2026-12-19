@@ -6150,5 +6150,21 @@
     "wind_kt": 6,
     "visibility": 1.86,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T07:22:00+00:00",
+    "metar": "SPECI LEJR 190722Z 21008KT 3000 DZ BR BKN006 BKN010 OVC015 16/15 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": 1.86,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T07:30:00+00:00",
+    "metar": "METAR LEJR 190730Z 21009KT 1200 R20/P2000 -RA BR OVC006 16/15 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": 0.75,
+    "qnh_hpa": 1016
   }
 ]

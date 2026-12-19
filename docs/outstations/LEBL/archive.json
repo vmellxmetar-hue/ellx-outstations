@@ -6222,5 +6222,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-19T07:30:00+00:00",
+    "metar": "METAR LEBL 190730Z VRB05KT 9999 BKN056 11/09 Q1005 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
