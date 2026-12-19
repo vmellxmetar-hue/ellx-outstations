@@ -6246,5 +6246,13 @@
     "wind_kt": 10,
     "visibility": 3.73,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-19T14:30:00+00:00",
+    "metar": "METAR LFMN 191430Z 02011KT 9999 -RA FEW020 BKN026 10/09 Q1003 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
