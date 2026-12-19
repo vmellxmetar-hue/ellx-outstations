@@ -6198,5 +6198,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-19T00:30:00+00:00",
+    "metar": "METAR LEBB 190030Z AUTO 20017G32KT 150V260 9999 SCT070 17/08 Q1001",
+    "temperature_c": 17,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
