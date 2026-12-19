@@ -6086,5 +6086,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-19T04:30:00+00:00",
+    "metar": "METAR LDZD 190430Z AUTO 13010KT CAVOK 13/11 Q1011",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

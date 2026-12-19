@@ -6078,5 +6078,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T04:30:00+00:00",
+    "metar": "METAR LDSP 190430Z AUTO 11011KT 9999 SCT023/// OVC068/// 15/12 Q1013 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

@@ -6158,5 +6158,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T04:30:00+00:00",
+    "metar": "METAR LEMG 190430Z VRB01KT 9999 FEW020 BKN043 14/13 Q1016 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
