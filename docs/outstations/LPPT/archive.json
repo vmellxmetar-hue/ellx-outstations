@@ -6270,5 +6270,13 @@
     "wind_kt": 17,
     "visibility": 5.59,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T17:00:00+00:00",
+    "metar": "METAR LPPT 191700Z 30014G24KT 270V330 9999 -SHRA FEW026 SCT040 12/09 Q1013 RESHRA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

@@ -6382,5 +6382,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-19T17:00:00+00:00",
+    "metar": "METAR LEMD 191700Z 26014KT 230V290 9999 -SHRA FEW030TCU SCT045 BKN060 08/04 Q1004 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
