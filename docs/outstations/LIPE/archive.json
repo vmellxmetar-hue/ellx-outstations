@@ -6678,5 +6678,13 @@
     "wind_kt": 3,
     "visibility": 1.49,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-19T23:20:00+00:00",
+    "metar": "METAR LIPE 192320Z AUTO 25006KT 2700 RA BR BKN002/// 08/07 Q1001 RERASN",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 1.68,
+    "qnh_hpa": 1001
   }
 ]

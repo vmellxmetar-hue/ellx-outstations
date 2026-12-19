@@ -6398,5 +6398,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-19T23:30:00+00:00",
+    "metar": "METAR LFMN 192330Z VRB03KT 6000 TSRA SCT008 FEW011CB BKN014 13/11 Q0998 BECMG FM0000 9999 NSW BKN040",
+    "temperature_c": 13,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 998
   }
 ]

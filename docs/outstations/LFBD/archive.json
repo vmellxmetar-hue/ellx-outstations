@@ -6382,5 +6382,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-19T23:30:00+00:00",
+    "metar": "METAR LFBD 192330Z AUTO 21020G30KT 9999 FEW015/// SCT020/// OVC043/// ///TCU 09/07 Q0991 RERA",
+    "temperature_c": 9,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]
