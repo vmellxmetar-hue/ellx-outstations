@@ -6366,5 +6366,21 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-19T18:20:00+00:00",
+    "metar": "SPECI LEVC 191820Z 29021G38KT 7000 SHRA FEW030TCU BKN050 15/11 Q1003 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 21,
+    "visibility": 4.35,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T18:30:00+00:00",
+    "metar": "METAR LEVC 191830Z 29018KT 260V320 9999 -RA FEW030TCU BKN050 14/11 Q1003 RESHRA NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

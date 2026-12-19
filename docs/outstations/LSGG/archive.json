@@ -6294,5 +6294,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T18:20:00+00:00",
+    "metar": "METAR LSGG 191820Z AUTO 07005KT 030V090 7000 RA BKN005 SCT014 08/07 Q0998 TEMPO 4500 BKN010",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 998
   }
 ]

@@ -6350,5 +6350,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-19T18:30:00+00:00",
+    "metar": "METAR LFPG 191830Z 18015KT 9999 FEW033 SCT220 09/06 Q0987 BECMG 17018G30KT",
+    "temperature_c": 9,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

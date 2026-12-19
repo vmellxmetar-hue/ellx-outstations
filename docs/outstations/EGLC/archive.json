@@ -6294,5 +6294,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T18:20:00+00:00",
+    "metar": "METAR EGLC 191820Z AUTO 10009KT 8000 -RA SCT033/// BKN042/// //////CB 07/06 Q0980",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 980
   }
 ]
