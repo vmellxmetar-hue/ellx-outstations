@@ -6158,5 +6158,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T10:00:00+00:00",
+    "metar": "METAR LEAM 191000Z 26016KT 230V290 9999 FEW012 19/14 Q1013",
+    "temperature_c": 19,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

@@ -6158,5 +6158,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-19T09:50:00+00:00",
+    "metar": "METAR LSGG 190950Z AUTO 26006KT 9999 -RA BKN048 08/06 Q1001 RESHRA TEMPO SHRA",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

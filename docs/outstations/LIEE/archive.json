@@ -6030,5 +6030,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-19T09:50:00+00:00",
+    "metar": "METAR LIEE 190950Z VRB02KT 9999 BKN040 17/14 Q1014",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
