@@ -6094,5 +6094,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-19T05:00:00+00:00",
+    "metar": "METAR LDZD 190500Z AUTO 13009KT CAVOK 12/11 Q1010 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

@@ -2414,5 +2414,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-19T04:56:00+00:00",
+    "metar": "SPECI LIRI 190456Z 20009KT CAVOK 15/12 Q1015",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
