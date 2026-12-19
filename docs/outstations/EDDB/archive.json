@@ -6886,5 +6886,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-19T14:50:00+00:00",
+    "metar": "METAR EDDB 191450Z AUTO 13006KT 100V160 9999 -RA SCT049 07/04 Q0997 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
