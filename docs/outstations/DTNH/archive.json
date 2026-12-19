@@ -6294,5 +6294,13 @@
     "wind_kt": 10,
     "visibility": null,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-19T23:00:00+00:00",
+    "metar": "METAR DTNH 192300Z 23014KT CAVOK 13/05 Q1014",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

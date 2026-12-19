@@ -6382,5 +6382,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-19T23:00:00+00:00",
+    "metar": "METAR LDZD 192300Z AUTO 13011KT 9999 OVC069/// 14/12 Q1008",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

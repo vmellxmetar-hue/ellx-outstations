@@ -6694,5 +6694,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-19T22:50:00+00:00",
+    "metar": "METAR ESSA 192250Z 03003KT 3000 -DZ BR BKN003 BKN006 01/01 Q1001 TEMPO BKN006",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1001
   }
 ]

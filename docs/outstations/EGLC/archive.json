@@ -6366,5 +6366,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-19T22:50:00+00:00",
+    "metar": "METAR EGLC 192250Z AUTO VRB02KT 6000 -RA FEW025/// BKN037/// BKN049/// //////CB 09/08 Q0981",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 981
   }
 ]

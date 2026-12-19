@@ -6670,5 +6670,13 @@
     "wind_kt": 7,
     "visibility": 2.42,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-19T22:50:00+00:00",
+    "metar": "METAR LIPE 192250Z AUTO 09003KT 030V160 2400 +RA SCT003/// BKN027/// 08/08 Q1002",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 1.49,
+    "qnh_hpa": 1002
   }
 ]
