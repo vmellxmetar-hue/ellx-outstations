@@ -6118,5 +6118,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-19T06:30:00+00:00",
+    "metar": "METAR LDZD 190630Z AUTO 14009KT 9999 SCT030/// BKN035/// BKN042/// 13/11 Q1010 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

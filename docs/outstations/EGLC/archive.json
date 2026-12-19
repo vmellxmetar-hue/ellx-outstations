@@ -6102,5 +6102,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 977
+  },
+  {
+    "utc": "2026-12-19T06:20:00+00:00",
+    "metar": "METAR EGLC 190620Z AUTO 16006KT 130V200 9999 SCT021/// //////TCU 10/08 Q0977",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 977
   }
 ]
