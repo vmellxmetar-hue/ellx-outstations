@@ -6142,5 +6142,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T07:00:00+00:00",
+    "metar": "METAR LEJR 190700Z 19006KT 3000 -RA BR SCT010 BKN018 OVC041 15/15 Q1016",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": 1.86,
+    "qnh_hpa": 1016
   }
 ]
