@@ -6590,5 +6590,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-19T17:50:00+00:00",
+    "metar": "METAR LIPE 191750Z 07006KT 0600 R12/1800D R30/1800D FG VV002 07/07 Q1005",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 0.37,
+    "qnh_hpa": 1005
   }
 ]

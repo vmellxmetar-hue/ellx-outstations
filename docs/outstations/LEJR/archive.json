@@ -6334,5 +6334,21 @@
     "wind_kt": 17,
     "visibility": 0.75,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-19T17:50:00+00:00",
+    "metar": "SPECI LEJR 191750Z 26014KT 230V310 9999 DZ SCT014 BKN021 BKN030 16/15 Q1014 RERA",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-19T18:00:00+00:00",
+    "metar": "METAR LEJR 191800Z 29016G28KT 250V330 9999 RA BKN011 BKN014 OVC035 15/13 Q1014",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

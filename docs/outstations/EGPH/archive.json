@@ -6286,5 +6286,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 979
+  },
+  {
+    "utc": "2026-12-19T17:50:00+00:00",
+    "metar": "METAR EGPH 191750Z VRB01KT 9999 MIFG SCT005 SCT015 06/06 Q0980",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 980
   }
 ]

@@ -6926,5 +6926,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-19T18:00:00+00:00",
+    "metar": "METAR LHBP 191800Z 12006KT CAVOK 08/07 Q1007 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
