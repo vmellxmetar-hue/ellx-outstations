@@ -6230,5 +6230,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2026-12-19T11:30:00+00:00",
+    "metar": "METAR LFPG 191130Z 21016KT 9999 FEW010 BKN020 BKN086 11/08 Q0986 TEMPO 20020G30KT 4000 SHRA SCT012CB",
+    "temperature_c": 11,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 986
   }
 ]
