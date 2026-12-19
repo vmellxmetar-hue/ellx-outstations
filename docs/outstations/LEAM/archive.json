@@ -6358,5 +6358,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-19T22:30:00+00:00",
+    "metar": "METAR LEAM 192230Z AUTO 28003KT 250V020 9999 SCT100 17/12 Q1009",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

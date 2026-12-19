@@ -6662,5 +6662,13 @@
     "wind_kt": 9,
     "visibility": 1.12,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-19T22:20:00+00:00",
+    "metar": "METAR LIPE 192220Z AUTO 11007KT 3900 BR SCT003/// BKN051/// 08/08 Q1002",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 2.42,
+    "qnh_hpa": 1002
   }
 ]
