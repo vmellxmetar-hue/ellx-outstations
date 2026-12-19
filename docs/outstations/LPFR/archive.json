@@ -6038,5 +6038,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-19T02:00:00+00:00",
+    "metar": "METAR LPFR 190200Z 24009KT 8000 -RADZ FEW012 BKN018 17/16 Q1016",
+    "temperature_c": 17,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 1016
   }
 ]

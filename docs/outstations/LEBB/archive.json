@@ -6222,5 +6222,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-19T02:00:00+00:00",
+    "metar": "METAR LEBB 190200Z AUTO VRB16G32KT CAVOK 17/09 Q1000",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

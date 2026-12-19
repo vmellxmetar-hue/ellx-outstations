@@ -6438,5 +6438,13 @@
     "wind_kt": 2,
     "visibility": 2.8,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-19T02:00:00+00:00",
+    "metar": "METAR LKPR 190200Z 20003KT 120V250 4200 BR SCT002 OVC003 00/00 Q1003 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 2.61,
+    "qnh_hpa": 1003
   }
 ]

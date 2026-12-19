@@ -6334,5 +6334,13 @@
     "wind_kt": 2,
     "visibility": 0.06,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-19T01:50:00+00:00",
+    "metar": "METAR LIPE 190150Z 32003KT 280V030 0100 R12/0800U R30/0650U FG VV001 06/06 Q1008",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1008
   }
 ]
