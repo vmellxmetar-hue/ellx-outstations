@@ -6062,5 +6062,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-19T04:00:00+00:00",
+    "metar": "METAR LPPT 190400Z 27006KT 230V300 9999 FEW010 BKN028 15/14 Q1013 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

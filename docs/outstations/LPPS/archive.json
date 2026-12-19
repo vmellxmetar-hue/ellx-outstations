@@ -6062,5 +6062,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-19T04:00:00+00:00",
+    "metar": "METAR LPPS 190400Z 33009KT 9999 BKN013 18/15 Q1022",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
