@@ -6590,5 +6590,21 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T05:52:00+00:00",
+    "metar": "SPECI LEBL 200552Z 27020G31KT 230V300 9999 FEW020 11/02 Q1000 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T06:00:00+00:00",
+    "metar": "METAR LEBL 200600Z 26021G31KT 230V300 9999 FEW020 11/01 Q1000 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

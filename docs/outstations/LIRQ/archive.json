@@ -6446,5 +6446,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T05:50:00+00:00",
+    "metar": "METAR LIRQ 200550Z 16011G21KT 9999 FEW030 BKN070 17/13 Q1000",
+    "temperature_c": 17,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

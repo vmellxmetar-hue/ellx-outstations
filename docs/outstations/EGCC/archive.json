@@ -6478,5 +6478,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-20T05:50:00+00:00",
+    "metar": "METAR EGCC 200550Z COR AUTO VRB02KT 9999 BKN041 02/02 Q0990 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]

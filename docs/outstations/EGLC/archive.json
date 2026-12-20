@@ -6478,5 +6478,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-20T05:50:00+00:00",
+    "metar": "METAR EGLC 200550Z AUTO 30004KT 9999 -RA FEW020/// BKN038/// BKN045/// //////TCU 08/07 Q0986",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 986
   }
 ]
