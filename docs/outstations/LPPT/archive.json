@@ -6398,5 +6398,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-20T01:00:00+00:00",
+    "metar": "METAR LPPT 200100Z 31013KT 280V340 9999 -SHRA FEW020 FEW025CB 12/08 Q1017 WS R02 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

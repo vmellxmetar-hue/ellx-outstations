@@ -6870,5 +6870,13 @@
     "wind_kt": 8,
     "visibility": 2.98,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T00:50:00+00:00",
+    "metar": "METAR EKCH 200050Z AUTO 11007KT 6000 FEW042/// OVC063/// 06/05 Q0997 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 7,
+    "visibility": 3.73,
+    "qnh_hpa": 997
   }
 ]
