@@ -6662,5 +6662,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T16:00:00+00:00",
+    "metar": "METAR LFMN 201600Z 24012KT 9999 FEW023 SCT100 14/09 Q0999 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
