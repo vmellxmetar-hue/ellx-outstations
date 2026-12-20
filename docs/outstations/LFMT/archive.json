@@ -6478,5 +6478,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T05:30:00+00:00",
+    "metar": "METAR LFMT 200530Z AUTO 02005KT 9999 FEW023 05/05 Q0997",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]

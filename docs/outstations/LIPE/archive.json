@@ -6774,5 +6774,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T05:20:00+00:00",
+    "metar": "METAR LIPE 200520Z AUTO 17006KT 9999 FEW160/// 15/12 Q0997",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
