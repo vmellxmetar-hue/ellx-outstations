@@ -6614,5 +6614,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-20T14:00:00+00:00",
+    "metar": "METAR LFBD 201400Z AUTO 31015G27KT 4400 RA BR SCT017/// BKN039/// OVC052/// ///TCU 10/08 Q1004 RERA",
+    "temperature_c": 10,
+    "wind_kt": 15,
+    "visibility": 2.73,
+    "qnh_hpa": 1004
   }
 ]
