@@ -7182,5 +7182,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T08:20:00+00:00",
+    "metar": "METAR EDDM 200820Z AUTO 26005KT 8000 NSC 01/00 Q0997 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 997
   }
 ]
