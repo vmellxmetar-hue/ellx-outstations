@@ -6694,5 +6694,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-20T19:00:00+00:00",
+    "metar": "METAR LFMT 201900Z AUTO 26010KT 9999 FEW110/// BKN150/// BKN180/// ///TCU 10/05 Q1005",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
