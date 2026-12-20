@@ -7062,5 +7062,13 @@
     "wind_kt": 2,
     "visibility": 2.8,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T19:50:00+00:00",
+    "metar": "METAR LIMC 201950Z VRB01KT 4000 BR OVC003 08/07 Q1001 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1001
   }
 ]

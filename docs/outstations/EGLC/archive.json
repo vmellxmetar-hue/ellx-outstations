@@ -6702,5 +6702,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-20T19:50:00+00:00",
+    "metar": "METAR EGLC 201950Z AUTO 33010KT 300V360 9999 BKN012 OVC048 07/05 Q1003",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
