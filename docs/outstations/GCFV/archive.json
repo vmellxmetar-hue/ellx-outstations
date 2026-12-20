@@ -6454,5 +6454,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T02:30:00+00:00",
+    "metar": "METAR GCFV 200230Z AUTO 36009KT 8000 -RA SCT016 BKN024 BKN031 18/17 Q1025 RERA",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

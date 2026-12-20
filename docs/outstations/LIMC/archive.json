@@ -6790,5 +6790,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-20T02:20:00+00:00",
+    "metar": "METAR LIMC 200220Z 01006KT 340V040 9999 -RA SCT008 BKN012 06/06 Q0999 RERA NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
