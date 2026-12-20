@@ -6550,5 +6550,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-20T14:30:00+00:00",
+    "metar": "METAR DTTA 201430Z 23003KT 180V280 9999 FEW023 SCT033 18/12 Q1011",
+    "temperature_c": 18,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
