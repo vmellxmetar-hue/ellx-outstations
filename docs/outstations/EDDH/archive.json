@@ -7158,5 +7158,13 @@
     "wind_kt": 4,
     "visibility": 2.05,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T23:20:00+00:00",
+    "metar": "METAR EDDH 202320Z AUTO 28005KT 250V310 1200 0550 R23/1700D R15/1800D BCFG OVC001 06/06 Q1000 TEMPO 0600 FG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 0.75,
+    "qnh_hpa": 1000
   }
 ]

@@ -7174,5 +7174,13 @@
     "wind_kt": 1,
     "visibility": 3.11,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-20T23:30:00+00:00",
+    "metar": "METAR LJLJ 202330Z 25001KT 5000 MIFG BR FEW001 SCT025 BKN140 07/07 Q1003 TEMPO 0400 FG",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1003
   }
 ]
