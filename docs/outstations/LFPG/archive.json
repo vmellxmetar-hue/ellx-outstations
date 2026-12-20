@@ -6462,5 +6462,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-20T01:30:00+00:00",
+    "metar": "METAR LFPG 200130Z 17015KT 9999 -RA BKN025 09/06 Q0985 TEMPO 17015G30KT 4000 -RA BKN012",
+    "temperature_c": 9,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

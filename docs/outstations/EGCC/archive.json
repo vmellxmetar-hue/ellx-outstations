@@ -6406,5 +6406,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2026-12-20T01:20:00+00:00",
+    "metar": "METAR EGCC 200120Z AUTO 09004KT 9999 NCD 01/01 Q0986 TEMPO 4000 BR",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 986
   }
 ]

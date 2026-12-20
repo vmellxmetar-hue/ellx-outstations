@@ -6406,5 +6406,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 982
+  },
+  {
+    "utc": "2026-12-20T01:20:00+00:00",
+    "metar": "METAR EGLC 200120Z AUTO 08006KT 9999 FEW041/// //////TCU 09/07 Q0982",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 982
   }
 ]

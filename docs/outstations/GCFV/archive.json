@@ -6438,5 +6438,13 @@
     "wind_kt": 5,
     "visibility": 1.8,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T01:30:00+00:00",
+    "metar": "METAR GCFV 200130Z AUTO 35005KT 9999 SCT025 SCT031 BKN049 18/17 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
