@@ -6446,5 +6446,13 @@
     "wind_kt": 4,
     "visibility": 2.36,
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-20T03:30:00+00:00",
+    "metar": "METAR LFBD 200330Z AUTO 02004KT 330V040 5000 -RA BR SCT014/// BKN023/// BKN031/// ///CB 09/08 Q0992 RERA",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 992
   }
 ]

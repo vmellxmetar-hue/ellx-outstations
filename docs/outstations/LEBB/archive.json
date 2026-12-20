@@ -6630,5 +6630,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T03:30:00+00:00",
+    "metar": "METAR LEBB 200330Z AUTO 28017G34KT 230V330 9999 VCTS -SHRA SCT026 BKN034 //////CB 13/09 Q0998",
+    "temperature_c": 13,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

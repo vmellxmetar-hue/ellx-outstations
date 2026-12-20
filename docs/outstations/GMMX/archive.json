@@ -6550,5 +6550,13 @@
     "wind_kt": 4,
     "visibility": 2.17,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T03:30:00+00:00",
+    "metar": "METAR GMMX 200330Z 24003KT 3500 BR SCT006 BKN010 14/13 Q1024 TEMPO 1500 DZ",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": 2.17,
+    "qnh_hpa": 1024
   }
 ]

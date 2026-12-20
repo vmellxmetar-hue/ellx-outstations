@@ -7102,5 +7102,13 @@
     "wind_kt": 2,
     "visibility": 0.68,
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-20T03:20:00+00:00",
+    "metar": "METAR EDDM 200320Z AUTO 17003KT 120V190 5000 BR NCD M04/M04 Q0994 TEMPO 6000",
+    "temperature_c": -4,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 994
   }
 ]

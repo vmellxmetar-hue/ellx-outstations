@@ -6438,5 +6438,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-20T03:30:00+00:00",
+    "metar": "METAR LPPT 200330Z COR 31014G25KT 280V350 9999 -SHRA FEW025 FEW028TCU 12/08 Q1019",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

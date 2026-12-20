@@ -6446,5 +6446,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T03:30:00+00:00",
+    "metar": "METAR LFMT 200330Z AUTO 04003KT 9999 2300E NSC 07/06 Q0996",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]
