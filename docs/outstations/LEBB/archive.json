@@ -6726,5 +6726,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-20T07:00:00+00:00",
+    "metar": "METAR LEBB 200700Z 29011KT 250V320 9999 FEW025TCU BKN032 BKN050 12/10 Q1004 RERA TEMPO 3000 SHRA",
+    "temperature_c": 12,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
