@@ -7054,5 +7054,13 @@
     "wind_kt": 2,
     "visibility": 2.17,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T18:20:00+00:00",
+    "metar": "METAR ENGM 201820Z VRB02KT 3700 -DZ BR SCT002 BKN007 01/00 Q1001 TEMPO 2000 BR BKN002",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 2.3,
+    "qnh_hpa": 1001
   }
 ]
