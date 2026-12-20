@@ -6542,5 +6542,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-20T03:00:00+00:00",
+    "metar": "METAR LEMD 200300Z 22013KT 9999 FEW017 SCT045 05/03 Q1008 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

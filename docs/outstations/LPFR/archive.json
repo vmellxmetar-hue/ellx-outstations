@@ -6438,5 +6438,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-20T03:00:00+00:00",
+    "metar": "METAR LPFR 200300Z 28010KT 9999 FEW025 12/09 Q1020",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
