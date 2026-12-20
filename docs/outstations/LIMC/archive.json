@@ -6942,5 +6942,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T12:20:00+00:00",
+    "metar": "METAR LIMC 201220Z 08003KT 040V120 7000 OVC010 07/07 Q0997 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 997
   }
 ]

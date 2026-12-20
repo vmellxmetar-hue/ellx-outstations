@@ -6990,5 +6990,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T12:30:00+00:00",
+    "metar": "METAR LKPR 201230Z 23007KT 3000 BR SCT002 OVC003 03/03 Q0997 TEMPO 5000 BR",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 1.86,
+    "qnh_hpa": 997
   }
 ]

@@ -6478,5 +6478,13 @@
     "wind_kt": 10,
     "visibility": 4.35,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-20T12:20:00+00:00",
+    "metar": "METAR LIRN 201220Z 19010KT 160V220 7000 -RA OVC075 16/13 Q1009 TEMPO 4000 RA",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": 4.35,
+    "qnh_hpa": 1009
   }
 ]

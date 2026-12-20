@@ -6582,5 +6582,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-20T12:30:00+00:00",
+    "metar": "METAR LPPR 201230Z 34019G30KT 9999 FEW022 SCT030 14/07 Q1023",
+    "temperature_c": 14,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
