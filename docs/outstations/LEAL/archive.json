@@ -6686,5 +6686,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-20T16:30:00+00:00",
+    "metar": "METAR LEAL 201630Z 28016G26KT 260V330 9999 SCT016 16/02 Q1013 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-20T17:00:00+00:00",
+    "metar": "METAR LEAL 201700Z 30013KT 260V330 9999 SCT016 BKN024 16/02 Q1014 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

@@ -6982,5 +6982,21 @@
     "wind_kt": 16,
     "visibility": 5.59,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-20T16:30:00+00:00",
+    "metar": "METAR LEBB 201630Z 31022G35KT 9000 -RA SCT040 BKN065 11/07 Q1016 TEMPO 3000 SHRA SCT025TCU",
+    "temperature_c": 11,
+    "wind_kt": 22,
+    "visibility": 5.59,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-20T17:00:00+00:00",
+    "metar": "METAR LEBB 201700Z 32022G34KT 270V340 6000 SHRA FEW025TCU BKN044 10/07 Q1017 TEMPO 3000",
+    "temperature_c": 10,
+    "wind_kt": 22,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
   }
 ]

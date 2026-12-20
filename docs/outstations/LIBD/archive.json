@@ -6518,5 +6518,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-20T16:20:00+00:00",
+    "metar": "METAR LIBD 201620Z 15009KT 130V190 CAVOK 16/12 Q1009",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-20T16:50:00+00:00",
+    "metar": "METAR LIBD 201650Z 14013KT CAVOK 16/12 Q1009",
+    "temperature_c": 16,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

@@ -6814,5 +6814,21 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-20T16:30:00+00:00",
+    "metar": "METAR GMMX 201630Z 08007KT 8000 SCT010 BKN024 15/12 Q1027 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-20T17:00:00+00:00",
+    "metar": "METAR GMMX 201700Z 09007KT 8000 SCT010 BKN024 15/11 Q1027 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]

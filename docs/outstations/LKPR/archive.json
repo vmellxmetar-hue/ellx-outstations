@@ -7054,5 +7054,21 @@
     "wind_kt": 6,
     "visibility": 5.59,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-20T16:30:00+00:00",
+    "metar": "METAR LKPR 201630Z 23006KT 170V300 8000 -RA SCT006 SCT048 03/02 Q0998 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T17:00:00+00:00",
+    "metar": "METAR LKPR 201700Z 26005KT 9999 -RA FEW005 SCT028 02/02 Q0999 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

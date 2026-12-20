@@ -7006,5 +7006,21 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-20T16:20:00+00:00",
+    "metar": "METAR LIMC 201620Z 32003KT 270V020 5000 BR OVC004 08/07 Q0999 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-20T16:50:00+00:00",
+    "metar": "METAR LIMC 201650Z VRB02KT 4500 BR OVC004 08/07 Q0999 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 2.8,
+    "qnh_hpa": 999
   }
 ]

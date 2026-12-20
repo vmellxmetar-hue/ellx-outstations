@@ -6534,5 +6534,21 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-20T16:20:00+00:00",
+    "metar": "METAR LICJ 201620Z AUTO 19018KT 9999 OVC080/// 17/10 Q1009",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-20T16:50:00+00:00",
+    "metar": "METAR LICJ 201650Z AUTO 19018KT 9999 BKN074/// 17/10 Q1010",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
