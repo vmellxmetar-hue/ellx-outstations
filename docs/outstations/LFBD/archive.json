@@ -6702,5 +6702,13 @@
     "wind_kt": 12,
     "visibility": 5.59,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-20T19:30:00+00:00",
+    "metar": "METAR LFBD 201930Z AUTO 31015KT 9999 4300NE SCT022/// OVC027/// OVC037/// ///TCU 10/08 Q1011",
+    "temperature_c": 10,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

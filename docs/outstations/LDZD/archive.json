@@ -6710,5 +6710,13 @@
     "wind_kt": 16,
     "visibility": 3.73,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-20T19:30:00+00:00",
+    "metar": "METAR LDZD 201930Z 15020KT 7000 -RA FEW008 BKN025 OVC040 15/14 Q1005 RERA TEMPO 15020G30KT RA",
+    "temperature_c": 15,
+    "wind_kt": 20,
+    "visibility": 4.35,
+    "qnh_hpa": 1005
   }
 ]

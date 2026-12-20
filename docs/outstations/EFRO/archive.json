@@ -7350,5 +7350,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-20T19:20:00+00:00",
+    "metar": "METAR EFRO 201920Z AUTO 18007KT 4100 BR OVC002 M02/M02 Q1004",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 2.55,
+    "qnh_hpa": 1004
   }
 ]
