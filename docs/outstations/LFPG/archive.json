@@ -6790,5 +6790,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T22:00:00+00:00",
+    "metar": "METAR LFPG 202200Z 33007KT 9999 SCT035 SCT140 07/06 Q1001 RERA TEMPO 4000 RA BKN012 SCT025TCU",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
