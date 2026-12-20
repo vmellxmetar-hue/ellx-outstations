@@ -2566,5 +2566,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-20T04:55:00+00:00",
+    "metar": "SPECI LIRI 200455Z 05005KT 9999 SCT040 14/11 Q1012",
+    "temperature_c": 14,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

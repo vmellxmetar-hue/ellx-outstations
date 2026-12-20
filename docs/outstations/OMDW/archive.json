@@ -6966,5 +6966,13 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-20T05:00:00+00:00",
+    "metar": "METAR OMDW 200500Z 30017KT 4500 BLDU SCT045 20/09 Q1024 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 17,
+    "visibility": 2.8,
+    "qnh_hpa": 1024
   }
 ]

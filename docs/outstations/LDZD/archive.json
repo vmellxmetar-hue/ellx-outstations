@@ -6478,5 +6478,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-20T05:00:00+00:00",
+    "metar": "METAR LDZD 200500Z AUTO 15016KT CAVOK 15/11 Q1007 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
