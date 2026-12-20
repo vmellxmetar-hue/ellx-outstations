@@ -6574,5 +6574,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-20T15:20:00+00:00",
+    "metar": "METAR LICC 201520Z 25008KT CAVOK 18/09 Q1013",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-20T15:50:00+00:00",
+    "metar": "METAR LICC 201550Z 24011KT CAVOK 17/10 Q1013",
+    "temperature_c": 17,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

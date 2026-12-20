@@ -6670,5 +6670,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-20T15:30:00+00:00",
+    "metar": "METAR LEAL 201530Z 28008G21KT 190V350 9999 SCT019 17/02 Q1013 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

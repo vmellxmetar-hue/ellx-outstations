@@ -6966,5 +6966,13 @@
     "wind_kt": 10,
     "visibility": 5.59,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-20T15:30:00+00:00",
+    "metar": "METAR LEBB 201530Z 29017KT 250V320 4000 SHRA FEW025TCU BKN044 11/07 Q1015 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 17,
+    "visibility": 2.49,
+    "qnh_hpa": 1015
   }
 ]

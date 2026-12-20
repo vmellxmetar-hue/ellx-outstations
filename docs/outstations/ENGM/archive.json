@@ -7006,5 +7006,21 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T15:20:00+00:00",
+    "metar": "METAR ENGM 201520Z 04004KT 360V070 9999 VCSH BKN004 00/M00 Q1001 TEMPO 4000 -RASN BR",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T15:50:00+00:00",
+    "metar": "METAR ENGM 201550Z 00000KT 8000 -DZ BKN004 00/M00 Q1001 TEMPO 4000 -RASN BR",
+    "temperature_c": 0,
+    "wind_kt": 0,
+    "visibility": 4.97,
+    "qnh_hpa": 1001
   }
 ]

@@ -6622,5 +6622,21 @@
     "wind_kt": 7,
     "visibility": 5.59,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-20T15:20:00+00:00",
+    "metar": "METAR LIRF 201520Z 16007KT 9000 -RA FEW030 13/12 Q1004 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 5.59,
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-20T15:50:00+00:00",
+    "metar": "METAR LIRF 201550Z 17006KT 9000 -RA FEW050 14/13 Q1005 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": 5.59,
+    "qnh_hpa": 1005
   }
 ]
