@@ -6830,5 +6830,13 @@
     "wind_kt": 3,
     "visibility": 0.87,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-20T07:20:00+00:00",
+    "metar": "METAR ESSA 200720Z 07003KT 040V110 1400 BCFG SCT002 BKN003 01/01 Q1003 TEMPO 4000 BR",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 0.87,
+    "qnh_hpa": 1003
   }
 ]

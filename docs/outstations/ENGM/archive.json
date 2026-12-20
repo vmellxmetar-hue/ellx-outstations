@@ -6878,5 +6878,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T07:20:00+00:00",
+    "metar": "METAR ENGM 200720Z 05005KT 8000 -RA SCT003 BKN008 02/01 Q1000 RERA TEMPO 4000 -SNRA BR BKN004",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1000
   }
 ]

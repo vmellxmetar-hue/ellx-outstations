@@ -6526,5 +6526,21 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-20T07:20:00+00:00",
+    "metar": "SPECI GCLA 200720Z 33012KT 280V010 9999 BKN020 19/16 Q1027 REDZ",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-20T07:30:00+00:00",
+    "metar": "METAR GCLA 200730Z 34011KT 300V020 9999 BKN025 19/16 Q1027 REDZ",
+    "temperature_c": 19,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

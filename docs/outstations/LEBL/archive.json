@@ -6622,5 +6622,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T07:30:00+00:00",
+    "metar": "METAR LEBL 200730Z 25016G26KT 230V290 9999 SCT052 11/03 Q1001 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
