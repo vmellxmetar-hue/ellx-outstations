@@ -7126,5 +7126,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-20T06:30:00+00:00",
+    "metar": "METAR LHBP 200630Z 11008KT 9999 VCSH NSC 07/05 Q1007 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

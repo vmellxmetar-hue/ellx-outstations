@@ -6622,5 +6622,21 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T06:13:00+00:00",
+    "metar": "SPECI GMMX 200613Z 25003KT 180V300 5000 -DZ FEW006 BKN010 14/13 Q1025 TEMPO 2000 DZ OVC006",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T06:30:00+00:00",
+    "metar": "METAR GMMX 200630Z 27003KT 240V310 5000 -DZ FEW006 BKN010 14/13 Q1025 TEMPO 2000 DZ OVC006",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1025
   }
 ]
