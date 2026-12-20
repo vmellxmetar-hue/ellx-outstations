@@ -6750,5 +6750,21 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-20T07:45:00+00:00",
+    "metar": "SPECI LEBB 200745Z 31015G27KT 260V340 4000 SHRA FEW016 FEW025TCU BKN030 BKN050 12/10 Q1005 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 15,
+    "visibility": 2.49,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-20T08:00:00+00:00",
+    "metar": "METAR LEBB 200800Z 31020G31KT 8000 RA FEW017 FEW025TCU BKN034 BKN050 12/10 Q1005 RESHRA TEMPO 3000 SHRA",
+    "temperature_c": 12,
+    "wind_kt": 20,
+    "visibility": 4.97,
+    "qnh_hpa": 1005
   }
 ]

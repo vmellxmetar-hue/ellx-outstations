@@ -6406,5 +6406,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-20T07:50:00+00:00",
+    "metar": "METAR LGRP 200750Z VRB02KT 9999 SCT018 17/12 Q1027 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
