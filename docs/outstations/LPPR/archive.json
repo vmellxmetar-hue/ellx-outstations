@@ -6526,5 +6526,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-20T09:00:00+00:00",
+    "metar": "METAR LPPR 200900Z 34010KT 310V010 9999 VCSH FEW022 FEW025TCU SCT035 12/07 Q1021",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

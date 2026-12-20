@@ -6494,5 +6494,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T08:50:00+00:00",
+    "metar": "METAR LIRQ 200850Z 14006KT 120V180 5000 RA BR FEW020 SCT035 OVC070 15/14 Q1000",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1000
   }
 ]
