@@ -6534,5 +6534,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-20T11:20:00+00:00",
+    "metar": "METAR LGSA 201120Z 11004KT 9999 FEW020 19/10 Q1023",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

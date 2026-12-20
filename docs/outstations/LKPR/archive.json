@@ -6974,5 +6974,13 @@
     "wind_kt": 6,
     "visibility": 0.31,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-20T11:30:00+00:00",
+    "metar": "METAR LKPR 201130Z 24006KT 0700 R24/1200D R30/1600U PRFG BKN002 OVC003 03/03 Q0997 TEMPO 0900 FG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 0.43,
+    "qnh_hpa": 997
   }
 ]
