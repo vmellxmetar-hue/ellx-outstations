@@ -6758,5 +6758,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T04:20:00+00:00",
+    "metar": "METAR LIPE 200420Z AUTO 11006KT 9999 UP FEW044/// BKN068/// 09/09 Q0998",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

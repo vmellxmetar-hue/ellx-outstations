@@ -6454,5 +6454,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2026-12-20T04:20:00+00:00",
+    "metar": "METAR EGLC 200420Z AUTO 01003KT 320V040 9999 FEW028/// BKN033/// //////CB 09/07 Q0984",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 984
   }
 ]
