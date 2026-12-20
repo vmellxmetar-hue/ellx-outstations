@@ -6558,5 +6558,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T12:50:00+00:00",
+    "metar": "METAR LIRQ 201250Z 26014G28KT 5000 RA BR FEW020 BKN040 OVC070 13/12 Q1000",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1000
   }
 ]

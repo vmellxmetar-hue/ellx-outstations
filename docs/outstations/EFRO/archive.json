@@ -7246,5 +7246,13 @@
     "wind_kt": 7,
     "visibility": 0.68,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-20T12:50:00+00:00",
+    "metar": "METAR EFRO 201250Z AUTO 17007KT 1700 1200 R21/2000N BCFG VV002 M02/M03 Q1005",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 1.06,
+    "qnh_hpa": 1005
   }
 ]

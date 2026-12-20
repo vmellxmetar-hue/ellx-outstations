@@ -6590,5 +6590,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T13:00:00+00:00",
+    "metar": "METAR LPPT 201300Z 33016KT 300V360 9999 VCSH SCT032 15/08 Q1025 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

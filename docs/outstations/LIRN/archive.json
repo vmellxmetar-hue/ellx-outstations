@@ -6486,5 +6486,13 @@
     "wind_kt": 10,
     "visibility": 4.35,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-20T12:50:00+00:00",
+    "metar": "METAR LIRN 201250Z 20011G22KT 7000 -RA BKN070 15/12 Q1009 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 11,
+    "visibility": 4.35,
+    "qnh_hpa": 1009
   }
 ]

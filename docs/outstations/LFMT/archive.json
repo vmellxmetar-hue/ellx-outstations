@@ -6598,5 +6598,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T13:00:00+00:00",
+    "metar": "METAR LFMT 201300Z AUTO 29011G24KT 270V330 9999 BKN045 OVC051 13/08 Q1000",
+    "temperature_c": 13,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
