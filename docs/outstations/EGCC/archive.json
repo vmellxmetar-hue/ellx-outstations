@@ -6734,5 +6734,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-20T21:20:00+00:00",
+    "metar": "METAR EGCC 202120Z COR AUTO 31004KT 9999 BKN024 OVC030 06/04 Q1008 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

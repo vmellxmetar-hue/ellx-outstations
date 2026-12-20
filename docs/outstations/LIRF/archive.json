@@ -6718,5 +6718,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-20T21:20:00+00:00",
+    "metar": "METAR LIRF 202120Z VRB02KT 9999 -RA FEW015 SCT035 13/12 Q1007 TEMPO RA",
+    "temperature_c": 13,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

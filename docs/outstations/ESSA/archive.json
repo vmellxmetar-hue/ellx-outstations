@@ -7054,5 +7054,13 @@
     "wind_kt": 7,
     "visibility": 1.68,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-20T21:20:00+00:00",
+    "metar": "METAR ESSA 202120Z 08008KT 3700 BR OVC002 02/02 Q1003 TEMPO 5000 NSW",
+    "temperature_c": 2,
+    "wind_kt": 8,
+    "visibility": 2.3,
+    "qnh_hpa": 1003
   }
 ]
