@@ -6750,5 +6750,13 @@
     "wind_kt": 7,
     "visibility": 0.12,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T03:50:00+00:00",
+    "metar": "METAR LIPE 200350Z AUTO 10006KT 070V150 7000 SCT001/// BKN042/// BKN083/// 08/08 Q0998",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 998
   }
 ]

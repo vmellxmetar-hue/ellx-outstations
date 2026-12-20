@@ -6446,5 +6446,13 @@
     "wind_kt": 22,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-20T04:00:00+00:00",
+    "metar": "METAR LEAM 200400Z 32020G32KT 290V350 CAVOK 15/M00 Q1010",
+    "temperature_c": 15,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

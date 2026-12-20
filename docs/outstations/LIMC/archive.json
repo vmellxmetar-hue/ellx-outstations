@@ -6806,5 +6806,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T03:50:00+00:00",
+    "metar": "METAR LIMC 200350Z 33008KT 9999 OVC015 06/05 Q0999 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

@@ -6822,5 +6822,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-20T03:50:00+00:00",
+    "metar": "METAR ENGM 200350Z 04006KT 9999 FEW012 BKN017 02/01 Q0999",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

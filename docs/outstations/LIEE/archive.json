@@ -6302,5 +6302,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-20T03:50:00+00:00",
+    "metar": "METAR LIEE 200350Z 18007KT 9999 FEW060 17/15 Q1005",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
