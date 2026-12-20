@@ -6534,5 +6534,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-20T09:30:00+00:00",
+    "metar": "METAR LPPT 200930Z 30006KT 270V340 9999 FEW015 12/08 Q1024",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

@@ -6478,5 +6478,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-20T09:20:00+00:00",
+    "metar": "METAR LICC 200920Z VRB02KT CAVOK 17/11 Q1016",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
