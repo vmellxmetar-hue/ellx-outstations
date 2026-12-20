@@ -7150,5 +7150,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-20T22:50:00+00:00",
+    "metar": "METAR LOWW 202250Z 30010KT 9999 FEW038 SCT042 09/05 Q1003 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
