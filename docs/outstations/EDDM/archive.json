@@ -7262,5 +7262,13 @@
     "wind_kt": 4,
     "visibility": 5.59,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T13:20:00+00:00",
+    "metar": "METAR EDDM 201320Z AUTO 16007KT 130V200 9999 -RA FEW031 BKN044 04/03 Q0998 TEMPO RA SCT005 BKN030",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]
