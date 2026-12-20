@@ -6478,5 +6478,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-20T02:00:00+00:00",
+    "metar": "METAR LEJR 200200Z AUTO 25003KT 220V280 CAVOK 11/08 Q1019",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

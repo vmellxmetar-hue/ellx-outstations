@@ -6422,5 +6422,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-20T02:00:00+00:00",
+    "metar": "METAR LFBD 200200Z AUTO 22017G33KT 7000 RA FEW014/// BKN022/// OVC036/// ///TCU 09/08 Q0991",
+    "temperature_c": 9,
+    "wind_kt": 17,
+    "visibility": 4.35,
+    "qnh_hpa": 991
   }
 ]
