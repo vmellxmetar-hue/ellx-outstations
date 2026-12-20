@@ -7086,5 +7086,13 @@
     "wind_kt": 1,
     "visibility": 0.81,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T20:20:00+00:00",
+    "metar": "METAR ENGM 202020Z 00000KT 1700 1400NE BR VV003 01/00 Q1001 TEMPO 0800 FG",
+    "temperature_c": 1,
+    "wind_kt": 0,
+    "visibility": 1.06,
+    "qnh_hpa": 1001
   }
 ]

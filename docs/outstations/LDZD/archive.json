@@ -6726,5 +6726,13 @@
     "wind_kt": 18,
     "visibility": 4.35,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-20T20:30:00+00:00",
+    "metar": "METAR LDZD 202030Z 14017KT 7000 -RA SCT030 OVC040 14/12 Q1006 TEMPO 15015G25KT RA",
+    "temperature_c": 14,
+    "wind_kt": 17,
+    "visibility": 4.35,
+    "qnh_hpa": 1006
   }
 ]
