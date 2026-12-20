@@ -6542,5 +6542,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-20T11:00:00+00:00",
+    "metar": "METAR GMAD 201100Z 26004KT 9999 SCT020 19/14 Q1024 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

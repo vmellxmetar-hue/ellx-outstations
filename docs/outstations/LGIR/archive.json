@@ -6254,5 +6254,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T10:50:00+00:00",
+    "metar": "METAR LGIR 201050Z 17012KT CAVOK 19/10 Q1024 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

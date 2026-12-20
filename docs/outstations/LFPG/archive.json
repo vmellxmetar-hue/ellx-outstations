@@ -6614,5 +6614,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-20T11:00:00+00:00",
+    "metar": "METAR LFPG 201100Z VRB10G22KT 8000 BKN010 BKN022 09/07 Q0990 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 990
   }
 ]

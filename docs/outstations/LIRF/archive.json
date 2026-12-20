@@ -6550,5 +6550,13 @@
     "wind_kt": 21,
     "visibility": 4.97,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-20T10:50:00+00:00",
+    "metar": "METAR LIRF 201050Z 15020G31KT 8000 SCT015 17/14 Q1004 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 20,
+    "visibility": 4.97,
+    "qnh_hpa": 1004
   }
 ]
