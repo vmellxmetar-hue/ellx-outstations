@@ -6718,5 +6718,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-20T21:00:00+00:00",
+    "metar": "METAR LPPT 202100Z VRB02KT 9999 BKN048 10/09 Q1029 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

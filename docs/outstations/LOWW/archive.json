@@ -7118,5 +7118,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-20T20:50:00+00:00",
+    "metar": "METAR LOWW 202050Z 14021KT 9999 FEW044 SCT050 12/07 Q1000 BECMG FM2145 20012KT",
+    "temperature_c": 12,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

@@ -6614,5 +6614,13 @@
     "wind_kt": 15,
     "visibility": 4.97,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-20T20:50:00+00:00",
+    "metar": "METAR LIRN 202050Z 21010KT 180V240 8000 -DZ SCT020 SCT030 13/12 Q1009 TEMPO SHRA",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 1009
   }
 ]
