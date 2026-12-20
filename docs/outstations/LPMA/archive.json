@@ -6382,5 +6382,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-20T00:00:00+00:00",
+    "metar": "METAR LPMA 200000Z 01010KT 330V070 9999 BKN015 18/13 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

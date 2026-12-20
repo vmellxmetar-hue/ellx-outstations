@@ -6686,5 +6686,13 @@
     "wind_kt": 6,
     "visibility": 1.68,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-19T23:50:00+00:00",
+    "metar": "METAR LIPE 192350Z AUTO 26007KT 0500 0450W R12/1400D R30/1700D -DZ FG VV002 08/07 Q1001 RERA REDZ",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 0.31,
+    "qnh_hpa": 1001
   }
 ]
