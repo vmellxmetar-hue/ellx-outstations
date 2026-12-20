@@ -6462,5 +6462,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-20T00:30:00+00:00",
+    "metar": "METAR GCLP 200030Z 01009KT 9999 FEW025 19/15 Q1025 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

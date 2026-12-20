@@ -6694,5 +6694,13 @@
     "wind_kt": 7,
     "visibility": 0.31,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-20T00:20:00+00:00",
+    "metar": "METAR LIPE 200020Z AUTO 24006KT 0400 0350W R12/1000U R30/1300N RA FG VV002 08/07 Q1001",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 0.25,
+    "qnh_hpa": 1001
   }
 ]

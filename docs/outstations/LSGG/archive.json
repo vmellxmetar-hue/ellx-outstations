@@ -6390,5 +6390,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-20T00:20:00+00:00",
+    "metar": "METAR LSGG 200020Z AUTO 02002KT 9000 -RA FEW014 BKN028 04/04 Q0997 RERA TEMPO BKN010",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 997
   }
 ]
