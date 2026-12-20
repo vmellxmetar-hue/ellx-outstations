@@ -6486,5 +6486,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-20T09:50:00+00:00",
+    "metar": "METAR LICC 200950Z 19003KT 150V230 CAVOK 19/12 Q1016",
+    "temperature_c": 19,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

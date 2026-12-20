@@ -6558,5 +6558,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-20T10:00:00+00:00",
+    "metar": "METAR LDZD 201000Z 14020G32KT 9999 FEW029 15/12 Q1007 BECMG 14020KT",
+    "temperature_c": 15,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
