@@ -6742,5 +6742,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-20T12:00:00+00:00",
+    "metar": "METAR GMMX 201200Z 11008KT 8000 SCT010 BKN024 15/12 Q1028 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

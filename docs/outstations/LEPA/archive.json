@@ -6670,5 +6670,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-20T12:00:00+00:00",
+    "metar": "METAR LEPA 201200Z 29014KT 260V320 9999 FEW025 17/07 Q1006 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
