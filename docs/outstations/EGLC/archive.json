@@ -6662,5 +6662,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-20T17:20:00+00:00",
+    "metar": "METAR EGLC 201720Z AUTO 32009KT 290V350 9999 -RA OVC015 08/06 Q1000",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

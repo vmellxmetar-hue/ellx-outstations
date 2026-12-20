@@ -1809,6 +1809,14 @@
   },
   {
     "utc": "2026-12-20T17:00:00+00:00",
+    "metar": "METAR GVBA 201700Z /////KT 9999 FEW014 26/18 Q1016 NOSIG",
+    "temperature_c": 26,
+    "wind_kt": null,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-20T17:00:00+00:00",
     "metar": "METAR GVBA 201700Z 05017KT 9999 FEW014 26/18 Q1016 NOSIG",
     "temperature_c": 26,
     "wind_kt": 17,
