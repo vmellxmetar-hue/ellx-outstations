@@ -7318,5 +7318,13 @@
     "wind_kt": 7,
     "visibility": 0.5,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T09:00:00+00:00",
+    "metar": "METAR LKPR 210900Z 25006KT 1800 R24/P2000N R30/1100U BR OVC002 02/02 Q1007 TEMPO 3000 BR",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": 1.12,
+    "qnh_hpa": 1007
   }
 ]

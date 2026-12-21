@@ -7342,5 +7342,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-21T09:00:00+00:00",
+    "metar": "METAR LROP 210900Z 25003KT 210V290 CAVOK 10/06 Q1015 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
