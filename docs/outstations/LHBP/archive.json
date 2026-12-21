@@ -7742,5 +7742,13 @@
     "wind_kt": 1,
     "visibility": 0.68,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T19:30:00+00:00",
+    "metar": "METAR LHBP 211930Z 18002KT 0900 R31L/0650N R31R/0500N FG OVC002 08/08 Q1008 TEMPO 0700 FG VV002",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1008
   }
 ]

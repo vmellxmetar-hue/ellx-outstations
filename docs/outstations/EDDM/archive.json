@@ -7742,5 +7742,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T19:20:00+00:00",
+    "metar": "METAR EDDM 211920Z AUTO 19004KT 9999 BKN026 OVC030 05/03 Q1008 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

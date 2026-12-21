@@ -7046,5 +7046,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T19:20:00+00:00",
+    "metar": "METAR LIML 211920Z 21001KT 8000 R35/0750D BCFG NSC 05/05 Q1006 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1006
   }
 ]
