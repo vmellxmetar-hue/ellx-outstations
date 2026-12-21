@@ -7294,5 +7294,13 @@
     "wind_kt": 4,
     "visibility": 0.93,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T07:00:00+00:00",
+    "metar": "METAR LJLJ 210700Z 27004KT 5000 BR BKN003 06/06 Q1005 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
   }
 ]
