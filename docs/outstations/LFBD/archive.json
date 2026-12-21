@@ -7118,5 +7118,13 @@
     "wind_kt": 20,
     "visibility": 5.59,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T21:30:00+00:00",
+    "metar": "METAR LFBD 212130Z AUTO 26013KT 9999 -RA OVC008/// OVC014/// ///TCU 13/12 Q1004 RERA",
+    "temperature_c": 13,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

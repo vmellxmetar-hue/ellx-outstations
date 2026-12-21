@@ -7782,5 +7782,13 @@
     "wind_kt": 2,
     "visibility": 0.68,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T21:30:00+00:00",
+    "metar": "METAR LHBP 212130Z 35003KT 3300 BCFG BR OVC003 08/08 Q1007 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 2.05,
+    "qnh_hpa": 1007
   }
 ]

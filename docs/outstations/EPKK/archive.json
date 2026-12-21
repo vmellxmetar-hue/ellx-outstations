@@ -7518,5 +7518,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T21:30:00+00:00",
+    "metar": "METAR EPKK 212130Z VRB02KT 8000 -RA FEW005 SCT008 BKN011 08/07 Q1007",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1007
   }
 ]
