@@ -7558,5 +7558,29 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-21T22:08:00+00:00",
+    "metar": "SPECI LEBB 212208Z 24010KT 200V280 9999 RA FEW015 BKN037 BKN046 12/09 Q1010 TEMPO 3000 RA",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-21T22:18:00+00:00",
+    "metar": "SPECI LEBB 212218Z 22008KT 150V270 9999 FEW015 BKN038 BKN046 12/09 Q1009 RERA TEMPO 3000 RA",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-21T22:30:00+00:00",
+    "metar": "METAR LEBB 212230Z 22010G20KT 160V260 9999 -RA FEW015 BKN037 BKN050 12/09 Q1009 TEMPO 3000",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
