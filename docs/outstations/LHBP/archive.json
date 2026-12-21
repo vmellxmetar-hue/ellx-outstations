@@ -7662,5 +7662,13 @@
     "wind_kt": 2,
     "visibility": 2.3,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T15:30:00+00:00",
+    "metar": "METAR LHBP 211530Z 32003KT 4600 BR SCT012 OVC022 09/08 Q1006 TEMPO 5000 -RA BR BKN013 BKN035",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": 2.86,
+    "qnh_hpa": 1006
   }
 ]
