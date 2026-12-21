@@ -7750,5 +7750,21 @@
     "wind_kt": 2,
     "visibility": 0.56,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T19:44:00+00:00",
+    "metar": "SPECI LHBP 211944Z 16002KT 0500 R31L/0500N R31R/0550N FG VV002 08/08 Q1008 TEMPO 0300 FG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.31,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T20:00:00+00:00",
+    "metar": "METAR LHBP 212000Z VRB02KT 0450 R31L/0600U R31R/0700N FG VV002 08/08 Q1008 TEMPO 0300 FG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.28,
+    "qnh_hpa": 1008
   }
 ]

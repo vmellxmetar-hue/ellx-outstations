@@ -7174,5 +7174,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-21T20:00:00+00:00",
+    "metar": "METAR LEMG 212000Z 29007KT 260V320 9999 FEW040 12/06 Q1023 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

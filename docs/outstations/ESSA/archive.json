@@ -7414,5 +7414,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-21T19:50:00+00:00",
+    "metar": "METAR ESSA 211950Z 27007KT 9999 BKN005 01/00 Q1001 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
