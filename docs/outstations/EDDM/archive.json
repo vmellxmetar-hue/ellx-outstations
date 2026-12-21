@@ -7502,5 +7502,13 @@
     "wind_kt": 4,
     "visibility": 0.68,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T04:20:00+00:00",
+    "metar": "METAR EDDM 210420Z AUTO VRB02KT 5000 BR OVC034 M01/M01 Q1006 TEMPO 3000 BR",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1006
   }
 ]

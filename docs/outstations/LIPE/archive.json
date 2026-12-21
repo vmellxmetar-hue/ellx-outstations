@@ -7142,5 +7142,13 @@
     "wind_kt": 3,
     "visibility": 0.16,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T04:20:00+00:00",
+    "metar": "METAR LIPE 210420Z AUTO 26006KT 1700 1200N BR BKN002/// 07/07 Q1004",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": 1.06,
+    "qnh_hpa": 1004
   }
 ]
