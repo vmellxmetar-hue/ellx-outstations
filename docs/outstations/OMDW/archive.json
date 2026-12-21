@@ -7454,5 +7454,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-21T12:00:00+00:00",
+    "metar": "METAR OMDW 211200Z 35016KT 4000 DU NSC 23/07 Q1020 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 16,
+    "visibility": 2.49,
+    "qnh_hpa": 1020
   }
 ]
