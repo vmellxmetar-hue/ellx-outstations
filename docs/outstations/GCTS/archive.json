@@ -6886,5 +6886,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-21T06:00:00+00:00",
+    "metar": "METAR GCTS 210600Z 03013KT 350V050 9999 FEW035 18/11 Q1026 WS R07 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

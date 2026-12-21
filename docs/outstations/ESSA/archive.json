@@ -7190,5 +7190,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-21T05:50:00+00:00",
+    "metar": "METAR ESSA 210550Z 00000KT 5000 OVC004 03/03 Q0999 TEMPO 4000",
+    "temperature_c": 3,
+    "wind_kt": 0,
+    "visibility": 3.11,
+    "qnh_hpa": 999
   }
 ]

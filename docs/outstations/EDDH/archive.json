@@ -7262,5 +7262,13 @@
     "wind_kt": 4,
     "visibility": 1.43,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-21T05:50:00+00:00",
+    "metar": "METAR EDDH 210550Z AUTO 24004KT 210V280 1300 1100 R23/1600D R15/1800N -SHRA BR OVC001 FEW///TCU 05/05 Q1002 RESHRA TEMPO 0500 FG OVC002",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 0.81,
+    "qnh_hpa": 1002
   }
 ]
