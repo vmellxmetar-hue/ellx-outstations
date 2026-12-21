@@ -7214,5 +7214,13 @@
     "wind_kt": 5,
     "visibility": 0.93,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T02:50:00+00:00",
+    "metar": "METAR LIPZ 210250Z 05006KT 2000 BCFG NSC 08/08 Q1003 TEMPO 0800 FG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1003
   }
 ]
