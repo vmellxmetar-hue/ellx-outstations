@@ -6758,5 +6758,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-21T03:30:00+00:00",
+    "metar": "METAR DTTA 210330Z AUTO 23007KT 200V260 /// 12/11 Q1012",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": null,
+    "qnh_hpa": 1012
   }
 ]

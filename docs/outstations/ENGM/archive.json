@@ -7198,5 +7198,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-21T03:20:00+00:00",
+    "metar": "METAR ENGM 210320Z VRB02KT 1100 1000W R19R/1400D R01R/1200D R19L/1300D R01L/1300D BCFG VV003 00/M00 Q1000",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1000
   }
 ]
