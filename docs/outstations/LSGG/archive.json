@@ -7142,5 +7142,13 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T23:20:00+00:00",
+    "metar": "METAR LSGG 212320Z AUTO 27002KT 6000 NCD 01/01 Q1006 TEMPO 4500 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1006
   }
 ]

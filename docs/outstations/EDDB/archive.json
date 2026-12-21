@@ -7790,5 +7790,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T23:20:00+00:00",
+    "metar": "METAR EDDB 212320Z AUTO 14006KT CAVOK 04/03 Q1007 TEMPO 1200 BCFG",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
