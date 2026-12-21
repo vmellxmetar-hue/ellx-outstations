@@ -7390,5 +7390,21 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-21T18:50:00+00:00",
+    "metar": "METAR LTAI 211850Z 36006KT 6000 FEW010 SCT025 11/08 Q1025 TEMPO 2500 -RA BR RMK RWY18C 35005KT RWY36R 35005KT RWY18L 34004KT",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-21T19:05:00+00:00",
+    "metar": "SPECI LTAI 211905Z 36005KT 4800 BR FEW010 BKN025 11/08 Q1025 BECMG TL1950 9999 NSW",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 2.98,
+    "qnh_hpa": 1025
   }
 ]

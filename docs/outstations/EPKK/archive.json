@@ -7478,5 +7478,13 @@
     "wind_kt": 2,
     "visibility": 1.55,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T19:00:00+00:00",
+    "metar": "METAR EPKK 211900Z 09002KT 1500 -RA BR FEW002 BKN004 08/08 Q1006",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.93,
+    "qnh_hpa": 1006
   }
 ]
