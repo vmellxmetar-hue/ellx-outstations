@@ -3422,5 +3422,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-21T11:00:00+00:00",
+    "metar": "METAR GVNP 211100Z 03018KT 9999 FEW015 25/18 Q1018 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

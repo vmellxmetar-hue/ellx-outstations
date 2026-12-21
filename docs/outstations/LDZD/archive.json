@@ -6958,5 +6958,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T11:00:00+00:00",
+    "metar": "METAR LDZD 211100Z 11011KT 9999 FEW015 SCT035 BKN075 13/12 Q1005 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
