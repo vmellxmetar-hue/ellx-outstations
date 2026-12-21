@@ -6950,5 +6950,13 @@
     "wind_kt": 11,
     "visibility": 4.97,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-21T18:20:00+00:00",
+    "metar": "METAR LICJ 211820Z AUTO 18007KT 9999 BKN058/// 11/09 Q1011 RERA",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

@@ -7470,5 +7470,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-21T18:30:00+00:00",
+    "metar": "METAR LEBB 211830Z 07004KT 9999 BKN044 12/08 Q1013 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
