@@ -6814,5 +6814,13 @@
     "wind_kt": 15,
     "visibility": 4.97,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-21T09:50:00+00:00",
+    "metar": "METAR LICJ 210950Z 19010KT 5000 RA SCT025 BKN050 12/10 Q1011 WS R25",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": 3.11,
+    "qnh_hpa": 1011
   }
 ]
