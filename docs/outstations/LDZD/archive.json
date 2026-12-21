@@ -6846,5 +6846,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T04:00:00+00:00",
+    "metar": "METAR LDZD 210400Z AUTO VRB02KT 9999 -RA BKN018/// OVC021/// 10/09 Q1005 TEMPO RA",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

@@ -6838,5 +6838,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T04:00:00+00:00",
+    "metar": "METAR LDSP 210400Z AUTO 15012KT 120V190 9999 FEW015/// SCT018/// BKN047/// 15/12 Q1006 TEMPO RA BKN014 OVC020",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
