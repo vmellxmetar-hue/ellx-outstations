@@ -7470,5 +7470,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T18:00:00+00:00",
+    "metar": "METAR LJLJ 211800Z 29003KT 9999 MIFG FEW003 BKN010 07/06 Q1006 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
