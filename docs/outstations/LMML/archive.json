@@ -6894,5 +6894,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-21T10:15:00+00:00",
+    "metar": "METAR LMML 211015Z 25014KT 220V280 9999 SCT020 17/12 Q1012 TEMPO 8000 SHRA SCT018TCU",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

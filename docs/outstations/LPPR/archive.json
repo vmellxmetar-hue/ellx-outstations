@@ -6934,5 +6934,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-21T10:30:00+00:00",
+    "metar": "METAR LPPR 211030Z 30006KT 250V330 3000 SHRA SCT012 FEW024CB BKN034 11/10 Q1025",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
   }
 ]
