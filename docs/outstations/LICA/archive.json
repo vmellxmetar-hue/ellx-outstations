@@ -7030,5 +7030,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T16:20:00+00:00",
+    "metar": "METAR LICA 211620Z AUTO 17004KT 140V210 3900 RA BR OVC031/// 11/11 Q1008",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 2.42,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T16:50:00+00:00",
+    "metar": "METAR LICA 211650Z AUTO 21006G16KT 170V270 9999 RA OVC007/// 12/12 Q1008",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

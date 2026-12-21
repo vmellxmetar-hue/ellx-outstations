@@ -7038,5 +7038,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-21T16:30:00+00:00",
+    "metar": "METAR LPFR 211630Z 25004KT 9999 FEW020 SCT035 15/10 Q1026",
+    "temperature_c": 15,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-21T17:00:00+00:00",
+    "metar": "METAR LPFR 211700Z 28009KT 9999 FEW020 15/09 Q1026",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

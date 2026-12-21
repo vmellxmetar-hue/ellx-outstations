@@ -7062,5 +7062,21 @@
     "wind_kt": 21,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-21T16:30:00+00:00",
+    "metar": "METAR GCFV 211630Z 03021KT 9999 BKN032 20/14 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-21T17:00:00+00:00",
+    "metar": "METAR GCFV 211700Z 04020KT 9999 FEW028 BKN032 20/14 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

@@ -7030,5 +7030,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-21T16:30:00+00:00",
+    "metar": "METAR LPPR 211630Z 27005KT 210V360 9999 VCSH SCT013 BKN027 BKN037 14/12 Q1022",
+    "temperature_c": 14,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-21T17:00:00+00:00",
+    "metar": "METAR LPPR 211700Z 28004KT 210V360 9999 -SHRA SCT007 BKN025 BKN037 14/12 Q1022 RESHRA",
+    "temperature_c": 14,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

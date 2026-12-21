@@ -7422,5 +7422,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-21T16:30:00+00:00",
+    "metar": "METAR LEBB 211630Z 23006KT 170V300 9999 -RA FEW028 BKN040 BKN055 11/08 Q1015 TEMPO 3000 RA",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-21T17:00:00+00:00",
+    "metar": "METAR LEBB 211700Z VRB01KT 9999 -RA BKN041 BKN055 11/08 Q1015 TEMPO 3000 RA",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

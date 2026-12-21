@@ -6942,5 +6942,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-21T16:30:00+00:00",
+    "metar": "METAR DTMB 211630Z 31014KT 9999 SCT026 16/07 Q1014",
+    "temperature_c": 16,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-21T17:00:00+00:00",
+    "metar": "METAR DTMB 211700Z 31014KT 9999 SCT026 15/06 Q1014",
+    "temperature_c": 15,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

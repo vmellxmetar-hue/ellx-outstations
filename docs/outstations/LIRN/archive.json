@@ -6798,5 +6798,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T16:20:00+00:00",
+    "metar": "METAR LIRN 211620Z 25005KT 230V030 9999 SCT040 13/09 Q1006 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T16:50:00+00:00",
+    "metar": "METAR LIRN 211650Z 23007KT 210V280 7000 -RA SCT040 13/09 Q1007 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 4.35,
+    "qnh_hpa": 1007
   }
 ]
