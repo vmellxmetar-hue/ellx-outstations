@@ -6854,5 +6854,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T13:20:00+00:00",
+    "metar": "METAR LIBD 211320Z 19007KT CAVOK 15/09 Q1005",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
