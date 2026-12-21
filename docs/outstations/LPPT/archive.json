@@ -6998,5 +6998,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-21T14:30:00+00:00",
+    "metar": "METAR LPPT 211430Z 28007KT 250V320 9999 VCSH FEW020 SCT034 14/11 Q1025 TEMPO RA BKN014",
+    "temperature_c": 14,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

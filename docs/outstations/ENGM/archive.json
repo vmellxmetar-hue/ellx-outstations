@@ -7374,5 +7374,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-21T14:20:00+00:00",
+    "metar": "METAR ENGM 211420Z 25003KT 230V290 9999 -DZ OVC009 01/00 Q0999 TEMPO SCT008 BKN012",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
