@@ -7702,5 +7702,13 @@
     "wind_kt": 6,
     "visibility": 4.35,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-21T17:20:00+00:00",
+    "metar": "METAR EFRO 211720Z AUTO 15006KT 120V180 6000 -FZRA OVC001 M00/M00 Q0999",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": 3.73,
+    "qnh_hpa": 999
   }
 ]

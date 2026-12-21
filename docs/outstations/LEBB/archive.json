@@ -7438,5 +7438,21 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-21T17:23:00+00:00",
+    "metar": "SPECI LEBB 211723Z VRB03KT 9999 RA SCT032 BKN044 11/08 Q1014 TEMPO 3000",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-21T17:30:00+00:00",
+    "metar": "METAR LEBB 211730Z VRB01KT 9999 RA FEW030 BKN042 11/08 Q1014 TEMPO NSW",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

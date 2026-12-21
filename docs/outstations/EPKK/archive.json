@@ -7454,5 +7454,13 @@
     "wind_kt": 2,
     "visibility": 1.24,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T17:30:00+00:00",
+    "metar": "METAR EPKK 211730Z 25001KT 1100 R25/P2000N -RA BR SCT002 BKN006 09/09 Q1006",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": 0.68,
+    "qnh_hpa": 1006
   }
 ]
