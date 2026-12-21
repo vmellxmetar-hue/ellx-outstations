@@ -6766,5 +6766,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-20T23:50:00+00:00",
+    "metar": "METAR LICA 202350Z AUTO 03004KT 9999 SCT170/// 12/11 Q1012",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

@@ -6710,5 +6710,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-21T00:00:00+00:00",
+    "metar": "METAR DTTJ 210000Z 27019KT 16/08 Q1015",
+    "temperature_c": 16,
+    "wind_kt": 19,
+    "visibility": null,
+    "qnh_hpa": 1015
   }
 ]

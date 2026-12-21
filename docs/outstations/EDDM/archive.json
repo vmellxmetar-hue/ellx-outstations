@@ -7430,5 +7430,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-20T23:50:00+00:00",
+    "metar": "METAR EDDM 202350Z AUTO 34004KT 7000 NSC 02/02 Q1003 TEMPO 2000 BR",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1003
   }
 ]
