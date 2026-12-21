@@ -6886,5 +6886,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T07:20:00+00:00",
+    "metar": "METAR LSGG 210720Z AUTO 22008KT 9999 VCSH SCT022 BKN030 06/03 Q1008 TEMPO RA",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

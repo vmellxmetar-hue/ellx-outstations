@@ -6886,5 +6886,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-21T07:30:00+00:00",
+    "metar": "METAR LPPS 210730Z 03007KT 350V110 9999 FEW015 BKN030 16/09 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

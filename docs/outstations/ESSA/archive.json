@@ -7214,5 +7214,13 @@
     "wind_kt": 3,
     "visibility": 1.43,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-21T07:20:00+00:00",
+    "metar": "METAR ESSA 210720Z 05004KT 360V080 2600 -RA VV004 03/03 Q0998 TEMPO 4000",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 1.62,
+    "qnh_hpa": 998
   }
 ]
