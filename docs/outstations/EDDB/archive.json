@@ -7502,5 +7502,13 @@
     "wind_kt": 5,
     "visibility": 2.73,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-21T05:20:00+00:00",
+    "metar": "METAR EDDB 210520Z AUTO 22006KT 5000 0800 R24R/P2000N R24L/1000U BCFG NSC 03/02 Q1003 TEMPO 2500 BR",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1003
   }
 ]
