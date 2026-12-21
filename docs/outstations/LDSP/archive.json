@@ -6998,5 +6998,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-21T14:00:00+00:00",
+    "metar": "METAR LDSP 211400Z 03005KT 330V060 9999 -RA FEW014 BKN028 12/12 Q1006 RESHRA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
