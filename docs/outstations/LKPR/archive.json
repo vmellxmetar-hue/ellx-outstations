@@ -7542,5 +7542,13 @@
     "wind_kt": 2,
     "visibility": 1.55,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T23:00:00+00:00",
+    "metar": "METAR LKPR 212300Z 11004KT 1200 R24/P2000N R30/0900D BR VV002 02/02 Q1008 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.75,
+    "qnh_hpa": 1008
   }
 ]
