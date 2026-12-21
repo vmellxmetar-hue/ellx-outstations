@@ -7006,5 +7006,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-21T15:00:00+00:00",
+    "metar": "METAR LPPR 211500Z 28006KT 230V320 8000 -SHRA BKN017 BKN042 14/11 Q1023",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
   }
 ]
