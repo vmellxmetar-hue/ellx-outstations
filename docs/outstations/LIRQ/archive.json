@@ -6774,5 +6774,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-21T02:20:00+00:00",
+    "metar": "METAR LIRQ 210220Z 11003KT 070V140 9999 FEW020 OVC080 10/10 Q1004",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
