@@ -7326,5 +7326,13 @@
     "wind_kt": 2,
     "visibility": 1.24,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-21T11:20:00+00:00",
+    "metar": "METAR ENGM 211120Z VRB01KT 2200 0550SW R19R/P2000N R01R/0900D R19L/P2000N R01L/0700N PRFG SCT003 BKN006 01/00 Q0999 TEMPO 0800 FG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 1.37,
+    "qnh_hpa": 999
   }
 ]

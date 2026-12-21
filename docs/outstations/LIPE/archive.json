@@ -7254,5 +7254,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T11:20:00+00:00",
+    "metar": "METAR LIPE 211120Z 22005KT 9999 FEW010 10/08 Q1005",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
