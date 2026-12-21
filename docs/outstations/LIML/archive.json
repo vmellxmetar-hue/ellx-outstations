@@ -6750,5 +6750,21 @@
     "wind_kt": 3,
     "visibility": 2.49,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T00:50:00+00:00",
+    "metar": "METAR LIML 210050Z 01004KT 4000 -RA BR SCT004 BKN015 07/07 Q1003 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T01:20:00+00:00",
+    "metar": "METAR LIML 210120Z 03003KT 4000 -RA BR SCT005 BKN015 08/08 Q1003 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1003
   }
 ]

@@ -6702,5 +6702,21 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR DTNH 210100Z 31005KT 280V340 9999 SCT023 12/12 Q1013",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR DTNH 210130Z 32003KT 280V350 9999 SCT023 12/12 Q1013",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

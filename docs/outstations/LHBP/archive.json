@@ -7430,5 +7430,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR LHBP 210100Z 10007KT 9999 -RA NSC 10/08 Q1007 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR LHBP 210130Z 10008KT 9999 -RA NSC 10/08 Q1007 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

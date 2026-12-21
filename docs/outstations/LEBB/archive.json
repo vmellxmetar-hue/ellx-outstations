@@ -7142,5 +7142,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR LEBB 210100Z AUTO 30016G26KT 260V330 9999 -RA SCT029 BKN048 OVC056 12/08 Q1020",
+    "temperature_c": 12,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR LEBB 210130Z AUTO 26004KT 210V300 9999 -RA SCT037 BKN047 OVC070 10/08 Q1020",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

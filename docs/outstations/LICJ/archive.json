@@ -6670,5 +6670,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-21T00:50:00+00:00",
+    "metar": "METAR LICJ 210050Z 19005KT 8000 RA SCT015 SCT030 13/11 Q1012",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-21T01:20:00+00:00",
+    "metar": "METAR LICJ 210120Z 18007KT 9999 -RA SCT030 13/11 Q1011",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

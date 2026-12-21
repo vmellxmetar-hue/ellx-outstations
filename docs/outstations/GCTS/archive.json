@@ -6806,5 +6806,21 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR GCTS 210100Z 03014KT 340V070 9999 FEW035 18/11 Q1028 WS R07 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR GCTS 210130Z 03010KT 360V060 9999 SCT035 18/11 Q1028 WS R07 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

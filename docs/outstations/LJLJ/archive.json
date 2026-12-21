@@ -7198,5 +7198,21 @@
     "wind_kt": 1,
     "visibility": null,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR LJLJ 210100Z VRB02KT 5000 BR FEW002 BKN050 07/07 Q1004 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR LJLJ 210130Z VRB02KT 9999 2000NW FEW002 BKN050 07/07 Q1004 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

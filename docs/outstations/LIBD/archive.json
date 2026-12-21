@@ -6654,5 +6654,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T00:50:00+00:00",
+    "metar": "METAR LIBD 210050Z AUTO 16010KT 9999 OVC130/// 16/11 Q1008",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T01:20:00+00:00",
+    "metar": "METAR LIBD 210120Z AUTO 15010KT 9999 BKN110/// 16/11 Q1008",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

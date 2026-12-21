@@ -6782,5 +6782,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-21T00:50:00+00:00",
+    "metar": "METAR EGLC 210050Z AUTO 31008KT 280V350 9999 BKN012 OVC043 08/05 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-21T01:20:00+00:00",
+    "metar": "METAR EGLC 210120Z AUTO 31005KT 280V360 9999 BKN014 08/05 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

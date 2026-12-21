@@ -6798,5 +6798,21 @@
     "wind_kt": 12,
     "visibility": 4.35,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR LDZD 210100Z AUTO 30008KT 3900 RA FEW010/// SCT012/// BKN016/// 12/11 Q1005",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": 2.42,
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR LDZD 210130Z AUTO 03004KT 360V070 8000 +RA BKN019/// OVC021/// 11/11 Q1006",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1006
   }
 ]

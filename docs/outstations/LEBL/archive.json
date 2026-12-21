@@ -6902,5 +6902,21 @@
     "wind_kt": 23,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-21T01:00:00+00:00",
+    "metar": "METAR LEBL 210100Z 32022G32KT CAVOK 10/03 Q1010 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-21T01:30:00+00:00",
+    "metar": "METAR LEBL 210130Z 32024KT CAVOK 10/03 Q1010 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 24,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

@@ -7086,5 +7086,21 @@
     "wind_kt": 3,
     "visibility": 0.06,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T00:50:00+00:00",
+    "metar": "METAR LIPE 210050Z AUTO 25003KT 0150 0100NW R12/0600N R30/0600N FG VV002 05/05 Q1003",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 0.09,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T01:20:00+00:00",
+    "metar": "METAR LIPE 210120Z AUTO 27003KT 0150 R12/0650N R30/0600N FG VV002 05/05 Q1003",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 0.09,
+    "qnh_hpa": 1003
   }
 ]

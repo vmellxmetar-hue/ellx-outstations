@@ -7182,5 +7182,21 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-21T00:50:00+00:00",
+    "metar": "METAR LIPZ 210050Z 05005KT 7000 MIFG NSC 08/08 Q1003 BECMG 1500 BCFG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-21T01:20:00+00:00",
+    "metar": "METAR LIPZ 210120Z 02005KT 5000 MIFG BR NSC 08/08 Q1003 BECMG 1500 BCFG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1003
   }
 ]
