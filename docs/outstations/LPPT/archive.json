@@ -7102,5 +7102,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-21T21:00:00+00:00",
+    "metar": "METAR LPPT 212100Z 26007KT 8000 FEW018 SCT026 13/12 Q1025 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1025
   }
 ]

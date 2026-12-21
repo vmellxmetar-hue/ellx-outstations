@@ -7166,5 +7166,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-21T21:00:00+00:00",
+    "metar": "METAR LEJR 212100Z 24003KT 9999 SCT056 12/09 Q1026",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

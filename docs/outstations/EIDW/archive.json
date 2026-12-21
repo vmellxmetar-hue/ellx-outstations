@@ -7110,5 +7110,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-21T21:00:00+00:00",
+    "metar": "METAR EIDW 212100Z 26009KT 210V290 CAVOK 03/02 Q1000 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
