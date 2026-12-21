@@ -6790,5 +6790,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-21T06:30:00+00:00",
+    "metar": "METAR DTNH 210630Z AUTO /////KT R27///// /// Q////",
+    "temperature_c": null,
+    "wind_kt": null,
+    "visibility": null,
+    "qnh_hpa": null
   }
 ]
