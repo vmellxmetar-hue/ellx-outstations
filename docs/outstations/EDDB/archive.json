@@ -7566,5 +7566,13 @@
     "wind_kt": 4,
     "visibility": 0.5,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-21T09:20:00+00:00",
+    "metar": "METAR EDDB 210920Z AUTO 20004KT 170V230 3900 BR NSC 04/03 Q1005 BECMG 8000",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": 2.42,
+    "qnh_hpa": 1005
   }
 ]
