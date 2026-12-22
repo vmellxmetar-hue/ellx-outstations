@@ -7758,5 +7758,13 @@
     "wind_kt": 13,
     "visibility": 4.35,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-22T07:00:00+00:00",
+    "metar": "METAR LEBB 220700Z 31009KT 290V350 9999 SCT031 BKN039 BKN050 10/07 Q1015 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

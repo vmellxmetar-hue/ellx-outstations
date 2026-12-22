@@ -7734,5 +7734,13 @@
     "wind_kt": 9,
     "visibility": 0.43,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T06:50:00+00:00",
+    "metar": "METAR EKCH 220650Z 13010KT 3500 BR FEW002 OVC003 05/05 Q1008 BECMG 6000",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": 2.17,
+    "qnh_hpa": 1008
   }
 ]
