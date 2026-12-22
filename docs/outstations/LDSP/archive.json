@@ -7238,5 +7238,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-22T05:00:00+00:00",
+    "metar": "METAR LDSP 220500Z 05005KT 020V100 9999 -RA BKN007 10/09 Q1006 BECMG SCT007 BKN048",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

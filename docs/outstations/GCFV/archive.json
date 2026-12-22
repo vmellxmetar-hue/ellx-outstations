@@ -7262,5 +7262,13 @@
     "wind_kt": 22,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-22T05:00:00+00:00",
+    "metar": "METAR GCFV 220500Z AUTO 02018KT 9999 OVC030 18/12 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
