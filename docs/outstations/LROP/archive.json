@@ -7830,5 +7830,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-22T15:30:00+00:00",
+    "metar": "METAR LROP 221530Z 22005KT 4500 -SHRA BR BKN004 SCT030CB 11/11 Q1010 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 2.8,
+    "qnh_hpa": 1010
   }
 ]

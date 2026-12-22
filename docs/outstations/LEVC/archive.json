@@ -7478,5 +7478,13 @@
     "wind_kt": 27,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-22T15:30:00+00:00",
+    "metar": "METAR LEVC 221530Z 33017KT 290V010 9999 FEW040 15/M02 Q1013 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
