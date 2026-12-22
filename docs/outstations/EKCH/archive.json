@@ -7718,5 +7718,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T05:51:00+00:00",
+    "metar": "METAR EKCH 220551Z 12008KT 3000 BR OVC003 06/06 Q1008 TEMPO 6000 NSW",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": 1.86,
+    "qnh_hpa": 1008
   }
 ]

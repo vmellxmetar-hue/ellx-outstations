@@ -7262,5 +7262,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-22T06:00:00+00:00",
+    "metar": "METAR LDZD 220600Z AUTO 12003KT 9999 FEW033/// OVC053/// 07/07 Q1006 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
