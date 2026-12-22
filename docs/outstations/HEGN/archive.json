@@ -3590,5 +3590,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-22T01:00:00+00:00",
+    "metar": "METAR HEGN 220100Z 27006KT CAVOK 13/01 Q1019 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

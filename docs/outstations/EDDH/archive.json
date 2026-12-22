@@ -7574,5 +7574,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-22T01:20:00+00:00",
+    "metar": "METAR EDDH 220120Z AUTO 14006KT 7000 BKN005 BKN020 06/05 Q1004 TEMPO SCT005",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1004
   }
 ]
