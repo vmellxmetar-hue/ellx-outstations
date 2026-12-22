@@ -7846,5 +7846,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-22T20:50:00+00:00",
+    "metar": "METAR LIMC 222050Z VRB02KT 7000 2000SW BCFG NSC 00/00 Q1014 BECMG 1200 BCFG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1014
   }
 ]

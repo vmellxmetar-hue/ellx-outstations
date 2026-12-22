@@ -7486,5 +7486,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-22T21:00:00+00:00",
+    "metar": "METAR LPPT 222100Z 34007KT 290V020 9999 FEW022 13/09 Q1028 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
