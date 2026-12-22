@@ -7606,5 +7606,21 @@
     "wind_kt": 15,
     "visibility": 4.97,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-22T19:18:00+00:00",
+    "metar": "SPECI LEPA 221918Z 07005KT 020V100 8000 -RA FEW020 FEW030CB SCT050 06/04 Q1014 RETS RERA NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-22T19:30:00+00:00",
+    "metar": "METAR LEPA 221930Z 36003KT 300V070 8000 -RA FEW020 FEW030CB SCT050 05/04 Q1014 RETS RERA NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1014
   }
 ]

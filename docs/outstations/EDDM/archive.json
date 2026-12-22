@@ -8126,5 +8126,13 @@
     "wind_kt": 3,
     "visibility": 5.59,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-22T19:20:00+00:00",
+    "metar": "METAR EDDM 221920Z AUTO 22005KT 190V250 8000 FEW003 OVC009 02/02 Q1013 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1013
   }
 ]
