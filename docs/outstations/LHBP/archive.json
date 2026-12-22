@@ -7870,5 +7870,21 @@
     "wind_kt": 4,
     "visibility": 3.11,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-22T01:52:00+00:00",
+    "metar": "SPECI LHBP 220152Z 10002KT 6000 RA SCT006 OVC014 08/07 Q1006 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-22T02:00:00+00:00",
+    "metar": "METAR LHBP 220200Z 10002KT 5000 RA SCT006 OVC014 08/07 Q1006 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1006
   }
 ]

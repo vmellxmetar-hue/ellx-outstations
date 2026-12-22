@@ -7302,5 +7302,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-22T02:00:00+00:00",
+    "metar": "METAR LEBL 220200Z 27005KT 9999 SCT087TCU 11/06 Q1008 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
