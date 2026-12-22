@@ -7398,5 +7398,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-22T22:20:00+00:00",
+    "metar": "METAR LICJ 222220Z AUTO VRB02KT 9999 SCT120/// BKN170/// 11/08 Q1010",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

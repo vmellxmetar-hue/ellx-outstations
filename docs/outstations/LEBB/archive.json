@@ -8110,5 +8110,21 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-22T22:20:00+00:00",
+    "metar": "SPECI LEBB 222220Z 31008KT 290V350 9999 -RA BKN050 OVC060 10/09 Q1026 RERA TEMPO 3000 SHRA SCT020TCU",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-22T22:30:00+00:00",
+    "metar": "METAR LEBB 222230Z 30006KT 260V330 9999 -RA BKN050 OVC060 10/09 Q1026 RERA TEMPO 3000 SHRA SCT020TCU",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
