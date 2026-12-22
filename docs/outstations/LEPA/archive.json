@@ -7382,5 +7382,21 @@
     "wind_kt": 8,
     "visibility": 4.97,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T08:27:00+00:00",
+    "metar": "SPECI LEPA 220827Z 29008KT 8000 RA FEW025 FEW030TCU OVC065 12/10 Q1008 TEMPO 4000 SHRA FEW030CB",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T08:30:00+00:00",
+    "metar": "METAR LEPA 220830Z 29008KT 8000 SHRA FEW025 FEW030TCU OVC065 12/10 Q1008 TEMPO 4000 SHRA FEW030CB",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1008
   }
 ]

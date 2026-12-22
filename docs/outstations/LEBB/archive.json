@@ -7790,5 +7790,13 @@
     "wind_kt": 26,
     "visibility": 2.49,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-22T08:30:00+00:00",
+    "metar": "METAR LEBB 220830Z 32014G25KT 290V360 9999 SCT036 SCT056 BKN067 09/06 Q1016 RERA NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

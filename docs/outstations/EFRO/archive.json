@@ -7942,5 +7942,13 @@
     "wind_kt": 6,
     "visibility": 0.75,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-22T08:20:00+00:00",
+    "metar": "METAR EFRO 220820Z AUTO 30006KT 7000 2100 SCT001 M04/M04 Q1003 REFZDZ",
+    "temperature_c": -4,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1003
   }
 ]
