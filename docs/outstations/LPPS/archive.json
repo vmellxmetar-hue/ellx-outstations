@@ -7502,5 +7502,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-22T22:00:00+00:00",
+    "metar": "METAR LPPS 222200Z 02010KT 350V060 9999 BKN010 17/16 Q1029",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

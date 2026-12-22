@@ -7526,5 +7526,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-22T22:00:00+00:00",
+    "metar": "METAR LFMN 222200Z 33008KT 9999 BKN058 10/05 Q1013 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

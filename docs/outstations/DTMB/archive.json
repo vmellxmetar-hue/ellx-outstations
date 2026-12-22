@@ -7414,5 +7414,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T22:00:00+00:00",
+    "metar": "METAR DTMB 222200Z 20003KT CAVOK 09/06 Q1008",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
