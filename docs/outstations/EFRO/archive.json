@@ -7894,5 +7894,13 @@
     "wind_kt": 8,
     "visibility": 1.12,
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-22T05:20:00+00:00",
+    "metar": "METAR EFRO 220520Z AUTO 31006KT 280V350 1300 R21/1600D BCFG OVC001 M02/M02 Q0999",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 0.81,
+    "qnh_hpa": 999
   }
 ]
