@@ -7342,5 +7342,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T11:00:00+00:00",
+    "metar": "METAR LDZD 221100Z 14008KT 9999 FEW015 SCT035 12/08 Q1008 TEMPO TSRA SCT012 FEW025CB BKN070",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

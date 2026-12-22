@@ -7326,5 +7326,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-22T11:00:00+00:00",
+    "metar": "METAR LPPT 221100Z 33011KT 9999 FEW016 15/11 Q1025 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
