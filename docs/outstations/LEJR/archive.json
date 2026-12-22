@@ -7518,5 +7518,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-22T19:00:00+00:00",
+    "metar": "METAR LEJR 221900Z 30006KT 260V330 CAVOK 13/08 Q1022",
+    "temperature_c": 13,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
