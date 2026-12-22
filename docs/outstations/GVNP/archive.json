@@ -3630,5 +3630,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-22T15:00:00+00:00",
+    "metar": "METAR GVNP 221500Z 05015KT 9999 SCT016 28/19 Q1015 NOSIG",
+    "temperature_c": 28,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
