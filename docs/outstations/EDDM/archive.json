@@ -7822,5 +7822,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-22T00:20:00+00:00",
+    "metar": "METAR EDDM 220020Z AUTO 17002KT 9000 0600 R26R/P2000N R26L/P2000N BCFG NCD 00/00 Q1006 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1006
   }
 ]

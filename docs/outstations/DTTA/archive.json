@@ -7094,5 +7094,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-22T00:30:00+00:00",
+    "metar": "METAR DTTA 220030Z AUTO 23010KT /// 11/08 Q1015",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": null,
+    "qnh_hpa": 1015
   }
 ]
