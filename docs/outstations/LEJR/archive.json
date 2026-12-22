@@ -7558,5 +7558,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-22T21:30:00+00:00",
+    "metar": "METAR LEJR 222130Z 31003KT 280V360 CAVOK 11/08 Q1024",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

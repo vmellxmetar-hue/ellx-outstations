@@ -7422,5 +7422,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-22T21:20:00+00:00",
+    "metar": "METAR LICC 222120Z 27006KT 7000 -RA SCT030 BKN050 10/09 Q1012",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1012
   }
 ]

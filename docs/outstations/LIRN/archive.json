@@ -7262,5 +7262,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-22T21:20:00+00:00",
+    "metar": "METAR LIRN 222120Z 11003KT 080V170 8000 -RA BKN045 11/09 Q1012 TEMPO RA",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
   }
 ]
