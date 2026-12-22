@@ -7622,5 +7622,13 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-22T20:00:00+00:00",
+    "metar": "METAR LEPA 222000Z 32004KT 270V360 8000 -RA FEW020 FEW030CB SCT050 06/05 Q1015 RERA NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1015
   }
 ]

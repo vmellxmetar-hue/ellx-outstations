@@ -7782,5 +7782,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-22T19:50:00+00:00",
+    "metar": "METAR LTBJ 221950Z VRB02KT 9999 SCT025 BKN100 13/12 Q1018 RESHRA BECMG 19012KT RMK RWY16 24005KT",
+    "temperature_c": 13,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

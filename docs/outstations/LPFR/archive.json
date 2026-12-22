@@ -7478,5 +7478,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-22T20:00:00+00:00",
+    "metar": "METAR LPFR 222000Z 35007KT 320V020 CAVOK 15/08 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

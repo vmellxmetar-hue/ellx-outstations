@@ -8126,5 +8126,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-22T19:50:00+00:00",
+    "metar": "METAR EFRO 221950Z AUTO VRB02KT 9999 BKN001 M10/M11 Q1014",
+    "temperature_c": -10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
