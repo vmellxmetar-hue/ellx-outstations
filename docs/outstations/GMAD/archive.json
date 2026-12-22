@@ -7278,5 +7278,13 @@
     "wind_kt": 0,
     "visibility": 0.22,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-22T09:00:00+00:00",
+    "metar": "METAR GMAD 220900Z 00000KT 6000 R27/0900V1700U FEW010 SCT200 10/10 Q1023 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 0,
+    "visibility": 3.73,
+    "qnh_hpa": 1023
   }
 ]

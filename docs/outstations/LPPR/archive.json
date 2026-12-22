@@ -7294,5 +7294,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-22T09:00:00+00:00",
+    "metar": "METAR LPPR 220900Z 36004G15KT 330V040 9999 FEW025 11/08 Q1023",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
