@@ -7678,5 +7678,13 @@
     "wind_kt": 17,
     "visibility": 4.35,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-22T03:30:00+00:00",
+    "metar": "METAR LEBB 220330Z AUTO 27007KT 230V300 9999 FEW019 SCT033 BKN046 09/08 Q1013 RESHRA",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
