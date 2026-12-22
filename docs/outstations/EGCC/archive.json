@@ -7158,5 +7158,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-21T23:50:00+00:00",
+    "metar": "METAR EGCC 212350Z AUTO 28003KT 250V310 9999 FEW029/// BKN034/// BKN043/// //////TCU 05/04 Q0999 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
