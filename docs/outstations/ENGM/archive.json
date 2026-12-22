@@ -7742,5 +7742,13 @@
     "wind_kt": 1,
     "visibility": 0.93,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-22T13:20:00+00:00",
+    "metar": "METAR ENGM 221320Z VRB02KT 2400 1300SW -DZ BR OVC002 01/01 Q1010 TEMPO 1400",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 1.49,
+    "qnh_hpa": 1010
   }
 ]

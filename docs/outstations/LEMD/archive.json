@@ -7478,5 +7478,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-22T13:30:00+00:00",
+    "metar": "METAR LEMD 221330Z 33013KT 300V010 9999 FEW055 SCT070 11/00 Q1017 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
