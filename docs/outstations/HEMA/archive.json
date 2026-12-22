@@ -3574,5 +3574,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-22T12:00:00+00:00",
+    "metar": " HEMA 221200Z METAR HECP 221200Z ",
+    "temperature_c": null,
+    "wind_kt": null,
+    "visibility": null,
+    "qnh_hpa": null
   }
 ]

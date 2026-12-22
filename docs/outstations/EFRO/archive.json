@@ -8006,5 +8006,13 @@
     "wind_kt": 2,
     "visibility": 0.56,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T12:20:00+00:00",
+    "metar": "METAR EFRO 221220Z AUTO VRB01KT 1400 0750 R21/P2000U BCFG FEW002 M07/M08 Q1008",
+    "temperature_c": -7,
+    "wind_kt": 1,
+    "visibility": 0.87,
+    "qnh_hpa": 1008
   }
 ]
