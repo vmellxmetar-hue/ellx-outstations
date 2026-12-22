@@ -7342,5 +7342,13 @@
     "wind_kt": 25,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-22T12:00:00+00:00",
+    "metar": "METAR LEAM 221200Z 22021G31KT 9999 FEW060 SCT090 16/13 Q1013",
+    "temperature_c": 16,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

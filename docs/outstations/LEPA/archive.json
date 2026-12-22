@@ -7454,5 +7454,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T12:00:00+00:00",
+    "metar": "METAR LEPA 221200Z 33008KT 300V360 6000 FEW025 FEW030CB BKN060 13/07 Q1007 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": 3.73,
+    "qnh_hpa": 1007
   }
 ]
