@@ -7646,5 +7646,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-22T09:20:00+00:00",
+    "metar": "METAR LTAI 220920Z 33004KT 300V010 9999 FEW020CB BKN030 16/11 Q1023 RESHRA NOSIG RMK RWY18C VRB02KT RWY36R 32003KT 280V360 RWY18L VRB02KT",
+    "temperature_c": 16,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

@@ -7302,5 +7302,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-22T09:30:00+00:00",
+    "metar": "METAR LPMA 220930Z 35008KT 280V050 9999 BKN023 18/10 Q1030",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
