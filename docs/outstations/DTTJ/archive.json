@@ -7382,5 +7382,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-22T18:00:00+00:00",
+    "metar": "METAR DTTJ 221800Z 25015KT 9999 FEW020 SCT030 16/05 Q1010",
+    "temperature_c": 16,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
