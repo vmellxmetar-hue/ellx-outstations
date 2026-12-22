@@ -7286,5 +7286,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-22T06:30:00+00:00",
+    "metar": "METAR GCLA 220630Z 01007KT 330V060 9999 FEW016 SCT022 BKN032 18/14 Q1027",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
