@@ -7694,5 +7694,13 @@
     "wind_kt": 7,
     "visibility": 1.24,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T04:20:00+00:00",
+    "metar": "METAR EKCH 220420Z 12006KT 1800 BR OVC002 05/05 Q1007 TEMPO 4000",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": 1.12,
+    "qnh_hpa": 1007
   }
 ]

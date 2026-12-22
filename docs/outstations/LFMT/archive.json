@@ -7230,5 +7230,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-22T04:30:00+00:00",
+    "metar": "METAR LFMT 220430Z AUTO 24002KT 9999 -RA SCT008/// BKN011/// BKN017/// ///TCU 09/08 Q1004",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

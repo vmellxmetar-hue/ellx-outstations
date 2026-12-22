@@ -7134,5 +7134,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-22T04:30:00+00:00",
+    "metar": "METAR DTMB 220430Z VRB02KT CAVOK 09/06 Q1014",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
