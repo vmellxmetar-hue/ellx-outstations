@@ -7854,5 +7854,13 @@
     "wind_kt": 8,
     "visibility": 1.24,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-22T14:20:00+00:00",
+    "metar": "METAR EKCH 221420Z 13011KT 4000 BR OVC004 06/06 Q1012 TEMPO 1200 BKN005",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 2.49,
+    "qnh_hpa": 1012
   }
 ]

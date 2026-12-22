@@ -7350,5 +7350,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T14:20:00+00:00",
+    "metar": "METAR LIML 221420Z 24005KT 220V290 4000 BR SCT005 07/07 Q1008 BECMG 0500 FG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": 2.49,
+    "qnh_hpa": 1008
   }
 ]
