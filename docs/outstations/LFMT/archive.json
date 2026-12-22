@@ -7206,5 +7206,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-22T03:00:00+00:00",
+    "metar": "METAR LFMT 220300Z AUTO 27004KT 9999 OVC014/// OVC021/// OVC026/// ///TCU 09/08 Q1004",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

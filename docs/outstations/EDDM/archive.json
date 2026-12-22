@@ -7862,5 +7862,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-22T02:50:00+00:00",
+    "metar": "METAR EDDM 220250Z AUTO 07002KT 4500 0550 R26R/P2000N R26L/P2000N BCFG BKN026 01/01 Q1005 BECMG 0700 FZFG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 2.8,
+    "qnh_hpa": 1005
   }
 ]
