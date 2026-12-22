@@ -8094,5 +8094,13 @@
     "wind_kt": 4,
     "visibility": 0.87,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-22T18:20:00+00:00",
+    "metar": "METAR EDDB 221820Z AUTO 08003KT 050V120 1100 1000 R06L/1400U R06R/1300D BR OVC001 01/01 Q1014 TEMPO 0800 FG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1014
   }
 ]

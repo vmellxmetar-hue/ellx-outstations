@@ -7494,5 +7494,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-22T18:30:00+00:00",
+    "metar": "METAR LEAL 221830Z 28009KT 250V310 9999 FEW011 12/M00 Q1017 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
