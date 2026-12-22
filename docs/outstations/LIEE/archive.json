@@ -7182,5 +7182,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T11:20:00+00:00",
+    "metar": "METAR LIEE 221120Z 13003KT 100V180 9999 FEW035 15/11 Q1007",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

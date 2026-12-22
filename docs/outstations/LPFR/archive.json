@@ -7342,5 +7342,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-22T11:30:00+00:00",
+    "metar": "METAR LPFR 221130Z 28014KT 9999 FEW012 BKN020 17/14 Q1024",
+    "temperature_c": 17,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

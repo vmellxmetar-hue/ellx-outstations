@@ -8030,5 +8030,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-22T11:30:00+00:00",
+    "metar": "METAR LHBP 221130Z 32006KT 5000 -RA BR OVC004 08/08 Q1005 TEMPO BKN006 OVC015 BECMG 9999 NSW",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
   }
 ]

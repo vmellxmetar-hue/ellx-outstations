@@ -7262,5 +7262,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-22T11:20:00+00:00",
+    "metar": "METAR LICC 221120Z 26009KT CAVOK 15/08 Q1012",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
