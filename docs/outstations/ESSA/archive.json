@@ -7734,5 +7734,13 @@
     "wind_kt": 3,
     "visibility": 0.68,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-22T15:50:00+00:00",
+    "metar": "METAR ESSA 221550Z 16004KT 0400 R01L/1300N R19R/1900N R01R/1300N R19L/1700D FG VV002 01/01 Q1015 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 0.25,
+    "qnh_hpa": 1015
   }
 ]

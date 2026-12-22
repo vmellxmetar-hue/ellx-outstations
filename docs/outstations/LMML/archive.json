@@ -7366,5 +7366,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-22T15:45:00+00:00",
+    "metar": "METAR LMML 221545Z 20007G19KT 160V230 9999 -SHRA SCT028TCU 15/09 Q1011 TEMPO 8000 SHRA",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
