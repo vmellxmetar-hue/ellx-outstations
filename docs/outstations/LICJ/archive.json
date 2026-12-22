@@ -7166,5 +7166,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-22T07:50:00+00:00",
+    "metar": "METAR LICJ 220750Z AUTO 18008KT 9999 NCD 13/07 Q1011",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

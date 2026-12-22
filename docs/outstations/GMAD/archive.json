@@ -7254,5 +7254,21 @@
     "wind_kt": 0,
     "visibility": 1.24,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-22T08:00:00+00:00",
+    "metar": "METAR GMAD 220800Z 03003KT 200 R27/1600N FG OVC002 07/07 Q1023 BECMG 2000 BR BKN016",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 0.99,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-22T08:08:00+00:00",
+    "metar": "SPECI GMAD 220808Z 00000KT 300 R27/1000V1800D FG OVC002 08/07 Q1023 BECMG 2000 BR BKN016",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": null,
+    "qnh_hpa": 1023
   }
 ]

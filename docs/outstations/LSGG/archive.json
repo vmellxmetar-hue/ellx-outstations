@@ -7278,5 +7278,13 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-22T07:50:00+00:00",
+    "metar": "METAR LSGG 220750Z AUTO VRB01KT 4600 -RA BR SCT011 BKN020 04/03 Q1004 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 2.86,
+    "qnh_hpa": 1004
   }
 ]

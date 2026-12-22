@@ -7974,5 +7974,13 @@
     "wind_kt": 4,
     "visibility": 2.49,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-22T08:00:00+00:00",
+    "metar": "METAR LHBP 220800Z 35003KT 4900 -RA BR FEW002 OVC004 08/07 Q1005 RERA TEMPO 2500",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 3.04,
+    "qnh_hpa": 1005
   }
 ]
