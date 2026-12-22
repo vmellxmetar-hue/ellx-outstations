@@ -7670,5 +7670,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T09:50:00+00:00",
+    "metar": "METAR LIMC 220950Z 03003KT 9999 BKN050 06/05 Q1008 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

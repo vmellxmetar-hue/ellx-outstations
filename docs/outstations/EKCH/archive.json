@@ -7782,5 +7782,13 @@
     "wind_kt": 11,
     "visibility": 1.86,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-22T09:50:00+00:00",
+    "metar": "METAR EKCH 220950Z 12009KT 0800 R22L/1300U R04L/P1500N R12/1400D FG OVC002 06/06 Q1010 TEMPO 2000",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": 0.5,
+    "qnh_hpa": 1010
   }
 ]
