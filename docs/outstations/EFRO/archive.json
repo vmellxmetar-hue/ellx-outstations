@@ -7926,5 +7926,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-22T07:20:00+00:00",
+    "metar": "METAR EFRO 220720Z AUTO 30008KT 1100 R21/1200D BCFG OVC002 M03/M03 Q1002",
+    "temperature_c": -3,
+    "wind_kt": 8,
+    "visibility": 0.68,
+    "qnh_hpa": 1002
   }
 ]

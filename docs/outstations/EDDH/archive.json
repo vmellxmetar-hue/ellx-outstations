@@ -7670,5 +7670,13 @@
     "wind_kt": 1,
     "visibility": 0.93,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-22T07:20:00+00:00",
+    "metar": "METAR EDDH 220720Z AUTO 12004KT 090V160 4700 0350 R23/P2000N R15/1000U BCFG BKN004 03/03 Q1006 TEMPO 1200 SCT004",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 2.92,
+    "qnh_hpa": 1006
   }
 ]
