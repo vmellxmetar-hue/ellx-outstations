@@ -7422,5 +7422,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-22T16:30:00+00:00",
+    "metar": "METAR LDSP 221630Z 27003KT 230V310 9999 BKN056 11/05 Q1010 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

@@ -7958,5 +7958,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-22T16:22:00+00:00",
+    "metar": "SPECI LEBB 221622Z 34009KT 300V010 3000 +RA BKN031 BKN045 10/08 Q1022 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": 1.86,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-22T16:30:00+00:00",
+    "metar": "METAR LEBB 221630Z 34013G24KT 300V020 2000 +RA BKN029 BKN040 BKN050 09/08 Q1022 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": 1.24,
+    "qnh_hpa": 1022
   }
 ]
