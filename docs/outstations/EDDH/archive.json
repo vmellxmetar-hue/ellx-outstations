@@ -7926,5 +7926,13 @@
     "wind_kt": 5,
     "visibility": 2.11,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-22T23:20:00+00:00",
+    "metar": "METAR EDDH 222320Z AUTO 15006KT 2400 1400 R23/P2000N R15/1900N BR OVC002 04/04 Q1015 TEMPO 0800 FG OVC001",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": 1.49,
+    "qnh_hpa": 1015
   }
 ]
