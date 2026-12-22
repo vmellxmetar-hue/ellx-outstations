@@ -7422,5 +7422,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-22T13:00:00+00:00",
+    "metar": "METAR LEJR 221300Z 28013G25KT 240V320 9999 FEW010 BKN014 OVC020 17/14 Q1020",
+    "temperature_c": 17,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

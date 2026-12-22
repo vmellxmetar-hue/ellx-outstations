@@ -7758,5 +7758,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-22T12:50:00+00:00",
+    "metar": "METAR LIPZ 221250Z 17003KT 140V200 2500 BR OVC004 07/07 Q1008 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 1.55,
+    "qnh_hpa": 1008
   }
 ]

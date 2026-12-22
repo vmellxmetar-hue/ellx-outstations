@@ -7486,5 +7486,13 @@
     "wind_kt": 11,
     "visibility": 4.97,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-22T13:00:00+00:00",
+    "metar": "METAR LEPA 221300Z 07009KT 040V120 9999 FEW015 FEW030CB BKN044 10/08 Q1007 RESHRA NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

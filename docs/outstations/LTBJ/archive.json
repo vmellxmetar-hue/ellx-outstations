@@ -7638,5 +7638,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-22T12:50:00+00:00",
+    "metar": "METAR LTBJ 221250Z 19006KT 160V220 7000 -SHRA FEW020CB SCT030 BKN100 15/12 Q1015 TEMPO -TSRA RMK RWY16 27003KT 230V330",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-22T13:10:00+00:00",
+    "metar": "SPECI LTBJ 221310Z 19005KT 160V230 6000 SHRA FEW020CB SCT030 BKN100 15/12 Q1015 TEMPO -TSRA",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1015
   }
 ]
