@@ -8350,5 +8350,29 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T07:17:00+00:00",
+    "metar": "SPECI LHBP 230717Z 29010KT 9999 -RA SCT015 SCT080 BKN100 07/05 Q1018 TEMPO BKN014",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T07:30:00+00:00",
+    "metar": "METAR LHBP 230730Z 29011KT 9999 -RA SCT014 SCT077 BKN100 07/05 Q1018 TEMPO BKN014",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T07:39:00+00:00",
+    "metar": "SPECI LHBP 230739Z 28009KT 9999 -RA BKN013 BKN090 07/05 Q1018 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
