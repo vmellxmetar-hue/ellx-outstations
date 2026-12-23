@@ -7414,5 +7414,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-23T00:20:00+00:00",
+    "metar": "METAR LGRP 230020Z 11006KT 060V160 9999 FEW018 16/10 Q1019 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

@@ -7382,5 +7382,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-23T00:20:00+00:00",
+    "metar": "METAR LIEE 230020Z AUTO 02002KT 9999 BKN024/// 11/10 Q1009 RERA",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
