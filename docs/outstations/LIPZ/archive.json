@@ -8294,5 +8294,13 @@
     "wind_kt": 4,
     "visibility": 0.12,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-23T22:50:00+00:00",
+    "metar": "METAR LIPZ 232250Z VRB01KT 0200 R04R/0700D FG NSC 01/01 Q1025 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 0.12,
+    "qnh_hpa": 1025
   }
 ]

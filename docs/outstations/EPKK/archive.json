@@ -8310,5 +8310,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T23:00:00+00:00",
+    "metar": "METAR EPKK 232300Z 18004KT 9000 MIFG SCT051 03/02 Q1020",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 5.59,
+    "qnh_hpa": 1020
   }
 ]

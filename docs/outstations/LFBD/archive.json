@@ -7910,5 +7910,13 @@
     "wind_kt": 8,
     "visibility": 3.11,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-23T23:00:00+00:00",
+    "metar": "METAR LFBD 232300Z AUTO 23008KT 4800 BR OVC003 10/10 Q1033",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 2.98,
+    "qnh_hpa": 1033
   }
 ]
