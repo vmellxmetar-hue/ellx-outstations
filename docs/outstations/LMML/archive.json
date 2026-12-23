@@ -7830,5 +7830,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-23T20:45:00+00:00",
+    "metar": "METAR LMML 232045Z 03007KT 360V060 9999 FEW024TCU 13/11 Q1015 RESHRA",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
