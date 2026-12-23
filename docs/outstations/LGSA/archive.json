@@ -7534,5 +7534,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-23T02:20:00+00:00",
+    "metar": "METAR LGSA 230220Z 00000KT 9999 FEW020 11/10 Q1015",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
