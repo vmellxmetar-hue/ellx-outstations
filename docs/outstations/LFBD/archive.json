@@ -7638,5 +7638,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-23T06:00:00+00:00",
+    "metar": "METAR LFBD 230600Z AUTO VRB01KT 9999 BKN041 OVC061 06/05 Q1028",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
