@@ -8502,5 +8502,13 @@
     "wind_kt": 7,
     "visibility": 5.59,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-23T19:50:00+00:00",
+    "metar": "METAR EDDB 231950Z AUTO 21008KT 9999 VCSH BKN044 FEW///TCU 04/04 Q1017 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

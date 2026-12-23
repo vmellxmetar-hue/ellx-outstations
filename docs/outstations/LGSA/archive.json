@@ -7814,5 +7814,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-23T19:50:00+00:00",
+    "metar": "METAR LGSA 231950Z VRB03KT 9999 FEW020 SCT090 15/12 Q1013",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

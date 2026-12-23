@@ -8574,5 +8574,13 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-23T20:00:00+00:00",
+    "metar": "METAR LEBB 232000Z VRB02KT 5000 BR FEW003 SCT007 BKN015 12/12 Q1034 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1034
   }
 ]
