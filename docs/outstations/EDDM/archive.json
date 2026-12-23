@@ -8342,5 +8342,13 @@
     "wind_kt": 2,
     "visibility": 1.99,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-23T08:50:00+00:00",
+    "metar": "METAR EDDM 230850Z AUTO 21005KT 2500 -SHRA BR OVC008 FEW///TCU 02/01 Q1023 TEMPO 4000",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 1.55,
+    "qnh_hpa": 1023
   }
 ]

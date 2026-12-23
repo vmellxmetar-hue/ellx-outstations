@@ -8078,5 +8078,13 @@
     "wind_kt": 5,
     "visibility": 0.28,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-23T08:50:00+00:00",
+    "metar": "METAR EFHK 230850Z 05006KT 0900 R04L/P2000N R15/P2000N R22L/P2000N R22R/P2000N -RA FG OVC002 03/03 Q1014 BECMG 4000 -DZRA",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 0.56,
+    "qnh_hpa": 1014
   }
 ]
