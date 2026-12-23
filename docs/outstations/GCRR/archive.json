@@ -7646,5 +7646,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-23T03:30:00+00:00",
+    "metar": "METAR GCRR 230330Z AUTO 03010KT 9999 BKN028 19/13 Q1022",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
