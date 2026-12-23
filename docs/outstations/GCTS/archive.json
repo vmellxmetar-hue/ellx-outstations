@@ -7918,5 +7918,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T22:30:00+00:00",
+    "metar": "METAR GCTS 232230Z 04006KT 340V090 CAVOK 20/15 Q1021 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
