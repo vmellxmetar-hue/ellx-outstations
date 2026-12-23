@@ -7646,5 +7646,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T06:50:00+00:00",
+    "metar": "METAR EGLC 230650Z AUTO 22006KT 180V240 4900 RADZ OVC010 08/07 Q1018",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 3.04,
+    "qnh_hpa": 1018
   }
 ]

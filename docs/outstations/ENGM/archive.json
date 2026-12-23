@@ -8022,5 +8022,13 @@
     "wind_kt": 8,
     "visibility": 0.68,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-23T06:50:00+00:00",
+    "metar": "METAR ENGM 230650Z 18007KT 1800 1200SW R19R/2000U R01R/1900U R19L/P2000N R01L/1400U -RA BR VV003 02/02 Q1009 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": 1.12,
+    "qnh_hpa": 1009
   }
 ]

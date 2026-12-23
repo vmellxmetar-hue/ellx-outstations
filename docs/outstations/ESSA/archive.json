@@ -7910,5 +7910,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-23T06:50:00+00:00",
+    "metar": "METAR ESSA 230650Z 24003KT 9999 FEW004 BKN027 01/01 Q1015 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

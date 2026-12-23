@@ -2046,5 +2046,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-23T07:00:00+00:00",
+    "metar": "METAR GVBA 230700Z 05009KT 9999 FEW014 22/18 Q1015 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
