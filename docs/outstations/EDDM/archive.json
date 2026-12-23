@@ -8574,5 +8574,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-23T23:20:00+00:00",
+    "metar": "METAR EDDM 232320Z AUTO 25012KT 9999 BKN035 04/M00 Q1024 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

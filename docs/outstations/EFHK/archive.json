@@ -8310,5 +8310,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-23T23:20:00+00:00",
+    "metar": "METAR EFHK 232320Z 24007KT 220V280 8000 -DZ SCT003 BKN004 02/02 Q1010 TEMPO 3000 BR",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1010
   }
 ]

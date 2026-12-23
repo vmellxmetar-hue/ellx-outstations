@@ -7998,5 +7998,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-23T23:30:00+00:00",
+    "metar": "METAR LEMG 232330Z 28003KT 250V310 9999 FEW040 09/05 Q1031 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

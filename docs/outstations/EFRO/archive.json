@@ -8566,5 +8566,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-23T23:20:00+00:00",
+    "metar": "METAR EFRO 232320Z AUTO 19009KT 6000 OVC002 M03/M04 Q1008",
+    "temperature_c": -3,
+    "wind_kt": 9,
+    "visibility": 3.73,
+    "qnh_hpa": 1008
   }
 ]

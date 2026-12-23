@@ -8646,5 +8646,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-23T23:30:00+00:00",
+    "metar": "METAR LEBB 232330Z AUTO VRB02KT 4000 BR OVC016 12/12 Q1034",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1034
   }
 ]
