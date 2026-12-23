@@ -8246,5 +8246,13 @@
     "wind_kt": 5,
     "visibility": 0.37,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T03:50:00+00:00",
+    "metar": "METAR EDDB 230350Z AUTO 18004KT 160V220 0550 R24R/0750N R24L/0750N FG VV003 00/00 Q1018 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.34,
+    "qnh_hpa": 1018
   }
 ]

@@ -7766,5 +7766,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-23T04:00:00+00:00",
+    "metar": "METAR GMMX 230400Z 08008KT CAVOK 10/08 Q1025 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

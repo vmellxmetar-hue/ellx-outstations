@@ -7638,5 +7638,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-23T04:00:00+00:00",
+    "metar": "METAR GCLA 230400Z AUTO 31010KT 9999 OVC033 18/14 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

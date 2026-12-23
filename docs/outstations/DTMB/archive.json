@@ -7510,5 +7510,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-23T04:00:00+00:00",
+    "metar": "METAR DTMB 230400Z 35001KT CAVOK 08/06 Q1008",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
