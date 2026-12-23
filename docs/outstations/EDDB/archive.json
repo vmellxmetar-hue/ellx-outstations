@@ -8438,5 +8438,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T15:50:00+00:00",
+    "metar": "METAR EDDB 231550Z AUTO 23009KT 5000 -RADZ BR BKN004 BKN008 04/03 Q1018 REDZ TEMPO 4000 BR BKN005",
+    "temperature_c": 4,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 1018
   }
 ]
