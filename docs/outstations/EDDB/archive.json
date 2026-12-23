@@ -8454,5 +8454,13 @@
     "wind_kt": 7,
     "visibility": 4.35,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-23T16:50:00+00:00",
+    "metar": "METAR EDDB 231650Z AUTO 22008KT 7000 BKN004 BKN033 04/03 Q1017 BECMG SCT004 BKN035",
+    "temperature_c": 4,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1017
   }
 ]
