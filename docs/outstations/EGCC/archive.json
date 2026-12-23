@@ -7838,5 +7838,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-23T18:20:00+00:00",
+    "metar": "METAR EGCC 231820Z COR 25015KT 9999 SCT049 13/09 Q1015 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
