@@ -7686,5 +7686,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-23T13:00:00+00:00",
+    "metar": "METAR DTTJ 231300Z 14006KT 9999 -RA SCT030 14/09 Q1011",
+    "temperature_c": 14,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

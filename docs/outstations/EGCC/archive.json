@@ -7750,5 +7750,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-23T12:50:00+00:00",
+    "metar": "METAR EGCC 231250Z 22010KT 9999 5000W VCSH FEW037 11/08 Q1014 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
