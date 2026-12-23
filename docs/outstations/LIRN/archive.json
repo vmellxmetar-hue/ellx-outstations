@@ -7398,5 +7398,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-23T06:20:00+00:00",
+    "metar": "METAR LIRN 230620Z 02007KT 340V040 CAVOK 10/05 Q1014 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

@@ -8038,5 +8038,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-23T06:20:00+00:00",
+    "metar": "METAR EDDH 230620Z AUTO 16006KT 8000 -RADZ SCT023 BKN034 BKN042 04/03 Q1016 BECMG BKN012",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1016
   }
 ]

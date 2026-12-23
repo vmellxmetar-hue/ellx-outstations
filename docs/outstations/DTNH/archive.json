@@ -7550,5 +7550,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-23T06:30:00+00:00",
+    "metar": "METAR DTNH 230630Z 35006KT 9999 SCT026 06/06 Q1010",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
