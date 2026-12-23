@@ -7886,5 +7886,13 @@
     "wind_kt": 2,
     "visibility": 1.3,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-23T05:20:00+00:00",
+    "metar": "METAR ESSA 230520Z 27004KT 9999 BCFG FEW003 OVC028 01/01 Q1015 TEMPO 7000 BKN002",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
