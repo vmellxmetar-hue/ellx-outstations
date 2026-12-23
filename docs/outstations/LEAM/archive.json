@@ -7694,5 +7694,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-23T10:00:00+00:00",
+    "metar": "METAR LEAM 231000Z 33007KT 290V020 9999 SCT060 18/00 Q1027",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

@@ -8406,5 +8406,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-23T10:00:00+00:00",
+    "metar": "METAR LHBP 231000Z 28009KT 9999 BKN014 BKN080 07/05 Q1019 BECMG BKN017",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

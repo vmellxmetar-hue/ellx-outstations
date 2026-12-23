@@ -8070,5 +8070,13 @@
     "wind_kt": 8,
     "visibility": 1.24,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-23T09:50:00+00:00",
+    "metar": "METAR ENGM 230950Z 15008KT 5000 1600SW -DZRA BR BKN002 03/02 Q1008 TEMPO 2000 DZRA",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 1008
   }
 ]

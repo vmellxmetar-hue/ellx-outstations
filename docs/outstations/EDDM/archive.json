@@ -8358,5 +8358,13 @@
     "wind_kt": 6,
     "visibility": 2.11,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-23T09:50:00+00:00",
+    "metar": "METAR EDDM 230950Z AUTO 25006KT 5000 BR BKN004 03/03 Q1023 REDZ BECMG 6000 OVC006",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1023
   }
 ]
