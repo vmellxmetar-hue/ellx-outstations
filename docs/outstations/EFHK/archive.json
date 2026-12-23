@@ -8262,5 +8262,13 @@
     "wind_kt": 1,
     "visibility": 1.55,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-23T20:20:00+00:00",
+    "metar": "METAR EFHK 232020Z 28002KT 2500 R04L/P2000N R15/P2000N R22L/P2000N R22R/1200D -DZRA BR FEW002 BKN003 02/02 Q1010 TEMPO 0900 FG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1010
   }
 ]

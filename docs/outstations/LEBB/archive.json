@@ -8582,5 +8582,21 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-23T20:19:00+00:00",
+    "metar": "SPECI LEBB 232019Z VRB02KT 4500 BR FEW005 BKN012 BKN022 12/12 Q1034 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 2.8,
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-23T20:30:00+00:00",
+    "metar": "METAR LEBB 232030Z VRB02KT 5000 BR FEW005 BKN015 BKN022 12/12 Q1034 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1034
   }
 ]

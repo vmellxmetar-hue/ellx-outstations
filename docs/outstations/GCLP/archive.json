@@ -7934,5 +7934,13 @@
     "wind_kt": 24,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T20:30:00+00:00",
+    "metar": "METAR GCLP 232030Z 36018KT 9999 FEW030 BKN035 20/15 Q1020 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
