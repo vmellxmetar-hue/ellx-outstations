@@ -8382,5 +8382,13 @@
     "wind_kt": 2,
     "visibility": 1.37,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-23T12:30:00+00:00",
+    "metar": "METAR LEBB 231230Z VRB02KT 2000 -DZ BR BKN004 OVC010 11/11 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 1.24,
+    "qnh_hpa": 1032
   }
 ]
