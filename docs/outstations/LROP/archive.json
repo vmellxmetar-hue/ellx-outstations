@@ -8254,5 +8254,13 @@
     "wind_kt": 4,
     "visibility": 1.86,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T18:00:00+00:00",
+    "metar": "METAR LROP 231800Z 24004KT 200V270 2000 BR BKN001 08/08 Q1020 BECMG 0800 FG",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": 1.24,
+    "qnh_hpa": 1020
   }
 ]

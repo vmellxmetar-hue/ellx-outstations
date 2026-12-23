@@ -8286,5 +8286,13 @@
     "wind_kt": 9,
     "visibility": 3.11,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-23T17:50:00+00:00",
+    "metar": "METAR EKCH 231750Z 19010KT 5000 OVC005 05/05 Q1011 TEMPO SCT007",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": 3.11,
+    "qnh_hpa": 1011
   }
 ]

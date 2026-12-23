@@ -7806,5 +7806,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-23T17:50:00+00:00",
+    "metar": "METAR EGPH 231750Z 26013G23KT 240V300 8000 FEW025 SCT032 BKN042 10/07 Q1004",
+    "temperature_c": 10,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1004
   }
 ]
