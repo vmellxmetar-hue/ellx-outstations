@@ -7590,5 +7590,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-23T03:00:00+00:00",
+    "metar": "METAR LDSP 230300Z AUTO 00000KT CAVOK 08/06 Q1016 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

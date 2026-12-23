@@ -7590,5 +7590,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-23T03:00:00+00:00",
+    "metar": "METAR LFBD 230300Z AUTO 23003KT CAVOK 06/05 Q1027",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
