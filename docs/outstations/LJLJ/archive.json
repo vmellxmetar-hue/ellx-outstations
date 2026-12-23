@@ -8030,5 +8030,13 @@
     "wind_kt": 2,
     "visibility": 0.31,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T05:00:00+00:00",
+    "metar": "METAR LJLJ 230500Z 23002KT 0500 R30/1000N FG VV001 02/02 Q1019 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.31,
+    "qnh_hpa": 1019
   }
 ]

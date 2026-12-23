@@ -8278,5 +8278,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T04:50:00+00:00",
+    "metar": "METAR EDDM 230450Z AUTO VRB01KT 7000 VCSH BKN004 BKN044 FEW///TCU 00/M01 Q1020 TEMPO 2000 -DZRA BKN004",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1020
   }
 ]

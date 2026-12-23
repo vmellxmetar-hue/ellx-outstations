@@ -7614,5 +7614,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-23T05:00:00+00:00",
+    "metar": "METAR LPPS 230500Z 05009KT 020V090 9999 BKN012 18/14 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

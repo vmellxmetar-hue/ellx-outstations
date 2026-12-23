@@ -7614,5 +7614,13 @@
     "wind_kt": 4,
     "visibility": 0.31,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-23T05:00:00+00:00",
+    "metar": "METAR GMAD 230500Z 06004KT 0500 R27/0800N FG OVC003 10/10 Q1017 BECMG 2000 BR SCT010 SCT030",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 0.31,
+    "qnh_hpa": 1017
   }
 ]
