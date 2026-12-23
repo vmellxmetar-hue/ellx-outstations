@@ -7718,5 +7718,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-23T13:45:00+00:00",
+    "metar": "METAR LMML 231345Z 16005KT 120V200 9999 SCT015CB 16/10 Q1011 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-23T14:15:00+00:00",
+    "metar": "METAR LMML 231415Z VRB02KT 9999 VCSH SCT015CB 16/10 Q1011 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

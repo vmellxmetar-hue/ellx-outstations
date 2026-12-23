@@ -8134,5 +8134,21 @@
     "wind_kt": 8,
     "visibility": 2.05,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-23T13:50:00+00:00",
+    "metar": "METAR ENGM 231350Z 17009KT 4400 -RA BR OVC003 03/02 Q1006 TEMPO 6000 RADZ",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": 2.73,
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-23T14:20:00+00:00",
+    "metar": "METAR ENGM 231420Z 17010KT 5000 -RA BKN004 03/02 Q1005 TEMPO 4000 RADZ BR",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
   }
 ]

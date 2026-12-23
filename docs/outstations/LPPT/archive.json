@@ -7758,5 +7758,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-23T14:00:00+00:00",
+    "metar": "METAR LPPT 231400Z 07008G24KT 330V120 CAVOK 16/11 Q1030 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-23T14:30:00+00:00",
+    "metar": "METAR LPPT 231430Z 09007G18KT 320V110 CAVOK 16/11 Q1029 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

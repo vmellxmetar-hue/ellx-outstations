@@ -8414,5 +8414,37 @@
     "wind_kt": 3,
     "visibility": 2.17,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-23T13:55:00+00:00",
+    "metar": "SPECI LEBB 231355Z VRB02KT 3300 DZ BR SCT003 BKN011 BKN019 11/11 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 2.05,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-23T14:00:00+00:00",
+    "metar": "METAR LEBB 231400Z VRB02KT 3000 RADZ BR SCT003 BKN011 BKN023 11/11 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 1.86,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-23T14:19:00+00:00",
+    "metar": "SPECI LEBB 231419Z VRB02KT 2200 RADZ BR SCT003 BKN011 BKN020 11/11 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 1.37,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-23T14:30:00+00:00",
+    "metar": "METAR LEBB 231430Z VRB02KT 2300 RADZ BR BKN003 BKN010 BKN020 11/11 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 1.43,
+    "qnh_hpa": 1032
   }
 ]

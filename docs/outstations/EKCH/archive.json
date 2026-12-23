@@ -8222,5 +8222,21 @@
     "wind_kt": 12,
     "visibility": 2.49,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-23T13:50:00+00:00",
+    "metar": "METAR EKCH 231350Z 20010KT 5000 BR OVC004 05/05 Q1012 TEMPO 4000 BKN005",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": 3.11,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-23T14:20:00+00:00",
+    "metar": "METAR EKCH 231420Z 21009KT 3500 BR OVC003 05/05 Q1012 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 2.17,
+    "qnh_hpa": 1012
   }
 ]
