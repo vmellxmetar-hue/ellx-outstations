@@ -8094,5 +8094,13 @@
     "wind_kt": 9,
     "visibility": 3.11,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-23T11:20:00+00:00",
+    "metar": "METAR ENGM 231120Z 15010KT 3800 -RA BR BKN002 03/02 Q1007 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": 2.36,
+    "qnh_hpa": 1007
   }
 ]
