@@ -7622,5 +7622,13 @@
     "wind_kt": 6,
     "visibility": 4.97,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-23T02:00:00+00:00",
+    "metar": "METAR LFPG 230200Z 22004KT 9000 NSC 05/04 Q1022 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
   }
 ]

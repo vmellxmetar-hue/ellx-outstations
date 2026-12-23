@@ -7406,5 +7406,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-23T01:50:00+00:00",
+    "metar": "METAR LIEE 230150Z AUTO 32004KT 9999 FEW036/// SCT055/// BKN240/// 10/10 Q1010",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]
