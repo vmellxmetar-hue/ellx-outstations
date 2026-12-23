@@ -7558,5 +7558,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-23T09:20:00+00:00",
+    "metar": "METAR LGRP 230920Z 09013G27KT 040V140 9999 FEW010 SCT020 18/11 Q1019 WS ALL RWY NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
