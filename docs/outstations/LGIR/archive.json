@@ -7358,5 +7358,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-23T10:20:00+00:00",
+    "metar": "METAR LGIR 231020Z 18018KT 9999 FEW020 19/12 Q1016 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

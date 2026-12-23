@@ -8350,5 +8350,13 @@
     "wind_kt": 6,
     "visibility": 0.68,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-23T10:20:00+00:00",
+    "metar": "METAR EDDB 231020Z AUTO 20006KT 170V240 2300 BR OVC001 01/01 Q1019 BECMG 3500 BR OVC002",
+    "temperature_c": 1,
+    "wind_kt": 6,
+    "visibility": 1.43,
+    "qnh_hpa": 1019
   }
 ]

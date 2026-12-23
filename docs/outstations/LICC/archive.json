@@ -7622,5 +7622,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-23T10:20:00+00:00",
+    "metar": "METAR LICC 231020Z 23007KT 9999 SCT035 12/10 Q1013",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
