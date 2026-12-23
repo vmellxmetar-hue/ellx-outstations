@@ -7838,5 +7838,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-23T15:00:00+00:00",
+    "metar": "METAR LEJR 231500Z 02017KT CAVOK 17/06 Q1027",
+    "temperature_c": 17,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-23T15:30:00+00:00",
+    "metar": "METAR LEJR 231530Z 03016KT CAVOK 17/05 Q1027",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]

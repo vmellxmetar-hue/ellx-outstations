@@ -8190,5 +8190,21 @@
     "wind_kt": 3,
     "visibility": 5.59,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-23T15:00:00+00:00",
+    "metar": "METAR LJLJ 231500Z 34003KT 9000 BKN003 03/02 Q1023 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-23T15:30:00+00:00",
+    "metar": "METAR LJLJ 231530Z 34003KT 320V020 7000 BKN003 03/03 Q1023 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1023
   }
 ]

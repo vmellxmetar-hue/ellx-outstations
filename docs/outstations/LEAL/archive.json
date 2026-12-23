@@ -7822,5 +7822,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-23T15:00:00+00:00",
+    "metar": "METAR LEAL 231500Z 16005KT 100V210 CAVOK 16/M01 Q1028 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-23T15:30:00+00:00",
+    "metar": "METAR LEAL 231530Z 17005KT 110V210 CAVOK 16/M01 Q1028 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
