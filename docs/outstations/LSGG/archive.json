@@ -7798,5 +7798,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-23T16:20:00+00:00",
+    "metar": "METAR LSGG 231620Z AUTO 36003KT 9999 SCT088 06/M01 Q1028 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
