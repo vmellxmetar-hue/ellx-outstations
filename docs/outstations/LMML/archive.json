@@ -7510,5 +7510,13 @@
     "wind_kt": 8,
     "visibility": 5.59,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-23T00:45:00+00:00",
+    "metar": "METAR LMML 230045Z 31002KT 9999 FEW015CB 09/08 Q1009 RETSRA NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

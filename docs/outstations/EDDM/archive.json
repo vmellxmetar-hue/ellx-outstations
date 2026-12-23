@@ -8214,5 +8214,13 @@
     "wind_kt": 8,
     "visibility": 4.35,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-23T00:50:00+00:00",
+    "metar": "METAR EDDM 230050Z AUTO 25009KT 8000 BKN003 OVC017 01/00 Q1018 TEMPO 4000 BR",
+    "temperature_c": 1,
+    "wind_kt": 9,
+    "visibility": 4.97,
+    "qnh_hpa": 1018
   }
 ]
