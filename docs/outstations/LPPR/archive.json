@@ -7534,5 +7534,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-23T00:00:00+00:00",
+    "metar": "METAR LPPR 230000Z VRB02KT 9999 FEW040 10/08 Q1029",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
