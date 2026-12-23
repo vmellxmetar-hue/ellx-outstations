@@ -8286,5 +8286,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-23T21:50:00+00:00",
+    "metar": "METAR EDDH 232150Z AUTO 21013KT 4400 SHRA BR BKN008 BKN012 FEW///TCU 08/07 Q1009 TEMPO 9999 NSW",
+    "temperature_c": 8,
+    "wind_kt": 13,
+    "visibility": 2.73,
+    "qnh_hpa": 1009
   }
 ]
