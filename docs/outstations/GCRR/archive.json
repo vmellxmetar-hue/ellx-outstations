@@ -7766,5 +7766,13 @@
     "wind_kt": 24,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-23T11:00:00+00:00",
+    "metar": "METAR GCRR 231100Z 36026KT 320V020 9999 FEW025 22/14 Q1022",
+    "temperature_c": 22,
+    "wind_kt": 26,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
