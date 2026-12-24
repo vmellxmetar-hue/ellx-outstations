@@ -8150,5 +8150,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-24T22:20:00+00:00",
+    "metar": "METAR LIBD 242220Z AUTO 26009KT 9999 FEW028/// SCT180/// BKN230/// 10/05 Q1017",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

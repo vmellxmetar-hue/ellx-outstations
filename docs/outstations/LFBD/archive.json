@@ -8286,5 +8286,13 @@
     "wind_kt": 2,
     "visibility": 1.68,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-24T22:30:00+00:00",
+    "metar": "METAR LFBD 242230Z AUTO VRB02KT 1200 0800NE R23/0900U R05/1400N R29/1900U BR BCFG VV/// 08/07 Q1032",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1032
   }
 ]

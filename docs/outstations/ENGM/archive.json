@@ -8654,5 +8654,13 @@
     "wind_kt": 2,
     "visibility": 1.3,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-24T22:20:00+00:00",
+    "metar": "METAR ENGM 242220Z 20001KT 1900 1000SW R19R/P2000N R01R/2000D R19L/P2000N R01L/1100N DZ BR BKN003 OVC007 02/01 Q1014",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 1.18,
+    "qnh_hpa": 1014
   }
 ]

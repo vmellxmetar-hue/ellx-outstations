@@ -8622,5 +8622,13 @@
     "wind_kt": 10,
     "visibility": 4.35,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-24T22:20:00+00:00",
+    "metar": "METAR LTBJ 242220Z 30008KT 270V340 7000 TSRA SCT015CB BKN025 11/10 Q1010 BECMG TL2250 NSW RMK RWY16 34013KT",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1010
   }
 ]

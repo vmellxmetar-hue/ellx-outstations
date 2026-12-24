@@ -8750,5 +8750,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-24T22:20:00+00:00",
+    "metar": "METAR EKCH 242220Z 13005KT 4000 BR FEW002 SCT006 BKN020 06/06 Q1016 TEMPO 7000 NSW BKN006",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 2.49,
+    "qnh_hpa": 1016
   }
 ]

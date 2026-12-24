@@ -8246,5 +8246,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T22:20:00+00:00",
+    "metar": "METAR LIML 242220Z VRB01KT 5000 BR NSC 01/01 Q1020 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1020
   }
 ]
