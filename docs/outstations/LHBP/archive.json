@@ -9086,5 +9086,13 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-24T23:30:00+00:00",
+    "metar": "METAR LHBP 242330Z VRB02KT 6000 1500W BCFG FEW018 03/02 Q1017 TEMPO 2500 BR",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
   }
 ]
