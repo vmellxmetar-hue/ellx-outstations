@@ -8278,5 +8278,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-24T12:00:00+00:00",
+    "metar": "METAR GMMX 241200Z 28007KT 250V320 CAVOK 21/12 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": null
   }
 ]
