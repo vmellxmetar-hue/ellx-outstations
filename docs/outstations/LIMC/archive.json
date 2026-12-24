@@ -8478,5 +8478,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-24T12:50:00+00:00",
+    "metar": "METAR LIMC 241250Z 24003KT 200V300 9999 0300S PRFG SCT002 03/03 Q1022 BECMG 3000 BR SCT010",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

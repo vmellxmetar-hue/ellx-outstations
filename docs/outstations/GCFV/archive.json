@@ -8158,5 +8158,21 @@
     "wind_kt": 15,
     "visibility": 3.73,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T12:43:00+00:00",
+    "metar": "SPECI GCFV 241243Z 15016KT 3500 HZ NSC 21/10 Q1020",
+    "temperature_c": 21,
+    "wind_kt": 16,
+    "visibility": 2.17,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T13:00:00+00:00",
+    "metar": "METAR GCFV 241300Z 15014KT 110V180 1000 R01/P2000 R19/P2000 HZ NSC 22/11 Q1020",
+    "temperature_c": 22,
+    "wind_kt": 14,
+    "visibility": 0.62,
+    "qnh_hpa": 1020
   }
 ]
