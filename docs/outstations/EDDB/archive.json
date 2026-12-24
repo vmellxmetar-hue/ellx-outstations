@@ -8782,5 +8782,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-24T13:20:00+00:00",
+    "metar": "METAR EDDB 241320Z AUTO 29017KT 9999 SCT024 SCT031 BKN044 09/06 Q1011 TEMPO 29015G25KT",
+    "temperature_c": 9,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
