@@ -8678,5 +8678,13 @@
     "wind_kt": 1,
     "visibility": 0.22,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-24T01:30:00+00:00",
+    "metar": "METAR LEBB 240130Z AUTO VRB01KT 0450 0250NW R30/1500D R12/0800N FG VV002 10/10 Q1034",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": 0.28,
+    "qnh_hpa": 1034
   }
 ]
