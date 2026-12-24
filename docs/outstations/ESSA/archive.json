@@ -8286,5 +8286,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-24T06:50:00+00:00",
+    "metar": "METAR ESSA 240650Z 15006KT 7000 -DZ BKN003 OVC005 03/03 Q1007 TEMPO 3000",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1007
   }
 ]

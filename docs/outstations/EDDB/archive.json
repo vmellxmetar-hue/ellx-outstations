@@ -8678,5 +8678,13 @@
     "wind_kt": 12,
     "visibility": 4.97,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-24T06:50:00+00:00",
+    "metar": "METAR EDDB 240650Z AUTO 30013KT 7000 SHRA FEW010 BKN024 OVC036 FEW///TCU 08/07 Q1008 TEMPO 29015G25KT NSW BKN012",
+    "temperature_c": 8,
+    "wind_kt": 13,
+    "visibility": 4.35,
+    "qnh_hpa": 1008
   }
 ]

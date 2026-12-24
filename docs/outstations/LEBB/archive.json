@@ -8790,5 +8790,13 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-24T07:00:00+00:00",
+    "metar": "METAR LEBB 240700Z 15003KT 090V200 8000 BKN003 09/09 Q1033 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1033
   }
 ]
