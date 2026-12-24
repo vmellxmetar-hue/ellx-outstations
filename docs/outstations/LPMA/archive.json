@@ -8014,5 +8014,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T06:00:00+00:00",
+    "metar": "METAR LPMA 240600Z 01011KT 9999 FEW015 18/13 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
