@@ -8670,5 +8670,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-24T02:00:00+00:00",
+    "metar": "METAR LHBP 240200Z 28003KT 260V020 9999 FEW034 BKN066 M00/M01 Q1023 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
