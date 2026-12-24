@@ -8614,5 +8614,21 @@
     "wind_kt": 0,
     "visibility": 2.49,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-24T16:30:00+00:00",
+    "metar": "METAR LROP 241630Z 00000KT 2500 RA BR BKN004 OVC009 07/07 Q1017 BECMG 1500 RA BR",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 1.55,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-24T17:00:00+00:00",
+    "metar": "METAR LROP 241700Z 00000KT 3000 RA BR BKN005 OVC008 07/07 Q1017 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 1.86,
+    "qnh_hpa": 1017
   }
 ]

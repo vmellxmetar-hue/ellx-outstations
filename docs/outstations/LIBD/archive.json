@@ -8054,5 +8054,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR LIBD 241620Z 28008KT 9999 SCT020 11/07 Q1018",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR LIBD 241650Z 28008KT 9999 SCT025 11/07 Q1018",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

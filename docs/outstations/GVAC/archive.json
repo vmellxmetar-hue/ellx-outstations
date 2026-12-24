@@ -4414,5 +4414,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-24T17:00:00+00:00",
+    "metar": "METAR GVAC 241700Z 06011KT 9999 SCT014 25/17 Q1013 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

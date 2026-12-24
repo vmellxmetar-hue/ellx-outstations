@@ -8830,5 +8830,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR EDDB 241620Z AUTO 28014KT 9999 OVC039 09/05 Q1013 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR EDDB 241650Z AUTO 29013KT 9999 VCSH FEW022 OVC038 FEW///TCU 09/05 Q1014 TEMPO 29015G25KT SHRA",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

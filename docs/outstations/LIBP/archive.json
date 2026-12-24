@@ -8070,5 +8070,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR LIBP 241620Z AUTO VRB01KT 9999 BKN170/// 09/06 Q1021",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR LIBP 241650Z AUTO 23003KT 9999 BKN120/// BKN160/// 08/06 Q1021",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

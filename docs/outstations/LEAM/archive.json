@@ -8182,5 +8182,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-24T16:30:00+00:00",
+    "metar": "METAR LEAM 241630Z VRB01KT CAVOK 16/09 Q1031",
+    "temperature_c": 16,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-24T17:00:00+00:00",
+    "metar": "METAR LEAM 241700Z 22001KT CAVOK 15/09 Q1031",
+    "temperature_c": 15,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

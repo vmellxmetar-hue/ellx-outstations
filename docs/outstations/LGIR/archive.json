@@ -7822,5 +7822,21 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR LGIR 241620Z 26008KT 9999 SCT020 SCT080 15/11 Q1010 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR LGIR 241650Z 24005KT 9999 FEW020 SCT080 15/13 Q1010 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

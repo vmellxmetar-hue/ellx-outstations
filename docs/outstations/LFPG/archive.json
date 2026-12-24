@@ -8246,5 +8246,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-24T16:30:00+00:00",
+    "metar": "METAR LFPG 241630Z 22013KT CAVOK 09/06 Q1027 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-24T17:00:00+00:00",
+    "metar": "METAR LFPG 241700Z 22013KT CAVOK 09/06 Q1026 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

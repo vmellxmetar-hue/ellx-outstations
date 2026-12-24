@@ -8582,5 +8582,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR EDDH 241620Z AUTO 26007KT CAVOK 08/06 Q1015 TEMPO BKN014",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR EDDH 241650Z AUTO 26005KT 220V280 CAVOK 08/06 Q1015 TEMPO BKN014",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

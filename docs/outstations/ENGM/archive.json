@@ -8558,5 +8558,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR ENGM 241620Z VRB01KT 9999 OVC007 02/01 Q1010 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR ENGM 241650Z 00000KT 9999 OVC007 02/01 Q1010 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

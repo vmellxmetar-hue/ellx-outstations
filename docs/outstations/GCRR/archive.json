@@ -8254,5 +8254,21 @@
     "wind_kt": 13,
     "visibility": 0.47,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-24T16:30:00+00:00",
+    "metar": "METAR GCRR 241630Z 13012KT 0800 HZ NSC 21/14 Q1020",
+    "temperature_c": 21,
+    "wind_kt": 12,
+    "visibility": 0.5,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T17:00:00+00:00",
+    "metar": "METAR GCRR 241700Z 13011KT 0900 HZ NSC 21/14 Q1020",
+    "temperature_c": 21,
+    "wind_kt": 11,
+    "visibility": 0.56,
+    "qnh_hpa": 1020
   }
 ]

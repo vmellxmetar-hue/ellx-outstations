@@ -8190,5 +8190,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-24T16:20:00+00:00",
+    "metar": "METAR EGCC 241620Z 20004KT 170V250 9999 FEW018 BKN022 13/11 Q1016 TEMPO BKN014",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-24T16:50:00+00:00",
+    "metar": "METAR EGCC 241650Z COR 23012KT 9999 BKN023 14/11 Q1016 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
