@@ -7926,5 +7926,13 @@
     "wind_kt": 2,
     "visibility": 0.56,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-24T02:20:00+00:00",
+    "metar": "METAR LIML 240220Z VRB02KT 0900 R35/1200N FG VV002 04/04 Q1026 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 0.56,
+    "qnh_hpa": 1026
   }
 ]
