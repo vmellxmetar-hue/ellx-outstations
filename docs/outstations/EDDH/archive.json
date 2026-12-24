@@ -8446,5 +8446,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-24T07:50:00+00:00",
+    "metar": "METAR EDDH 240750Z AUTO 28013KT 250V310 9999 BKN017 BKN025 BKN032 09/06 Q1010 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

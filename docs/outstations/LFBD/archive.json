@@ -8054,5 +8054,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-24T08:00:00+00:00",
+    "metar": "METAR LFBD 240800Z AUTO 19003KT 140V220 9999 OVC006 10/09 Q1033",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]

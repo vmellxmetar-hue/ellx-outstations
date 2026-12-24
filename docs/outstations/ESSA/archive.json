@@ -8302,5 +8302,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-24T07:50:00+00:00",
+    "metar": "METAR ESSA 240750Z 17008KT 9999 SCT007 BKN009 03/02 Q1007 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

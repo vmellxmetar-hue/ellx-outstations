@@ -8158,5 +8158,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-24T08:00:00+00:00",
+    "metar": "METAR LEBL 240800Z 31019KT 9999 FEW027 08/03 Q1029 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-24T08:04:00+00:00",
+    "metar": "SPECI LEBL 240804Z 32017G31KT 260V340 9999 FEW027 08/03 Q1029 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
