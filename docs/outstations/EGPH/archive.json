@@ -7990,5 +7990,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-24T05:20:00+00:00",
+    "metar": "METAR EGPH 240520Z 26005KT 230V290 7000 -RA OVC010 10/09 Q1010",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1010
   }
 ]
