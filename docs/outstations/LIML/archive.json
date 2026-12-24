@@ -8006,5 +8006,13 @@
     "wind_kt": 4,
     "visibility": 0.25,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-24T07:20:00+00:00",
+    "metar": "METAR LIML 240720Z 23004KT 180V260 0400 R35/0900D FG VV002 02/02 Q1025 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.25,
+    "qnh_hpa": 1025
   }
 ]

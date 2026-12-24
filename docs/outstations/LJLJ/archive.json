@@ -8438,5 +8438,13 @@
     "wind_kt": 2,
     "visibility": 0.25,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T07:30:00+00:00",
+    "metar": "METAR LJLJ 240730Z VRB02KT 0400 R30/0550N FG VV002 01/01 Q1024 TEMPO 1600 BCFG BR OVC002",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.25,
+    "qnh_hpa": 1024
   }
 ]
