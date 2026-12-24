@@ -8462,5 +8462,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-24T10:20:00+00:00",
+    "metar": "METAR ENGM 241020Z VRB02KT 9999 FEW006 OVC008 02/02 Q1006 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

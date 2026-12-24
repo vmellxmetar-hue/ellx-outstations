@@ -8238,5 +8238,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-24T10:30:00+00:00",
+    "metar": "METAR LEPA 241030Z 32009KT 280V350 9999 FEW025 15/09 Q1030 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

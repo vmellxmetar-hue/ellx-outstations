@@ -8030,5 +8030,13 @@
     "wind_kt": 21,
     "visibility": 4.97,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-24T10:30:00+00:00",
+    "metar": "METAR DTTJ 241030Z 34018KT 9999 FEW023 17/13 Q1023",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
