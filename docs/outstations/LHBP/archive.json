@@ -8790,5 +8790,21 @@
     "wind_kt": 2,
     "visibility": 0.37,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T08:30:00+00:00",
+    "metar": "METAR LHBP 240830Z VRB02KT 0800 R13R/P2000N R13L/0400N FG SCT002 03/02 Q1021 TEMPO 2000 BR",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.5,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T08:42:00+00:00",
+    "metar": "SPECI LHBP 240842Z 21005KT 1200 R13R/P2000N R13L/0550N BCFG SCT004 BKN042 04/03 Q1021 TEMPO 2000 BR",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": 0.75,
+    "qnh_hpa": 1021
   }
 ]

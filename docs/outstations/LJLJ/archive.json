@@ -8454,5 +8454,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T08:30:00+00:00",
+    "metar": "METAR LJLJ 240830Z 31004KT 3000 BR OVC002 01/00 Q1024 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 1.86,
+    "qnh_hpa": 1024
   }
 ]

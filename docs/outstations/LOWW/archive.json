@@ -8454,5 +8454,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-24T08:20:00+00:00",
+    "metar": "METAR LOWW 240820Z 24010KT 9999 RA FEW028 BKN035 06/04 Q1019 TEMPO -RA",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
