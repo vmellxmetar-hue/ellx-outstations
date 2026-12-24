@@ -8902,5 +8902,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-24T19:50:00+00:00",
+    "metar": "METAR EDDM 241950Z AUTO 25013KT 5000 -RADZ BR FEW010 BKN033 BKN043 06/06 Q1022 TEMPO 4500 RADZ BKN011",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 3.11,
+    "qnh_hpa": 1022
   }
 ]
