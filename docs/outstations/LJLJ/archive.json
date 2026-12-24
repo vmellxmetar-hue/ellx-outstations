@@ -8390,5 +8390,21 @@
     "wind_kt": 2,
     "visibility": 0.43,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T04:30:00+00:00",
+    "metar": "METAR LJLJ 240430Z 33002KT 0700 R30/1000N FG VV002 01/01 Q1024 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.43,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T05:00:00+00:00",
+    "metar": "METAR LJLJ 240500Z VRB01KT 0700 R30/1100U FG VV002 01/01 Q1023 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 0.43,
+    "qnh_hpa": 1023
   }
 ]

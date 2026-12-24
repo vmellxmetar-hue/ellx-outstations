@@ -8406,5 +8406,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-24T05:00:00+00:00",
+    "metar": "METAR EPKK 240500Z 25002KT 6000 MIFG FEW022 BKN032 03/02 Q1018",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1018
   }
 ]
