@@ -8150,5 +8150,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-24T14:30:00+00:00",
+    "metar": "METAR LPPR 241430Z 25004KT 210V320 7000 NSC 15/10 Q1030",
+    "temperature_c": 15,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1030
   }
 ]
