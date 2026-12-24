@@ -8510,5 +8510,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T14:50:00+00:00",
+    "metar": "METAR LIMC 241450Z 23003KT 190V260 9999 VCFG NSC 04/04 Q1021 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
