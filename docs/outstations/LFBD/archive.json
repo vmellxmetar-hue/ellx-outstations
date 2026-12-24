@@ -8110,5 +8110,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-24T11:30:00+00:00",
+    "metar": "METAR LFBD 241130Z AUTO VRB01KT 9999 OVC007 10/09 Q1034",
+    "temperature_c": 10,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]

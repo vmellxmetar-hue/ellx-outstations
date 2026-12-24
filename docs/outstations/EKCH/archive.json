@@ -8566,5 +8566,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-24T11:20:00+00:00",
+    "metar": "METAR EKCH 241120Z 32006KT 200V360 3000 DZ OVC000 SCT005 06/06 Q1008 TEMPO 5000 NSW BKN008",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 1.86,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-24T11:23:00+00:00",
+    "metar": "METAR EKCH 241123Z 32006KT 200V360 3000 DZ SCT005 OVC015 06/05 Q1008 TEMPO 5000 NSW BKN008",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 1.86,
+    "qnh_hpa": 1008
   }
 ]

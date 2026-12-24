@@ -8070,5 +8070,13 @@
     "wind_kt": 4,
     "visibility": 0.75,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T11:20:00+00:00",
+    "metar": "METAR LIML 241120Z 24004KT 5000 BR SCT001 SCT003 03/03 Q1024 BECMG SCT 010",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
   }
 ]
