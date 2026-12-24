@@ -8206,5 +8206,13 @@
     "wind_kt": 12,
     "visibility": 0.75,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-24T15:30:00+00:00",
+    "metar": "METAR GCFV 241530Z 14010KT 100V160 1200 R01/P2000 R19/P2000 HZ NSC 22/12 Q1019",
+    "temperature_c": 22,
+    "wind_kt": 10,
+    "visibility": 0.75,
+    "qnh_hpa": 1019
   }
 ]
