@@ -8830,5 +8830,21 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T09:26:00+00:00",
+    "metar": "SPECI LHBP 240926Z VRB01KT 7000 1900SE BKN038 03/02 Q1020 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T09:30:00+00:00",
+    "metar": "METAR LHBP 240930Z VRB01KT 6000 1900SE BKN041 03/03 Q1020 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1020
   }
 ]
