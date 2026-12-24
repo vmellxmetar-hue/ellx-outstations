@@ -8342,5 +8342,13 @@
     "wind_kt": 1,
     "visibility": 2.17,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T01:00:00+00:00",
+    "metar": "METAR EPKK 240100Z 25002KT 3500 MIFG BR BKN026 02/02 Q1020",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 2.17,
+    "qnh_hpa": 1020
   }
 ]
