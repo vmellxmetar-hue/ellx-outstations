@@ -8286,5 +8286,13 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-24T06:20:00+00:00",
+    "metar": "METAR LIPE 240620Z 23003KT 3000 BCFG SCT003 02/01 Q1025",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
   }
 ]

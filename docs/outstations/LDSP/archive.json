@@ -8030,5 +8030,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-24T06:30:00+00:00",
+    "metar": "METAR LDSP 240630Z 07007KT 040V110 CAVOK 10/M01 Q1021 BECMG 34004KT",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
