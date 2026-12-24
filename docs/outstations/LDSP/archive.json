@@ -8214,5 +8214,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-24T18:00:00+00:00",
+    "metar": "METAR LDSP 241800Z 33010KT 300V360 9999 SCT080 12/00 Q1017 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

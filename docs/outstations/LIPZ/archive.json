@@ -8598,5 +8598,13 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T17:50:00+00:00",
+    "metar": "METAR LIPZ 241750Z 35004KT 1000 R04R/P2000N BCFG OVC003 03/03 Q1020 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": 0.62,
+    "qnh_hpa": 1020
   }
 ]
