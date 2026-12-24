@@ -7934,5 +7934,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-24T00:20:00+00:00",
+    "metar": "METAR EGCC 240020Z COR AUTO 23008KT 9999 NCD 10/07 Q1017 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
