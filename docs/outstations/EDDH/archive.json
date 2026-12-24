@@ -8366,5 +8366,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-24T02:50:00+00:00",
+    "metar": "METAR EDDH 240250Z AUTO 28014KT 240V300 9999 VCSH FEW025 FEW///TCU 09/07 Q1007 RESHRA NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

@@ -8286,5 +8286,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-24T02:50:00+00:00",
+    "metar": "METAR LTBJ 240250Z VRB01KT CAVOK 09/08 Q1015 NOSIG RMK RWY16 VRB01KT",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

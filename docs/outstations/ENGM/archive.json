@@ -8342,5 +8342,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-24T02:50:00+00:00",
+    "metar": "METAR ENGM 240250Z 08003KT 050V110 9999 -RA BKN004 02/01 Q1002",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]
