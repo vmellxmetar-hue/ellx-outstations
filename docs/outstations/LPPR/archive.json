@@ -8222,5 +8222,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-24T19:00:00+00:00",
+    "metar": "METAR LPPR 241900Z 03003KT 6000 NSC 10/09 Q1031",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1031
   }
 ]

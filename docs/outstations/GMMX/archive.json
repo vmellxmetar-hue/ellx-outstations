@@ -8390,5 +8390,13 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T19:00:00+00:00",
+    "metar": "METAR GMMX 241900Z 26003KT 8000 NSC 16/09 Q1024 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
   }
 ]
