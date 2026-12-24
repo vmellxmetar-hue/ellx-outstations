@@ -8318,5 +8318,13 @@
     "wind_kt": 15,
     "visibility": 2.67,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-23T23:50:00+00:00",
+    "metar": "METAR EDDH 232350Z AUTO 24015KT 200V270 6000 -SHRA BKN007 BKN011 BKN018 FEW///TCU 09/08 Q1007 RESHRA TEMPO 4500 SHRA",
+    "temperature_c": 9,
+    "wind_kt": 15,
+    "visibility": 3.73,
+    "qnh_hpa": 1007
   }
 ]

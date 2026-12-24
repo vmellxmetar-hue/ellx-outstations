@@ -8654,5 +8654,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-24T00:00:00+00:00",
+    "metar": "METAR LEBB 240000Z AUTO 10001KT 2700 1200NW BR VV001 11/11 Q1034",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": 1.68,
+    "qnh_hpa": 1034
   }
 ]
