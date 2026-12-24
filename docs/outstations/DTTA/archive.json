@@ -7958,5 +7958,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T09:00:00+00:00",
+    "metar": "METAR DTTA 240900Z 30013KT 6000 -RA SCT023 FEW026CB BKN030 13/13 Q1024",
+    "temperature_c": 13,
+    "wind_kt": 13,
+    "visibility": 3.73,
+    "qnh_hpa": 1024
   }
 ]

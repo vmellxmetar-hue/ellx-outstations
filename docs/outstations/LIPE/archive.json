@@ -8326,5 +8326,13 @@
     "wind_kt": 6,
     "visibility": 0.31,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-24T08:50:00+00:00",
+    "metar": "METAR LIPE 240850Z 25004KT 0500 R12/1000U R30/1400N FG BKN002 02/02 Q1025",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 0.31,
+    "qnh_hpa": 1025
   }
 ]

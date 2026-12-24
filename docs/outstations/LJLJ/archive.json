@@ -8462,5 +8462,13 @@
     "wind_kt": 4,
     "visibility": 1.86,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-24T09:00:00+00:00",
+    "metar": "METAR LJLJ 240900Z 29003KT 250V330 3000 BR OVC002 01/00 Q1023 BECMG 6000 NSW OVC003",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1023
   }
 ]
