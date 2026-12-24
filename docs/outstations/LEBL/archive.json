@@ -8198,5 +8198,21 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-24T09:53:00+00:00",
+    "metar": "SPECI LEBL 240953Z 32013G23KT CAVOK 11/04 Q1030 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-24T10:00:00+00:00",
+    "metar": "METAR LEBL 241000Z 32012G23KT 270V350 CAVOK 12/04 Q1030 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
