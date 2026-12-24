@@ -8598,5 +8598,13 @@
     "wind_kt": 2,
     "visibility": 0.25,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T17:30:00+00:00",
+    "metar": "METAR LJLJ 241730Z 29005KT 0400 R30/0650N FG VV002 01/01 Q1019 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1019
   }
 ]
