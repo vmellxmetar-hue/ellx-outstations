@@ -8342,5 +8342,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T22:00:00+00:00",
+    "metar": "METAR GCLP 242200Z 24004KT 210V290 CAVOK 19/14 Q1020 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
