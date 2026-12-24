@@ -8094,5 +8094,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-24T04:00:00+00:00",
+    "metar": "METAR LEMD 240400Z 35001KT CAVOK M00/M01 Q1032 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

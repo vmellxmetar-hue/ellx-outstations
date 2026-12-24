@@ -8038,5 +8038,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-24T04:00:00+00:00",
+    "metar": "METAR GCRR 240400Z AUTO 04015KT 8000 NCD 19/15 Q1019",
+    "temperature_c": 19,
+    "wind_kt": 15,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]

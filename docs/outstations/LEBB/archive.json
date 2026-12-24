@@ -8718,5 +8718,13 @@
     "wind_kt": 0,
     "visibility": 0.09,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-24T04:00:00+00:00",
+    "metar": "METAR LEBB 240400Z 08002KT 0200 R30/0800N R12/0600N FG VV002 10/10 Q1033 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 0.12,
+    "qnh_hpa": 1033
   }
 ]
