@@ -8550,5 +8550,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-24T15:50:00+00:00",
+    "metar": "METAR ENGM 241550Z 06002KT 9999 FEW005 BKN008 02/01 Q1010 TEMPO BKN004",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

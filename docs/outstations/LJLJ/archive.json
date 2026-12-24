@@ -8574,5 +8574,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-24T16:00:00+00:00",
+    "metar": "METAR LJLJ 241600Z 13004KT 2000 BR MIFG BKN002 BKN210 01/01 Q1019 TEMPO 0800 FG",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 1.24,
+    "qnh_hpa": 1019
   }
 ]
