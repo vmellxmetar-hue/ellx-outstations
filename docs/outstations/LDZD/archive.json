@@ -8134,5 +8134,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-24T12:30:00+00:00",
+    "metar": "METAR LDZD 241230Z 30005KT CAVOK 13/02 Q1019 BECMG 31007KT",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
