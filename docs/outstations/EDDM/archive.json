@@ -9302,5 +9302,13 @@
     "wind_kt": 8,
     "visibility": 2.61,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-25T20:50:00+00:00",
+    "metar": "METAR EDDM 252050Z AUTO 27007KT 4900 -DZ BR BKN005 08/07 Q1031 REDZ NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 3.04,
+    "qnh_hpa": 1031
   }
 ]
