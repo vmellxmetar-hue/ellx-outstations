@@ -9078,5 +9078,13 @@
     "wind_kt": 8,
     "visibility": 0.75,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-25T07:20:00+00:00",
+    "metar": "METAR EFRO 250720Z AUTO 17007KT 1600 1400 R21/2000N -SHSN OVC001 M04/M05 Q1016",
+    "temperature_c": -4,
+    "wind_kt": 7,
+    "visibility": 0.99,
+    "qnh_hpa": 1016
   }
 ]
