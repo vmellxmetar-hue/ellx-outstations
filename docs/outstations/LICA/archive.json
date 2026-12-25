@@ -8622,5 +8622,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-25T19:50:00+00:00",
+    "metar": "METAR LICA 251950Z AUTO 36006KT 310V030 9999 BKN120/// 12/04 Q1016",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

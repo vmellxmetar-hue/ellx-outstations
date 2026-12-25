@@ -9286,5 +9286,13 @@
     "wind_kt": 8,
     "visibility": 2.8,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-25T19:50:00+00:00",
+    "metar": "METAR EDDM 251950Z AUTO 27008KT 4100 DZ BR BKN005 08/07 Q1030 BECMG OVC004",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 2.55,
+    "qnh_hpa": 1030
   }
 ]
