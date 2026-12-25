@@ -8470,5 +8470,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-25T16:30:00+00:00",
+    "metar": "METAR GOBD 251630Z 25008KT 220V290 CAVOK 31/07 Q1011 NOSIG",
+    "temperature_c": 31,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
