@@ -8430,5 +8430,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-25T08:00:00+00:00",
+    "metar": "METAR LPMA 250800Z 20010KT 8000 VCSH BKN016 19/16 Q1022",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 1022
   }
 ]

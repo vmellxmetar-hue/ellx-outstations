@@ -8470,5 +8470,13 @@
     "wind_kt": 17,
     "visibility": 3.11,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-25T08:00:00+00:00",
+    "metar": "METAR GCLA 250800Z 20013KT 160V240 4000 HZ NSC 21/10 Q1020",
+    "temperature_c": 21,
+    "wind_kt": 13,
+    "visibility": 2.49,
+    "qnh_hpa": 1020
   }
 ]
