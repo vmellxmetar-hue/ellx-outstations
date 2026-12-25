@@ -9150,5 +9150,13 @@
     "wind_kt": 12,
     "visibility": 2.49,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-25T11:20:00+00:00",
+    "metar": "METAR EDDM 251120Z AUTO 27012KT 2500 -SHRA BR BKN006 FEW///TCU 07/06 Q1026 RESHRA TEMPO 5000 NSW",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": 1.55,
+    "qnh_hpa": 1026
   }
 ]

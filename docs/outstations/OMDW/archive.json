@@ -8950,5 +8950,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-25T11:30:00+00:00",
+    "metar": "METAR OMDW 251130Z 34012KT 8000 NSC 24/04 Q1021 TEMPO 4000 DU",
+    "temperature_c": 24,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1021
   }
 ]

@@ -9142,5 +9142,13 @@
     "wind_kt": 6,
     "visibility": 0.5,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-25T11:20:00+00:00",
+    "metar": "METAR EFRO 251120Z AUTO 17008KT 3600 -SHSN OVC001 M02/M02 Q1015 REFZRA",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": 2.24,
+    "qnh_hpa": 1015
   }
 ]
