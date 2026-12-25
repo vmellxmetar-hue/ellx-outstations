@@ -8598,5 +8598,13 @@
     "wind_kt": 10,
     "visibility": 4.97,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-25T17:00:00+00:00",
+    "metar": "METAR GCTS 251700Z 11011KT 9000 NSC 20/10 Q1022 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 11,
+    "visibility": 5.59,
+    "qnh_hpa": 1022
   }
 ]

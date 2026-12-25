@@ -8702,5 +8702,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T17:00:00+00:00",
+    "metar": "METAR LEBL 251700Z 32010KT 270V350 CAVOK 16/05 Q1024 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
