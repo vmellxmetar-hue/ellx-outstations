@@ -8390,5 +8390,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-25T05:20:00+00:00",
+    "metar": "METAR EGLC 250520Z AUTO 25011G21KT 9999 OVC011 13/10 Q1023",
+    "temperature_c": 13,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
