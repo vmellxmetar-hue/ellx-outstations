@@ -9134,5 +9134,13 @@
     "wind_kt": 5,
     "visibility": 0.47,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-25T10:50:00+00:00",
+    "metar": "METAR EFRO 251050Z AUTO 16006KT 130V190 0800 0650 R21/0900U -SHSN VV002 M02/M03 Q1015 REFZDZ",
+    "temperature_c": -2,
+    "wind_kt": 6,
+    "visibility": 0.5,
+    "qnh_hpa": 1015
   }
 ]
