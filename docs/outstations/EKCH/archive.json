@@ -9150,5 +9150,13 @@
     "wind_kt": 9,
     "visibility": 0.75,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T21:50:00+00:00",
+    "metar": "METAR EKCH 252150Z 20007KT 0800 R22L/P1500N R04L/P1500N R12/P1500D FG -DZ VV003 07/07 Q1024 TEMPO 2000 BR",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": 0.5,
+    "qnh_hpa": 1024
   }
 ]
