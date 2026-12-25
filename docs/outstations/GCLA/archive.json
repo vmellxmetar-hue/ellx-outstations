@@ -8438,5 +8438,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-25T06:00:00+00:00",
+    "metar": "METAR GCLA 250600Z 22016KT 180V250 7000 NSC 22/08 Q1018",
+    "temperature_c": 22,
+    "wind_kt": 16,
+    "visibility": 4.35,
+    "qnh_hpa": 1018
   }
 ]

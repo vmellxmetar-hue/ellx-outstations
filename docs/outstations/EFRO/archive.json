@@ -9054,5 +9054,13 @@
     "wind_kt": 5,
     "visibility": 1.12,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-25T05:50:00+00:00",
+    "metar": "METAR EFRO 250550Z AUTO 16005KT 1500 1300 R21/1900N BCFG VV002 M05/M06 Q1016",
+    "temperature_c": -5,
+    "wind_kt": 5,
+    "visibility": 0.93,
+    "qnh_hpa": 1016
   }
 ]
