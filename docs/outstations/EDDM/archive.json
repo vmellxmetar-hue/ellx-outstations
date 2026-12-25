@@ -9134,5 +9134,13 @@
     "wind_kt": 12,
     "visibility": 1.93,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-25T10:20:00+00:00",
+    "metar": "METAR EDDM 251020Z AUTO 27012KT 3000 SHRA BR BKN006 BKN018 SCT///TCU 07/06 Q1025 TEMPO NSW",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
   }
 ]
