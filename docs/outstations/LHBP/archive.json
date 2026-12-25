@@ -9406,5 +9406,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T18:00:00+00:00",
+    "metar": "METAR LHBP 251800Z 35007KT 9999 BKN040 04/03 Q1024 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
