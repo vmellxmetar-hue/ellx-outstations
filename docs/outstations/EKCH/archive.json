@@ -8830,5 +8830,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-25T03:20:00+00:00",
+    "metar": "METAR EKCH 250320Z AUTO 15007KT 9999 OVC017/// 06/05 Q1019 TEMPO 4000 BR BKN008",
+    "temperature_c": 6,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-25T03:40:00+00:00",
+    "metar": "METAR EKCH 250340Z 15006KT 9999 BKN015 06/05 Q1019 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

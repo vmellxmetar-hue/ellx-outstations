@@ -8734,5 +8734,13 @@
     "wind_kt": 4,
     "visibility": 1.12,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-25T03:20:00+00:00",
+    "metar": "METAR ENGM 250320Z 19005KT 3700 1400SW -DZ BR VV004 02/01 Q1014",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 2.3,
+    "qnh_hpa": 1014
   }
 ]
