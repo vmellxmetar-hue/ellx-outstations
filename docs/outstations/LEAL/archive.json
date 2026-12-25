@@ -8390,5 +8390,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-25T02:30:00+00:00",
+    "metar": "METAR LEAL 250230Z 25005KT 220V280 CAVOK 07/01 Q1031 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
