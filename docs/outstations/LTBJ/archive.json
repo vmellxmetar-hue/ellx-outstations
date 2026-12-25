@@ -8974,5 +8974,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-25T18:20:00+00:00",
+    "metar": "METAR LTBJ 251820Z 14003KT 120V180 9999 FEW006 BKN025 BKN090 10/10 Q1012 RESHRA NOSIG RMK RWY16 18005KT",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
