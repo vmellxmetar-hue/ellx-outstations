@@ -8318,5 +8318,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-25T00:30:00+00:00",
+    "metar": "METAR LDSP 250030Z AUTO VRB03KT CAVOK 10/M01 Q1018",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

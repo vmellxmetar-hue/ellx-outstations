@@ -8310,5 +8310,13 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-25T00:30:00+00:00",
+    "metar": "METAR LEAM 250030Z AUTO 34007KT CAVOK 08/02 Q1032",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

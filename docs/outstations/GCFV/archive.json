@@ -8350,5 +8350,13 @@
     "wind_kt": 20,
     "visibility": 4.35,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-25T00:30:00+00:00",
+    "metar": "METAR GCFV 250030Z AUTO 14021KT 7000 NCD 21/09 Q1022",
+    "temperature_c": 21,
+    "wind_kt": 21,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
   }
 ]
