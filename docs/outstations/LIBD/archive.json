@@ -8174,5 +8174,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-24T23:50:00+00:00",
+    "metar": "METAR LIBD 242350Z AUTO 29011KT 9999 NCD 10/06 Q1016",
+    "temperature_c": 10,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

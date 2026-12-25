@@ -9094,5 +9094,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-25T00:00:00+00:00",
+    "metar": "METAR LHBP 250000Z 13004KT 090V170 6000 0500SE R31L/P2000N R31R/0450D BCFG FEW002 01/00 Q1017 BECMG 0300 FG VV002",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
   }
 ]
