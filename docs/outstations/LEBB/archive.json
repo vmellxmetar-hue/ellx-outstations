@@ -9302,5 +9302,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-25T15:00:00+00:00",
+    "metar": "METAR LEBB 251500Z 28005KT 230V320 CAVOK 14/11 Q1032 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]

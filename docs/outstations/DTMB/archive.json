@@ -8454,5 +8454,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-25T15:00:00+00:00",
+    "metar": "METAR DTMB 251500Z 29011KT 9999 FEW026 18/08 Q1020",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
