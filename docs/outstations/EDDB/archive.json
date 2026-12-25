@@ -9110,5 +9110,13 @@
     "wind_kt": 2,
     "visibility": 5.59,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-25T09:50:00+00:00",
+    "metar": "METAR EDDB 250950Z AUTO 14003KT 110V180 CAVOK 07/05 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
