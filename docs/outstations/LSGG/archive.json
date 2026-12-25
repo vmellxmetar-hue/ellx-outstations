@@ -8414,5 +8414,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-25T06:50:00+00:00",
+    "metar": "METAR LSGG 250650Z AUTO VRB02KT 5000 1300NE R04/P2000N R22/P2000N BR NCD 02/02 Q1029 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1029
   }
 ]

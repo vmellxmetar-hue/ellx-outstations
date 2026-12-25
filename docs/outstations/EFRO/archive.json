@@ -9070,5 +9070,13 @@
     "wind_kt": 7,
     "visibility": 1.12,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-25T06:50:00+00:00",
+    "metar": "METAR EFRO 250650Z AUTO 17008KT 1200 R21/1500U -FZRA VV002 M04/M05 Q1016",
+    "temperature_c": -4,
+    "wind_kt": 8,
+    "visibility": 0.75,
+    "qnh_hpa": 1016
   }
 ]

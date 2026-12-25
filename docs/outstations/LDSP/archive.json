@@ -8422,5 +8422,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-25T07:00:00+00:00",
+    "metar": "METAR LDSP 250700Z 23006KT 180V290 CAVOK 09/02 Q1018 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

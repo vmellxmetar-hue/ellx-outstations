@@ -8414,5 +8414,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-25T07:00:00+00:00",
+    "metar": "METAR EIDW 250700Z 20011KT 180V250 9999 FEW017 BKN019 12/10 Q1015",
+    "temperature_c": 12,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

@@ -8486,5 +8486,13 @@
     "wind_kt": 24,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T07:00:00+00:00",
+    "metar": "METAR GCRR 250700Z 13021KT CAVOK 19/10 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
