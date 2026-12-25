@@ -9294,5 +9294,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-25T21:20:00+00:00",
+    "metar": "METAR EDDB 252120Z AUTO 16006KT 5000 BR BKN007 06/05 Q1028 TEMPO 2000 DZ BKN004",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 3.11,
+    "qnh_hpa": 1028
   }
 ]
