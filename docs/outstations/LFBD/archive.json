@@ -8374,5 +8374,13 @@
     "wind_kt": 4,
     "visibility": 0.31,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-25T04:00:00+00:00",
+    "metar": "METAR LFBD 250400Z AUTO 13006KT 0450 0400E R23/0550N R05/0600N R29/0500N FG VV/// 06/06 Q1031",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 0.28,
+    "qnh_hpa": 1031
   }
 ]

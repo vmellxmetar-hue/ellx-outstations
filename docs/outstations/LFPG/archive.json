@@ -8430,5 +8430,13 @@
     "wind_kt": 9,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-25T04:00:00+00:00",
+    "metar": "METAR LFPG 250400Z 25008KT 8000 OVC007 10/09 Q1027 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1027
   }
 ]

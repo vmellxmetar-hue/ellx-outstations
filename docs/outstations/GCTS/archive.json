@@ -8390,5 +8390,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-25T04:00:00+00:00",
+    "metar": "METAR GCTS 250400Z 09011G21KT 060V140 8000 NSC 22/07 Q1021 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 11,
+    "visibility": 4.97,
+    "qnh_hpa": 1021
   }
 ]
