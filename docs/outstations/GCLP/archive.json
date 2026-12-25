@@ -8566,5 +8566,13 @@
     "wind_kt": 11,
     "visibility": 5.59,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T12:00:00+00:00",
+    "metar": "METAR GCLP 251200Z 18012KT 140V210 9000 NSC 22/08 Q1024 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 12,
+    "visibility": 5.59,
+    "qnh_hpa": 1024
   }
 ]
