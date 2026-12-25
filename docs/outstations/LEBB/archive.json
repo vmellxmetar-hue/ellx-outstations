@@ -9438,5 +9438,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-25T23:30:00+00:00",
+    "metar": "METAR LEBB 252330Z AUTO VRB02KT CAVOK 05/04 Q1033",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
