@@ -8870,5 +8870,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-25T19:20:00+00:00",
+    "metar": "METAR ESSA 251920Z 20009KT 2600 BR BKN005 03/02 Q1019 BECMG 4000 BKN003",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": 1.62,
+    "qnh_hpa": 1019
   }
 ]

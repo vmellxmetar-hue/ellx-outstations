@@ -9110,5 +9110,13 @@
     "wind_kt": 12,
     "visibility": 0.93,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T19:20:00+00:00",
+    "metar": "METAR EKCH 251920Z 18013KT 2500 BR OVC001 06/06 Q1023 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 1.55,
+    "qnh_hpa": 1023
   }
 ]
