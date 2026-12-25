@@ -4206,5 +4206,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-25T08:00:00+00:00",
+    "metar": "METAR HEGN 250800Z 05005KT CAVOK 24/15 Q1016 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

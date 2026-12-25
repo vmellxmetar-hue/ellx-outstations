@@ -9102,5 +9102,13 @@
     "wind_kt": 9,
     "visibility": 2.3,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T08:20:00+00:00",
+    "metar": "METAR EDDM 250820Z AUTO 27011KT 3000 -SHRA BR BKN006 FEW///TCU 06/05 Q1025 TEMPO 2500 RADZ",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
   }
 ]

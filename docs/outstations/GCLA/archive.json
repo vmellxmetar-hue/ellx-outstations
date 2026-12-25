@@ -8478,5 +8478,13 @@
     "wind_kt": 13,
     "visibility": 2.49,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-25T08:30:00+00:00",
+    "metar": "METAR GCLA 250830Z 21015KT 4500 HZ FEW050 21/12 Q1020",
+    "temperature_c": 21,
+    "wind_kt": 15,
+    "visibility": 2.8,
+    "qnh_hpa": 1020
   }
 ]
