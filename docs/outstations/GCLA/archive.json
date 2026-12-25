@@ -8414,5 +8414,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-25T04:30:00+00:00",
+    "metar": "METAR GCLA 250430Z AUTO 20010KT 150V250 CAVOK 22/10 Q1019",
+    "temperature_c": 22,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
