@@ -9222,5 +9222,13 @@
     "wind_kt": 0,
     "visibility": 2.61,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-25T06:30:00+00:00",
+    "metar": "METAR LHBP 250630Z 16001KT 3000 BCFG BR NSC M00/M01 Q1018 BECMG 5000 BR",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 1.86,
+    "qnh_hpa": 1018
   }
 ]
