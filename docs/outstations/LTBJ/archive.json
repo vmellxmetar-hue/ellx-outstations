@@ -8822,5 +8822,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-25T09:20:00+00:00",
+    "metar": "METAR LTBJ 250920Z 16006KT 8000 -SHRA FEW015 BKN025 BKN090 12/11 Q1012 NOSIG RMK RWY16 19008KT",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1012
   }
 ]

@@ -8494,5 +8494,21 @@
     "wind_kt": 16,
     "visibility": 2.49,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-25T09:20:00+00:00",
+    "metar": "SPECI GCLA 250920Z 19016KT 150V220 5000 HZ FEW050 21/13 Q1021",
+    "temperature_c": 21,
+    "wind_kt": 16,
+    "visibility": 3.11,
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-25T09:30:00+00:00",
+    "metar": "METAR GCLA 250930Z 19014KT 160V230 5000 HZ FEW050 21/13 Q1021",
+    "temperature_c": 21,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1021
   }
 ]

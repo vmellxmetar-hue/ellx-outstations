@@ -8438,5 +8438,13 @@
     "wind_kt": 2,
     "visibility": 1.68,
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-25T09:20:00+00:00",
+    "metar": "METAR EGPH 250920Z VRB01KT 2700 -DZ FEW003 OVC015 08/08 Q1013",
+    "temperature_c": 8,
+    "wind_kt": 1,
+    "visibility": 1.68,
+    "qnh_hpa": 1013
   }
 ]

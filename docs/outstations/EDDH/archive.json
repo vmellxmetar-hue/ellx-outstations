@@ -8854,5 +8854,13 @@
     "wind_kt": 4,
     "visibility": 1.55,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-25T09:20:00+00:00",
+    "metar": "METAR EDDH 250920Z AUTO 21006KT 2000 DZ BR OVC003 09/09 Q1021 TEMPO 3500 NSW",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 1.24,
+    "qnh_hpa": 1021
   }
 ]

@@ -9110,5 +9110,13 @@
     "wind_kt": 6,
     "visibility": 0.93,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-25T09:20:00+00:00",
+    "metar": "METAR EFRO 250920Z AUTO 15004KT 110V180 1100 R21/1600D -SHSN VV002 M03/M03 Q1016",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 0.68,
+    "qnh_hpa": 1016
   }
 ]
