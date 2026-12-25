@@ -8606,5 +8606,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-25T22:20:00+00:00",
+    "metar": "METAR LGSA 252220Z 27007KT 8000 RA SCT010 FEW016TCU BKN025 BKN080 10/08 Q1013",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1013
   }
 ]
