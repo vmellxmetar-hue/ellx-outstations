@@ -8510,5 +8510,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-25T13:00:00+00:00",
+    "metar": "METAR LPPS 251300Z 17018KT 9999 FEW015 22/14 Q1022",
+    "temperature_c": 22,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

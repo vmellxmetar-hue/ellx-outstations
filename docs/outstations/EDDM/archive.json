@@ -9174,5 +9174,13 @@
     "wind_kt": 12,
     "visibility": 1.55,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-25T12:50:00+00:00",
+    "metar": "METAR EDDM 251250Z AUTO 27011KT 2900 -RADZ BR BKN006 07/07 Q1026 TEMPO 3000",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": 1.8,
+    "qnh_hpa": 1026
   }
 ]
