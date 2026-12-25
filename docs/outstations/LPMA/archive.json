@@ -8630,5 +8630,13 @@
     "wind_kt": 10,
     "visibility": 5.59,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-25T20:30:00+00:00",
+    "metar": "METAR LPMA 252030Z 18010KT 9000 FEW015 20/16 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 10,
+    "visibility": 5.59,
+    "qnh_hpa": 1024
   }
 ]

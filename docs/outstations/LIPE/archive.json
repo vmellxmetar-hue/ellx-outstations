@@ -8894,5 +8894,13 @@
     "wind_kt": 2,
     "visibility": 0.06,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-25T20:20:00+00:00",
+    "metar": "METAR LIPE 252020Z VRB02KT 0100 R12/0400N R30/0400N FG VV001 04/03 Q1025",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 0.06,
+    "qnh_hpa": 1025
   }
 ]
