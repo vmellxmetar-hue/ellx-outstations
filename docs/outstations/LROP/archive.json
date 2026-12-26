@@ -9278,5 +9278,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-26T10:00:00+00:00",
+    "metar": "METAR LROP 261000Z 00000KT 5000 BR BKN006 08/07 Q1026 BECMG 7000 NSW SCT007",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": 3.11,
+    "qnh_hpa": 1026
   }
 ]
