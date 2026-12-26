@@ -8966,5 +8966,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T17:20:00+00:00",
+    "metar": "METAR LSGG 261720Z AUTO 25002KT 2200 0700SW R04/0900D R22/P2000N BCFG OVC002 05/04 Q1029 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 1.37,
+    "qnh_hpa": 1029
   }
 ]

@@ -9398,5 +9398,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T17:30:00+00:00",
+    "metar": "METAR LROP 261730Z 00000KT 5000 -RA BR FEW038 BKN045 07/07 Q1025 TEMPO 3000 -RA BR",
+    "temperature_c": 7,
+    "wind_kt": 0,
+    "visibility": 3.11,
+    "qnh_hpa": 1025
   }
 ]
