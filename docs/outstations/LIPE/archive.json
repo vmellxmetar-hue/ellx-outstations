@@ -9134,5 +9134,13 @@
     "wind_kt": 7,
     "visibility": 0.25,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-26T11:20:00+00:00",
+    "metar": "METAR LIPE 261120Z 29005KT 260V330 0400 R12/1500D R30/1400N FG VV001 03/03 Q1032",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 0.25,
+    "qnh_hpa": 1032
   }
 ]
