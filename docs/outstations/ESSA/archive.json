@@ -9086,5 +9086,13 @@
     "wind_kt": 10,
     "visibility": 2.61,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-26T08:50:00+00:00",
+    "metar": "METAR ESSA 260850Z 21009KT 3100 BR OVC002 04/04 Q1017 TEMPO 4000",
+    "temperature_c": 4,
+    "wind_kt": 9,
+    "visibility": 1.93,
+    "qnh_hpa": 1017
   }
 ]

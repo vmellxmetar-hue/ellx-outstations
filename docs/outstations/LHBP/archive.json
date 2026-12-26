@@ -9662,5 +9662,21 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T09:00:00+00:00",
+    "metar": "METAR LHBP 260900Z 30005KT 5000 2000 BCFG BR FEW002 02/01 Q1031 TEMPO 0500 FZFG BKN001",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T09:06:00+00:00",
+    "metar": "SPECI LHBP 260906Z 30005KT 3000 BCFG BR FEW002 03/01 Q1031 TEMPO 0500 FZFG BKN001",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 1.86,
+    "qnh_hpa": 1031
   }
 ]

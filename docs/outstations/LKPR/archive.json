@@ -9238,5 +9238,13 @@
     "wind_kt": 2,
     "visibility": 0.56,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T09:00:00+00:00",
+    "metar": "METAR LKPR 260900Z VRB02KT 1500 0700SW R24/P2000N R30/1400U BR BCFG VV003 06/06 Q1031 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 0.93,
+    "qnh_hpa": 1031
   }
 ]
