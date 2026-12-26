@@ -9110,5 +9110,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-26T01:20:00+00:00",
+    "metar": "METAR EDDH 260120Z AUTO 25005KT 3600 -RADZ BR BKN007 BKN011 10/10 Q1027 REDZ TEMPO 9999 BKN004",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 2.24,
+    "qnh_hpa": 1027
   }
 ]
