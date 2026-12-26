@@ -9038,5 +9038,13 @@
     "wind_kt": 4,
     "visibility": 1.37,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-26T21:50:00+00:00",
+    "metar": "METAR LSGG 262150Z AUTO VRB03KT 1100 0600SW R04/0900N R22/1400U BCFG BKN002 04/04 Q1028 TEMPO 0700 FG VV002",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 0.68,
+    "qnh_hpa": 1028
   }
 ]

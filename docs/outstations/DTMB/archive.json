@@ -8942,5 +8942,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T22:00:00+00:00",
+    "metar": "METAR DTMB 262200Z 32010KT 290V350 9999 FEW023 15/08 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
