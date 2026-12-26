@@ -9638,5 +9638,29 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T08:30:00+00:00",
+    "metar": "METAR LHBP 260830Z 33002KT 8000 3100W BCFG BR FEW001 02/01 Q1031 TEMPO TL0900 5000 PRFG BR TEMPO FM0900 0500 FZFG BKN001",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T08:37:00+00:00",
+    "metar": "SPECI LHBP 260837Z 32002KT 8000 1100 BCFG BR FEW001 02/01 Q1031 TEMPO TL0900 5000 PRFG BR TEMPO FM0900 0500 FZFG BKN001",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T08:38:00+00:00",
+    "metar": "SPECI LHBP 260838Z 32002KT 8000 3100 FEW001 02/01 Q1031 TEMPO TL0900 5000 PRFG BR TEMPO FM0900 0500 FZFG BKN001",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
   }
 ]
