@@ -8862,5 +8862,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T10:30:00+00:00",
+    "metar": "METAR LFMT 261030Z AUTO 06007KT CAVOK 14/08 Q1031",
+    "temperature_c": 14,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
