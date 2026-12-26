@@ -9702,5 +9702,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-26T22:20:00+00:00",
+    "metar": "METAR EDDB 262220Z AUTO 18007KT 9999 SCT013 07/06 Q1014 TEMPO BKN014",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

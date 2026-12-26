@@ -9438,5 +9438,13 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-26T22:20:00+00:00",
+    "metar": "METAR LIPZ 262220Z 25004KT 0600 R04R/0500N FG VV002 01/01 Q1025 BECMG 0300 FG",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 0.37,
+    "qnh_hpa": 1025
   }
 ]
