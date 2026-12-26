@@ -8742,5 +8742,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T02:30:00+00:00",
+    "metar": "METAR LDZD 260230Z AUTO VRB03KT CAVOK 10/M02 Q1025",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

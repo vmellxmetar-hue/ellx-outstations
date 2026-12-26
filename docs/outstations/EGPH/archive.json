@@ -8710,5 +8710,13 @@
     "wind_kt": 3,
     "visibility": 5.59,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-26T02:20:00+00:00",
+    "metar": "METAR EGPH 260220Z VRB02KT 4600 RA FEW020 BKN038 OVC046 08/08 Q1012",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 2.86,
+    "qnh_hpa": 1012
   }
 ]

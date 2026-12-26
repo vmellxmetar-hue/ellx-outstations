@@ -8734,5 +8734,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-26T02:20:00+00:00",
+    "metar": "METAR EGCC 260220Z AUTO 17007KT 140V230 9999 OVC014 12/11 Q1020 TEMPO BKN016",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
