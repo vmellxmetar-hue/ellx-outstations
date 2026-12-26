@@ -9286,5 +9286,13 @@
     "wind_kt": 4,
     "visibility": 0.56,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T15:20:00+00:00",
+    "metar": "METAR LIMC 261520Z VRB01KT 0900 R35R/0375D R17L/0375D R35L/0900U FG VV002 03/03 Q1030 BECMG 0600 FG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 0.56,
+    "qnh_hpa": 1030
   }
 ]
