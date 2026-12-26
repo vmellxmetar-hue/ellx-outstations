@@ -9590,5 +9590,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T05:30:00+00:00",
+    "metar": "METAR LHBP 260530Z 36001KT CAVOK M01/M02 Q1029 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]
