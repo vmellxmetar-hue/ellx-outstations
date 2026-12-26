@@ -8822,5 +8822,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T08:00:00+00:00",
+    "metar": "METAR LDSP 260800Z 05014KT CAVOK 13/M02 Q1025 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

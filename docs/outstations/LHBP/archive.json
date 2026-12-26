@@ -9630,5 +9630,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T08:00:00+00:00",
+    "metar": "METAR LHBP 260800Z VRB01KT 8000 VCFG FEW001 01/M01 Q1031 TEMPO TL0830 5000 PRFG BR TEMPO FM0830 0500 FZFG BKN001",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
   }
 ]
