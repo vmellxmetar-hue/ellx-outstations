@@ -8926,5 +8926,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-26T14:30:00+00:00",
+    "metar": "METAR LFBD 261430Z AUTO 27004KT 230V330 9999 OVC006 06/05 Q1032",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
