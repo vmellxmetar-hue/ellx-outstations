@@ -8654,5 +8654,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-26T04:00:00+00:00",
+    "metar": "METAR DTNH 260400Z 34017G28KT CAVOK 16/10 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

@@ -8798,5 +8798,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-26T04:00:00+00:00",
+    "metar": "METAR LEAL 260400Z VRB01KT CAVOK 12/M02 Q1027 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
