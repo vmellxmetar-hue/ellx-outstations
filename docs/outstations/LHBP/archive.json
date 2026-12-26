@@ -9750,5 +9750,21 @@
     "wind_kt": 3,
     "visibility": 0.87,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-26T12:49:00+00:00",
+    "metar": "SPECI LHBP 261249Z 31004KT 2500 BR SCT002 04/02 Q1030 TEMPO 5000 BCFG BR",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": 1.55,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-26T13:00:00+00:00",
+    "metar": "METAR LHBP 261300Z 31004KT 2500 BCFG BR SCT002 04/02 Q1030 TEMPO 5000 BCFG BR",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": 1.55,
+    "qnh_hpa": 1030
   }
 ]
