@@ -4318,5 +4318,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-26T12:00:00+00:00",
+    "metar": "METAR HEMA 261200Z 01016KT 6000 NSC 24/19 Q1014 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 16,
+    "visibility": 3.73,
+    "qnh_hpa": 1014
   }
 ]
