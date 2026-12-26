@@ -9398,5 +9398,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR LTBJ 261950Z 34011KT 9999 SCT030 BKN100 10/07 Q1015 NOSIG RMK RWY16 34012KT",
+    "temperature_c": 10,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR LTBJ 262020Z 33013KT 9999 SCT030 BKN100 10/07 Q1014 NOSIG RMK RWY16 34012KT",
+    "temperature_c": 10,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

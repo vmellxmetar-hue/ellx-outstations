@@ -8910,5 +8910,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T20:00:00+00:00",
+    "metar": "METAR DTMB 262000Z AUTO 01016KT NCD 15/07 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": null,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T20:30:00+00:00",
+    "metar": "METAR DTMB 262030Z 01014KT 9999 SCT023 15/08 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

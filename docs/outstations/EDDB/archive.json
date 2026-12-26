@@ -9662,5 +9662,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR EDDB 261950Z AUTO 18009KT 9999 SCT014 08/06 Q1018 TEMPO BKN014",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR EDDB 262020Z AUTO 18009KT 150V210 9999 SCT013 08/06 Q1017 TEMPO BKN014",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

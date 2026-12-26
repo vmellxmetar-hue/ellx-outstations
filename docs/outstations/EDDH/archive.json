@@ -9406,5 +9406,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR EDDH 261950Z AUTO 24007KT 210V270 9999 OVC016 09/07 Q1014 TEMPO BKN013",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR EDDH 262020Z AUTO 23013KT 180V270 9999 BKN017 09/06 Q1013 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

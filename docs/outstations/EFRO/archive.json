@@ -9662,5 +9662,21 @@
     "wind_kt": 12,
     "visibility": 2.49,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR EFRO 261950Z AUTO 20012KT 9999 OVC002 M01/M01 Q1004 REFZDZ REFZRA",
+    "temperature_c": -1,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR EFRO 262020Z AUTO 19012KT 160V220 7000 OVC002 M01/M01 Q1004 REFZDZ REFZRA",
+    "temperature_c": -1,
+    "wind_kt": 12,
+    "visibility": 4.35,
+    "qnh_hpa": 1004
   }
 ]

@@ -8806,5 +8806,21 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR LGRP 261950Z VRB01KT 9999 FEW016TCU SCT020 12/12 Q1013 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR LGRP 262020Z COR VRB03KT 9999 -DZ FEW016TCU SCT020 12/12 Q1013 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

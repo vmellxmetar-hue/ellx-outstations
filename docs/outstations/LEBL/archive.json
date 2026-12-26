@@ -9134,5 +9134,29 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T20:00:00+00:00",
+    "metar": "METAR LEBL 262000Z 32005KT 240V360 9999 FEW008 11/10 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T20:30:00+00:00",
+    "metar": "METAR LEBL 262030Z 33006KT 270V360 9999 FEW007 SCT009 11/09 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T20:38:00+00:00",
+    "metar": "SPECI LEBL 262038Z 34003KT 320V030 9999 FEW008 SCT009 11/09 Q1029 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

@@ -9054,5 +9054,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T20:00:00+00:00",
+    "metar": "METAR GCLA 262000Z 03008KT 340V090 9999 FEW045 20/10 Q1029",
+    "temperature_c": 20,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T20:30:00+00:00",
+    "metar": "METAR GCLA 262030Z 35008KT 300V030 9999 FEW045 19/10 Q1029",
+    "temperature_c": 19,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

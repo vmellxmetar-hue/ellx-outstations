@@ -9670,5 +9670,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR EDDM 261950Z AUTO 15008KT 9999 BKN003 BKN006 05/05 Q1024 BECMG 4000 BR",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR EDDM 262020Z AUTO 17005KT 1900 1200 R26R/P2000N R26L/1800D BR OVC002 05/05 Q1024 BECMG 1200 OVC001",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": 1.18,
+    "qnh_hpa": 1024
   }
 ]

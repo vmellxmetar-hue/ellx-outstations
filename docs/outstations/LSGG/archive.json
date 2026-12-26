@@ -9006,5 +9006,21 @@
     "wind_kt": 2,
     "visibility": 1.12,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T19:50:00+00:00",
+    "metar": "METAR LSGG 261950Z AUTO VRB03KT 1700 1000SW R04/1400U R22/P2000N BR BKN002 05/04 Q1028 TEMPO 0500 FG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 1.06,
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-26T20:20:00+00:00",
+    "metar": "METAR LSGG 262020Z AUTO VRB01KT 1200 0900SW R04/1400D R22/1500N PRFG BKN001 04/04 Q1028 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 0.75,
+    "qnh_hpa": 1028
   }
 ]

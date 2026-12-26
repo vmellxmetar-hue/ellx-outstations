@@ -9078,5 +9078,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-26T20:00:00+00:00",
+    "metar": "METAR GCRR 262000Z 03012KT CAVOK 18/13 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-26T20:30:00+00:00",
+    "metar": "METAR GCRR 262030Z 03010KT CAVOK 18/13 Q1028",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

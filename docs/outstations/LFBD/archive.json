@@ -9014,5 +9014,21 @@
     "wind_kt": 5,
     "visibility": 5.59,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-26T20:00:00+00:00",
+    "metar": "METAR LFBD 262000Z AUTO 16006KT 7000 BKN003 OVC006 OVC024 06/05 Q1032",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-26T20:30:00+00:00",
+    "metar": "METAR LFBD 262030Z AUTO 17005KT 8000 OVC003 OVC025 06/05 Q1032",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1032
   }
 ]
