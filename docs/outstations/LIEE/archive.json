@@ -8702,5 +8702,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-26T11:50:00+00:00",
+    "metar": "METAR LIEE 261150Z 20005KT 130V240 CAVOK 18/06 Q1026",
+    "temperature_c": 18,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

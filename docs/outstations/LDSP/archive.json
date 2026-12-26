@@ -8886,5 +8886,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-26T12:00:00+00:00",
+    "metar": "METAR LDSP 261200Z 02008KT 330V110 CAVOK 15/M01 Q1025 TEMPO 04007KT",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
