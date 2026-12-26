@@ -9222,5 +9222,13 @@
     "wind_kt": 0,
     "visibility": 1.24,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T06:30:00+00:00",
+    "metar": "METAR LROP 260630Z VRB01KT 3000 BCFG BR NSC 05/05 Q1025 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": 1.86,
+    "qnh_hpa": 1025
   }
 ]

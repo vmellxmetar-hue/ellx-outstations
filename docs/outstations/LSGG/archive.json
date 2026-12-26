@@ -8790,5 +8790,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-26T06:20:00+00:00",
+    "metar": "METAR LSGG 260620Z AUTO VRB01KT 9999 BKN007 01/01 Q1032 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
