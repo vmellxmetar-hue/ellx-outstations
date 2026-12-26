@@ -9414,5 +9414,13 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-26T18:20:00+00:00",
+    "metar": "METAR LTAI 261820Z 33003KT 8000 -TSRA FEW020CB BKN030 12/11 Q1017 BECMG TL1850 NSW RMK RWY18C 30003KT RWY36R 31004KT RWY18L 30005KT",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1017
   }
 ]

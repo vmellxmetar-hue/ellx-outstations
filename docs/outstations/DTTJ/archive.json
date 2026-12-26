@@ -8886,5 +8886,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-26T18:30:00+00:00",
+    "metar": "METAR DTTJ 261830Z 36012KT 9999 FEW020 16/09 Q1024 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

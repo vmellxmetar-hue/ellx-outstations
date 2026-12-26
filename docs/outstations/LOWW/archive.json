@@ -9382,5 +9382,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-26T18:20:00+00:00",
+    "metar": "METAR LOWW 261820Z 17002KT 9999 -DZ BKN010 05/03 Q1028 TEMPO BKN009",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]
