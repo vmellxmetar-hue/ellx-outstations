@@ -8998,5 +8998,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-26T18:50:00+00:00",
+    "metar": "METAR EGCC 261850Z 23010KT 9999 SCT029 SCT045 05/03 Q1013 TEMPO SHRA",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
