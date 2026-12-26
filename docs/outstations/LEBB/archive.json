@@ -9702,5 +9702,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-26T16:00:00+00:00",
+    "metar": "METAR LEBB 261600Z 31010KT CAVOK 16/07 Q1033 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
