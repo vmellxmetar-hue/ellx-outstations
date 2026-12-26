@@ -8998,5 +8998,13 @@
     "wind_kt": 2,
     "visibility": 1.18,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-26T19:20:00+00:00",
+    "metar": "METAR LSGG 261920Z AUTO VRB02KT 1800 1200SW R04/P2000N R22/P2000N BR OVC002 04/04 Q1029 TEMPO 0500 FG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 1.12,
+    "qnh_hpa": 1029
   }
 ]

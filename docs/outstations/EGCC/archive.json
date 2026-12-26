@@ -9006,5 +9006,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-26T19:20:00+00:00",
+    "metar": "METAR EGCC 261920Z AUTO 22008KT 9999 SCT031/// BKN048/// //////CB 05/03 Q1014 TEMPO SHRA",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
