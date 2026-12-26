@@ -8950,5 +8950,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-26T00:20:00+00:00",
+    "metar": "METAR ESSA 260020Z 21007KT 6000 BR OVC003 03/03 Q1019 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 3.73,
+    "qnh_hpa": 1019
   }
 ]

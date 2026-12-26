@@ -8958,5 +8958,13 @@
     "wind_kt": 3,
     "visibility": 0.06,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-26T00:20:00+00:00",
+    "metar": "METAR LIPE 260020Z AUTO VRB01KT 0150 R12/0600N R30/0550N FG VV002 04/03 Q1028",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 0.09,
+    "qnh_hpa": 1028
   }
 ]
