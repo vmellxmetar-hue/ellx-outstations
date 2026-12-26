@@ -8638,5 +8638,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-25T23:50:00+00:00",
+    "metar": "METAR LIRQ 252350Z VRB02KT CAVOK 04/04 Q1026",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

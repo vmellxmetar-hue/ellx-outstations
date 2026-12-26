@@ -9070,5 +9070,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-25T23:50:00+00:00",
+    "metar": "METAR LTAI 252350Z 19008KT 9999 -SHRA FEW015CB BKN025 16/11 Q1015 TEMPO 4000 TSRA RMK RWY18C 17006KT 130V190 RWY36R 20008KT RWY18L 17004KT 140V210",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
