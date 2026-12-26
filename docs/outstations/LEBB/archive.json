@@ -9526,5 +9526,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T05:00:00+00:00",
+    "metar": "METAR LEBB 260500Z 08004KT CAVOK 03/03 Q1031 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]
