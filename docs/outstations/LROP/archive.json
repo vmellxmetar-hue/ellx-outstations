@@ -9214,5 +9214,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-26T06:00:00+00:00",
+    "metar": "METAR LROP 260600Z 00000KT 2000 PRFG NSC 05/05 Q1025 TEMPO 1000 BR",
+    "temperature_c": 5,
+    "wind_kt": 0,
+    "visibility": 1.24,
+    "qnh_hpa": 1025
   }
 ]

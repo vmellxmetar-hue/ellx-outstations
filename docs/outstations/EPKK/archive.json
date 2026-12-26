@@ -9190,5 +9190,13 @@
     "wind_kt": 1,
     "visibility": 2.17,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-26T06:00:00+00:00",
+    "metar": "METAR EPKK 260600Z 26002KT 0500 R25/1400D FG BKN023 03/03 Q1031",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.31,
+    "qnh_hpa": 1031
   }
 ]
