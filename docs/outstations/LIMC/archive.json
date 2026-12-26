@@ -9190,5 +9190,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T09:20:00+00:00",
+    "metar": "METAR LIMC 260920Z VRB01KT 9999 1500S BCFG NSC 03/03 Q1032 TEMPO 1200 BCFG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
