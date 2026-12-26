@@ -9454,5 +9454,13 @@
     "wind_kt": 13,
     "visibility": 1.18,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-26T06:50:00+00:00",
+    "metar": "METAR EFRO 260650Z AUTO 22013KT 2000 1400 R21/P2000D -SN OVC002 M01/M01 Q1008 REFZDZ",
+    "temperature_c": -1,
+    "wind_kt": 13,
+    "visibility": 1.24,
+    "qnh_hpa": 1008
   }
 ]

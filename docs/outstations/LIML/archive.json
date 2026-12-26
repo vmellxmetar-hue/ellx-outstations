@@ -8766,5 +8766,13 @@
     "wind_kt": 3,
     "visibility": 0.03,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-26T06:50:00+00:00",
+    "metar": "METAR LIML 260650Z 26003KT 210V290 0050 R35/0350N FG VV001 02/02 Q1032 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 0.03,
+    "qnh_hpa": 1032
   }
 ]

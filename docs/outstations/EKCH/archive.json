@@ -9294,5 +9294,13 @@
     "wind_kt": 11,
     "visibility": 3.73,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-26T06:50:00+00:00",
+    "metar": "METAR EKCH 260650Z 23008KT 9000 OVC004 08/08 Q1024 TEMPO 0700 FG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 5.59,
+    "qnh_hpa": 1024
   }
 ]
