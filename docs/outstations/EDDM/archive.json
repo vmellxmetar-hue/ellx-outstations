@@ -9622,5 +9622,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-26T16:50:00+00:00",
+    "metar": "METAR EDDM 261650Z AUTO 18003KT 140V210 9999 OVC007 07/06 Q1027 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
