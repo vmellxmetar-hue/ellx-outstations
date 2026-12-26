@@ -8606,5 +8606,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-26T01:50:00+00:00",
+    "metar": "METAR LIBP 260150Z AUTO 36010KT 9999 FEW046/// 12/02 Q1025",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
