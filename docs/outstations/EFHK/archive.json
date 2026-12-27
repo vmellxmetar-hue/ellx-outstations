@@ -9798,5 +9798,13 @@
     "wind_kt": 21,
     "visibility": 2.17,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-27T20:20:00+00:00",
+    "metar": "METAR EFHK 272020Z 20022G36KT 9999 -RADZ SCT008 BKN012 05/04 Q0997 WS ALL RWY TEMPO 5000",
+    "temperature_c": 5,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]

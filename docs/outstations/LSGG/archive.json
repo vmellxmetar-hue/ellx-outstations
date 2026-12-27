@@ -9398,5 +9398,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-27T20:20:00+00:00",
+    "metar": "METAR LSGG 272020Z AUTO 23002KT 9999 SCT034 05/03 Q1024 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

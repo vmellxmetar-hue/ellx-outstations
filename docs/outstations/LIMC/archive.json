@@ -9750,5 +9750,13 @@
     "wind_kt": 4,
     "visibility": 0.19,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T20:20:00+00:00",
+    "metar": "METAR LIMC 272020Z 35005KT 290V030 0900 R35R/0500U R17L/0700U R35L/1300D FG NSC 01/01 Q1018 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": 0.56,
+    "qnh_hpa": 1018
   }
 ]
