@@ -9934,5 +9934,45 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T05:15:00+00:00",
+    "metar": "SPECI LEBB 270515Z 10003KT 070V140 2600 RA BKN002 BKN011 09/09 Q1033 TEMPO 6000 NSW",
+    "temperature_c": 9,
+    "wind_kt": 3,
+    "visibility": 1.62,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T05:30:00+00:00",
+    "metar": "METAR LEBB 270530Z VRB01KT 1900 0500SE RA BKN002 BKN007 09/09 Q1033 TEMPO 6000 NSW",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": 1.18,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T05:46:00+00:00",
+    "metar": "SPECI LEBB 270546Z VRB02KT 3800 -RA FEW001 SCT006 BKN010 09/09 Q1033 RERA TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 2.36,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T06:00:00+00:00",
+    "metar": "METAR LEBB 270600Z 25003KT 210V300 4300 -RA FEW005 BKN010 BKN015 11/11 Q1033 RERA TEMPO RA",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 2.67,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T06:06:00+00:00",
+    "metar": "SPECI LEBB 270606Z 26003KT 210V300 3800 RA SCT007 BKN011 BKN016 11/11 Q1033 TEMPO 6000 NSW",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 2.36,
+    "qnh_hpa": 1033
   }
 ]

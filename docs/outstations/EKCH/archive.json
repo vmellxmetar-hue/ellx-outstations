@@ -9654,5 +9654,21 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-27T05:20:00+00:00",
+    "metar": "METAR EKCH 270520Z 25017KT 9999 -RA OVC018 07/05 Q1003 TEMPO BKN012",
+    "temperature_c": 7,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-27T05:52:00+00:00",
+    "metar": "METAR EKCH 270552Z 26015KT 9999 -RA OVC016 06/05 Q1004 TEMPO BKN012",
+    "temperature_c": 6,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

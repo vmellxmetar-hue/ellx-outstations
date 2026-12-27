@@ -9118,5 +9118,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T05:15:00+00:00",
+    "metar": "METAR LMML 270515Z 27006KT 9999 FEW034 10/06 Q1019 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T05:45:00+00:00",
+    "metar": "METAR LMML 270545Z 28006KT 9999 FEW031 10/07 Q1019 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

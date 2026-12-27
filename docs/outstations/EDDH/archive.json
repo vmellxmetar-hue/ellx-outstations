@@ -9558,5 +9558,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-27T05:20:00+00:00",
+    "metar": "METAR EDDH 270520Z AUTO 24013KT 220V280 9999 FEW017 SCT028 06/03 Q1011 TEMPO 26015G30KT SHRA BKN014CB",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-27T05:50:00+00:00",
+    "metar": "METAR EDDH 270550Z AUTO 24012KT 210V280 9999 VCSH BKN017 BKN027 BKN038 FEW///TCU 06/03 Q1012 TEMPO 26015G30KT SHRA BKN014CB",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

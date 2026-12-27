@@ -9094,5 +9094,21 @@
     "wind_kt": 4,
     "visibility": 0.06,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-27T05:20:00+00:00",
+    "metar": "METAR LIML 270520Z 26004KT 230V290 0100 R35/0900N FG VV002 00/00 Q1019 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T05:50:00+00:00",
+    "metar": "METAR LIML 270550Z 24004KT 0300 R35/1100U FG VV002 00/00 Q1019 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 0.19,
+    "qnh_hpa": 1019
   }
 ]

@@ -8982,5 +8982,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-27T05:20:00+00:00",
+    "metar": "METAR LIEE 270520Z 34005KT CAVOK 04/04 Q1022",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-27T05:50:00+00:00",
+    "metar": "METAR LIEE 270550Z 35005KT CAVOK 04/03 Q1022",
+    "temperature_c": 4,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

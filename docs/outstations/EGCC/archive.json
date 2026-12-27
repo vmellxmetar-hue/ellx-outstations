@@ -9166,5 +9166,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T05:20:00+00:00",
+    "metar": "METAR EGCC 270520Z AUTO 19004KT 150V210 9999 //////TCU 04/02 Q1015 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T05:50:00+00:00",
+    "metar": "METAR EGCC 270550Z AUTO 23006KT 9999 FEW045/// //////TCU 03/02 Q1015 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

@@ -9158,5 +9158,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T05:30:00+00:00",
+    "metar": "METAR LPPS 270530Z 05013KT 020V090 9999 FEW015 18/13 Q1032",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T06:00:00+00:00",
+    "metar": "METAR LPPS 270600Z 06013KT 9999 FEW015 18/13 Q1032",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1032
   }
 ]
