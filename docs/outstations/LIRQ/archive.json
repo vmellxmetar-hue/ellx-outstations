@@ -9382,5 +9382,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T22:20:00+00:00",
+    "metar": "METAR LIRQ 272220Z AUTO 34010G20KT 300V010 9999 FEW063/// BKN082/// 11/04 Q1016",
+    "temperature_c": 11,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
