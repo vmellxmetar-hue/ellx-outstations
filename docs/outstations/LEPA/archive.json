@@ -9302,5 +9302,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T04:00:00+00:00",
+    "metar": "METAR LEPA 270400Z 15001KT 9999 0900S R24L/1000U R24R/0900U BCFG FEW003 05/05 Q1025 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

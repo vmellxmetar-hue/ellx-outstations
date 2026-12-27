@@ -9542,5 +9542,13 @@
     "wind_kt": 5,
     "visibility": 3.11,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-27T04:00:00+00:00",
+    "metar": "METAR EPKK 270400Z 05005KT 4500 MIFG BR NSC M02/M02 Q1017",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 2.8,
+    "qnh_hpa": 1017
   }
 ]
