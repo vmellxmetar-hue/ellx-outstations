@@ -9158,5 +9158,13 @@
     "wind_kt": 4,
     "visibility": 1.86,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-27T05:00:00+00:00",
+    "metar": "METAR LFBD 270500Z AUTO 26004KT 2000 1100NE R23/1900D R05/P2300 R29/2100D BR FEW022 OVC240 08/08 Q1031",
+    "temperature_c": 8,
+    "wind_kt": 4,
+    "visibility": 1.24,
+    "qnh_hpa": 1031
   }
 ]
