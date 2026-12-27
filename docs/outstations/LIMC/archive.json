@@ -9550,5 +9550,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T07:50:00+00:00",
+    "metar": "METAR LIMC 270750Z 25003KT 220V300 3000 BCFG VV001 M01/M01 Q1017 TEMPO 1200 BCFG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1017
   }
 ]

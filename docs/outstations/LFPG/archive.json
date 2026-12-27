@@ -9262,5 +9262,21 @@
     "wind_kt": 9,
     "visibility": 2.49,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-27T07:49:00+00:00",
+    "metar": "METAR LFPG 270749Z 23010KT 4000 -RA SCT008 BKN012 07/06 Q1022 TEMPO 4000 -SHRA BKN012 BKN025TCU",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-27T08:00:00+00:00",
+    "metar": "METAR LFPG 270800Z 24009KT 210V290 3500 -RA FEW007 BKN009 07/07 Q1022 TEMPO 4000 -SHRA BKN012 BKN025TCU",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": 2.17,
+    "qnh_hpa": 1022
   }
 ]

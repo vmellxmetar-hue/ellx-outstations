@@ -9270,5 +9270,13 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-27T08:00:00+00:00",
+    "metar": "METAR LEJR 270800Z 32004KT 260V340 8000 VCFG BKN004 05/04 Q1029",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1029
   }
 ]

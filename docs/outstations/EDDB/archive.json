@@ -9854,5 +9854,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-27T07:50:00+00:00",
+    "metar": "METAR EDDB 270750Z AUTO 28013KT 9999 FEW019 07/03 Q1015 TEMPO 25015G25KT",
+    "temperature_c": 7,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

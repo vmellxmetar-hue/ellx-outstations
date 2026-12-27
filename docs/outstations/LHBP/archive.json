@@ -10102,5 +10102,13 @@
     "wind_kt": 0,
     "visibility": 0.19,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-27T08:00:00+00:00",
+    "metar": "METAR LHBP 270800Z 00000KT 0150 R31L/0275N R31R/0350N FZFG VV000 M02/M03 Q1021 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 0,
+    "visibility": 0.09,
+    "qnh_hpa": 1021
   }
 ]
