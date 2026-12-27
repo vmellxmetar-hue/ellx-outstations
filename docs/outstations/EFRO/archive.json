@@ -9950,5 +9950,13 @@
     "wind_kt": 10,
     "visibility": 1.43,
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-27T13:50:00+00:00",
+    "metar": "METAR EFRO 271350Z AUTO 17011KT 2500 -DZ VV004 02/02 Q0987",
+    "temperature_c": 2,
+    "wind_kt": 11,
+    "visibility": 1.55,
+    "qnh_hpa": 987
   }
 ]

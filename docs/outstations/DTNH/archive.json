@@ -9190,5 +9190,13 @@
     "wind_kt": 15,
     "visibility": null,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T14:00:00+00:00",
+    "metar": "METAR DTNH 271400Z 31013KT 280V340 9999 FEW026 21/09 Q1019",
+    "temperature_c": 21,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
