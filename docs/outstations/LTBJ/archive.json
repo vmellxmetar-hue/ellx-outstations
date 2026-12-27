@@ -9718,5 +9718,21 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-27T15:50:00+00:00",
+    "metar": "METAR LTBJ 271550Z 34016KT 9999 SCT030 BKN100 08/06 Q1005 RESHRA NOSIG RMK RWY16 34015KT",
+    "temperature_c": 8,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-27T16:03:00+00:00",
+    "metar": "SPECI LTBJ 271603Z 34016KT 9999 -SHRA SCT030 BKN100 08/06 Q1006 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

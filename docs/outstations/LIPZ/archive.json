@@ -9718,5 +9718,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T15:50:00+00:00",
+    "metar": "METAR LIPZ 271550Z 35003KT 280V030 7000 FEW045 BKN070 06/05 Q1015 BECMG 4000 BR",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1015
   }
 ]
