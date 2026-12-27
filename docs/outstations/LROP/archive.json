@@ -9774,5 +9774,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T17:00:00+00:00",
+    "metar": "METAR LROP 271700Z 14002KT 9999 OVC007 04/03 Q1017 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

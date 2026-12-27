@@ -10158,5 +10158,13 @@
     "wind_kt": 7,
     "visibility": 3.11,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T17:00:00+00:00",
+    "metar": "METAR LEBB 271700Z 29003KT 250V320 8000 -DZ FEW009 BKN015 11/10 Q1032 TEMPO 3000 DZ",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1032
   }
 ]
