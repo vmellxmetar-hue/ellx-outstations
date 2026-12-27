@@ -10166,5 +10166,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T17:22:00+00:00",
+    "metar": "SPECI LEBB 271722Z VRB02KT 5000 DZ FEW009 BKN013 11/10 Q1032 TEMPO 3000",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T17:30:00+00:00",
+    "metar": "METAR LEBB 271730Z VRB02KT 5000 DZ FEW007 BKN010 BKN018 11/10 Q1032 TEMPO 3000",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 3.11,
+    "qnh_hpa": 1032
   }
 ]
