@@ -9606,5 +9606,13 @@
     "wind_kt": 7,
     "visibility": 1.68,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T08:20:00+00:00",
+    "metar": "METAR LOWW 270820Z 16006KT 1200 R16/P2000N R29/1100D BCFG FEW000 BKN002 03/02 Q1019 WS ALL RWY TEMPO 2000 BCFG BKN001",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": 0.75,
+    "qnh_hpa": 1019
   }
 ]

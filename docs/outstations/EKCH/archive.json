@@ -9702,5 +9702,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-27T08:20:00+00:00",
+    "metar": "METAR EKCH 270820Z 24014KT 9999 -RA SCT017 BKN048 06/04 Q1007 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
