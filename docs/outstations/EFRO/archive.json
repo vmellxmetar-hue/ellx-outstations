@@ -9894,5 +9894,13 @@
     "wind_kt": 10,
     "visibility": 0.87,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-27T10:20:00+00:00",
+    "metar": "METAR EFRO 271020Z AUTO 15011KT 1400 R21/1700U -SHRA VV004 00/00 Q0989",
+    "temperature_c": 0,
+    "wind_kt": 11,
+    "visibility": 0.87,
+    "qnh_hpa": 989
   }
 ]

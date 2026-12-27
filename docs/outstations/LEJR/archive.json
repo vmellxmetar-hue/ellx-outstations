@@ -9318,5 +9318,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-27T10:30:00+00:00",
+    "metar": "METAR LEJR 271030Z 13003KT 100V200 9999 0900NE PRFG FEW003 11/09 Q1029",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1029
   }
 ]

@@ -9502,5 +9502,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T10:20:00+00:00",
+    "metar": "METAR LIPE 271020Z AUTO 30005KT 270V340 4800 BR ///////// 02/02 Q1017",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 2.98,
+    "qnh_hpa": 1017
   }
 ]
