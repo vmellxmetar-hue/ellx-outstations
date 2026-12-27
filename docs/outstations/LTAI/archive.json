@@ -9566,5 +9566,29 @@
     "wind_kt": 9,
     "visibility": 3.73,
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-27T03:20:00+00:00",
+    "metar": "METAR LTAI 270320Z 35011KT 9999 -TSRA FEW012 FEW015CB BKN023 11/10 Q1012 RETSRA BECMG TL0350 NSW RMK RWY18C 34008KT RWY36R 36006KT RWY18L 01005KT 330V040",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-27T03:30:00+00:00",
+    "metar": "SPECI LTAI 270330Z 35008KT 4000 TSRA FEW012 FEW015CB BKN023 11/09 Q1012 BECMG TL0350 9999 NSW",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": 2.49,
+    "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-27T03:36:00+00:00",
+    "metar": "SPECI LTAI 270336Z 34006KT 220V030 4000 TSRA FEW012 FEW015CB BKN023 11/09 Q1013 WS R36C BECMG TL0350 9999 NSW",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": 2.49,
+    "qnh_hpa": 1013
   }
 ]

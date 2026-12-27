@@ -9286,5 +9286,21 @@
     "wind_kt": 2,
     "visibility": 0.56,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T03:24:00+00:00",
+    "metar": "SPECI LEPA 270324Z 03003KT 360V110 8000 0900NE R24L/0500D R24R/1800U BCFG FEW003 05/05 Q1026 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T03:30:00+00:00",
+    "metar": "METAR LEPA 270330Z VRB02KT 8000 0900NE R24L/0500D R24R/1900U BCFG FEW003 05/05 Q1026 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

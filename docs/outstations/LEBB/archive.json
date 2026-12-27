@@ -9886,5 +9886,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T03:30:00+00:00",
+    "metar": "METAR LEBB 270330Z AUTO 00000KT 9999 FEW023 SCT028 OVC038 08/08 Q1033",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1033
   }
 ]
