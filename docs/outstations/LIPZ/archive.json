@@ -9646,5 +9646,13 @@
     "wind_kt": 2,
     "visibility": 0.37,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T11:20:00+00:00",
+    "metar": "METAR LIPZ 271120Z VRB02KT 2500 R04R/1400U BR SCT003 BKN060 03/03 Q1016 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 1.55,
+    "qnh_hpa": 1016
   }
 ]

@@ -9606,5 +9606,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T11:20:00+00:00",
+    "metar": "METAR LIMC 271120Z 24004KT 200V290 8000 BCFG NSC 05/03 Q1015 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1015
   }
 ]

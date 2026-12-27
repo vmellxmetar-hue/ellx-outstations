@@ -9646,5 +9646,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-27T11:20:00+00:00",
+    "metar": "METAR LTBJ 271120Z 34013KT 9000 -SHRA SCT030 BKN100 09/07 Q1006 NOSIG RMK RWY16 34011KT",
+    "temperature_c": 9,
+    "wind_kt": 13,
+    "visibility": 5.59,
+    "qnh_hpa": 1006
   }
 ]
