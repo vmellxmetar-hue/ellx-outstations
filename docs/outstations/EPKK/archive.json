@@ -9638,5 +9638,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T10:00:00+00:00",
+    "metar": "METAR EPKK 271000Z 25003KT 190V270 5000 BR BKN002 OVC030 M01/M01 Q1017",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 1017
   }
 ]

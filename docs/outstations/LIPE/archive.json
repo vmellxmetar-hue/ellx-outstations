@@ -9494,5 +9494,13 @@
     "wind_kt": 2,
     "visibility": 4.35,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T09:50:00+00:00",
+    "metar": "METAR LIPE 270950Z AUTO 32003KT 290V360 6000 ///////// 02/02 Q1017",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1017
   }
 ]

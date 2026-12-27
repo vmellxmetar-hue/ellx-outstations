@@ -2470,5 +2470,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T10:00:00+00:00",
+    "metar": "METAR GVBA 271000Z 08017KT 3500 HZ NSC 25/16 Q1017 NOSIG",
+    "temperature_c": 25,
+    "wind_kt": 17,
+    "visibility": 2.17,
+    "qnh_hpa": 1017
   }
 ]

@@ -9622,5 +9622,13 @@
     "wind_kt": 2,
     "visibility": 0.12,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T09:50:00+00:00",
+    "metar": "METAR LIPZ 270950Z VRB02KT 0600 R04R/1300N BCFG BKN002 02/02 Q1017 BECMG 2000 BCFG",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.37,
+    "qnh_hpa": 1017
   }
 ]
