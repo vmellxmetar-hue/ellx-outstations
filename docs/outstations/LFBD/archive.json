@@ -9110,5 +9110,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-27T02:00:00+00:00",
+    "metar": "METAR LFBD 270200Z AUTO 36006KT 9999 FEW021 OVC027 10/09 Q1031",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1031
   }
 ]

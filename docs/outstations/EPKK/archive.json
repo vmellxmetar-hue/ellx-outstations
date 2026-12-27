@@ -9510,5 +9510,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-27T02:00:00+00:00",
+    "metar": "METAR EPKK 270200Z VRB01KT 8000 MIFG NSC M02/M02 Q1020",
+    "temperature_c": -2,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1020
   }
 ]

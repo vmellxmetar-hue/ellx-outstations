@@ -9166,5 +9166,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-27T02:00:00+00:00",
+    "metar": "METAR LFPG 270200Z 25010KT 9999 FEW026 SCT043 BKN073 08/05 Q1024 TEMPO 6000 -RA SCT018",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

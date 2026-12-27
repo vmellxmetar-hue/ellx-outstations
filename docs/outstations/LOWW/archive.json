@@ -9502,5 +9502,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-27T01:50:00+00:00",
+    "metar": "METAR LOWW 270150Z 14007KT 110V170 9999 BKN005 04/03 Q1021 BECMG 4000 BR BKN003",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
