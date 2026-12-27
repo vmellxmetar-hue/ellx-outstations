@@ -9774,5 +9774,13 @@
     "wind_kt": 8,
     "visibility": 1.06,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-27T02:50:00+00:00",
+    "metar": "METAR EFRO 270250Z AUTO 10009KT 4500 -SN OVC008 M01/M02 Q0997",
+    "temperature_c": -1,
+    "wind_kt": 9,
+    "visibility": 2.8,
+    "qnh_hpa": 997
   }
 ]
