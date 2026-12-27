@@ -10182,5 +10182,13 @@
     "wind_kt": 2,
     "visibility": 3.11,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T18:00:00+00:00",
+    "metar": "METAR LEBB 271800Z VRB01KT 4800 DZ FEW005 BKN009 BKN016 11/11 Q1032 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": 2.98,
+    "qnh_hpa": 1032
   }
 ]

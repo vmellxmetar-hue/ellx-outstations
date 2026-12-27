@@ -10022,5 +10022,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-27T17:50:00+00:00",
+    "metar": "METAR EDDM 271750Z AUTO 27006KT 240V320 9999 FEW019 BKN034 BKN041 03/02 Q1022 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
