@@ -9478,5 +9478,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-27T15:00:00+00:00",
+    "metar": "METAR GMMX 271500Z 02004KT 330V050 CAVOK 21/06 Q1025 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
