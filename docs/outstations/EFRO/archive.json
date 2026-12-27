@@ -9742,5 +9742,13 @@
     "wind_kt": 8,
     "visibility": 2.49,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-27T00:50:00+00:00",
+    "metar": "METAR EFRO 270050Z AUTO 13007KT 2300 BR VV005 M01/M02 Q1000",
+    "temperature_c": -1,
+    "wind_kt": 7,
+    "visibility": 1.43,
+    "qnh_hpa": 1000
   }
 ]

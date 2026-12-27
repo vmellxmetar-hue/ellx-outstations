@@ -9086,5 +9086,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-27T01:00:00+00:00",
+    "metar": "METAR LEAM 270100Z AUTO 00000KT CAVOK 09/M01 Q1027",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
