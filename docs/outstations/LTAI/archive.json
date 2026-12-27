@@ -9838,5 +9838,29 @@
     "wind_kt": 14,
     "visibility": 2.8,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-27T13:13:00+00:00",
+    "metar": "SPECI LTAI 271313Z 36016KT 4000 TSRA SCT012CB BKN020 10/08 Q1008 WS ALL RWY TEMPO VRB20G30KT 0800 +TSRA BKN012CB",
+    "temperature_c": 10,
+    "wind_kt": 16,
+    "visibility": 2.49,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-27T13:20:00+00:00",
+    "metar": "METAR LTAI 271320Z 35016KT 4000 TSRA SCT012CB BKN020 10/08 Q1008 WS ALL RWY TEMPO VRB20G30KT 0800 +TSRA BKN012CB RMK RWY18C 35013KT RWY36R 35012KT RWY18L 36009KT",
+    "temperature_c": 10,
+    "wind_kt": 16,
+    "visibility": 2.49,
+    "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-27T13:40:00+00:00",
+    "metar": "SPECI LTAI 271340Z 35014KT 4000 TSRA SCT012CB BKN020 10/08 Q1008 TEMPO VRB20G30KT 0800 +TSRA BKN012CB",
+    "temperature_c": 10,
+    "wind_kt": 14,
+    "visibility": 2.49,
+    "qnh_hpa": 1008
   }
 ]
