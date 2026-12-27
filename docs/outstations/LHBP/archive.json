@@ -10278,5 +10278,13 @@
     "wind_kt": 1,
     "visibility": 0.56,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-27T18:30:00+00:00",
+    "metar": "METAR LHBP 271830Z 00000KT 0800 R31L/1400D R31R/P2000N -DZ FG OVC002 01/00 Q1018 TEMPO 0700 DZ FG",
+    "temperature_c": 1,
+    "wind_kt": 0,
+    "visibility": 0.5,
+    "qnh_hpa": 1018
   }
 ]
