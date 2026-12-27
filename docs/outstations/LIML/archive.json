@@ -9374,5 +9374,21 @@
     "wind_kt": 2,
     "visibility": 0.06,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-27T22:50:00+00:00",
+    "metar": "METAR LIML 272250Z 33004KT 0100 R35/0450N FG VV002 01/01 Q1020 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 0.06,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-27T23:20:00+00:00",
+    "metar": "METAR LIML 272320Z VRB02KT 0100 R35/0375N FG VV002 01/01 Q1020 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.06,
+    "qnh_hpa": 1020
   }
 ]

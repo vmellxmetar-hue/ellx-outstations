@@ -9342,5 +9342,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-27T23:00:00+00:00",
+    "metar": "METAR DTMB 272300Z 29013KT 8000 FEW040 15/08 Q1018",
+    "temperature_c": 15,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-27T23:30:00+00:00",
+    "metar": "METAR DTMB 272330Z 29013KT 8000 FEW040 15/08 Q1018",
+    "temperature_c": 15,
+    "wind_kt": 13,
+    "visibility": 4.97,
+    "qnh_hpa": 1018
   }
 ]

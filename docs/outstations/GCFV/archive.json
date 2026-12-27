@@ -9478,5 +9478,21 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T23:00:00+00:00",
+    "metar": "METAR GCFV 272300Z 03013KT 9999 FEW020 19/14 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T23:30:00+00:00",
+    "metar": "METAR GCFV 272330Z AUTO 02014KT 9999 OVC024 19/14 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

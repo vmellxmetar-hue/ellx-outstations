@@ -10094,5 +10094,21 @@
     "wind_kt": 12,
     "visibility": 2.24,
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2026-12-27T22:50:00+00:00",
+    "metar": "METAR EFRO 272250Z AUTO 21014KT 9999 -SN OVC006 00/M00 Q0979",
+    "temperature_c": 0,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 979
+  },
+  {
+    "utc": "2026-12-27T23:20:00+00:00",
+    "metar": "METAR EFRO 272320Z AUTO 21014KT 9999 -SN OVC005 M00/M00 Q0979",
+    "temperature_c": 0,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 979
   }
 ]

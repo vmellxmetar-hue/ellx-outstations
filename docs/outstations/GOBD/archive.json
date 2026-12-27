@@ -9334,5 +9334,21 @@
     "wind_kt": 14,
     "visibility": 4.35,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T23:00:00+00:00",
+    "metar": "METAR GOBD 272300Z 01014KT 7000 NSC 21/14 Q1016 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T23:30:00+00:00",
+    "metar": "METAR GOBD 272330Z 01014KT 7000 NSC 20/14 Q1016 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 1016
   }
 ]

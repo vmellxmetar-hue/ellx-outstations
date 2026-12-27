@@ -9438,5 +9438,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T22:50:00+00:00",
+    "metar": "METAR EGLC 272250Z AUTO 26012KT 230V300 9999 BKN023 BKN031 12/08 Q1017",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T23:20:00+00:00",
+    "metar": "METAR EGLC 272320Z AUTO 26013KT 9999 SCT022 OVC027 12/08 Q1016",
+    "temperature_c": 12,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

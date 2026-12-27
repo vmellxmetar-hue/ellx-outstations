@@ -9230,5 +9230,21 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-27T22:50:00+00:00",
+    "metar": "METAR LGRP 272250Z VRB03KT 9999 FEW010 FEW018TCU SCT020 10/09 Q1007 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-27T23:20:00+00:00",
+    "metar": "METAR LGRP 272320Z VRB03KT 9999 FEW010 FEW018TCU SCT020 10/09 Q1007 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
