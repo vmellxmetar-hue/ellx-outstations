@@ -9070,5 +9070,13 @@
     "wind_kt": 3,
     "visibility": 5.59,
     "qnh_hpa": 1035
+  },
+  {
+    "utc": "2026-12-27T00:00:00+00:00",
+    "metar": "METAR LPPR 270000Z VRB02KT 9000 FEW045 10/09 Q1035",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": 5.59,
+    "qnh_hpa": 1035
   }
 ]
