@@ -9734,5 +9734,13 @@
     "wind_kt": 8,
     "visibility": 3.73,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-27T00:20:00+00:00",
+    "metar": "METAR EFRO 270020Z AUTO 13008KT 4000 -SHSN VV005 M01/M02 Q1000",
+    "temperature_c": -1,
+    "wind_kt": 8,
+    "visibility": 2.49,
+    "qnh_hpa": 1000
   }
 ]

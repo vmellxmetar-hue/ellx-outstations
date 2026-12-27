@@ -9078,5 +9078,13 @@
     "wind_kt": 5,
     "visibility": 0.47,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T00:20:00+00:00",
+    "metar": "METAR LSGG 270020Z AUTO VRB02KT 0650 R04/1000D R22/0750D FG VV001 03/03 Q1026 TEMPO VV002",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 0.4,
+    "qnh_hpa": 1026
   }
 ]

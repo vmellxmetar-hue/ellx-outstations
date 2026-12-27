@@ -9142,5 +9142,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-27T00:30:00+00:00",
+    "metar": "METAR LFPG 270030Z 25010KT CAVOK 08/05 Q1024 TEMPO 6000 -RA SCT018",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
