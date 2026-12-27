@@ -9982,5 +9982,21 @@
     "wind_kt": 2,
     "visibility": 0.37,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-27T01:19:00+00:00",
+    "metar": "SPECI LHBP 270119Z VRB02KT 0300 R31L/0500D R31R/0650U FZFG VV001 M03/M04 Q1024 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 0.19,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-27T01:30:00+00:00",
+    "metar": "METAR LHBP 270130Z VRB02KT 0300 R31L/0500N R31R/0650U FZFG VV001 M03/M04 Q1024 NOSIG",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 0.19,
+    "qnh_hpa": 1024
   }
 ]

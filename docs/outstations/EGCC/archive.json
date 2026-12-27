@@ -9102,5 +9102,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T01:20:00+00:00",
+    "metar": "METAR EGCC 270120Z AUTO 24009KT 190V260 4700 RA SCT018/// BKN029/// BKN038/// //////TCU 05/03 Q1015 RERA TEMPO 9999 NSW",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 2.92,
+    "qnh_hpa": 1015
   }
 ]

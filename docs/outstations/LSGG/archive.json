@@ -9094,5 +9094,13 @@
     "wind_kt": 2,
     "visibility": 1.06,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T01:20:00+00:00",
+    "metar": "METAR LSGG 270120Z AUTO 32003KT 280V080 3800 BR SCT001 02/02 Q1026 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 2.36,
+    "qnh_hpa": 1026
   }
 ]
