@@ -9934,5 +9934,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-27T12:50:00+00:00",
+    "metar": "METAR EDDB 271250Z AUTO 26009KT 9999 FEW025 BKN039 BKN048 09/03 Q1016 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
