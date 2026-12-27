@@ -9550,5 +9550,13 @@
     "wind_kt": 5,
     "visibility": 2.8,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T04:30:00+00:00",
+    "metar": "METAR EPKK 270430Z 07005KT 2000 0400E BCFG BR BKN002 M02/M02 Q1017",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1017
   }
 ]

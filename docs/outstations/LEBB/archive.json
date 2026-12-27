@@ -9902,5 +9902,29 @@
     "wind_kt": 0,
     "visibility": 5.59,
     "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T04:13:00+00:00",
+    "metar": "SPECI LEBB 270413Z VRB02KT 4000 -RA FEW003 SCT007 BKN009 08/08 Q1033 TEMPO RA",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 2.49,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T04:30:00+00:00",
+    "metar": "METAR LEBB 270430Z 00000KT 3400 -RA BR BKN003 BKN011 08/08 Q1033 TEMPO RA",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": 2.11,
+    "qnh_hpa": 1033
+  },
+  {
+    "utc": "2026-12-27T04:42:00+00:00",
+    "metar": "SPECI LEBB 270442Z VRB02KT 3000 RA BKN003 BKN011 09/08 Q1033 TEMPO 6000 NSW",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": 1.86,
+    "qnh_hpa": 1033
   }
 ]
