@@ -9774,5 +9774,13 @@
     "wind_kt": 2,
     "visibility": 0.25,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-27T02:20:00+00:00",
+    "metar": "METAR EDDM 270220Z AUTO 30003KT 270V330 0450 0350 R26R/0550N R26L/0400N FG VV003 02/02 Q1020 BECMG 1200 BCFG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 0.28,
+    "qnh_hpa": 1020
   }
 ]

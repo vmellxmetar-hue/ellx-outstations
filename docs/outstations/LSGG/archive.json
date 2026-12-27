@@ -9110,5 +9110,13 @@
     "wind_kt": 2,
     "visibility": 1.8,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-27T02:20:00+00:00",
+    "metar": "METAR LSGG 270220Z AUTO VRB02KT 1200 0450NE R04/P2000N R22/0700D BCFG SCT001 02/02 Q1026 BECMG 3000 BR",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1026
   }
 ]
