@@ -9254,5 +9254,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-27T12:20:00+00:00",
+    "metar": "METAR EGPH 271220Z 24018KT 7000 3000W SHRA BKN013 08/07 Q1006",
+    "temperature_c": 8,
+    "wind_kt": 18,
+    "visibility": 4.35,
+    "qnh_hpa": 1006
   }
 ]

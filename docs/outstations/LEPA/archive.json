@@ -9438,5 +9438,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-27T12:30:00+00:00",
+    "metar": "METAR LEPA 271230Z 23005KT CAVOK 16/10 Q1024 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

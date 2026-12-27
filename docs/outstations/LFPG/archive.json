@@ -9342,5 +9342,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-27T12:30:00+00:00",
+    "metar": "METAR LFPG 271230Z 28007KT 9999 BKN011 BKN021 10/08 Q1022 TEMPO 4000 -SHRA BKN012",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

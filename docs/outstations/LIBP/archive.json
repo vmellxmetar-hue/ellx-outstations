@@ -9158,5 +9158,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T12:20:00+00:00",
+    "metar": "METAR LIBP 271220Z AUTO VRB02KT 9999 FEW210/// 14/02 Q1014",
+    "temperature_c": 14,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
