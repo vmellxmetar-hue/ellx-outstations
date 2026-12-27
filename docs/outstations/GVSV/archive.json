@@ -4654,5 +4654,13 @@
     "wind_kt": 16,
     "visibility": 2.98,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T22:00:00+00:00",
+    "metar": "METAR GVSV 272200Z 05017KT 4800 HZ NSC 24/19 Q1018 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 17,
+    "visibility": 2.98,
+    "qnh_hpa": 1018
   }
 ]

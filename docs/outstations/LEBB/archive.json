@@ -10270,5 +10270,13 @@
     "wind_kt": 7,
     "visibility": 2.8,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T22:00:00+00:00",
+    "metar": "METAR LEBB 272200Z 29007KT 240V320 4800 -RADZ BKN008 BKN011 12/12 Q1032 RERA REDZ TEMPO DZ",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": 2.98,
+    "qnh_hpa": 1032
   }
 ]

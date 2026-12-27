@@ -4998,5 +4998,13 @@
     "wind_kt": 12,
     "visibility": 3.11,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T22:00:00+00:00",
+    "metar": "METAR GVAC 272200Z 06014KT 5000 HZ NSC 23/16 Q1018 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1018
   }
 ]
