@@ -8830,5 +8830,13 @@
     "wind_kt": 24,
     "visibility": 3.11,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-27T09:20:00+00:00",
+    "metar": "METAR LGIR 270920Z 32025KT 2000 SHRA SCT008 BKN016 FEW018TCU OVC080 13/12 Q1006 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 25,
+    "visibility": 1.24,
+    "qnh_hpa": 1006
   }
 ]

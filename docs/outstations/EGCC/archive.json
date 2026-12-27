@@ -9230,5 +9230,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-27T09:20:00+00:00",
+    "metar": "METAR EGCC 270920Z COR 22006KT 9999 VCSH FEW019 SCT039 05/04 Q1017 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

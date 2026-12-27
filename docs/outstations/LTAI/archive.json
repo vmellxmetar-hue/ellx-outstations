@@ -9758,5 +9758,21 @@
     "wind_kt": 15,
     "visibility": 0.5,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-27T09:20:00+00:00",
+    "metar": "METAR LTAI 270920Z 05006KT 010V100 1200 R36C///// +TSRA BKN012CB 09/08 Q1011 BECMG TL0950 4000 TSRA RMK RWY18C 03004KT 350V060 RWY36R 05004KT 360V170 RWY18L VRB02KT",
+    "temperature_c": 9,
+    "wind_kt": 6,
+    "visibility": 0.75,
+    "qnh_hpa": 1011
+  },
+  {
+    "utc": "2026-12-27T09:37:00+00:00",
+    "metar": "SPECI LTAI 270937Z 35005KT 310V060 3200 TSRA SCT012CB BKN020 09/08 Q1010 RETSRA TEMPO VRB25G35KT 0800 +TSRA BKN012CB",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": 1.99,
+    "qnh_hpa": 1010
   }
 ]
