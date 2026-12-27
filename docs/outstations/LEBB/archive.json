@@ -10134,5 +10134,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-27T15:30:00+00:00",
+    "metar": "METAR LEBB 271530Z 30008KT 7000 -DZ BKN020 BKN028 12/10 Q1032 TEMPO 3000 DZ",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1032
   }
 ]
