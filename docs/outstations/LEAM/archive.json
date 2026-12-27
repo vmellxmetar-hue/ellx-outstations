@@ -9302,5 +9302,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-27T14:30:00+00:00",
+    "metar": "METAR LEAM 271430Z 21004KT 170V250 9999 BCFG NSC 16/13 Q1024",
+    "temperature_c": 16,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
