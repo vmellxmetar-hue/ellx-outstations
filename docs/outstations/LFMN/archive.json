@@ -9286,5 +9286,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-27T12:00:00+00:00",
+    "metar": "METAR LFMN 271200Z 33004KT 290V010 9999 SCT020 13/09 Q1013 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
