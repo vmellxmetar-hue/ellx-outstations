@@ -9190,5 +9190,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-27T06:50:00+00:00",
+    "metar": "METAR EGCC 270650Z COR VRB02KT 9999 -RADZ SCT020 BKN038 04/03 Q1016 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

@@ -9990,5 +9990,21 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-27T06:53:00+00:00",
+    "metar": "SPECI LEBB 270653Z 29007KT 250V310 9999 -RA FEW007 BKN015 BKN027 11/11 Q1034 RERA TEMPO 3000 RA",
+    "temperature_c": 11,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1034
+  },
+  {
+    "utc": "2026-12-27T07:00:00+00:00",
+    "metar": "METAR LEBB 270700Z 28004KT 230V330 9999 FEW010 BKN027 BKN034 11/11 Q1034 RERA TEMPO 3000 RA",
+    "temperature_c": 11,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1034
   }
 ]

@@ -9190,5 +9190,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-27T07:00:00+00:00",
+    "metar": "METAR LFMT 270700Z AUTO 28008KT 9999 FEW042 BKN190 OVC200 12/06 Q1024",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
