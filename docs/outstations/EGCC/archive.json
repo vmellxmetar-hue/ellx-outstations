@@ -9342,5 +9342,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-27T16:20:00+00:00",
+    "metar": "METAR EGCC 271620Z COR 20004KT 170V240 9999 OVC017 10/08 Q1014 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
