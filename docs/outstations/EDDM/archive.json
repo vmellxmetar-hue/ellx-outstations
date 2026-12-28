@@ -10414,5 +10414,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-28T18:20:00+00:00",
+    "metar": "METAR EDDM 281820Z AUTO 26010KT 9999 VCSH SCT032 FEW///TCU 07/05 Q1019 TEMPO 4500 SHRA",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
