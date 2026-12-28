@@ -10086,5 +10086,13 @@
     "wind_kt": 2,
     "visibility": 0.43,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-28T14:30:00+00:00",
+    "metar": "METAR LJLJ 281430Z 14001KT 0500 R30/1200U FG OVC002 03/03 Q1015 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 1,
+    "visibility": 0.31,
+    "qnh_hpa": 1015
   }
 ]
