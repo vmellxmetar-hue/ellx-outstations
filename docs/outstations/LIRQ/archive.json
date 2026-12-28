@@ -9430,5 +9430,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T01:20:00+00:00",
+    "metar": "METAR LIRQ 280120Z AUTO 34008KT 290V010 9999 NCD 10/03 Q1017",
+    "temperature_c": 10,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

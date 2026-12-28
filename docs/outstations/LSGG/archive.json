@@ -9478,5 +9478,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-28T01:20:00+00:00",
+    "metar": "METAR LSGG 280120Z AUTO 24003KT 9999 FEW047 03/03 Q1024 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
