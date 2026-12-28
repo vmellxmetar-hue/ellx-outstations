@@ -10406,5 +10406,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-28T17:50:00+00:00",
+    "metar": "METAR EDDM 281750Z AUTO 27008KT 9999 VCSH FEW027 FEW///TCU 07/05 Q1019 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
