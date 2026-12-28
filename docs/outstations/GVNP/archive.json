@@ -4630,5 +4630,13 @@
     "wind_kt": 12,
     "visibility": 3.73,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-28T06:00:00+00:00",
+    "metar": "METAR GVNP 280600Z 06017KT 6000 FEW016 23/16 Q1015 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 17,
+    "visibility": 3.73,
+    "qnh_hpa": 1015
   }
 ]
