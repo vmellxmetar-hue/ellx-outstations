@@ -9550,5 +9550,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T12:00:00+00:00",
+    "metar": "METAR DTMB 281200Z 32016KT 9999 SCT046 17/11 Q1017",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
