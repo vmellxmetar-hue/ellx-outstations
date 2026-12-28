@@ -9926,5 +9926,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-28T04:20:00+00:00",
+    "metar": "METAR EFHK 280420Z 19011KT 9999 SCT010 BKN028 04/02 Q0999 TEMPO BKN014",
+    "temperature_c": 4,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
