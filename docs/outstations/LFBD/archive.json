@@ -9614,5 +9614,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-28T09:30:00+00:00",
+    "metar": "METAR LFBD 280930Z AUTO 26008KT 9999 OVC028 OVC140 12/11 Q1030",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]
