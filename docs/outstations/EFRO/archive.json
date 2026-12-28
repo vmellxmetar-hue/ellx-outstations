@@ -10454,5 +10454,13 @@
     "wind_kt": 15,
     "visibility": 4.97,
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2026-12-28T21:20:00+00:00",
+    "metar": "METAR EFRO 282120Z AUTO 20015KT 9999 -SHRA OVC005 00/M00 Q0985",
+    "temperature_c": 0,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

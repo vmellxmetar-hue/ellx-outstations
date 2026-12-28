@@ -10190,5 +10190,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-28T21:20:00+00:00",
+    "metar": "METAR LIPZ 282120Z VRB02KT 6000 0500N PRFG NSC 05/05 Q1019 BECMG 1500 BR",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1019
   }
 ]

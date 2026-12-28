@@ -9614,5 +9614,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-28T21:20:00+00:00",
+    "metar": "METAR LIEE 282120Z AUTO 36005KT 9999 SCT021/// 09/08 Q1022",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
