@@ -9550,5 +9550,13 @@
     "wind_kt": 5,
     "visibility": 0.19,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-28T09:50:00+00:00",
+    "metar": "METAR LIML 280950Z VRB02KT 1600 R35/1200U BCFG FEW002 01/01 Q1021 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.99,
+    "qnh_hpa": 1021
   }
 ]

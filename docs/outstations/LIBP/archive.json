@@ -9502,5 +9502,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T09:50:00+00:00",
+    "metar": "METAR LIBP 280950Z AUTO 22005KT 200V260 9999 FEW170/// BKN220/// 11/08 Q1019",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
