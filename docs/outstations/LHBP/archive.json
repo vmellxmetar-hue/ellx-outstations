@@ -10502,5 +10502,21 @@
     "wind_kt": 2,
     "visibility": 0.16,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T07:50:00+00:00",
+    "metar": "SPECI LHBP 280750Z 21002KT 0350 R31L/0450N R31R/0350N FG FEW002 BKN100 01/01 Q1016 BECMG 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.22,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T08:00:00+00:00",
+    "metar": "METAR LHBP 280800Z VRB02KT 0350 R31L/0550N R31R/0350N FG FEW002 BKN100 01/01 Q1016 BECMG 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.22,
+    "qnh_hpa": 1016
   }
 ]
