@@ -9654,5 +9654,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-28T11:30:00+00:00",
+    "metar": "METAR LDZD 281130Z 29005KT CAVOK 13/04 Q1017 TEMPO 30007KT",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
