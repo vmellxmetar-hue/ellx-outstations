@@ -9814,5 +9814,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-28T06:20:00+00:00",
+    "metar": "METAR ESSA 280620Z 19013KT 9999 -RA BKN009 OVC015 02/01 Q0992 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-28T06:50:00+00:00",
+    "metar": "METAR ESSA 280650Z 19012KT 9999 -RA BKN012 03/01 Q0992 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]

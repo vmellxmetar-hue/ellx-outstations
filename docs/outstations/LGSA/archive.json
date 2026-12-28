@@ -9486,5 +9486,21 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T06:20:00+00:00",
+    "metar": "METAR LGSA 280620Z 00000KT 9999 SCT020 10/06 Q1016",
+    "temperature_c": 10,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T06:50:00+00:00",
+    "metar": "METAR LGSA 280650Z 00000KT 9999 SCT020 10/08 Q1016",
+    "temperature_c": 10,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

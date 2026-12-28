@@ -2550,5 +2550,13 @@
     "wind_kt": 13,
     "visibility": 2.8,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-28T07:00:00+00:00",
+    "metar": "METAR GVBA 280700Z 06010KT 8000 NSC 23/15 Q1015 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 1015
   }
 ]

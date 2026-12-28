@@ -10430,5 +10430,29 @@
     "wind_kt": 8,
     "visibility": 1.12,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-28T06:14:00+00:00",
+    "metar": "SPECI LEBB 280614Z 29007KT 260V320 1300 RA OVC004 13/13 Q1032 TEMPO 3000 DZRA BKN005",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 0.81,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-28T06:30:00+00:00",
+    "metar": "METAR LEBB 280630Z 30010KT 1300 -RA OVC004 13/13 Q1032 RERA TEMPO 3000 DZRA BKN005",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": 0.81,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-28T07:00:00+00:00",
+    "metar": "METAR LEBB 280700Z 31009KT 1700 -RA BKN004 OVC012 13/13 Q1032 TEMPO 3000 DZRA BKN005",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 1.06,
+    "qnh_hpa": 1032
   }
 ]

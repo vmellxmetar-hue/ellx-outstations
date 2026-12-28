@@ -9934,5 +9934,21 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-28T06:20:00+00:00",
+    "metar": "METAR ENGM 280620Z 22002KT 3100 BR SCT002 BKN004 00/M00 Q0987 TEMPO 1200",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 1.93,
+    "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-28T06:50:00+00:00",
+    "metar": "METAR ENGM 280650Z 00000KT 2900 BR OVC002 00/M00 Q0987 TEMPO 1200",
+    "temperature_c": 0,
+    "wind_kt": 0,
+    "visibility": 1.8,
+    "qnh_hpa": 987
   }
 ]

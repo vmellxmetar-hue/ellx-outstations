@@ -9406,5 +9406,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T06:30:00+00:00",
+    "metar": "METAR DTTA 280630Z 26010KT 9999 SCT023 13/12 Q1016",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T07:00:00+00:00",
+    "metar": "METAR DTTA 280700Z 28011KT 9999 -RA SCT023 14/12 Q1016",
+    "temperature_c": 14,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

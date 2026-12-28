@@ -10214,5 +10214,21 @@
     "wind_kt": 17,
     "visibility": 3.11,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-28T06:20:00+00:00",
+    "metar": "METAR EDDB 280620Z AUTO 23014KT 4600 -DZ BR BKN006 BKN009 OVC015 05/05 Q1004 TEMPO 21015G25KT 5000 BKN010",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": 2.86,
+    "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-28T06:50:00+00:00",
+    "metar": "METAR EDDB 280650Z AUTO 23014KT 3900 DZ BR BKN006 OVC010 06/05 Q1004 TEMPO 21015G25KT 5000 BKN010",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": 2.42,
+    "qnh_hpa": 1004
   }
 ]

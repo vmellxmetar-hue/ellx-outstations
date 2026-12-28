@@ -10470,5 +10470,29 @@
     "wind_kt": 3,
     "visibility": 0.43,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T06:30:00+00:00",
+    "metar": "METAR LHBP 280630Z 12002KT 0500 R13R/0500N R13L/0450N FG FEW002 BKN100 01/01 Q1017 BECMG 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.31,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T06:38:00+00:00",
+    "metar": "SPECI LHBP 280638Z VRB02KT 0350 R13R/1700U R13L/0350N FG VV002 01/01 Q1017 BECMG 3000 BR",
+    "temperature_c": 1,
+    "wind_kt": 2,
+    "visibility": 0.22,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T07:00:00+00:00",
+    "metar": "METAR LHBP 280700Z VRB02KT 0350 R13R/P2000N R13L/0350N FG VV002 02/01 Q1017 BECMG 3000 BR NSC",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.22,
+    "qnh_hpa": 1017
   }
 ]
