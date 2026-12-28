@@ -10398,5 +10398,21 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-28T05:25:00+00:00",
+    "metar": "SPECI LEBB 280525Z 31009KT 280V340 1100 R30/P2000 R12/P2000 -RA BKN004 OVC009 13/13 Q1031 TEMPO DZRA",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 0.68,
+    "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-28T05:30:00+00:00",
+    "metar": "METAR LEBB 280530Z 31009KT 280V340 1000 RA BKN004 OVC009 13/13 Q1031 TEMPO 3000 DZRA BKN005",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 0.62,
+    "qnh_hpa": 1031
   }
 ]

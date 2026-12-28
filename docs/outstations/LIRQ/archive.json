@@ -9494,5 +9494,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-28T05:20:00+00:00",
+    "metar": "METAR LIRQ 280520Z AUTO 24003KT 200V270 9999 BKN230/// 07/04 Q1018",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
