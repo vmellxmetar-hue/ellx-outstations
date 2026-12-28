@@ -9742,5 +9742,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-28T13:00:00+00:00",
+    "metar": "METAR LEJR 281300Z 09004KT 030V160 9999 FEW033 18/10 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

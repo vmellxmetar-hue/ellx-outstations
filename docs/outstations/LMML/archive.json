@@ -9622,5 +9622,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-28T12:45:00+00:00",
+    "metar": "METAR LMML 281245Z 22010KT 190V250 9999 SCT015TCU 15/12 Q1015 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
