@@ -9878,5 +9878,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-28T22:00:00+00:00",
+    "metar": "METAR LFPG 282200Z 25009KT 9999 BKN042 09/06 Q1025 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

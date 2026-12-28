@@ -10302,5 +10302,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-28T21:50:00+00:00",
+    "metar": "METAR EKCH 282150Z AUTO 27019G29KT 9999 BKN024/// 06/03 Q1002 TEMPO 27018G28KT",
+    "temperature_c": 6,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]

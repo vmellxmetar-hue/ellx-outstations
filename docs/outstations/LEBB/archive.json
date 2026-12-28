@@ -10742,5 +10742,21 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-28T21:45:00+00:00",
+    "metar": "SPECI LEBB 282145Z VRB01KT 4000 -RA SCT015 BKN025 OVC031 12/12 Q1032 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-28T22:00:00+00:00",
+    "metar": "METAR LEBB 282200Z VRB02KT 2400 -RA SCT016 BKN021 OVC034 12/12 Q1032 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 1.49,
+    "qnh_hpa": 1032
   }
 ]
