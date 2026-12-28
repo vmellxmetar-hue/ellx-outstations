@@ -9774,5 +9774,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-28T03:50:00+00:00",
+    "metar": "METAR ESSA 280350Z 18010KT 9999 -RA SCT010 BKN036 03/01 Q0993 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 993
   }
 ]

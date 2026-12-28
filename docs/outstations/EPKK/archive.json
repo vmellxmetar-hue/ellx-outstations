@@ -9926,5 +9926,13 @@
     "wind_kt": 1,
     "visibility": 0.19,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-28T04:00:00+00:00",
+    "metar": "METAR EPKK 280400Z 05002KT 0200 R25/0300N FG FEW001 00/00 Q1014",
+    "temperature_c": 0,
+    "wind_kt": 2,
+    "visibility": 0.12,
+    "qnh_hpa": 1014
   }
 ]
