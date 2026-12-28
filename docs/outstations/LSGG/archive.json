@@ -9654,5 +9654,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-28T12:20:00+00:00",
+    "metar": "METAR LSGG 281220Z AUTO 20006KT 180V250 9999 FEW039 11/05 Q1024 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

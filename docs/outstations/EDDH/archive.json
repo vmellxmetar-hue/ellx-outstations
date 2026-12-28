@@ -10054,5 +10054,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-28T12:20:00+00:00",
+    "metar": "METAR EDDH 281220Z AUTO 29014KT 260V320 9999 FEW020 SCT041 09/05 Q1007 TEMPO 28015G25KT SHRA",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
