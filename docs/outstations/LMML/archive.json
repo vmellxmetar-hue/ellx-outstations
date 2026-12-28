@@ -9638,5 +9638,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-28T13:45:00+00:00",
+    "metar": "METAR LMML 281345Z 28008KT 240V300 9999 -SHRA SCT016TCU 15/13 Q1015 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
