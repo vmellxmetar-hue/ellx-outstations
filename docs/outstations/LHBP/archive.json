@@ -10718,5 +10718,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-28T19:00:00+00:00",
+    "metar": "METAR LHBP 281900Z 21007KT 9999 VCSH SCT008 BKN019 OVC037 05/05 Q1013 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
