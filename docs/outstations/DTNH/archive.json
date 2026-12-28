@@ -9390,5 +9390,13 @@
     "wind_kt": 14,
     "visibility": null,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T02:30:00+00:00",
+    "metar": "METAR DTNH 280230Z AUTO 25006KT 180V270 9999NDV /// 15/07 Q1017",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": null,
+    "qnh_hpa": 1017
   }
 ]

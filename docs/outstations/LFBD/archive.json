@@ -9502,5 +9502,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2026-12-28T02:30:00+00:00",
+    "metar": "METAR LFBD 280230Z AUTO 26005KT 7000 1200S R23/1700U R05/1600D R29/P2300 BKN030 BKN036 10/09 Q1029",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1029
   }
 ]
