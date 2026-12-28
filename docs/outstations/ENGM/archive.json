@@ -9974,5 +9974,13 @@
     "wind_kt": 3,
     "visibility": 2.73,
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-28T08:50:00+00:00",
+    "metar": "METAR ENGM 280850Z 22004KT 7000 BKN004 01/00 Q0987 TEMPO BKN005",
+    "temperature_c": 1,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 987
   }
 ]
