@@ -10222,5 +10222,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR EFHK 282250Z 16014KT 9999 -RA FEW010 BKN011 03/02 Q0992 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR EFHK 282320Z 16013G23KT 9999 -RA FEW009 BKN010 03/02 Q0991 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

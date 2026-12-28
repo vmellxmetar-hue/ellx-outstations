@@ -10486,5 +10486,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR EDDM 282250Z AUTO 26012KT 9999 BKN039 07/05 Q1021 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR EDDM 282320Z AUTO 26010KT 9999 FEW019 06/04 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

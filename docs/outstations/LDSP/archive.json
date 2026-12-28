@@ -9830,5 +9830,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T23:00:00+00:00",
+    "metar": "METAR LDSP 282300Z AUTO 35007KT CAVOK 08/03 Q1020",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T23:30:00+00:00",
+    "metar": "METAR LDSP 282330Z AUTO 34007KT CAVOK 08/03 Q1020",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

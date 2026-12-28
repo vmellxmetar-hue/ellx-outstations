@@ -9710,5 +9710,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-28T23:00:00+00:00",
+    "metar": "METAR DTNH 282300Z 34009KT 9999 FEW023 SCT033 15/10 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-28T23:30:00+00:00",
+    "metar": "METAR DTNH 282330Z COR 33010KT 9999 FEW023 SCT033 15/10 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

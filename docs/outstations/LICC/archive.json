@@ -9726,5 +9726,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR LICC 282250Z 29004KT 9999 SCT030 10/09 Q1019",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR LICC 282320Z 21004KT CAVOK 10/09 Q1019",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

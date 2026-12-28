@@ -10078,5 +10078,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR ESSA 282250Z 25010KT 9999 FEW012 BKN017 02/02 Q0987 TEMPO BKN012",
+    "temperature_c": 2,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR ESSA 282320Z 26010KT 9999 BKN015 02/01 Q0987 TEMPO BKN012",
+    "temperature_c": 2,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

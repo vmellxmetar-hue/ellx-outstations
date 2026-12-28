@@ -10318,5 +10318,21 @@
     "wind_kt": 23,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR EKCH 282250Z AUTO 26020G30KT 9999 NCD 06/03 Q1003 TEMPO 27018G28KT",
+    "temperature_c": 6,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR EKCH 282320Z AUTO 27021G31KT 9999 FEW021/// 06/02 Q1003 TEMPO 27018G28KT",
+    "temperature_c": 6,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

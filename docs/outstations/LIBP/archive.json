@@ -9710,5 +9710,21 @@
     "wind_kt": 5,
     "visibility": 2.42,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR LIBP 282250Z AUTO 22005KT 4400 BR NCD 03/03 Q1020",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 2.73,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR LIBP 282320Z AUTO 24005KT 4400 BR NCD 02/02 Q1020",
+    "temperature_c": 2,
+    "wind_kt": 5,
+    "visibility": 2.73,
+    "qnh_hpa": 1020
   }
 ]

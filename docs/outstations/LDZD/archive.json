@@ -9838,5 +9838,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T23:00:00+00:00",
+    "metar": "METAR LDZD 282300Z AUTO 12001KT CAVOK M00/M01 Q1020",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-28T23:30:00+00:00",
+    "metar": "METAR LDZD 282330Z AUTO 10003KT CAVOK M00/M01 Q1020",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

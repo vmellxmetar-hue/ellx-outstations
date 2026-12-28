@@ -9822,5 +9822,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-28T23:00:00+00:00",
+    "metar": "METAR LPPS 282300Z 02009KT 350V050 9999 SCT014 17/13 Q1028",
+    "temperature_c": 17,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1028
+  },
+  {
+    "utc": "2026-12-28T23:30:00+00:00",
+    "metar": "METAR LPPS 282330Z 02004KT 350V050 9999 SCT014 16/13 Q1028",
+    "temperature_c": 16,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

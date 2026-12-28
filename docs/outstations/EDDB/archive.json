@@ -10478,5 +10478,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-28T22:50:00+00:00",
+    "metar": "METAR EDDB 282250Z AUTO 27014KT CAVOK 06/03 Q1013 TEMPO 27015G25KT",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-28T23:20:00+00:00",
+    "metar": "METAR EDDB 282320Z AUTO 25013KT 9999 FEW019 SCT029 06/03 Q1013 TEMPO 27015G25KT",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
