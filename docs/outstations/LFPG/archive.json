@@ -9534,5 +9534,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-28T00:30:00+00:00",
+    "metar": "METAR LFPG 280030Z 25010KT 9999 BKN010 10/08 Q1021 TEMPO BKN007",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

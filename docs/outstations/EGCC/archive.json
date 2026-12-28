@@ -9470,5 +9470,13 @@
     "wind_kt": 21,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-28T00:20:00+00:00",
+    "metar": "METAR EGCC 280020Z COR AUTO 27020KT 9999 -RA BKN015 OVC032 11/09 Q1015 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

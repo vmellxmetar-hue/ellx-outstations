@@ -10318,5 +10318,13 @@
     "wind_kt": 7,
     "visibility": 1.24,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-28T00:30:00+00:00",
+    "metar": "METAR LEBB 280030Z AUTO 31007KT 1500 1100SE -RA BR BKN005 BKN010 OVC016 13/12 Q1031",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 0.93,
+    "qnh_hpa": 1031
   }
 ]
