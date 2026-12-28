@@ -10358,5 +10358,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-28T15:20:00+00:00",
+    "metar": "METAR EDDB 281520Z AUTO 27010KT 9999 VCSH FEW025 SCT048 FEW///TCU 07/05 Q1008 TEMPO 29015G25KT",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

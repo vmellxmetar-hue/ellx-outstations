@@ -10102,5 +10102,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-28T15:20:00+00:00",
+    "metar": "METAR EDDH 281520Z AUTO 28010KT 250V320 CAVOK 07/05 Q1009 TEMPO 28015G30KT 4500 SHRA",
+    "temperature_c": 7,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

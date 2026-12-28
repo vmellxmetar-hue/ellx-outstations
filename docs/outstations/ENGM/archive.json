@@ -10086,5 +10086,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-28T15:20:00+00:00",
+    "metar": "METAR ENGM 281520Z 15006KT 9999 FEW003 00/M01 Q0987 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]
