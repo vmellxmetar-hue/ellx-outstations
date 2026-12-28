@@ -9982,5 +9982,13 @@
     "wind_kt": 15,
     "visibility": 4.35,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-28T01:50:00+00:00",
+    "metar": "METAR EKCH 280150Z 20014KT 7000 -RA BKN015 06/05 Q1000 BECMG BKN012",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 1000
   }
 ]

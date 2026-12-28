@@ -9862,5 +9862,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-28T01:50:00+00:00",
+    "metar": "METAR ENGM 280150Z VRB02KT 4800 BR SCT002 BKN004 M01/M01 Q0990",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 2.98,
+    "qnh_hpa": 990
   }
 ]
