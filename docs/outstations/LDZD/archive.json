@@ -9518,5 +9518,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-28T03:00:00+00:00",
+    "metar": "METAR LDZD 280300Z AUTO 12002KT CAVOK 04/03 Q1016 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

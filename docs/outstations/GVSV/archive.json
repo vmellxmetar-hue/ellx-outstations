@@ -4694,5 +4694,13 @@
     "wind_kt": 14,
     "visibility": 2.98,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-28T03:00:00+00:00",
+    "metar": "METAR GVSV 280300Z 05015KT 5000 HZ NSC 24/18 Q1017 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 15,
+    "visibility": 3.11,
+    "qnh_hpa": 1017
   }
 ]
