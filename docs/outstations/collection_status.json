@@ -2,14 +2,13 @@
   "schema_version": 1,
   "metar": {
     "status": "partial",
-    "attempted_utc": "2026-12-28T04:44:20.169419+00:00",
-    "completed_utc": "2026-12-28T04:44:23.624489+00:00",
+    "attempted_utc": "2026-12-28T05:14:21.101600+00:00",
+    "completed_utc": "2026-12-28T05:14:27.378325+00:00",
     "last_success_utc": "2026-12-27T21:44:24.280020+00:00",
     "expected_airports": 78,
-    "covered_airports": 76,
+    "covered_airports": 77,
     "missing_airports": [
-      "GVBA",
-      "LIRI"
+      "GVBA"
     ],
     "reports_received": 400,
     "reports_by_airport": {
@@ -39,7 +38,7 @@
       "LICJ": 5,
       "LICC": 5,
       "LIRN": 5,
-      "LIRI": 0,
+      "LIRI": 1,
       "GCLA": 6,
       "LEJR": 6,
       "LEAM": 6,
@@ -48,8 +47,8 @@
       "LGRP": 4,
       "LTBJ": 5,
       "LGIR": 5,
-      "LGSA": 4,
-      "DTMB": 6,
+      "LGSA": 5,
+      "DTMB": 5,
       "DTNH": 6,
       "GMMX": 6,
       "LMML": 5,
@@ -57,7 +56,7 @@
       "LEBB": 6,
       "LEBL": 5,
       "LPPT": 6,
-      "LPPR": 6,
+      "LPPR": 5,
       "LEMD": 6,
       "EGCC": 5,
       "EGLC": 5,
@@ -92,7 +91,7 @@
       "EDDH": 5,
       "EDDM": 5
     },
-    "error": "Missing METAR airports: GVBA, LIRI",
+    "error": "Missing METAR airports: GVBA",
     "provider": "AWC"
   },
   "taf": {

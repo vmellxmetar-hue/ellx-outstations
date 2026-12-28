@@ -9934,5 +9934,13 @@
     "wind_kt": 9,
     "visibility": 5.59,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-28T04:50:00+00:00",
+    "metar": "METAR EDDH 280450Z AUTO 27009KT 230V300 9999 -RA BKN009 BKN014 09/08 Q1003 BECMG BKN013",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
