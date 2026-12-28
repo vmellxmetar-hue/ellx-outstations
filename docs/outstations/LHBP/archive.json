@@ -10518,5 +10518,21 @@
     "wind_kt": 2,
     "visibility": 0.22,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T08:19:00+00:00",
+    "metar": "SPECI LHBP 280819Z 17003KT 130V200 0500 R31L/1100U R31R/0400N PRFG FEW002 BKN120 02/02 Q1016 BECMG 5000 BR",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 0.31,
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-28T08:30:00+00:00",
+    "metar": "METAR LHBP 280830Z VRB02KT 1100 R31L/1500U R31R/0375N PRFG BR SCT002 BKN120 02/02 Q1016 BECMG 6000 NSW",
+    "temperature_c": 2,
+    "wind_kt": 2,
+    "visibility": 0.68,
+    "qnh_hpa": 1016
   }
 ]

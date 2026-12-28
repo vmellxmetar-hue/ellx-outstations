@@ -9990,5 +9990,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-28T08:20:00+00:00",
+    "metar": "METAR EDDH 280820Z AUTO 27012KT 230V300 9999 SHRA FEW014 BKN031 BKN040 BKN///TCU 08/07 Q1005 TEMPO NSW BKN014",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
