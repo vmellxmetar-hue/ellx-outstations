@@ -10614,5 +10614,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-29T17:50:00+00:00",
+    "metar": "METAR EKCH 291750Z 22011KT 6000 -SHRA OVC017 FEW020CB 06/05 Q1004 TEMPO SHRA",
+    "temperature_c": 6,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1004
   }
 ]
