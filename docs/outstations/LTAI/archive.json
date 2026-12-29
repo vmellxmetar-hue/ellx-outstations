@@ -10678,5 +10678,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-29T15:50:00+00:00",
+    "metar": "METAR LTAI 291550Z 32008KT 9999 SCT030 13/01 Q1015 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

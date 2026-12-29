@@ -10102,5 +10102,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T16:00:00+00:00",
+    "metar": "METAR LPFR 291600Z 11006KT 9999 FEW020 16/11 Q1023",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
