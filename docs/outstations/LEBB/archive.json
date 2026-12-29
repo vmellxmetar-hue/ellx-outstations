@@ -11110,5 +11110,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T20:30:00+00:00",
+    "metar": "METAR LEBB 292030Z 00000KT 9999 FEW030 08/08 Q1025 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T20:42:00+00:00",
+    "metar": "SPECI LEBB 292042Z VRB02KT 8000 BCFG FEW030 07/07 Q1024 TEMPO 3000 BR",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
   }
 ]

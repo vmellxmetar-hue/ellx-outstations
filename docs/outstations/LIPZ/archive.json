@@ -10558,5 +10558,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-29T20:20:00+00:00",
+    "metar": "METAR LIPZ 292020Z VRB02KT 9999 BKN020 08/05 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
