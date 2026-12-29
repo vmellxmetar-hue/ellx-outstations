@@ -10230,5 +10230,13 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T23:30:00+00:00",
+    "metar": "METAR GMAD 292330Z 06005KT 5000 FEW002 09/09 Q1024 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
   }
 ]

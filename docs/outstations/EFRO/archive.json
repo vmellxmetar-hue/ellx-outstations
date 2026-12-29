@@ -10870,5 +10870,13 @@
     "wind_kt": 2,
     "visibility": 2.11,
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-29T23:20:00+00:00",
+    "metar": "METAR EFRO 292320Z AUTO 11003KT 2000 1400 R21/2000N -SHSN VV003 M01/M01 Q0989 REFZRA",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 989
   }
 ]
