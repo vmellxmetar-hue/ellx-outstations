@@ -10718,5 +10718,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-29T13:20:00+00:00",
+    "metar": "METAR EDDM 291320Z AUTO 27010KT 240V300 9999 FEW023 OVC031 08/03 Q1021 TEMPO 25015G25KT",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
