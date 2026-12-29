@@ -10022,5 +10022,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-29T15:20:00+00:00",
+    "metar": "METAR LIML 291520Z 18005KT 6000 NSC 06/06 Q1022 BEMCG 4000 BR",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
   }
 ]

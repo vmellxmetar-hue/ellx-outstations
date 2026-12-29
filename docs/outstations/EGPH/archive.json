@@ -10070,5 +10070,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-29T15:20:00+00:00",
+    "metar": "METAR EGPH 291520Z 25012KT 9999 7000W -RA SCT017 SCT023 07/05 Q1001",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
