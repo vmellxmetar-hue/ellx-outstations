@@ -10830,5 +10830,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-29T03:00:00+00:00",
+    "metar": "METAR LEBB 290300Z AUTO VRB02KT 7000 SCT029 BKN035 OVC041 11/11 Q1031",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 4.35,
+    "qnh_hpa": 1031
   }
 ]
