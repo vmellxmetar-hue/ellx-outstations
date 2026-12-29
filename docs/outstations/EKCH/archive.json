@@ -10350,5 +10350,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-29T00:50:00+00:00",
+    "metar": "METAR EKCH 290050Z AUTO 25018KT 9999 FEW091/// 06/03 Q1004 TEMPO 26018G28KT",
+    "temperature_c": 6,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
