@@ -10822,5 +10822,13 @@
     "wind_kt": 1,
     "visibility": 4.97,
     "qnh_hpa": 1032
+  },
+  {
+    "utc": "2026-12-29T02:30:00+00:00",
+    "metar": "METAR LEBB 290230Z AUTO 12002KT 8000 FEW035 OVC042 11/11 Q1032",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1032
   }
 ]
