@@ -10238,5 +10238,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-28T23:50:00+00:00",
+    "metar": "METAR EDDH 282350Z AUTO 25010KT 210V280 9999 VCSH SCT020 BKN025 BKN039 FEW///TCU 06/04 Q1012 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
