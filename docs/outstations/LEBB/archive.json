@@ -10942,5 +10942,13 @@
     "wind_kt": 0,
     "visibility": 3.73,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-29T10:00:00+00:00",
+    "metar": "METAR LEBB 291000Z VRB01KT 7000 SCT006 BKN017 OVC025 12/12 Q1030 TEMPO 3000 DZ",
+    "temperature_c": 12,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1030
   }
 ]
