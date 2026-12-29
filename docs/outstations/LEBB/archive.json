@@ -10910,5 +10910,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-29T08:00:00+00:00",
+    "metar": "METAR LEBB 290800Z 29001KT 6000 -DZ FEW007 SCT015 OVC033 11/11 Q1030 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": 3.73,
+    "qnh_hpa": 1030
   }
 ]
