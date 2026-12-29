@@ -9822,5 +9822,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-29T09:20:00+00:00",
+    "metar": "METAR LICJ 290920Z 25002KT CAVOK 15/10 Q1023",
+    "temperature_c": 15,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

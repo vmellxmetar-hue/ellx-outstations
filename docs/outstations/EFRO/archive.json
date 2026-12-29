@@ -10646,5 +10646,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2026-12-29T09:20:00+00:00",
+    "metar": "METAR EFRO 290920Z AUTO 22010KT 3600 BR OVC005 M00/M01 Q0985",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": 2.24,
+    "qnh_hpa": 985
   }
 ]

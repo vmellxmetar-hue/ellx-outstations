@@ -9990,5 +9990,13 @@
     "wind_kt": 0,
     "visibility": 0.06,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T09:30:00+00:00",
+    "metar": "METAR GMAD 290930Z 00000KT 0100 FG OVC001 09/09 Q1025 BECMG 1500 BR",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": 0.06,
+    "qnh_hpa": 1025
   }
 ]
