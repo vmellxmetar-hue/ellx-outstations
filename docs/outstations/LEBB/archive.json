@@ -11126,5 +11126,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T21:00:00+00:00",
+    "metar": "METAR LEBB 292100Z 08003KT 030V100 8000 BCFG FEW028 07/07 Q1024 TEMPO 3000 BR",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 1024
   }
 ]

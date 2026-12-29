@@ -10174,5 +10174,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T21:00:00+00:00",
+    "metar": "METAR LPPS 292100Z 36007KT 9999 SCT014 SCT030 17/12 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
