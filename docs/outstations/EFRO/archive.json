@@ -10862,5 +10862,13 @@
     "wind_kt": 1,
     "visibility": 3.73,
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-29T22:50:00+00:00",
+    "metar": "METAR EFRO 292250Z AUTO VRB02KT 3400 -SN BKN002 OVC008 M01/M01 Q0989 REFZRA",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 2.11,
+    "qnh_hpa": 989
   }
 ]

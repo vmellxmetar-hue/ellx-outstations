@@ -10222,5 +10222,13 @@
     "wind_kt": 5,
     "visibility": 2.49,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T23:00:00+00:00",
+    "metar": "METAR GMAD 292300Z 05006KT 4000 BR FEW002 10/10 Q1024 BECMG 6000",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": 2.49,
+    "qnh_hpa": 1024
   }
 ]
