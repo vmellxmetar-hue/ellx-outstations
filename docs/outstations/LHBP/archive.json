@@ -10950,5 +10950,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-29T09:00:00+00:00",
+    "metar": "METAR LHBP 290900Z 29011KT 9999 FEW023 SCT040 BKN075 07/03 Q1019 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

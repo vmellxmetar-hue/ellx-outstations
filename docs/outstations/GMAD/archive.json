@@ -9982,5 +9982,13 @@
     "wind_kt": 0,
     "visibility": 0.06,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T09:00:00+00:00",
+    "metar": "METAR GMAD 290900Z 00000KT 0100 R27/1300N FG OVC001 08/08 Q1024 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": 0.06,
+    "qnh_hpa": 1024
   }
 ]
