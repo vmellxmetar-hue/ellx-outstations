@@ -10438,5 +10438,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR LROP 291030Z 27007KT CAVOK 07/03 Q1016 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR LROP 291100Z 28005KT 250V310 CAVOK 09/04 Q1016 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

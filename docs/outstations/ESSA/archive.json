@@ -10262,5 +10262,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-29T10:20:00+00:00",
+    "metar": "METAR ESSA 291020Z 26010KT CAVOK M00/M02 Q0990 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-29T10:50:00+00:00",
+    "metar": "METAR ESSA 291050Z 26009KT CAVOK 00/M02 Q0990 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]

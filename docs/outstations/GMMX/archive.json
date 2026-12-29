@@ -10174,5 +10174,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR GMMX 291030Z VRB02KT CAVOK 17/08 Q1025 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR GMMX 291100Z 31003KT 230V040 CAVOK 17/07 Q1024 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

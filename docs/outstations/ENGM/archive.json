@@ -10390,5 +10390,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-29T10:20:00+00:00",
+    "metar": "METAR ENGM 291020Z 21010KT CAVOK M01/M04 Q0991 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-29T10:50:00+00:00",
+    "metar": "METAR ENGM 291050Z 22008KT CAVOK M00/M04 Q0991 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

@@ -10006,5 +10006,29 @@
     "wind_kt": 0,
     "visibility": 0.06,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR GMAD 291030Z 00000KT 2000 R27/0050V0450U BR BKN003 11/11 Q1025 BECMG 6000 SCT010",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": 1.24,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T10:46:00+00:00",
+    "metar": "SPECI GMAD 291046Z 17003KT 130V210 6000 SCT003 12/12 Q1025 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR GMAD 291100Z 19003KT 150V250 6000 SCT003 12/12 Q1025 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1025
   }
 ]

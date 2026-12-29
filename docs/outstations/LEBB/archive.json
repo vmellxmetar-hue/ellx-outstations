@@ -10950,5 +10950,21 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR LEBB 291030Z VRB02KT 8000 SCT006 BKN017 OVC025 12/11 Q1030 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR LEBB 291100Z VRB02KT 8000 SCT006 BKN020 BKN027 12/12 Q1030 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1030
   }
 ]

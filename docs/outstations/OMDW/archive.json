@@ -10438,5 +10438,21 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR OMDW 291030Z VRB03KT CAVOK 26/03 Q1019 BECMG 33010KT",
+    "temperature_c": 26,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR OMDW 291100Z VRB02KT CAVOK 26/03 Q1019 BECMG 33010KT",
+    "temperature_c": 26,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

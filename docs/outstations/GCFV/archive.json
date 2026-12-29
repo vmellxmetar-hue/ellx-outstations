@@ -10046,5 +10046,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR GCFV 291030Z 06007KT 9999 BKN030 19/12 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1026
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR GCFV 291100Z 05008KT 9999 SCT030 20/11 Q1026",
+    "temperature_c": 20,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

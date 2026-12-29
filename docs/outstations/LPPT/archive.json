@@ -10006,5 +10006,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-29T10:30:00+00:00",
+    "metar": "METAR LPPT 291030Z 07008KT 020V090 9999 FEW008 12/08 Q1027 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
+  },
+  {
+    "utc": "2026-12-29T11:00:00+00:00",
+    "metar": "METAR LPPT 291100Z 05008KT 320V080 CAVOK 12/08 Q1027 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1027
   }
 ]
