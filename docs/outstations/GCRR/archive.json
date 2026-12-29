@@ -9998,5 +9998,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T05:30:00+00:00",
+    "metar": "METAR GCRR 290530Z AUTO 01008KT 9999 OVC033 18/10 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

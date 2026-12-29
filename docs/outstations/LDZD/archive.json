@@ -9942,5 +9942,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-29T05:30:00+00:00",
+    "metar": "METAR LDZD 290530Z AUTO 14002KT CAVOK M02/M02 Q1021 TEMPO 1500 BCFG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

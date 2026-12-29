@@ -10590,5 +10590,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-29T05:20:00+00:00",
+    "metar": "METAR EDDM 290520Z AUTO 27009KT 9999 VCSH BKN020 OVC033 FEW///TCU 05/03 Q1022 RESHRA TEMPO RA",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
