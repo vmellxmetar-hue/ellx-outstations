@@ -10350,5 +10350,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T20:00:00+00:00",
+    "metar": "METAR LEBL 292000Z 32010KT 270V350 9999 FEW005 10/06 Q1025 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
