@@ -10030,5 +10030,13 @@
     "wind_kt": 3,
     "visibility": null,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T18:30:00+00:00",
+    "metar": "METAR DTMB 291830Z COR 01003KT 9999 SCT026 17/11 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

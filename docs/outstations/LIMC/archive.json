@@ -10470,5 +10470,13 @@
     "wind_kt": 2,
     "visibility": 1.55,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-29T18:20:00+00:00",
+    "metar": "METAR LIMC 291820Z VRB01KT 2500 R35R/0200U R17L/1300U R35L/0500D BCFG NSC 01/01 Q1022 BECMG 1200 BCFG",
+    "temperature_c": 1,
+    "wind_kt": 1,
+    "visibility": 1.55,
+    "qnh_hpa": 1022
   }
 ]

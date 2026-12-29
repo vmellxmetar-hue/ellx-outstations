@@ -10022,5 +10022,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T18:30:00+00:00",
+    "metar": "METAR DTNH 291830Z 33014KT 9999 SCT026 15/10 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
