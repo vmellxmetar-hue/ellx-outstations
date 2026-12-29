@@ -10198,5 +10198,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-29T21:30:00+00:00",
+    "metar": "METAR LDZD 292130Z AUTO 11005KT 100V180 8000 BKN032/// OVC036/// 03/03 Q1023",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
   }
 ]

@@ -10846,5 +10846,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-29T21:20:00+00:00",
+    "metar": "METAR EDDM 292120Z AUTO 29003KT 9999 FEW021 SCT041 BKN047 06/03 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

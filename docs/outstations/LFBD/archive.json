@@ -10190,5 +10190,13 @@
     "wind_kt": 2,
     "visibility": 0.93,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T21:30:00+00:00",
+    "metar": "METAR LFBD 292130Z AUTO VRB01KT 0800 0700E R23/0800U R05/1100D R29/1000D FG NSC 07/06 Q1025",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 0.5,
+    "qnh_hpa": 1025
   }
 ]
