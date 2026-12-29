@@ -9846,5 +9846,13 @@
     "wind_kt": 1,
     "visibility": 0.06,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-29T04:20:00+00:00",
+    "metar": "METAR LIML 290420Z 36003KT 0100 R35/0400D FZFG VV001 M01/M01 Q1020 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 0.06,
+    "qnh_hpa": 1020
   }
 ]

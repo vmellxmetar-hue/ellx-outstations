@@ -9990,5 +9990,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-29T04:30:00+00:00",
+    "metar": "METAR LEJR 290430Z VRB01KT CAVOK 06/05 Q1025",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
