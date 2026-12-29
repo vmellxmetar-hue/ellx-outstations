@@ -10014,5 +10014,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T17:00:00+00:00",
+    "metar": "METAR DTTJ 291700Z 35001KT 9999 FEW020 16/12 Q1024",
+    "temperature_c": 16,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

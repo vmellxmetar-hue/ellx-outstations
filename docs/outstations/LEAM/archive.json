@@ -10110,5 +10110,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T17:00:00+00:00",
+    "metar": "METAR LEAM 291700Z 24003KT CAVOK 15/12 Q1024",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
