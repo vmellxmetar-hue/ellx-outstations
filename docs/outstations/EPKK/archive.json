@@ -10550,5 +10550,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-29T19:00:00+00:00",
+    "metar": "METAR EPKK 291900Z 24015KT 9999 BKN050 06/02 Q1015",
+    "temperature_c": 6,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

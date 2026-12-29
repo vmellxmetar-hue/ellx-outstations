@@ -10574,5 +10574,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-29T19:00:00+00:00",
+    "metar": "METAR LROP 291900Z 12002KT 6000 NSC 03/03 Q1019 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1019
   }
 ]
