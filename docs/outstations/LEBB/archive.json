@@ -11174,5 +11174,21 @@
     "wind_kt": 1,
     "visibility": 2.49,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T22:26:00+00:00",
+    "metar": "SPECI LEBB 292226Z VRB02KT 6000 2000E R30/1000D R12/P2000 BCFG FEW002 SCT010 07/07 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T22:30:00+00:00",
+    "metar": "METAR LEBB 292230Z VRB02KT 6000 2000E R30/0900U R12/P2000 BCFG FEW003 SCT010 07/07 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1024
   }
 ]
