@@ -9958,5 +9958,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T07:00:00+00:00",
+    "metar": "METAR LPFR 290700Z 02008KT 010V070 CAVOK 12/07 Q1025",
+    "temperature_c": 12,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

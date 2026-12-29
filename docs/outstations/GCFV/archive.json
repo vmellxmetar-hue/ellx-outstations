@@ -9990,5 +9990,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T07:00:00+00:00",
+    "metar": "METAR GCFV 290700Z 02010KT 9999 BKN030 18/11 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
