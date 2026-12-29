@@ -10846,5 +10846,13 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1031
+  },
+  {
+    "utc": "2026-12-29T04:00:00+00:00",
+    "metar": "METAR LEBB 290400Z 08002KT 8000 BKN018 BKN035 11/11 Q1031 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1031
   }
 ]

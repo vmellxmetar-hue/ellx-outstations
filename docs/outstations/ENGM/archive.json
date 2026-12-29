@@ -10286,5 +10286,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-29T03:50:00+00:00",
+    "metar": "METAR ENGM 290350Z 22003KT 170V260 CAVOK 01/M05 Q0990",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]

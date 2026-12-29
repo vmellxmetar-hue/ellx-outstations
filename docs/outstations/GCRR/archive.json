@@ -9974,5 +9974,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T04:00:00+00:00",
+    "metar": "METAR GCRR 290400Z AUTO 04006KT 9999 OVC029 18/12 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

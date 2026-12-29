@@ -9926,5 +9926,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T04:00:00+00:00",
+    "metar": "METAR GCTS 290400Z 04011KT 9999 FEW030 18/12 Q1025 R/SNOCLO NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
