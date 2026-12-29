@@ -11142,5 +11142,37 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T21:53:00+00:00",
+    "metar": "SPECI LEBB 292153Z VRB02KT 6000 BCFG FEW010 07/07 Q1024 TEMPO 3000",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T21:55:00+00:00",
+    "metar": "SPECI LEBB 292155Z 07003KT 040V110 6000 2000E BCFG FEW010 07/07 Q1024 TEMPO 3000",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": 3.73,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T22:00:00+00:00",
+    "metar": "METAR LEBB 292200Z VRB02KT 6000 1000E R30/1400U R12/1500D BCFG FEW005 SCT010 07/07 Q1024 TEMPO 3000",
+    "temperature_c": 7,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-29T22:10:00+00:00",
+    "metar": "SPECI LEBB 292210Z VRB01KT 4000 1000E BCFG FEW003 SCT010 07/07 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 1,
+    "visibility": 2.49,
+    "qnh_hpa": 1024
   }
 ]
