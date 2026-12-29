@@ -10318,5 +10318,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-29T04:50:00+00:00",
+    "metar": "METAR EFHK 290450Z 15011KT 7000 -RA BKN008 03/02 Q0988 TEMPO 8000",
+    "temperature_c": 3,
+    "wind_kt": 11,
+    "visibility": 4.35,
+    "qnh_hpa": 988
   }
 ]

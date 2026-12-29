@@ -10350,5 +10350,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-29T05:00:00+00:00",
+    "metar": "METAR LROP 290500Z 25004KT 220V290 5000 BR NSC M00/M00 Q1014 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 3.11,
+    "qnh_hpa": 1014
   }
 ]
