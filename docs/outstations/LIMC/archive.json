@@ -10366,5 +10366,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-29T11:50:00+00:00",
+    "metar": "METAR LIMC 291150Z 14003KT 100V220 7000 NSC 08/04 Q1022 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
   }
 ]
