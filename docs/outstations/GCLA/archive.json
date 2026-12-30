@@ -10486,5 +10486,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T14:00:00+00:00",
+    "metar": "METAR GCLA 301400Z 06004KT 010V110 9999 FEW020 SCT035 20/15 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
