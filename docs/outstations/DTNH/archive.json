@@ -10318,5 +10318,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T13:00:00+00:00",
+    "metar": "METAR DTNH 301300Z AUTO 20008KT 170V230 9999NDV /// 20/06 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 8,
+    "visibility": null,
+    "qnh_hpa": 1024
   }
 ]

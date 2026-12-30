@@ -10438,5 +10438,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T13:00:00+00:00",
+    "metar": "METAR LPFR 301300Z 13003KT 100V160 9999 FEW012 SCT020 BKN040 15/13 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
