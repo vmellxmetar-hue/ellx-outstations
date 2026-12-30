@@ -10598,5 +10598,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-30T23:20:00+00:00",
+    "metar": "METAR LSGG 302320Z AUTO 21014KT 9999 SHRA SCT024 BKN041 07/05 Q1009 RERA NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

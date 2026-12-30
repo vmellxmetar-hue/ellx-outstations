@@ -10606,5 +10606,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-30T23:20:00+00:00",
+    "metar": "METAR EGCC 302320Z COR AUTO 20006KT 170V240 9999 NCD 02/01 Q0990 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]

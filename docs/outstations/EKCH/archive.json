@@ -11094,5 +11094,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-30T23:20:00+00:00",
+    "metar": "METAR EKCH 302320Z AUTO 20008KT 9999 BKN039/// BKN050/// BKN110/// 06/05 Q0995 TEMPO BKN004",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]
