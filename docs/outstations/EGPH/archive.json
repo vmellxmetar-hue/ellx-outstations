@@ -10534,5 +10534,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 983
+  },
+  {
+    "utc": "2026-12-30T20:20:00+00:00",
+    "metar": "METAR EGPH 302020Z 22010KT 9999 BKN026 BKN043 04/00 Q0983",
+    "temperature_c": 4,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 983
   }
 ]

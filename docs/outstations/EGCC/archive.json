@@ -10558,5 +10558,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-30T20:20:00+00:00",
+    "metar": "METAR EGCC 302020Z COR 19006KT 9999 FEW033CB 03/02 Q0991 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

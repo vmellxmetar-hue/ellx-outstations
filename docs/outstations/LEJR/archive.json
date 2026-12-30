@@ -10630,5 +10630,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-30T20:30:00+00:00",
+    "metar": "METAR LEJR 302030Z VRB01KT 7000 BKN066 13/11 Q1022",
+    "temperature_c": 13,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
   }
 ]
