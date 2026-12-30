@@ -10454,5 +10454,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T13:30:00+00:00",
+    "metar": "METAR LDZD 301330Z 14004KT 9999 OVC038 10/08 Q1022 BECMG 14008KT",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
