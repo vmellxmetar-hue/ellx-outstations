@@ -10318,5 +10318,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T01:30:00+00:00",
+    "metar": "METAR GCRR 300130Z AUTO 00000KT 9999 OVC040 16/10 Q1024",
+    "temperature_c": 16,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

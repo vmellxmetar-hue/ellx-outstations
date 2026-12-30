@@ -10326,5 +10326,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T01:30:00+00:00",
+    "metar": "METAR LEMG 300130Z 30008KT 9999 FEW004 07/07 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T01:37:00+00:00",
+    "metar": "SPECI LEMG 300137Z 29008KT 9999 BKN004 08/07 Q1024 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
