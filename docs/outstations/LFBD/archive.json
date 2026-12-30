@@ -10270,5 +10270,13 @@
     "wind_kt": 2,
     "visibility": 0.5,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-30T02:30:00+00:00",
+    "metar": "METAR LFBD 300230Z AUTO 13001KT 1000 0400NE R23/0800U R05/1200U R29/1700D BR BCFG VV/// 05/05 Q1021",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": 0.62,
+    "qnh_hpa": 1021
   }
 ]

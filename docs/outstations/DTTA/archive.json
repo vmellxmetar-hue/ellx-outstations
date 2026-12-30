@@ -10110,5 +10110,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-30T02:30:00+00:00",
+    "metar": "METAR DTTA 300230Z AUTO 20005KT /// 13/12 Q1025",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": null,
+    "qnh_hpa": 1025
   }
 ]
