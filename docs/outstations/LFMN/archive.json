@@ -10598,5 +10598,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-30T22:00:00+00:00",
+    "metar": "METAR LFMN 302200Z 32006KT 9999 VCSH FEW025TCU SCT040 BKN046 11/06 Q1015 TEMPO RA",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

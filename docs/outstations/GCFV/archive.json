@@ -10614,5 +10614,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T22:00:00+00:00",
+    "metar": "METAR GCFV 302200Z 34006KT 300V360 9999 FEW040 18/12 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
