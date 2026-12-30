@@ -10766,5 +10766,13 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-30T03:20:00+00:00",
+    "metar": "METAR EKCH 300320Z AUTO 21013KT 4900 -RA OVC007/// 06/06 Q0999 TEMPO SHRA SCT020CB",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": 3.04,
+    "qnh_hpa": 999
   }
 ]

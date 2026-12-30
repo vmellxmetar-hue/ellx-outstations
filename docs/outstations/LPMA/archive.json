@@ -10278,5 +10278,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T03:30:00+00:00",
+    "metar": "METAR LPMA 300330Z 31006KT 240V350 9999 SCT015 16/12 Q1024",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
