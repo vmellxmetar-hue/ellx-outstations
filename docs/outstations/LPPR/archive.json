@@ -10510,5 +10510,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T18:00:00+00:00",
+    "metar": "METAR LPPR 301800Z COR 24009KT 200V350 7000 -DZRA BKN003 FEW018TCU BKN025 12/11 Q1021 RERA",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": 4.35,
+    "qnh_hpa": 1021
   }
 ]
