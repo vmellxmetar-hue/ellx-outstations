@@ -10558,5 +10558,13 @@
     "wind_kt": 4,
     "visibility": 4.35,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-30T21:20:00+00:00",
+    "metar": "METAR LIRF 302120Z 12004KT 090V160 9999 -RA SCT015 BKN030 12/11 Q1019 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

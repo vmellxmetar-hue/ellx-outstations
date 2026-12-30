@@ -10574,5 +10574,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-30T21:30:00+00:00",
+    "metar": "METAR LFMT 302130Z AUTO 36009KT 9999 SCT009 OVC110 09/07 Q1014",
+    "temperature_c": 9,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
