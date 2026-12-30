@@ -10670,5 +10670,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-30T11:50:00+00:00",
+    "metar": "METAR ESSA 301150Z 25009KT 9999 BKN009 00/M01 Q0995 TEMPO BKN010",
+    "temperature_c": 0,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]

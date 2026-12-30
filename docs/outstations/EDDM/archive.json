@@ -11078,5 +11078,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-30T11:50:00+00:00",
+    "metar": "METAR EDDM 301150Z AUTO 19006KT 150V230 CAVOK 07/02 Q1013 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

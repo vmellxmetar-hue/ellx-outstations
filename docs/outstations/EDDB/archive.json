@@ -11070,5 +11070,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-30T11:50:00+00:00",
+    "metar": "METAR EDDB 301150Z AUTO 23018KT 9999 FEW024 BKN037 10/05 Q1006 TEMPO 23015G25KT",
+    "temperature_c": 10,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
