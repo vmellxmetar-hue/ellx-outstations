@@ -10390,5 +10390,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T10:30:00+00:00",
+    "metar": "METAR LEAM 301030Z 00000KT 9999 BKN011 15/10 Q1022",
+    "temperature_c": 15,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
