@@ -10390,5 +10390,13 @@
     "wind_kt": 2,
     "visibility": 1.86,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T14:20:00+00:00",
+    "metar": "METAR LIML 301420Z VRB02KT 1200 R35/1900D -DZ BCFG OVC008 06/06 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 0.75,
+    "qnh_hpa": 1020
   }
 ]
