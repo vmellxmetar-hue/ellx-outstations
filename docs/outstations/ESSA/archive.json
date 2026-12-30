@@ -10798,5 +10798,13 @@
     "wind_kt": 3,
     "visibility": 4.35,
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-30T19:50:00+00:00",
+    "metar": "METAR ESSA 301950Z 11003KT 9999 BKN018 M00/M01 Q0995 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]

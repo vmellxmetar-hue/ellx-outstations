@@ -10614,5 +10614,13 @@
     "wind_kt": 9,
     "visibility": 4.35,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-30T20:00:00+00:00",
+    "metar": "METAR LFPG 302000Z VRB09G21KT 4000 -RA BKN004 BKN015 08/08 Q1002 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": 2.49,
+    "qnh_hpa": 1002
   }
 ]
