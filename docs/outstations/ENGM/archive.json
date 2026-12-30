@@ -10918,5 +10918,13 @@
     "wind_kt": 4,
     "visibility": 1.43,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-30T19:20:00+00:00",
+    "metar": "METAR ENGM 301920Z 36003KT 4000 -SN OVC007 M03/M04 Q0990 TEMPO 2400 BKN012",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 990
   }
 ]
