@@ -10470,5 +10470,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-30T15:20:00+00:00",
+    "metar": "METAR LSGG 301520Z AUTO 21008KT 170V250 CAVOK 08/01 Q1012",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

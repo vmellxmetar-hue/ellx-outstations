@@ -10430,5 +10430,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-30T15:15:00+00:00",
+    "metar": "METAR LMML 301515Z 19004KT 150V220 9999 FEW025 16/10 Q1025",
+    "temperature_c": 16,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

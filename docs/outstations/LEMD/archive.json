@@ -10582,5 +10582,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-30T15:30:00+00:00",
+    "metar": "METAR LEMD 301530Z 19003KT 150V210 9999 FEW020 11/06 Q1018 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

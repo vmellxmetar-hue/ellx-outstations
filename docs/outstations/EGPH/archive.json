@@ -10454,5 +10454,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-30T15:20:00+00:00",
+    "metar": "METAR EGPH 301520Z 23016KT 9999 SCT028 SCT035 04/01 Q0987",
+    "temperature_c": 4,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

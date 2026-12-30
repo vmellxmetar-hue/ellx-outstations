@@ -5110,5 +5110,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-30T15:00:00+00:00",
+    "metar": "METAR HEMA 301500Z 34012KT 9999 SCT025 20/08 Q1018 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

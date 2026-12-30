@@ -10374,5 +10374,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-30T15:30:00+00:00",
+    "metar": "METAR DTTJ 301530Z 36003KT 330V040 9999 FEW020 18/13 Q1025",
+    "temperature_c": 18,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
