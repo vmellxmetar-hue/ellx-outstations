@@ -11150,5 +11150,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-30T16:50:00+00:00",
+    "metar": "METAR EDDB 301650Z AUTO 20013KT 9999 -RA OVC035 08/06 Q1003 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

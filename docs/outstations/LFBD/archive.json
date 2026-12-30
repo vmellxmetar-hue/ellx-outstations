@@ -10502,5 +10502,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2026-12-30T17:00:00+00:00",
+    "metar": "METAR LFBD 301700Z AUTO 25011KT 6000 2900E +RADZ BKN007/// OVC015/// OVC022/// ///TCU 12/11 Q1012",
+    "temperature_c": 12,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1012
   }
 ]

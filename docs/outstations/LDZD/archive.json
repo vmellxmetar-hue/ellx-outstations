@@ -10510,5 +10510,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-30T17:00:00+00:00",
+    "metar": "METAR LDZD 301700Z 13003KT CAVOK 08/07 Q1021 BECMG 14008KT",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

@@ -10750,5 +10750,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-30T16:50:00+00:00",
+    "metar": "METAR ESSA 301650Z 17003KT 9999 FEW008 OVC019 00/M00 Q0996 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]
