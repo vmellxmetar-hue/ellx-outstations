@@ -10406,5 +10406,13 @@
     "wind_kt": 8,
     "visibility": 0.5,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T05:30:00+00:00",
+    "metar": "METAR LEMG 300530Z 28007KT 260V320 0400 R31/0900N R12/P2000 R13/1000N FG VV002 08/08 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 0.25,
+    "qnh_hpa": 1023
   }
 ]

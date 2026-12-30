@@ -11294,5 +11294,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T05:30:00+00:00",
+    "metar": "METAR LEBB 300530Z 10002KT 4500 2000SE R30/1400U R12/P2000 BR VCFG FEW002 04/04 Q1019 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": 2.8,
+    "qnh_hpa": 1019
   }
 ]
