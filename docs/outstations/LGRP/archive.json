@@ -10062,5 +10062,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T04:20:00+00:00",
+    "metar": "METAR LGRP 300420Z 31007KT CAVOK 12/02 Q1020 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T04:50:00+00:00",
+    "metar": "METAR LGRP 300450Z 31007KT CAVOK 12/02 Q1021 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

@@ -10390,5 +10390,21 @@
     "wind_kt": 7,
     "visibility": 1.86,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T05:00:00+00:00",
+    "metar": "METAR LEMG 300500Z 28007KT 1500 0600SW R31/1300D R12/P2000 R13/1800D BR BCFG OVC002 09/09 Q1023 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": 0.93,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T05:09:00+00:00",
+    "metar": "SPECI LEMG 300509Z 29008KT 0800 R31/1000N R12/P2000 R13/1300D FG VV002 08/08 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": 0.5,
+    "qnh_hpa": 1023
   }
 ]

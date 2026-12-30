@@ -10398,5 +10398,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T05:00:00+00:00",
+    "metar": "METAR LEVC 300500Z 31005KT 8000 SCT013 08/06 Q1021 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 1021
   }
 ]
