@@ -10390,5 +10390,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-30T10:00:00+00:00",
+    "metar": "METAR LFMT 301000Z AUTO 01003KT 340V070 9999 OVC032 06/04 Q1021",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
