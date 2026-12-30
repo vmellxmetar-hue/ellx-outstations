@@ -10510,5 +10510,13 @@
     "wind_kt": 1,
     "visibility": 0.5,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T07:00:00+00:00",
+    "metar": "METAR LEPA 300700Z 00000KT 4000 1500NE BCFG FEW014 BKN024 06/06 Q1022 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 0,
+    "visibility": 2.49,
+    "qnh_hpa": 1022
   }
 ]

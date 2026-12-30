@@ -10342,5 +10342,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-30T06:50:00+00:00",
+    "metar": "METAR EGCC 300650Z COR 23012KT 9999 FEW048 05/02 Q1000 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

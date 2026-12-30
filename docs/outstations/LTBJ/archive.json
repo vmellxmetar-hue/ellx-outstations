@@ -10734,5 +10734,13 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-30T06:50:00+00:00",
+    "metar": "METAR LTBJ 300650Z 00000KT 7000 NSC 04/03 Q1025 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 0,
+    "visibility": 4.35,
+    "qnh_hpa": 1025
   }
 ]
