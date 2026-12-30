@@ -10438,5 +10438,13 @@
     "wind_kt": 16,
     "visibility": 4.97,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-30T09:00:00+00:00",
+    "metar": "METAR LFPG 300900Z 21014KT 8000 -RA BKN005 BKN011 09/08 Q1010 BECMG 21015G25KT BKN012",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": 4.97,
+    "qnh_hpa": 1010
   }
 ]

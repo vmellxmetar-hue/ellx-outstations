@@ -10382,5 +10382,21 @@
     "wind_kt": 0,
     "visibility": 0.37,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T08:45:00+00:00",
+    "metar": "SPECI GMAD 300845Z 00000KT 0600 R27/1000V1900U FG OVC002 08/08 Q1024 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": 0.37,
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T09:00:00+00:00",
+    "metar": "METAR GMAD 300900Z 00000KT 5000 SCT010 09/09 Q1024 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": 3.11,
+    "qnh_hpa": 1024
   }
 ]
