@@ -10134,5 +10134,13 @@
     "wind_kt": 7,
     "visibility": 3.11,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-30T00:20:00+00:00",
+    "metar": "METAR LICC 300020Z 26005KT 5000 BR NSC 06/06 Q1025",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 3.11,
+    "qnh_hpa": 1025
   }
 ]
