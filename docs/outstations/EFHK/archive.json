@@ -10926,5 +10926,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-30T18:50:00+00:00",
+    "metar": "METAR EFHK 301850Z VRB02KT 9999 -FZRA FEW009 BKN013 M01/M01 Q0999 TEMPO 7000 NSW BKN015",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
