@@ -10918,5 +10918,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T01:50:00+00:00",
+    "metar": "METAR EDDM 300150Z AUTO 26012KT 9999 OVC039 05/M00 Q1020 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
