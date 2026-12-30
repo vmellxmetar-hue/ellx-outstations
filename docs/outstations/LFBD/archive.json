@@ -10326,5 +10326,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-30T06:00:00+00:00",
+    "metar": "METAR LFBD 300600Z AUTO 17004KT 8000 2600S NSC 06/06 Q1019",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]

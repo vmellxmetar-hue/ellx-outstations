@@ -10390,5 +10390,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-30T06:00:00+00:00",
+    "metar": "METAR LFPG 300600Z 21014KT 6000 -DZRA FEW003 BKN006 OVC011 09/09 Q1012 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 14,
+    "visibility": 3.73,
+    "qnh_hpa": 1012
   }
 ]
