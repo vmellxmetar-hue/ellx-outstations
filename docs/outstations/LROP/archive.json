@@ -10830,5 +10830,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T11:00:00+00:00",
+    "metar": "METAR LROP 301100Z 22007KT CAVOK 08/02 Q1022",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
