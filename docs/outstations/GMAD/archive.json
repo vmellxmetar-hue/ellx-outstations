@@ -10486,5 +10486,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T15:00:00+00:00",
+    "metar": "METAR GMAD 301500Z 27010KT CAVOK 20/10 Q1021 NOSIG",
+    "temperature_c": 20,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
