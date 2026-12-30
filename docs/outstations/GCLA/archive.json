@@ -10310,5 +10310,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T03:00:00+00:00",
+    "metar": "METAR GCLA 300300Z AUTO 30004KT 9999 BKN036 17/12 Q1024",
+    "temperature_c": 17,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
