@@ -10974,5 +10974,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T22:20:00+00:00",
+    "metar": "METAR LTBJ 302220Z VRB01KT CAVOK 02/00 Q1024 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

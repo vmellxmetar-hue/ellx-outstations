@@ -10822,5 +10822,13 @@
     "wind_kt": 3,
     "visibility": 2.17,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-30T22:20:00+00:00",
+    "metar": "METAR LIPE 302220Z AUTO VRB01KT 2900 BR ///////// 04/04 Q1015",
+    "temperature_c": 4,
+    "wind_kt": 1,
+    "visibility": 1.8,
+    "qnh_hpa": 1015
   }
 ]

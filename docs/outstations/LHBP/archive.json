@@ -11542,5 +11542,21 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-30T22:00:00+00:00",
+    "metar": "METAR LHBP 302200Z 10008KT 9999 OVC045 04/02 Q1014 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-30T22:30:00+00:00",
+    "metar": "METAR LHBP 302230Z COR 10008KT 9999 OVC046 04/02 Q1014 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
