@@ -10782,5 +10782,21 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-30T04:20:00+00:00",
+    "metar": "METAR EKCH 300420Z AUTO 22014KT 9999 -RA OVC006/// 07/07 Q0999 TEMPO SHRA SCT020CB",
+    "temperature_c": 7,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-30T04:31:00+00:00",
+    "metar": "METAR EKCH 300431Z 22015KT 9999 BKN009 07/07 Q0999 TEMPO RA BKN012",
+    "temperature_c": 7,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

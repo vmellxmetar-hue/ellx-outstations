@@ -10382,5 +10382,13 @@
     "wind_kt": 7,
     "visibility": 2.49,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T04:30:00+00:00",
+    "metar": "METAR LEMG 300430Z 30007KT 3000 1000SW BR BCFG OVC002 09/09 Q1023 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 7,
+    "visibility": 1.86,
+    "qnh_hpa": 1023
   }
 ]

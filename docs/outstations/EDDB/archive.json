@@ -10950,5 +10950,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-30T04:20:00+00:00",
+    "metar": "METAR EDDB 300420Z AUTO 22015KT 9999 RA FEW012 BKN028 BKN045 06/05 Q1008 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

@@ -10302,5 +10302,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T04:30:00+00:00",
+    "metar": "METAR LDSP 300430Z AUTO 07004KT 030V120 9999 FEW028/// BKN035/// OVC043/// 07/03 Q1023 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

@@ -10302,5 +10302,13 @@
     "wind_kt": 3,
     "visibility": 2.05,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T04:30:00+00:00",
+    "metar": "METAR LFBD 300430Z AUTO VRB02KT 4200 0900S R23/P2300 R05/1100D R29/P2300 BR BCFG SCT001 OVC200 06/06 Q1019",
+    "temperature_c": 6,
+    "wind_kt": 2,
+    "visibility": 2.61,
+    "qnh_hpa": 1019
   }
 ]
