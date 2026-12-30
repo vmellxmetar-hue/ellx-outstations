@@ -10334,5 +10334,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T06:30:00+00:00",
+    "metar": "METAR LDSP 300630Z 06003KT 020V090 9999 SCT028 BKN045 07/05 Q1024 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

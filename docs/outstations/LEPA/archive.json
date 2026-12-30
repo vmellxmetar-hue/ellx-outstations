@@ -10502,5 +10502,13 @@
     "wind_kt": 2,
     "visibility": 0.19,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T06:30:00+00:00",
+    "metar": "METAR LEPA 300630Z VRB01KT 0800 R24L/P2000 R24R/1400U FG FEW003 SCT020 06/06 Q1022 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": 0.5,
+    "qnh_hpa": 1022
   }
 ]

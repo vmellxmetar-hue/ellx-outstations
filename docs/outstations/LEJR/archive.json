@@ -10406,5 +10406,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T06:30:00+00:00",
+    "metar": "METAR LEJR 300630Z 06003KT 9999 BKN025 07/07 Q1023",
+    "temperature_c": 7,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

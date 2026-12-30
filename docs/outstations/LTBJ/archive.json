@@ -10726,5 +10726,13 @@
     "wind_kt": 1,
     "visibility": 4.35,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T06:20:00+00:00",
+    "metar": "METAR LTBJ 300620Z VRB01KT 7000 3000N BR NSC 02/01 Q1025 BECMG NSW",
+    "temperature_c": 2,
+    "wind_kt": 1,
+    "visibility": 4.35,
+    "qnh_hpa": 1025
   }
 ]

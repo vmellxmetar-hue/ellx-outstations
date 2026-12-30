@@ -10334,5 +10334,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-30T06:30:00+00:00",
+    "metar": "METAR LFBD 300630Z AUTO 16006KT CAVOK 06/06 Q1018",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

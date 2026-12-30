@@ -11310,5 +11310,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-30T06:30:00+00:00",
+    "metar": "METAR LEBB 300630Z 13003KT 080V150 1800 R30/1300D R12/1300D BR VCFG SCT002 04/04 Q1019 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 1.12,
+    "qnh_hpa": 1019
   }
 ]
