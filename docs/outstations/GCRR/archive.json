@@ -10494,5 +10494,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-30T12:30:00+00:00",
+    "metar": "METAR GCRR 301230Z 15006KT 9999 SCT040 20/13 Q1024",
+    "temperature_c": 20,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
