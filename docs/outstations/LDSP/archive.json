@@ -10294,5 +10294,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T04:00:00+00:00",
+    "metar": "METAR LDSP 300400Z AUTO 02003KT 340V100 9999 SCT026/// SCT033/// OVC038/// 06/03 Q1024 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

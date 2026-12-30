@@ -10622,5 +10622,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-30T03:50:00+00:00",
+    "metar": "METAR LIMC 300350Z 36005KT 7000 BKN030 03/02 Q1022 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1022
   }
 ]

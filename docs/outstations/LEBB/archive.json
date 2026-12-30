@@ -11270,5 +11270,13 @@
     "wind_kt": 3,
     "visibility": 0.28,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-30T04:00:00+00:00",
+    "metar": "METAR LEBB 300400Z VRB01KT 2500 0600NW R30/0700D R12/0700D BR BCFG BKN002 05/05 Q1020 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": 1.55,
+    "qnh_hpa": 1020
   }
 ]
