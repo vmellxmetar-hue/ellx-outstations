@@ -10470,5 +10470,21 @@
     "wind_kt": 7,
     "visibility": 0.25,
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T09:24:00+00:00",
+    "metar": "SPECI LEMG 300924Z 29007KT 3000 BR SCT001 08/08 Q1023 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 1.86,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-30T09:30:00+00:00",
+    "metar": "METAR LEMG 300930Z 30007KT 4000 BR FEW001 08/08 Q1023 BECMG NSW",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 1023
   }
 ]

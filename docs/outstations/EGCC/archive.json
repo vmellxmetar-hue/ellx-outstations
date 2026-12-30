@@ -10382,5 +10382,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2026-12-30T09:20:00+00:00",
+    "metar": "METAR EGCC 300920Z COR 19006KT 160V220 CAVOK 04/02 Q0999",
+    "temperature_c": 4,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
