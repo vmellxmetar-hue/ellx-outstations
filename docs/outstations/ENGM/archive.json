@@ -10942,5 +10942,13 @@
     "wind_kt": 3,
     "visibility": 3.73,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-30T20:50:00+00:00",
+    "metar": "METAR ENGM 302050Z 02003KT 4500 -SN OVC006 M03/M03 Q0990 TEMPO 6000",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 2.8,
+    "qnh_hpa": 990
   }
 ]

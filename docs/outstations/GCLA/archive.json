@@ -10598,5 +10598,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T21:00:00+00:00",
+    "metar": "METAR GCLA 302100Z 36010KT 330V040 9999 SCT020 BKN030 19/14 Q1024",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-30T21:05:00+00:00",
+    "metar": "SPECI GCLA 302105Z 35009G19KT 320V030 9999 DZ SCT020 BKN025 19/14 Q1025",
+    "temperature_c": 19,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
