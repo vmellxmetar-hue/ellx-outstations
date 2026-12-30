@@ -10462,5 +10462,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-30T18:20:00+00:00",
+    "metar": "METAR LIRQ 301820Z VRB01KT 8000 SCT015 SCT050 09/09 Q1019",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1019
   }
 ]

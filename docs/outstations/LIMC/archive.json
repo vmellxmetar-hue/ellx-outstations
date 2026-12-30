@@ -10854,5 +10854,13 @@
     "wind_kt": 3,
     "visibility": 0.62,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-30T18:20:00+00:00",
+    "metar": "METAR LIMC 301820Z VRB02KT 1000 R35R/1700U R17L/1500N R35L/1900U -RA BR BKN003 BKN020 05/05 Q1018 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 0.62,
+    "qnh_hpa": 1018
   }
 ]
