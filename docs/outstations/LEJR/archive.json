@@ -10878,5 +10878,13 @@
     "wind_kt": 2,
     "visibility": 0.16,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-31T09:00:00+00:00",
+    "metar": "METAR LEJR 310900Z 34003KT 280V010 3000 1000SW BR BCFG NSC 08/08 Q1024",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 1.86,
+    "qnh_hpa": 1024
   }
 ]

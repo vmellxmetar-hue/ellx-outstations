@@ -10694,5 +10694,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-31T08:50:00+00:00",
+    "metar": "METAR LIRQ 310850Z VRB04KT 9999 SCT040 BKN070 14/10 Q1009",
+    "temperature_c": 14,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

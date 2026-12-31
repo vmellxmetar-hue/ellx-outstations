@@ -11806,5 +11806,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-31T08:48:00+00:00",
+    "metar": "SPECI LEBB 310848Z 28008KT 230V320 6000 SHRA FEW013 SCT030TCU BKN036 09/06 Q1020 TEMPO NSW",
+    "temperature_c": 9,
+    "wind_kt": 8,
+    "visibility": 3.73,
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-31T09:00:00+00:00",
+    "metar": "METAR LEBB 310900Z 27017G37KT 220V310 9999 -SHRA FEW013 SCT030TCU BKN033 09/05 Q1020 RESHRA TEMPO 3000 SHRA",
+    "temperature_c": 9,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

@@ -10734,5 +10734,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2026-12-31T08:50:00+00:00",
+    "metar": "METAR EGPH 310850Z 24007KT CAVOK 01/M01 Q0987",
+    "temperature_c": 1,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

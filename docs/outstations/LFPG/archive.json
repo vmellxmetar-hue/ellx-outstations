@@ -10822,5 +10822,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-31T09:00:00+00:00",
+    "metar": "METAR LFPG 310900Z 24015KT 9999 FEW016 SCT110 BKN220 05/03 Q1001 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
