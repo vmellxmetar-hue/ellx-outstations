@@ -10934,5 +10934,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-31T20:20:00+00:00",
+    "metar": "METAR LSGG 312020Z AUTO 24012KT 9999 BKN043 06/M01 Q1010 TEMPO SHRA",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1010
   }
 ]

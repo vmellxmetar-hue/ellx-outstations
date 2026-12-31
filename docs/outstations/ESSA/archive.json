@@ -11190,5 +11190,13 @@
     "wind_kt": 2,
     "visibility": 0.19,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-31T20:20:00+00:00",
+    "metar": "METAR ESSA 312020Z 36002KT 0200 R01L/0800N R19R/0750N R01R/1000U R19L/P2000N FZFG VV002 M01/M01 Q0990 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": 0.12,
+    "qnh_hpa": 990
   }
 ]

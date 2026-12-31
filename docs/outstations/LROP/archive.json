@@ -11366,5 +11366,13 @@
     "wind_kt": 2,
     "visibility": 2.49,
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-31T20:30:00+00:00",
+    "metar": "METAR LROP 312030Z 34004KT 4000 BR NSC 02/02 Q1014 BECMG 1500 BR",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 1014
   }
 ]
