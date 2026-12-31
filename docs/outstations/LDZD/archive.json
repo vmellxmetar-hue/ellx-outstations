@@ -10982,5 +10982,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-31T22:30:00+00:00",
+    "metar": "METAR LDZD 312230Z AUTO VRB02KT 9999 -RA OVC050/// 10/10 Q1008",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

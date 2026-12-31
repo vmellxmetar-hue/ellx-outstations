@@ -11038,5 +11038,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-31T22:30:00+00:00",
+    "metar": "METAR GCRR 312230Z 03013KT 9999 FEW020 SCT045 18/14 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

@@ -10974,5 +10974,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-31T22:20:00+00:00",
+    "metar": "METAR EGCC 312220Z AUTO 24012KT 8000 -RA BKN015/// BKN023/// //////TCU 03/02 Q0995 TEMPO 4000 SHRA BKN012",
+    "temperature_c": 3,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 995
   }
 ]

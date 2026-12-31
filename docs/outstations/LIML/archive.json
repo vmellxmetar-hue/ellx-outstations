@@ -10894,5 +10894,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-31T22:20:00+00:00",
+    "metar": "METAR LIML 312220Z 35007KT 2000 BCFG SCT003 03/03 Q1006 TEMPO 0800 BCFG",
+    "temperature_c": 3,
+    "wind_kt": 7,
+    "visibility": 1.24,
+    "qnh_hpa": 1006
   }
 ]
