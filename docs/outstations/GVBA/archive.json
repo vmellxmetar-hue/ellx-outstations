@@ -2870,5 +2870,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-31T08:00:00+00:00",
+    "metar": "METAR GVBA 310800Z 06010KT CAVOK 22/15 Q1016 NOSIG",
+    "temperature_c": 22,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

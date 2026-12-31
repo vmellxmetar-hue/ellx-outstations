@@ -10726,5 +10726,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-31T07:50:00+00:00",
+    "metar": "METAR LIRF 310750Z 13009KT 9999 SCT020 BKN030 13/11 Q1015 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

@@ -10734,5 +10734,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-31T08:00:00+00:00",
+    "metar": "METAR LPPR 310800Z 02005KT 350V050 9999 FEW020 SCT043 09/07 Q1025",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
