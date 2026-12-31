@@ -10854,5 +10854,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-31T17:45:00+00:00",
+    "metar": "METAR LMML 311745Z 20011KT 160V230 9999 FEW017 16/12 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

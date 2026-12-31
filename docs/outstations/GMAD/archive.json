@@ -10926,5 +10926,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-31T18:00:00+00:00",
+    "metar": "METAR GMAD 311800Z 18006KT 8000 FEW020 15/14 Q1020 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 6,
+    "visibility": 4.97,
+    "qnh_hpa": 1020
   }
 ]
