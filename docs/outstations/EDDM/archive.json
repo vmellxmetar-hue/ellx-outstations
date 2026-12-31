@@ -11502,5 +11502,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2026-12-31T14:20:00+00:00",
+    "metar": "METAR EDDM 311420Z AUTO 24019KT 9999 VCSH BKN028 BKN043 FEW///TCU 05/02 Q1002 TEMPO 24020G30KT 4500 SHRA BKN020CB",
+    "temperature_c": 5,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]
