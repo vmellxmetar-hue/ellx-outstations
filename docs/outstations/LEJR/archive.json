@@ -10734,5 +10734,13 @@
     "wind_kt": 0,
     "visibility": 2.36,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-31T03:00:00+00:00",
+    "metar": "METAR LEJR 310300Z AUTO 00000KT 3400 BR NCD 08/07 Q1022",
+    "temperature_c": 8,
+    "wind_kt": 0,
+    "visibility": 2.11,
+    "qnh_hpa": 1022
   }
 ]

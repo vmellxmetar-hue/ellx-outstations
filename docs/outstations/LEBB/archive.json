@@ -11654,5 +11654,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-31T03:00:00+00:00",
+    "metar": "METAR LEBB 310300Z AUTO 28005KT 250V320 9999 FEW050 11/04 Q1016",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

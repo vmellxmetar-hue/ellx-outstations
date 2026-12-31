@@ -11038,5 +11038,13 @@
     "wind_kt": 3,
     "visibility": 1.62,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-31T02:50:00+00:00",
+    "metar": "METAR ENGM 310250Z 03003KT 3500 BR SCT002 BKN009 M02/M03 Q0989",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 2.17,
+    "qnh_hpa": 989
   }
 ]
