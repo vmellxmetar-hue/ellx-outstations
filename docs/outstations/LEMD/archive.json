@@ -10942,5 +10942,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T14:00:00+00:00",
+    "metar": "METAR LEMD 311400Z 27009KT 240V310 9999 SCT055 11/M00 Q1020 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

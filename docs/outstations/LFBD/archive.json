@@ -10838,5 +10838,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-31T14:00:00+00:00",
+    "metar": "METAR LFBD 311400Z AUTO 29012KT 270V330 9999 -RA FEW034/// BKN044/// BKN051/// ///TCU 08/07 Q1015",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]
