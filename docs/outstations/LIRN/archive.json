@@ -10358,5 +10358,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-31T03:20:00+00:00",
+    "metar": "METAR LIRN 310320Z AUTO 19007KT 130V220 9999 BKN021/// BKN070/// 13/11 Q1018",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
