@@ -11006,5 +11006,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-31T19:00:00+00:00",
+    "metar": "METAR LEVC 311900Z 34005KT 310V020 CAVOK 12/M01 Q1021 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

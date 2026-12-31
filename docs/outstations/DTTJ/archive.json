@@ -10814,5 +10814,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-31T19:00:00+00:00",
+    "metar": "METAR DTTJ 311900Z 25010KT CAVOK 17/12 Q1020",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

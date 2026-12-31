@@ -11310,5 +11310,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-31T18:50:00+00:00",
+    "metar": "METAR LOWW 311850Z 28021G31KT 9999 FEW028 07/02 Q1003 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
