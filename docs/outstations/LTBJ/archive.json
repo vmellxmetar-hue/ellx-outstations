@@ -11094,5 +11094,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-31T05:50:00+00:00",
+    "metar": "METAR LTBJ 310550Z VRB01KT 8000 NSC 00/M01 Q1023 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
   }
 ]

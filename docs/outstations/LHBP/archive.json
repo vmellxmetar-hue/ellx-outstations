@@ -11670,5 +11670,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-31T06:00:00+00:00",
+    "metar": "METAR LHBP 310600Z 18012KT 9999 OVC046 08/03 Q1009 WS ALL RWY NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

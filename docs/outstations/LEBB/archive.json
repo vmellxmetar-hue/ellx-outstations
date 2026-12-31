@@ -11710,5 +11710,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-31T05:55:00+00:00",
+    "metar": "SPECI LEBB 310555Z 28016G33KT 9999 RA FEW022 SCT032 BKN042 09/06 Q1018 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-31T06:00:00+00:00",
+    "metar": "METAR LEBB 310600Z 28016G33KT 250V310 9999 FEW022 SCT032 BKN042 09/06 Q1018 RERA TEMPO RA",
+    "temperature_c": 9,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
