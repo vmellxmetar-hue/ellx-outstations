@@ -11206,5 +11206,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-31T06:20:00+00:00",
+    "metar": "METAR EKCH 310620Z 18005KT 9999 BKN008 05/05 Q0992 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]

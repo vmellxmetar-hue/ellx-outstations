@@ -11110,5 +11110,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2026-12-31T06:20:00+00:00",
+    "metar": "METAR LOWW 310620Z 20003KT 170V230 9000 NSC 02/01 Q1005 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 1005
   }
 ]

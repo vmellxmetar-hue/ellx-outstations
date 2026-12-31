@@ -10734,5 +10734,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-31T06:30:00+00:00",
+    "metar": "METAR GCTS 310630Z 02006KT 350V070 9999 SCT040 17/11 Q1024 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

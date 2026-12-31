@@ -10830,5 +10830,13 @@
     "wind_kt": 0,
     "visibility": 0.06,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-31T06:30:00+00:00",
+    "metar": "METAR LEJR 310630Z 00000KT 0150 R20/0800U FG VV001 06/05 Q1023",
+    "temperature_c": 6,
+    "wind_kt": 0,
+    "visibility": 0.09,
+    "qnh_hpa": 1023
   }
 ]
