@@ -11238,5 +11238,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-31T15:20:00+00:00",
+    "metar": "METAR ENGM 311520Z 05007KT 8000 VCSH OVC003 M01/M02 Q0988 TEMPO 4000 -SN",
+    "temperature_c": -1,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 988
   }
 ]

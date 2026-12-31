@@ -10862,5 +10862,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-31T15:30:00+00:00",
+    "metar": "METAR LFBD 311530Z AUTO 28013KT 9999 SCT039 10/06 Q1015",
+    "temperature_c": 10,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

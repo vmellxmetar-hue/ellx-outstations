@@ -10854,5 +10854,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-31T15:20:00+00:00",
+    "metar": "METAR LSGG 311520Z AUTO 23008KT CAVOK 07/M02 Q1008 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
