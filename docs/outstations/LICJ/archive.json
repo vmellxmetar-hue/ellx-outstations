@@ -10374,5 +10374,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-31T01:20:00+00:00",
+    "metar": "METAR LICJ 310120Z AUTO 19018G29KT 9999 NCD 15/09 Q1020",
+    "temperature_c": 15,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

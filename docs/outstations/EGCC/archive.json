@@ -10638,5 +10638,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-31T01:20:00+00:00",
+    "metar": "METAR EGCC 310120Z AUTO 20006KT 140V230 9999 SCT026/// BKN030/// //////TCU 03/01 Q0989 TEMPO SHRA",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

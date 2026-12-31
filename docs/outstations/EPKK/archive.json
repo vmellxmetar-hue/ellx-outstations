@@ -11038,5 +11038,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-31T01:30:00+00:00",
+    "metar": "METAR EPKK 310130Z 04004KT CAVOK 02/01 Q1006",
+    "temperature_c": 2,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

@@ -10518,5 +10518,13 @@
     "wind_kt": 2,
     "visibility": 2.55,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-31T01:20:00+00:00",
+    "metar": "METAR LIBP 310120Z AUTO VRB03KT 4600 BR BKN210/// 04/04 Q1015",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 2.86,
+    "qnh_hpa": 1015
   }
 ]
