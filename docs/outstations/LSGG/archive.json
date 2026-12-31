@@ -10606,5 +10606,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-30T23:50:00+00:00",
+    "metar": "METAR LSGG 302350Z AUTO 24009KT 9999 -RA FEW011 BKN034 07/05 Q1008 RESHRA NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

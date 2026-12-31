@@ -11262,5 +11262,13 @@
     "wind_kt": 3,
     "visibility": 1.3,
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-30T23:50:00+00:00",
+    "metar": "METAR EFRO 302350Z AUTO 26003KT 2000 1200 R21/2000N BCFG OVC001 M03/M03 Q0994",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.24,
+    "qnh_hpa": 994
   }
 ]

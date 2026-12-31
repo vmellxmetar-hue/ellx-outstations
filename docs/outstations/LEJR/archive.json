@@ -10686,5 +10686,13 @@
     "wind_kt": 0,
     "visibility": 3.73,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-31T00:00:00+00:00",
+    "metar": "METAR LEJR 310000Z AUTO 00000KT 6000 SCT060 11/09 Q1022",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": 3.73,
+    "qnh_hpa": 1022
   }
 ]

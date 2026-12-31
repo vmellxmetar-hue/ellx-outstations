@@ -11006,5 +11006,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-30T23:50:00+00:00",
+    "metar": "METAR EDDH 302350Z AUTO 22003KT 180V240 9999 RA BKN017 BKN022 OVC028 06/05 Q0995 TEMPO NSW BKN010",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]
