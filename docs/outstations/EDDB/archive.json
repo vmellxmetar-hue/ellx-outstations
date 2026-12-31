@@ -11598,5 +11598,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2026-12-31T20:50:00+00:00",
+    "metar": "METAR EDDB 312050Z AUTO 21011KT CAVOK 04/02 Q0996 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]
