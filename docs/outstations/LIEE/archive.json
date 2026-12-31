@@ -10590,5 +10590,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2026-12-31T11:50:00+00:00",
+    "metar": "METAR LIEE 311150Z 31007KT 280V350 9999 SCT040 18/12 Q1014",
+    "temperature_c": 18,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

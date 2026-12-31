@@ -11054,5 +11054,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2026-12-31T11:50:00+00:00",
+    "metar": "METAR ESSA 311150Z 18002KT 9999 BKN004 03/02 Q0992 TEMPO 1400 -RADZ BR BKN005",
+    "temperature_c": 3,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]
