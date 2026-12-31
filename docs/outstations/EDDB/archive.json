@@ -11446,5 +11446,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2026-12-31T11:20:00+00:00",
+    "metar": "METAR EDDB 311120Z AUTO 22011KT 190V250 9999 FEW022 08/05 Q0995 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]
