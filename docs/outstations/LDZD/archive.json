@@ -10830,5 +10830,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-31T13:00:00+00:00",
+    "metar": "METAR LDZD 311300Z 15016KT 9999 BKN074 14/10 Q1009 TEMPO 15018G28KT",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]

@@ -11318,5 +11318,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-31T13:08:00+00:00",
+    "metar": "METAR EKCH 311308Z 18012KT 9999 BKN010 06/05 Q0989 TEMPO FM1330 4000 SHRA BKN015CB",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

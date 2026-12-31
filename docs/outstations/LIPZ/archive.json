@@ -11206,5 +11206,13 @@
     "wind_kt": 5,
     "visibility": 1.55,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-31T12:50:00+00:00",
+    "metar": "METAR LIPZ 311250Z VRB03KT 2500 -RA BR BKN002 OVC040 08/08 Q1004 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": 1.55,
+    "qnh_hpa": 1004
   }
 ]
