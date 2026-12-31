@@ -10814,5 +10814,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-31T08:30:00+00:00",
+    "metar": "METAR LFPG 310830Z 25014KT CAVOK 05/02 Q1001 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
