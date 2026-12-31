@@ -10974,5 +10974,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2026-12-31T23:00:00+00:00",
+    "metar": "METAR EIDW 312300Z 24006KT 210V290 9999 FEW018 03/01 Q0995 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 995
   }
 ]

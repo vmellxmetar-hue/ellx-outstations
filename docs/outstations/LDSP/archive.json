@@ -10982,5 +10982,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-31T23:00:00+00:00",
+    "metar": "METAR LDSP 312300Z AUTO 18008KT 150V210 9999 OVC068/// 16/10 Q1007",
+    "temperature_c": 16,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
