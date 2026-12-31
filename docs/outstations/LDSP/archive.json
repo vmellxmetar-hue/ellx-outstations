@@ -10630,5 +10630,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2026-12-31T01:00:00+00:00",
+    "metar": "METAR LDSP 310100Z AUTO 12010KT 090V150 9999 SCT024/// BKN028/// BKN031/// 13/09 Q1017",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

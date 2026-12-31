@@ -10670,5 +10670,13 @@
     "wind_kt": 9,
     "visibility": 4.35,
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2026-12-31T01:00:00+00:00",
+    "metar": "METAR GCLA 310100Z AUTO 31007KT 9999 SCT017 OVC023 17/15 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

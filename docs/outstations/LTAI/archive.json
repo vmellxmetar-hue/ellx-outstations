@@ -11214,5 +11214,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T00:50:00+00:00",
+    "metar": "METAR LTAI 310050Z 34005KT CAVOK 06/M02 Q1021 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

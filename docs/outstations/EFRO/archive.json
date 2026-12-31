@@ -11278,5 +11278,13 @@
     "wind_kt": 3,
     "visibility": 1.37,
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-31T00:50:00+00:00",
+    "metar": "METAR EFRO 310050Z AUTO 25004KT 4000 -SHSN BKN001 OVC020 M03/M04 Q0994",
+    "temperature_c": -3,
+    "wind_kt": 4,
+    "visibility": 2.49,
+    "qnh_hpa": 994
   }
 ]

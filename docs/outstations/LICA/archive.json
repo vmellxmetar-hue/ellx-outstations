@@ -10622,5 +10622,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-31T00:50:00+00:00",
+    "metar": "METAR LICA 310050Z 08008KT CAVOK 06/05 Q1022",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

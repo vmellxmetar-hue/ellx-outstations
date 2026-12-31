@@ -10702,5 +10702,13 @@
     "wind_kt": 0,
     "visibility": 2.61,
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2026-12-31T01:00:00+00:00",
+    "metar": "METAR LEJR 310100Z AUTO VRB01KT 5000 BR NSC 09/08 Q1022",
+    "temperature_c": 9,
+    "wind_kt": 1,
+    "visibility": 3.11,
+    "qnh_hpa": 1022
   }
 ]
