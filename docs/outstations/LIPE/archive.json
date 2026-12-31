@@ -10910,5 +10910,13 @@
     "wind_kt": 3,
     "visibility": 1.37,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2026-12-31T03:50:00+00:00",
+    "metar": "METAR LIPE 310350Z AUTO 07004KT 050V110 2900 BR FEW003/// BKN077/// BKN100/// 05/04 Q1010",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": 1.8,
+    "qnh_hpa": 1010
   }
 ]

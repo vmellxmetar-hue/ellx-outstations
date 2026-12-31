@@ -11334,5 +11334,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-31T03:50:00+00:00",
+    "metar": "METAR EDDM 310350Z AUTO 26005KT 9999 -RA FEW040 SCT048 06/01 Q1003 TEMPO 24015G25KT RA",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

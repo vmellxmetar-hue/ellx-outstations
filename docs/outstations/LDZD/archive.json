@@ -10686,5 +10686,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-31T04:00:00+00:00",
+    "metar": "METAR LDZD 310400Z AUTO 13007KT 9999 FEW024/// BKN031/// BKN036/// 08/07 Q1014",
+    "temperature_c": 8,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

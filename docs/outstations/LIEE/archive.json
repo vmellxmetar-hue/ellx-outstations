@@ -10462,5 +10462,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-31T03:50:00+00:00",
+    "metar": "METAR LIEE 310350Z 02003KT 4000 BR FEW005 06/06 Q1016",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 2.49,
+    "qnh_hpa": 1016
   }
 ]
