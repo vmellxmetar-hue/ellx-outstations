@@ -10670,5 +10670,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T10:20:00+00:00",
+    "metar": "METAR LICC 311020Z 27010KT 9999 FEW025 BKN040 16/11 Q1021",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
