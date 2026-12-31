@@ -10894,5 +10894,13 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2026-12-31T16:00:00+00:00",
+    "metar": "METAR GMAD 311600Z 25010KT 220V280 8000 SCT020 17/14 Q1020 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": 4.97,
+    "qnh_hpa": 1020
   }
 ]

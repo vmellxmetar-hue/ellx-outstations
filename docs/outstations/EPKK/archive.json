@@ -11270,5 +11270,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2026-12-31T16:00:00+00:00",
+    "metar": "METAR EPKK 311600Z 10003KT 050V130 9999 BKN037 08/05 Q1000",
+    "temperature_c": 8,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

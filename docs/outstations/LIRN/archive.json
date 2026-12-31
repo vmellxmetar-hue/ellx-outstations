@@ -10558,5 +10558,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2026-12-31T15:50:00+00:00",
+    "metar": "METAR LIRN 311550Z AUTO 20013G24KT 9999 BKN019/// 15/12 Q1013",
+    "temperature_c": 15,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]
