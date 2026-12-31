@@ -11094,5 +11094,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2026-12-31T05:20:00+00:00",
+    "metar": "METAR EDDH 310520Z AUTO 20008KT 9999 VCSH SCT021 BKN041 FEW///TCU 06/05 Q0992 TEMPO BKN013",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]
