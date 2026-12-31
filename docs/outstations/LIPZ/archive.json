@@ -11174,5 +11174,13 @@
     "wind_kt": 5,
     "visibility": 1.24,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2026-12-31T10:50:00+00:00",
+    "metar": "METAR LIPZ 311050Z 05005KT 1200 R04R/P2000N -RA BR BKN001 OVC040 08/08 Q1005 TEMPO 0600 -RA FG",
+    "temperature_c": 8,
+    "wind_kt": 5,
+    "visibility": 0.75,
+    "qnh_hpa": 1005
   }
 ]

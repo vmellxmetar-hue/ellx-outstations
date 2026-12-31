@@ -11846,5 +11846,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T11:00:00+00:00",
+    "metar": "METAR LEBB 311100Z 26005KT 210V330 9999 -SHRA FEW018 FEW030TCU BKN032 09/06 Q1021 TEMPO 3000 SHRA",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

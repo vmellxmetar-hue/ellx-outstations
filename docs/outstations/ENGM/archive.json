@@ -11166,5 +11166,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-31T10:50:00+00:00",
+    "metar": "METAR ENGM 311050Z 04007KT 4000 -SN BR FEW005 OVC008 M02/M03 Q0989 TEMPO 6000 NSW SCT006 BKN010",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 2.49,
+    "qnh_hpa": 989
   }
 ]
