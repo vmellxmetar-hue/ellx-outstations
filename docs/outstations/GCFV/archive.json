@@ -10686,5 +10686,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2026-12-31T02:30:00+00:00",
+    "metar": "METAR GCFV 310230Z AUTO 32006KT 9999 3200N NCD 16/13 Q1023",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
