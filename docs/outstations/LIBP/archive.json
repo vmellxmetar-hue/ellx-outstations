@@ -10814,5 +10814,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2026-12-31T19:50:00+00:00",
+    "metar": "METAR LIBP 311950Z AUTO 23013KT 9999 FEW081/// SCT130/// BKN220/// 18/06 Q1007",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
