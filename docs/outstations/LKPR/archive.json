@@ -11366,5 +11366,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2026-12-31T22:00:00+00:00",
+    "metar": "METAR LKPR 312200Z 24019KT CAVOK 03/M00 Q1001 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]
