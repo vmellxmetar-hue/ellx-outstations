@@ -11062,5 +11062,13 @@
     "wind_kt": 6,
     "visibility": 3.11,
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-31T13:20:00+00:00",
+    "metar": "METAR LIPE 311320Z 30008KT 270V340 5000 -RA BR BKN005 07/06 Q1005",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": 3.11,
+    "qnh_hpa": 1005
   }
 ]

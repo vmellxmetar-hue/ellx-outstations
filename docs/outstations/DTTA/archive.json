@@ -10654,5 +10654,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-31T13:30:00+00:00",
+    "metar": "METAR DTTA 311330Z 27007KT 200V320 9999 FEW023 22/07 Q1016",
+    "temperature_c": 22,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

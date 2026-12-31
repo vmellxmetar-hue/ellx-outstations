@@ -11206,5 +11206,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2026-12-31T13:20:00+00:00",
+    "metar": "METAR ENGM 311320Z 06005KT 9999 -SN OVC004 M02/M02 Q0988 TEMPO 4000 SN BKN005",
+    "temperature_c": -2,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 988
   }
 ]
