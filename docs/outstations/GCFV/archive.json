@@ -10806,5 +10806,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-31T10:00:00+00:00",
+    "metar": "METAR GCFV 311000Z 02007KT 350V060 9999 SCT030 20/14 Q1025",
+    "temperature_c": 20,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

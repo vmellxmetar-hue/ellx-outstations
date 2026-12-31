@@ -10798,5 +10798,13 @@
     "wind_kt": 3,
     "visibility": 0.19,
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-31T10:00:00+00:00",
+    "metar": "METAR GMAD 311000Z 07004KT 040V110 0300 R27/0250N FG BKN002 10/10 Q1024 BECMG 3000 BR BKN005",
+    "temperature_c": 10,
+    "wind_kt": 4,
+    "visibility": 0.19,
+    "qnh_hpa": 1024
   }
 ]
