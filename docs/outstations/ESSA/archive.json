@@ -11142,5 +11142,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2026-12-31T17:20:00+00:00",
+    "metar": "METAR ESSA 311720Z 24003KT 2200 BR OVC003 00/M00 Q0991 TEMPO 2000 BR",
+    "temperature_c": 0,
+    "wind_kt": 3,
+    "visibility": 1.37,
+    "qnh_hpa": 991
   }
 ]
