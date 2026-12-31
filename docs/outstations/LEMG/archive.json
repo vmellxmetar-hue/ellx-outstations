@@ -10950,5 +10950,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T15:00:00+00:00",
+    "metar": "METAR LEMG 311500Z 30014G25KT 260V330 9999 FEW040 15/05 Q1021 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

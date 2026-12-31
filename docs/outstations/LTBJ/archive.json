@@ -11238,5 +11238,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T14:50:00+00:00",
+    "metar": "METAR LTBJ 311450Z VRB02KT CAVOK 10/05 Q1021 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]
