@@ -10798,5 +10798,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-31T19:30:00+00:00",
+    "metar": "METAR DTNH 311930Z 36007KT 9999 FEW026 13/08 Q1018",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]
