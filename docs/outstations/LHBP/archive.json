@@ -11686,5 +11686,21 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-31T07:00:00+00:00",
+    "metar": "METAR LHBP 310700Z 18015KT 9999 SCT044 BKN085 09/03 Q1009 WS ALL RWY NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2026-12-31T07:10:00+00:00",
+    "metar": "SPECI LHBP 310710Z 18015G25KT 9999 FEW044 BKN120 09/02 Q1009 WS ALL RWY NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
