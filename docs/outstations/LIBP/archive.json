@@ -10526,5 +10526,13 @@
     "wind_kt": 3,
     "visibility": 2.86,
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2026-12-31T01:50:00+00:00",
+    "metar": "METAR LIBP 310150Z AUTO VRB03KT 7000 OVC210/// 04/04 Q1015",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 4.35,
+    "qnh_hpa": 1015
   }
 ]
