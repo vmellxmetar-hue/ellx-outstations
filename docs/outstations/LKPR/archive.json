@@ -11286,5 +11286,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-31T17:00:00+00:00",
+    "metar": "METAR LKPR 311700Z 22019KT 9999 FEW025 05/01 Q0999 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
