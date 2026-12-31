@@ -11934,5 +11934,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2026-12-31T21:30:00+00:00",
+    "metar": "METAR LHBP 312130Z 31017KT 9999 -RA FEW019 OVC043 06/04 Q1005 TEMPO SHRA",
+    "temperature_c": 6,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
