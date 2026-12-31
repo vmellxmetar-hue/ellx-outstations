@@ -10678,5 +10678,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2026-12-31T04:30:00+00:00",
+    "metar": "METAR LPPT 310430Z 30002KT 9999 FEW038 09/07 Q1024 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

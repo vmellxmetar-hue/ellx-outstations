@@ -10470,5 +10470,13 @@
     "wind_kt": 3,
     "visibility": 2.49,
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-31T04:20:00+00:00",
+    "metar": "METAR LIEE 310420Z 34004KT 0300 R32/0900U FG BKN002 06/06 Q1016",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 0.19,
+    "qnh_hpa": 1016
   }
 ]

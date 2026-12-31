@@ -11342,5 +11342,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2026-12-31T04:20:00+00:00",
+    "metar": "METAR EDDM 310420Z AUTO 26006KT CAVOK 06/02 Q1003 TEMPO 24015G25KT RA",
+    "temperature_c": 6,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
