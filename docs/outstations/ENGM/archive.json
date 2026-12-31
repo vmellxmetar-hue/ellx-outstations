@@ -10998,5 +10998,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2026-12-31T00:20:00+00:00",
+    "metar": "METAR ENGM 310020Z 04003KT 5000 BR OVC002 M02/M03 Q0989",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 3.11,
+    "qnh_hpa": 989
   }
 ]

@@ -11046,5 +11046,13 @@
     "wind_kt": 6,
     "visibility": 2.17,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T00:30:00+00:00",
+    "metar": "METAR LROP 310030Z 26004KT 3000 BR NSC M00/M00 Q1021 TEMPO 1500 BR",
+    "temperature_c": 0,
+    "wind_kt": 4,
+    "visibility": 1.86,
+    "qnh_hpa": 1021
   }
 ]

@@ -11614,5 +11614,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2026-12-31T00:30:00+00:00",
+    "metar": "METAR LEBB 310030Z AUTO 27005KT 190V320 9999 FEW041 OVC060 12/06 Q1016",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

@@ -11270,5 +11270,13 @@
     "wind_kt": 3,
     "visibility": 1.24,
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2026-12-31T00:20:00+00:00",
+    "metar": "METAR EFRO 310020Z AUTO 27003KT 230V290 2200 -SN VV003 M03/M03 Q0994",
+    "temperature_c": -3,
+    "wind_kt": 3,
+    "visibility": 1.37,
+    "qnh_hpa": 994
   }
 ]
