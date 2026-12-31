@@ -11366,5 +11366,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2026-12-31T23:20:00+00:00",
+    "metar": "METAR ENGM 312320Z 04007KT 4100 -SNRA BKN006 00/M01 Q0986",
+    "temperature_c": 0,
+    "wind_kt": 7,
+    "visibility": 2.55,
+    "qnh_hpa": 986
   }
 ]

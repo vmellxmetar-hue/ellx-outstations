@@ -10990,5 +10990,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2026-12-31T23:30:00+00:00",
+    "metar": "METAR LFBD 312330Z AUTO 26008KT 9999 BKN056/// BKN076/// BKN140/// ///TCU 08/05 Q1017",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

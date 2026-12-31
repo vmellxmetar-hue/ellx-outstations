@@ -10998,5 +10998,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2026-12-31T23:30:00+00:00",
+    "metar": "METAR LDZD 312330Z AUTO 11007KT 090V150 9999 -RA FEW036/// SCT049/// OVC056/// 10/09 Q1007 RERA",
+    "temperature_c": 10,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]
