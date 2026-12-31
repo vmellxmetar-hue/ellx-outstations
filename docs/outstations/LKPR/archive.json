@@ -11214,5 +11214,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2026-12-31T12:30:00+00:00",
+    "metar": "METAR LKPR 311230Z 19010KT 140V220 CAVOK 08/03 Q0998 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

@@ -10766,5 +10766,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2026-12-31T12:15:00+00:00",
+    "metar": "METAR LMML 311215Z 21013KT 180V240 9999 BKN022 18/12 Q1020",
+    "temperature_c": 18,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
