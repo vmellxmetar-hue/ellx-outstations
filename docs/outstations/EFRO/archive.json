@@ -11990,5 +11990,13 @@
     "wind_kt": 8,
     "visibility": 5.59,
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2027-01-01T21:20:00+00:00",
+    "metar": "METAR EFRO 012120Z AUTO 04008KT 9999 -SHSN BKN005 OVC012 M04/M04 Q0990 REFZRA REFZDZ",
+    "temperature_c": -4,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]
