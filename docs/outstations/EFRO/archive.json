@@ -11814,5 +11814,13 @@
     "wind_kt": 15,
     "visibility": 1.18,
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2027-01-01T10:20:00+00:00",
+    "metar": "METAR EFRO 011020Z AUTO 06015KT 1200 R03/1400D SN OVC014 M04/M05 Q0994",
+    "temperature_c": -4,
+    "wind_kt": 15,
+    "visibility": 0.75,
+    "qnh_hpa": 994
   }
 ]

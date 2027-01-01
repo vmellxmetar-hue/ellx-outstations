@@ -11342,5 +11342,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T10:30:00+00:00",
+    "metar": "METAR LEPA 011030Z 24008KT 210V270 9999 FEW024 14/05 Q1020 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

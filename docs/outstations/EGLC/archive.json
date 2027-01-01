@@ -11158,5 +11158,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 977
+  },
+  {
+    "utc": "2027-01-01T10:20:00+00:00",
+    "metar": "METAR EGLC 011020Z AUTO 09017KT 9999 -RA SCT011/// BKN015/// BKN024/// //////CB 04/02 Q0976",
+    "temperature_c": 4,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 976
   }
 ]
