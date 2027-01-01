@@ -11662,5 +11662,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-01T16:30:00+00:00",
+    "metar": "METAR LKPR 011630Z 13011KT CAVOK 03/M03 Q0992 BECMG 16020KT",
+    "temperature_c": 3,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]
