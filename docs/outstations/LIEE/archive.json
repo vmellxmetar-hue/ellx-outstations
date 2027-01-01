@@ -10966,5 +10966,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-01T11:50:00+00:00",
+    "metar": "METAR LIEE 011150Z 33006KT 290V010 9999 FEW040 16/05 Q1018",
+    "temperature_c": 16,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

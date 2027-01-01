@@ -11846,5 +11846,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T11:50:00+00:00",
+    "metar": "METAR EDDM 011150Z AUTO 22008KT 180V250 CAVOK 07/M03 Q1001 BECMG 14010KT",
+    "temperature_c": 7,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

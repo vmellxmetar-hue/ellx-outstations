@@ -11838,5 +11838,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2027-01-01T11:50:00+00:00",
+    "metar": "METAR EDDB 011150Z AUTO 22013KT 9999 FEW016 SCT035 OVC049 06/02 Q0996 TEMPO 21015G25KT",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]
