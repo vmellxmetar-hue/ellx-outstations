@@ -11718,5 +11718,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2027-01-01T20:00:00+00:00",
+    "metar": "METAR LKPR 012000Z 15017KT 9999 FEW030 SCT048 04/M03 Q0986 BECMG -RA",
+    "temperature_c": 4,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 986
   }
 ]
