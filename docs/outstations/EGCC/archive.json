@@ -11302,5 +11302,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2027-01-01T18:50:00+00:00",
+    "metar": "METAR EGCC 011850Z AUTO 21003KT 170V230 9999 SCT021 BKN026 BKN031 01/00 Q0989 TEMPO SHRA",
+    "temperature_c": 1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

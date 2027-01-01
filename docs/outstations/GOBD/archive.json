@@ -11118,5 +11118,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T19:00:00+00:00",
+    "metar": "METAR GOBD 011900Z 35009KT CAVOK 27/06 Q1011 NOSIG",
+    "temperature_c": 27,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

@@ -11958,5 +11958,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2027-01-01T18:50:00+00:00",
+    "metar": "METAR EDDM 011850Z AUTO 19007KT 9999 FEW045 07/M03 Q0986 BECMG 22015G25KT",
+    "temperature_c": 7,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 986
   }
 ]
