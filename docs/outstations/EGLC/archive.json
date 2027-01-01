@@ -11198,5 +11198,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 976
+  },
+  {
+    "utc": "2027-01-01T12:50:00+00:00",
+    "metar": "METAR EGLC 011250Z AUTO 35007G17KT 300V090 9999 -RA BKN008 BKN015 BKN021 04/02 Q0977",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 977
   }
 ]

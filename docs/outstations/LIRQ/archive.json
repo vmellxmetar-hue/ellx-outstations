@@ -11142,5 +11142,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2027-01-01T12:50:00+00:00",
+    "metar": "METAR LIRQ 011250Z 26012KT 9999 FEW035 BKN060 13/05 Q1011",
+    "temperature_c": 13,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

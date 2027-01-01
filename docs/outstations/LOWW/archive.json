@@ -11598,5 +11598,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-01T12:50:00+00:00",
+    "metar": "METAR LOWW 011250Z COR 17005KT 090V210 9999 SCT050 09/M01 Q1006 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

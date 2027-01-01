@@ -11862,5 +11862,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-01T12:50:00+00:00",
+    "metar": "METAR EDDM 011250Z AUTO 15009KT 120V190 CAVOK 08/M03 Q0998 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]
