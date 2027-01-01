@@ -11318,5 +11318,13 @@
     "wind_kt": 6,
     "visibility": 4.97,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T10:00:00+00:00",
+    "metar": "METAR GMMX 011000Z 05007KT 020V090 8000 FEW030 12/09 Q1026 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": 4.97,
+    "qnh_hpa": 1026
   }
 ]

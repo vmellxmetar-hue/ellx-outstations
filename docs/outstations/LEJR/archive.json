@@ -11270,5 +11270,13 @@
     "wind_kt": 0,
     "visibility": 4.97,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2027-01-01T10:00:00+00:00",
+    "metar": "METAR LEJR 011000Z VRB02KT CAVOK 09/06 Q1028",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

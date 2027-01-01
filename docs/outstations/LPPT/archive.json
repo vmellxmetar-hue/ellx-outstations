@@ -11150,5 +11150,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1029
+  },
+  {
+    "utc": "2027-01-01T10:00:00+00:00",
+    "metar": "METAR LPPT 011000Z 21003KT 190V250 9999 BKN033 12/10 Q1028 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1028
   }
 ]

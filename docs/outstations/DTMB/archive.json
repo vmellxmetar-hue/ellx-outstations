@@ -11038,5 +11038,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T10:00:00+00:00",
+    "metar": "METAR DTMB 011000Z 36012KT 9999 SCT046 16/12 Q1020",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

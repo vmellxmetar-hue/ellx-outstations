@@ -11230,5 +11230,13 @@
     "wind_kt": 24,
     "visibility": 3.73,
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2027-01-01T10:00:00+00:00",
+    "metar": "METAR LFPG 011000Z 19024G35KT 7000 RA BKN008 OVC019 06/05 Q0984 TEMPO 2000 RA",
+    "temperature_c": 6,
+    "wind_kt": 24,
+    "visibility": 4.35,
+    "qnh_hpa": 984
   }
 ]

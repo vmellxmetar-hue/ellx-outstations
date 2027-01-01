@@ -11158,5 +11158,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2027-01-01T09:50:00+00:00",
+    "metar": "METAR EGCC 010950Z COR 04006KT CAVOK 02/00 Q0985 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]
