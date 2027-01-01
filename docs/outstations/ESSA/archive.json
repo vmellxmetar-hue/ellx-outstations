@@ -11326,5 +11326,13 @@
     "wind_kt": 5,
     "visibility": 0.34,
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2027-01-01T04:50:00+00:00",
+    "metar": "METAR ESSA 010450Z 07007KT 1300 BR VV002 M02/M02 Q0987 TEMPO 4000 -FZRA",
+    "temperature_c": -2,
+    "wind_kt": 7,
+    "visibility": 0.81,
+    "qnh_hpa": 987
   }
 ]

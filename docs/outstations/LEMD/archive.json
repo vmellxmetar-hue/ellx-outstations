@@ -11182,5 +11182,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2027-01-01T05:00:00+00:00",
+    "metar": "METAR LEMD 010500Z 12003KT 360V160 CAVOK M01/M03 Q1022 NOSIG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]

@@ -11070,5 +11070,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2027-01-01T04:50:00+00:00",
+    "metar": "METAR EGLC 010450Z AUTO 19004KT 160V240 9999 FEW029/// //////TCU 05/01 Q0992",
+    "temperature_c": 5,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]

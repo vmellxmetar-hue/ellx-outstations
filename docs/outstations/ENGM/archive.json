@@ -11446,5 +11446,13 @@
     "wind_kt": 5,
     "visibility": 3.73,
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2027-01-01T04:50:00+00:00",
+    "metar": "METAR ENGM 010450Z 10005KT 4700 -SN BKN003 00/M01 Q0984 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": 2.92,
+    "qnh_hpa": 984
   }
 ]
