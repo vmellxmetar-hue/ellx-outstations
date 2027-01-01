@@ -10798,5 +10798,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T16:50:00+00:00",
+    "metar": "METAR LGIR 011650Z 17012KT 9999 SCT025 SCT080 15/12 Q1020 NOSIG RMK BKN180",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

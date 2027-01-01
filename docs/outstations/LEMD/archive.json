@@ -11374,5 +11374,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2027-01-01T17:00:00+00:00",
+    "metar": "METAR LEMD 011700Z 23009KT 9999 FEW045 SCT060 08/02 Q1019 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

@@ -11166,5 +11166,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-01T17:00:00+00:00",
+    "metar": "METAR DTTJ 011700Z 01012KT 9999 FEW030 16/14 Q1019",
+    "temperature_c": 16,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]
