@@ -11446,5 +11446,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T03:00:00+00:00",
+    "metar": "METAR EPKK 010300Z 29011KT 9999 -RA SCT012 BKN020 04/02 Q1003",
+    "temperature_c": 4,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

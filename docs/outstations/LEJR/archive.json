@@ -11158,5 +11158,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T03:00:00+00:00",
+    "metar": "METAR LEJR 010300Z AUTO 23003KT CAVOK 03/02 Q1026",
+    "temperature_c": 3,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

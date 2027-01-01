@@ -11054,5 +11054,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2027-01-01T03:00:00+00:00",
+    "metar": "METAR LDZD 010300Z AUTO 34006KT 280V030 9999 FEW017/// SCT022/// 10/07 Q1008",
+    "temperature_c": 10,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

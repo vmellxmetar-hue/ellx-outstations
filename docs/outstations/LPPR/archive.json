@@ -11038,5 +11038,13 @@
     "wind_kt": 5,
     "visibility": 3.11,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T03:00:00+00:00",
+    "metar": "METAR LPPR 010300Z 14006KT 4000 BR FEW030 BKN040 08/07 Q1027",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": 2.49,
+    "qnh_hpa": 1027
   }
 ]

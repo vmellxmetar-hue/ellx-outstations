@@ -11702,5 +11702,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-01T02:50:00+00:00",
+    "metar": "METAR EDDM 010250Z AUTO 25015KT CAVOK 02/M02 Q1006 TEMPO 4000 -SNRA",
+    "temperature_c": 2,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
