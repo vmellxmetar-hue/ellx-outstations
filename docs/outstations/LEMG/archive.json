@@ -11094,5 +11094,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-01T00:00:00+00:00",
+    "metar": "METAR LEMG 010000Z 28016KT CAVOK 11/02 Q1024 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

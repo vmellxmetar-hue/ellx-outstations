@@ -10950,5 +10950,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2026-12-31T23:45:00+00:00",
+    "metar": "METAR LMML 312345Z 22011KT 9999 -RA SCT014 BKN030 16/13 Q1018 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

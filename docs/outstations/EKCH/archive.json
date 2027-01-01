@@ -11494,5 +11494,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2026-12-31T23:50:00+00:00",
+    "metar": "METAR EKCH 312350Z AUTO 21012KT 9999 FEW016/// SCT028/// BKN081/// BKN110/// 04/02 Q0989 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

@@ -11038,5 +11038,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T00:00:00+00:00",
+    "metar": "METAR GCLA 010000Z AUTO 01012KT 330V030 9999 SCT028 SCT042 BKN060 19/14 Q1026",
+    "temperature_c": 19,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]
