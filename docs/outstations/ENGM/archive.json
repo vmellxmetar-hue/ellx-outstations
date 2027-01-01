@@ -11742,5 +11742,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2027-01-01T23:20:00+00:00",
+    "metar": "METAR ENGM 012320Z 06002KT 9999 FEW014 SCT017 OVC048 M01/M02 Q0986",
+    "temperature_c": -1,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 986
   }
 ]

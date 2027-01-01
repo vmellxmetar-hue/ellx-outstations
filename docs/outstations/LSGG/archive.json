@@ -11366,5 +11366,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-01T23:20:00+00:00",
+    "metar": "METAR LSGG 012320Z AUTO 21013KT 9999 VCSH FEW032 SCT064 08/02 Q0999 TEMPO SHRA",
+    "temperature_c": 8,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

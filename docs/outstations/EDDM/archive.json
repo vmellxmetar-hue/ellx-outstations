@@ -12030,5 +12030,13 @@
     "wind_kt": 29,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2027-01-01T23:20:00+00:00",
+    "metar": "METAR EDDM 012320Z AUTO 24031G44KT CAVOK 07/M01 Q0987 TEMPO 24040G55KT",
+    "temperature_c": 7,
+    "wind_kt": 31,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

@@ -11766,5 +11766,13 @@
     "wind_kt": 30,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-01T23:20:00+00:00",
+    "metar": "METAR LOWW 012320Z 18028KT CAVOK 07/00 Q0991 TEMPO FM0100 17018G28KT",
+    "temperature_c": 7,
+    "wind_kt": 28,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]
