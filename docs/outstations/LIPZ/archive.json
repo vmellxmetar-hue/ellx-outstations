@@ -11526,5 +11526,13 @@
     "wind_kt": 1,
     "visibility": 0.06,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2027-01-01T08:50:00+00:00",
+    "metar": "METAR LIPZ 010850Z VRB02KT 0100 R04R/0450N FG VV001 05/05 Q1010 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 2,
+    "visibility": 0.06,
+    "qnh_hpa": 1010
   }
 ]

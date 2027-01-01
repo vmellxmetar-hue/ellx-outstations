@@ -11126,5 +11126,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2027-01-01T08:50:00+00:00",
+    "metar": "METAR LIRF 010850Z VRB02KT 9999 FEW045 10/08 Q1014 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

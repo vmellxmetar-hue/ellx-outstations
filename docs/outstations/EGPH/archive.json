@@ -11118,5 +11118,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2027-01-01T08:50:00+00:00",
+    "metar": "METAR EGPH 010850Z 25006KT 9999 FEW019 M00/M01 Q0985",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

@@ -5510,5 +5510,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2027-01-01T09:00:00+00:00",
+    "metar": "METAR GVSV 010900Z 06018KT 9999 FEW022 23/16 Q1015 NOSIG",
+    "temperature_c": 23,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

@@ -11182,5 +11182,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2027-01-01T09:00:00+00:00",
+    "metar": "METAR GCLA 010900Z 01009KT 340V060 9999 BKN030 18/14 Q1026",
+    "temperature_c": 18,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

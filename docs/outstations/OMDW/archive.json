@@ -11534,5 +11534,13 @@
     "wind_kt": 19,
     "visibility": 3.11,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-01T09:00:00+00:00",
+    "metar": "METAR OMDW 010900Z 26022KT 8000 -RA FEW045 24/15 Q1018 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 22,
+    "visibility": 4.97,
+    "qnh_hpa": 1018
   }
 ]

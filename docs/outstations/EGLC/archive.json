@@ -11134,5 +11134,13 @@
     "wind_kt": 13,
     "visibility": 4.97,
     "qnh_hpa": 981
+  },
+  {
+    "utc": "2027-01-01T08:50:00+00:00",
+    "metar": "METAR EGLC 010850Z AUTO 09014KT 7000 SHGR SCT006/// BKN012/// OVC026/// //////CB 05/04 Q0980",
+    "temperature_c": 5,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 980
   }
 ]
