@@ -11038,5 +11038,13 @@
     "wind_kt": 7,
     "visibility": 3.73,
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T01:00:00+00:00",
+    "metar": "METAR GMAD 010100Z 07005KT 6000 FEW010 10/10 Q1020 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 3.73,
+    "qnh_hpa": 1020
   }
 ]

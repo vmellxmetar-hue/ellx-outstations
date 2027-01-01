@@ -11006,5 +11006,13 @@
     "wind_kt": 2,
     "visibility": 3.73,
     "qnh_hpa": 1028
+  },
+  {
+    "utc": "2027-01-01T01:00:00+00:00",
+    "metar": "METAR LPPT 010100Z 28002KT 8000 FEW035 08/07 Q1028 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 2,
+    "visibility": 4.97,
+    "qnh_hpa": 1028
   }
 ]

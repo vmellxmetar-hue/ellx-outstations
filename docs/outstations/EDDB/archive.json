@@ -11662,5 +11662,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2027-01-01T00:50:00+00:00",
+    "metar": "METAR EDDB 010050Z AUTO 20016KT CAVOK 05/01 Q0996 TEMPO 20015G25KT",
+    "temperature_c": 5,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]

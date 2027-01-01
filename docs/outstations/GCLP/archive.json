@@ -11094,5 +11094,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-01T01:00:00+00:00",
+    "metar": "METAR GCLP 010100Z 02018KT 9999 SCT025 19/15 Q1023 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

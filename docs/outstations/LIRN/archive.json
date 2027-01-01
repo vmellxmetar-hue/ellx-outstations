@@ -10702,5 +10702,13 @@
     "wind_kt": 9,
     "visibility": 3.11,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T00:50:00+00:00",
+    "metar": "METAR LIRN 010050Z 28014KT 5000 -RA HZ SCT015 SCT050 13/08 Q1012 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": 3.11,
+    "qnh_hpa": 1012
   }
 ]
