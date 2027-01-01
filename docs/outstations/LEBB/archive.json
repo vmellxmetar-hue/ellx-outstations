@@ -12182,5 +12182,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2027-01-01T07:00:00+00:00",
+    "metar": "METAR LEBB 010700Z 21015G29KT 160V260 CAVOK 10/02 Q1015 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

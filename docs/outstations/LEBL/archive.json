@@ -11294,5 +11294,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2027-01-01T07:00:00+00:00",
+    "metar": "METAR LEBL 010700Z 33011KT 230V350 CAVOK 05/01 Q1018 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

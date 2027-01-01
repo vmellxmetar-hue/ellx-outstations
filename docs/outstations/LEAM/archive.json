@@ -11102,5 +11102,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-01T07:00:00+00:00",
+    "metar": "METAR LEAM 010700Z 33011KT 9999 BKN050 11/02 Q1024",
+    "temperature_c": 11,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

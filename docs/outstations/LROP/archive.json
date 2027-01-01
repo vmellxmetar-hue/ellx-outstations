@@ -11534,5 +11534,13 @@
     "wind_kt": 3,
     "visibility": 0.93,
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T07:00:00+00:00",
+    "metar": "METAR LROP 010700Z VRB01KT 1400 BR NSC 00/00 Q1011 BECMG 3000",
+    "temperature_c": 0,
+    "wind_kt": 1,
+    "visibility": 0.87,
+    "qnh_hpa": 1011
   }
 ]

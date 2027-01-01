@@ -11086,5 +11086,29 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2027-01-01T06:44:00+00:00",
+    "metar": "SPECI GCFV 010644Z 04017G27KT 8000 RA FEW024 BKN030 BKN043 18/14 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 17,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2027-01-01T07:00:00+00:00",
+    "metar": "METAR GCFV 010700Z 03018KT 8000 RA FEW014 BKN044 17/14 Q1023",
+    "temperature_c": 17,
+    "wind_kt": 18,
+    "visibility": 4.97,
+    "qnh_hpa": 1023
+  },
+  {
+    "utc": "2027-01-01T07:07:00+00:00",
+    "metar": "SPECI GCFV 010707Z 04020KT 9999 FEW016 BKN044 18/14 Q1023 RERA",
+    "temperature_c": 18,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
