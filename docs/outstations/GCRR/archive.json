@@ -11358,5 +11358,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2027-01-01T18:30:00+00:00",
+    "metar": "METAR GCRR 011830Z 03016KT 9999 FEW032 BKN038 18/10 Q1023",
+    "temperature_c": 18,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

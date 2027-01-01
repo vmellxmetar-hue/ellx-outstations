@@ -11942,5 +11942,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2027-01-01T18:20:00+00:00",
+    "metar": "METAR EDDB 011820Z AUTO 15013KT 120V180 CAVOK 04/M01 Q0987 TEMPO 14015G25KT",
+    "temperature_c": 4,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

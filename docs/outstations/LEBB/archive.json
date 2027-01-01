@@ -12382,5 +12382,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T18:30:00+00:00",
+    "metar": "METAR LEBB 011830Z 22010G20KT 160V300 9999 -RA BKN036 BKN043 OVC049 13/09 Q1011 WS ALL RWY NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
