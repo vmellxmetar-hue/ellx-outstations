@@ -11054,5 +11054,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T02:30:00+00:00",
+    "metar": "METAR LFMN 010230Z 27012KT CAVOK 08/02 Q1011 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

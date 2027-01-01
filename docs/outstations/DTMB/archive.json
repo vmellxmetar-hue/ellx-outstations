@@ -10918,5 +10918,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-01T02:30:00+00:00",
+    "metar": "METAR DTMB 010230Z AUTO 00000KT NCD 11/07 Q1017",
+    "temperature_c": 11,
+    "wind_kt": 0,
+    "visibility": null,
+    "qnh_hpa": 1017
   }
 ]

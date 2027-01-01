@@ -11438,5 +11438,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-01T02:30:00+00:00",
+    "metar": "METAR LJLJ 010230Z 31004KT 260V360 9999 FEW003 BKN035TCU BKN095 04/03 Q1006 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

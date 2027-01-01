@@ -11030,5 +11030,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2027-01-01T02:30:00+00:00",
+    "metar": "METAR EIDW 010230Z 05005KT 040V110 9999 FEW015 01/00 Q0988 NOSIG",
+    "temperature_c": 1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 988
   }
 ]

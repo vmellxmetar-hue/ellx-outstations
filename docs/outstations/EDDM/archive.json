@@ -11694,5 +11694,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-01T02:20:00+00:00",
+    "metar": "METAR EDDM 010220Z AUTO 25014KT 9999 FEW033 03/M02 Q1006 TEMPO 4000 -SNRA",
+    "temperature_c": 3,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]
