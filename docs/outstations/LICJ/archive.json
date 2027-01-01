@@ -10918,5 +10918,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-01T11:20:00+00:00",
+    "metar": "METAR LICJ 011120Z 28007KT 240V300 9999 FEW040 16/09 Q1018",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

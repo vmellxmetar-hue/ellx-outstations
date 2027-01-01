@@ -12254,5 +12254,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2027-01-01T11:30:00+00:00",
+    "metar": "METAR LEBB 011130Z 22014G27KT 160V270 9999 OVC057 13/05 Q1012 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

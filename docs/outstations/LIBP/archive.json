@@ -11062,5 +11062,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2027-01-01T11:20:00+00:00",
+    "metar": "METAR LIBP 011120Z AUTO 24011KT 210V270 9999 NCD 17/M01 Q1012",
+    "temperature_c": 17,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]
