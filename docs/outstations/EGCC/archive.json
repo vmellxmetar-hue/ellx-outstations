@@ -11006,5 +11006,13 @@
     "wind_kt": 7,
     "visibility": 4.97,
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2027-01-01T00:20:00+00:00",
+    "metar": "METAR EGCC 010020Z AUTO 28005KT 230V290 3400 +RA BKN011/// OVC021/// //////TCU 03/02 Q0995 BECMG 9999 NSW SCT012",
+    "temperature_c": 3,
+    "wind_kt": 5,
+    "visibility": 2.11,
+    "qnh_hpa": 995
   }
 ]

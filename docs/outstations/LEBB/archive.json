@@ -12078,5 +12078,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2027-01-01T00:30:00+00:00",
+    "metar": "METAR LEBB 010030Z AUTO 24003KT 190V300 9999 FEW060 10/04 Q1021",
+    "temperature_c": 10,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

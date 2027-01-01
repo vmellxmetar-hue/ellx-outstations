@@ -253,5 +253,10 @@
     "issue": "2026-12-31T23:00:00+00:00",
     "raw": "TAF LIRI 312300Z NIL",
     "status": "NIL"
+  },
+  {
+    "issue": "2026-12-31T23:03:00+00:00",
+    "raw": "TAF AMD LIRI 312303Z 3118/0118 CNL",
+    "status": "CNL"
   }
 ]
