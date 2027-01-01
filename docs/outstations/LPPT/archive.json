@@ -11302,5 +11302,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T19:30:00+00:00",
+    "metar": "METAR LPPT 011930Z 27009KT 240V300 9999 FEW014 BKN028 13/11 Q1026 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

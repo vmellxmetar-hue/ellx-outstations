@@ -11694,5 +11694,13 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2027-01-01T19:20:00+00:00",
+    "metar": "METAR LIPZ 011920Z 04009KT 4000 -RA BR BKN006 05/05 Q1003 TEMPO 2000 RA",
+    "temperature_c": 5,
+    "wind_kt": 9,
+    "visibility": 2.49,
+    "qnh_hpa": 1003
   }
 ]

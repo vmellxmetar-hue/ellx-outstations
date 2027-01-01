@@ -11702,5 +11702,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 982
+  },
+  {
+    "utc": "2027-01-01T19:20:00+00:00",
+    "metar": "METAR EDDH 011920Z AUTO 10009KT 9999 -RA SCT014 BKN028 BKN041 03/01 Q0982 BECMG RA BKN012",
+    "temperature_c": 3,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 982
   }
 ]
