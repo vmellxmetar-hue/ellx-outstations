@@ -11406,5 +11406,13 @@
     "wind_kt": 4,
     "visibility": 3.11,
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-01T01:20:00+00:00",
+    "metar": "METAR LIPZ 010120Z 24007KT 5000 BR SCT015 05/05 Q1006 BECMG 2000 BR",
+    "temperature_c": 5,
+    "wind_kt": 7,
+    "visibility": 3.11,
+    "qnh_hpa": 1006
   }
 ]

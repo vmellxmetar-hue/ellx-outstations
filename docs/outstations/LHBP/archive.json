@@ -11998,5 +11998,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-01T01:30:00+00:00",
+    "metar": "METAR LHBP 010130Z 29008KT 9999 -RA FEW032 BKN047 OVC073 05/03 Q1006 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1006
   }
 ]

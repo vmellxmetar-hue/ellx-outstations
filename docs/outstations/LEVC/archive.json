@@ -11110,5 +11110,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2027-01-01T01:30:00+00:00",
+    "metar": "METAR LEVC 010130Z 27003KT CAVOK 04/M01 Q1022 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1022
   }
 ]
