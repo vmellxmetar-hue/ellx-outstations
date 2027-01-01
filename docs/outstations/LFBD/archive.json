@@ -11238,5 +11238,13 @@
     "wind_kt": 31,
     "visibility": 4.35,
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2027-01-01T15:00:00+00:00",
+    "metar": "METAR LFBD 011500Z AUTO 28025G35KT 250V310 1700 0450E R23/1300D R05/1300D R29/0650D +RA BR BCFG SCT007/// OVC013/// OVC032/// ///TCU 13/12 Q1002",
+    "temperature_c": 13,
+    "wind_kt": 25,
+    "visibility": 1.06,
+    "qnh_hpa": 1002
   }
 ]

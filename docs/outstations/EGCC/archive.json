@@ -11238,5 +11238,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2027-01-01T14:50:00+00:00",
+    "metar": "METAR EGCC 011450Z COR 28006KT 9999 BKN017 FEW030TCU 03/02 Q0987 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]
