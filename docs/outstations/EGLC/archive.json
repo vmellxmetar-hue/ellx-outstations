@@ -11246,5 +11246,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2027-01-01T15:50:00+00:00",
+    "metar": "METAR EGLC 011550Z AUTO 31009KT 280V360 9999 SCT011 BKN016 04/02 Q0985",
+    "temperature_c": 4,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

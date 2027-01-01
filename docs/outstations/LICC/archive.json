@@ -11142,5 +11142,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2027-01-01T15:50:00+00:00",
+    "metar": "METAR LICC 011550Z 09003KT 060V140 9999 FEW030 SCT080 16/12 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]

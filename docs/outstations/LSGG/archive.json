@@ -11246,5 +11246,13 @@
     "wind_kt": 20,
     "visibility": 5.59,
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-01T15:50:00+00:00",
+    "metar": "METAR LSGG 011550Z AUTO 23021KT 9999 -RA BKN016 05/03 Q0996 RERA TEMPO RA BKN014",
+    "temperature_c": 5,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]
