@@ -11158,5 +11158,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T09:30:00+00:00",
+    "metar": "METAR LDZD 010930Z AUTO VRB01KT 9999 OVC058/// 11/07 Q1011 NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

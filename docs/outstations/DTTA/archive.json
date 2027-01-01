@@ -10974,5 +10974,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T09:30:00+00:00",
+    "metar": "METAR DTTA 010930Z 32005KT 290V350 9999 SCT020 SCT040 15/13 Q1021",
+    "temperature_c": 15,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

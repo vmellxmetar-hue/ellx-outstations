@@ -11014,5 +11014,21 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T09:00:00+00:00",
+    "metar": "METAR DTNH 010900Z 36008KT 9999 FEW023 BKN033 15/10 Q1020",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T09:30:00+00:00",
+    "metar": "METAR DTNH 010930Z 36007KT 9999 FEW023 BKN033 15/10 Q1020",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
