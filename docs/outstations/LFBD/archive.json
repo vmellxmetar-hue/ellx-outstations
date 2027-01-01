@@ -11222,5 +11222,13 @@
     "wind_kt": 28,
     "visibility": 2.73,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T14:00:00+00:00",
+    "metar": "METAR LFBD 011400Z AUTO 27031G46KT 3600 -RA BR BKN009/// OVC013/// ///CB 13/12 Q1002 RERA",
+    "temperature_c": 13,
+    "wind_kt": 31,
+    "visibility": 2.24,
+    "qnh_hpa": 1002
   }
 ]
