@@ -5926,5 +5926,13 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2027-01-01T18:00:00+00:00",
+    "metar": "METAR GVAC 011800Z 05018KT CAVOK 24/17 Q1013 NOSIG",
+    "temperature_c": 24,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

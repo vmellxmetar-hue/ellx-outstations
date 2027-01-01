@@ -11678,5 +11678,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 983
+  },
+  {
+    "utc": "2027-01-01T17:50:00+00:00",
+    "metar": "METAR EDDH 011750Z AUTO 12011KT 090V150 CAVOK 04/00 Q0983 BECMG RA",
+    "temperature_c": 4,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 983
   }
 ]

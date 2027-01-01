@@ -11062,5 +11062,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-01T17:50:00+00:00",
+    "metar": "METAR LIEE 011750Z 35004KT 9999 FEW040 12/07 Q1017",
+    "temperature_c": 12,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

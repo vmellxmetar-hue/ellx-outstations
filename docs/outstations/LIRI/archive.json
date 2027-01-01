@@ -4518,5 +4518,13 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2027-01-01T17:50:00+00:00",
+    "metar": "METAR LIRI 011750Z VRB03KT 9999 SCT040 12/07 Q1014",
+    "temperature_c": 12,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]
