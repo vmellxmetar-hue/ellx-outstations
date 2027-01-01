@@ -11638,5 +11638,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2027-01-01T15:20:00+00:00",
+    "metar": "METAR EFHK 011520Z 20007KT 9999 FEW005 SCT024 04/03 Q0991 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]
