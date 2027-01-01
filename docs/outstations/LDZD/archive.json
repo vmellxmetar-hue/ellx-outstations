@@ -11038,5 +11038,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2027-01-01T02:00:00+00:00",
+    "metar": "METAR LDZD 010200Z AUTO VRB02KT CAVOK 09/08 Q1008",
+    "temperature_c": 9,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
