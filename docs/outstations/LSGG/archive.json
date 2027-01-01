@@ -11350,5 +11350,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-01T22:20:00+00:00",
+    "metar": "METAR LSGG 012220Z AUTO 23019KT 9999 3600SW SHRA BKN031 07/03 Q0999 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
