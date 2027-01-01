@@ -10974,5 +10974,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2027-01-01T07:50:00+00:00",
+    "metar": "METAR LIBD 010750Z 23007KT 9999 FEW040 12/10 Q1012",
+    "temperature_c": 12,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

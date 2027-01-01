@@ -10998,5 +10998,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2027-01-01T08:00:00+00:00",
+    "metar": "METAR DTNH 010800Z 35007KT 9999 SCT026 SCT033 14/11 Q1019",
+    "temperature_c": 14,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1019
   }
 ]

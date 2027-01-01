@@ -11126,5 +11126,13 @@
     "wind_kt": 18,
     "visibility": 3.73,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2027-01-01T08:00:00+00:00",
+    "metar": "METAR LFBD 010800Z AUTO 25017KT 4600 RA BR BKN010/// OVC015/// OVC020/// ///TCU 10/09 Q1008 RERA",
+    "temperature_c": 10,
+    "wind_kt": 17,
+    "visibility": 2.86,
+    "qnh_hpa": 1008
   }
 ]
