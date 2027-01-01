@@ -11150,5 +11150,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2027-01-01T08:30:00+00:00",
+    "metar": "METAR LFMN 010830Z 31009KT CAVOK 08/M02 Q1012 BECMG 28015G25KT",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

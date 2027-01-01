@@ -11526,5 +11526,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2027-01-01T08:20:00+00:00",
+    "metar": "METAR LOWW 010820Z 26012KT CAVOK 06/M01 Q1008 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
