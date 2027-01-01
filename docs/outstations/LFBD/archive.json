@@ -11230,5 +11230,13 @@
     "wind_kt": 31,
     "visibility": 2.24,
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T14:30:00+00:00",
+    "metar": "METAR LFBD 011430Z AUTO 27031G47KT 7000 -DZ OVC013/// ///CB 13/12 Q1001 REDZ RERA",
+    "temperature_c": 13,
+    "wind_kt": 31,
+    "visibility": 4.35,
+    "qnh_hpa": 1001
   }
 ]
