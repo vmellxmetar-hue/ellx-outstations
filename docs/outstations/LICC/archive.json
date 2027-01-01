@@ -11238,5 +11238,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-01T21:50:00+00:00",
+    "metar": "METAR LICC 012150Z 25008KT CAVOK 08/06 Q1017",
+    "temperature_c": 8,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

@@ -11750,5 +11750,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2027-01-01T22:00:00+00:00",
+    "metar": "METAR LKPR 012200Z 18011G22KT 150V210 9999 -RA SCT016 BKN022 OVC030 04/M02 Q0983 TEMPO BKN016",
+    "temperature_c": 4,
+    "wind_kt": 11,
+    "visibility": "6+",
+    "qnh_hpa": 983
   }
 ]

@@ -12438,5 +12438,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2027-01-01T22:00:00+00:00",
+    "metar": "METAR LEBB 012200Z 22012KT 160V260 9999 -RA FEW037 BKN045 OVC056 14/08 Q1009 TEMPO 3000 RA",
+    "temperature_c": 14,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1009
   }
 ]
