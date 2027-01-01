@@ -5646,5 +5646,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T20:00:00+00:00",
+    "metar": "METAR HEGN 012000Z 28007KT CAVOK 15/08 Q1020 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T20:01:00+00:00",
+    "metar": "METAR HEGN 012001Z 28007KT CAVOK 15/08 Q1020 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

@@ -11718,5 +11718,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-01T20:20:00+00:00",
+    "metar": "METAR EFHK 012020Z 16010KT 130V190 9999 BKN011 BKN040 04/02 Q0992 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]

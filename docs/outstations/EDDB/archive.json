@@ -11974,5 +11974,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 985
+  },
+  {
+    "utc": "2027-01-01T20:20:00+00:00",
+    "metar": "METAR EDDB 012020Z AUTO 14015KT 9999 -RA SCT009 OVC016 02/01 Q0984 RESN TEMPO 17015G25KT BKN008",
+    "temperature_c": 2,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 984
   }
 ]

@@ -11822,5 +11822,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2027-01-01T20:20:00+00:00",
+    "metar": "METAR EKCH 012020Z AUTO 17010KT 9999 OVC051/// 05/01 Q0987 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

@@ -11974,5 +11974,13 @@
     "wind_kt": 8,
     "visibility": 2.61,
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2027-01-01T20:20:00+00:00",
+    "metar": "METAR EFRO 012020Z AUTO 05009KT 4300 -PL SCT008 OVC021 M04/M04 Q0991 REFZRA",
+    "temperature_c": -4,
+    "wind_kt": 9,
+    "visibility": 2.67,
+    "qnh_hpa": 991
   }
 ]
