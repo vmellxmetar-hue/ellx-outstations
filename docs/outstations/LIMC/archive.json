@@ -11590,5 +11590,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T17:20:00+00:00",
+    "metar": "METAR LIMC 011720Z 06004KT 030V100 9999 BKN090 04/02 Q1002 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]

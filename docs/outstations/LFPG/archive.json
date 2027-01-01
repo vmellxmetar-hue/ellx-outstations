@@ -11350,5 +11350,13 @@
     "wind_kt": 31,
     "visibility": 4.35,
     "qnh_hpa": 982
+  },
+  {
+    "utc": "2027-01-01T17:30:00+00:00",
+    "metar": "METAR LFPG 011730Z 29027G45KT 9999 -RA BKN015 BKN040 05/03 Q0984 NOSIG",
+    "temperature_c": 5,
+    "wind_kt": 27,
+    "visibility": "6+",
+    "qnh_hpa": 984
   }
 ]
