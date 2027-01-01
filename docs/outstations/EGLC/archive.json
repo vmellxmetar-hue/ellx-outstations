@@ -11086,5 +11086,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-01T05:50:00+00:00",
+    "metar": "METAR EGLC 010550Z AUTO 13007KT 9999 -RASN SCT039/// //////TCU 04/01 Q0989",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

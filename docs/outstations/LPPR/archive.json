@@ -11086,5 +11086,13 @@
     "wind_kt": 5,
     "visibility": 4.35,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T06:00:00+00:00",
+    "metar": "METAR LPPR 010600Z 22005KT 170V320 2000 RA BR FEW004 SCT015 BKN030 10/09 Q1026 RESHRA",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": 1.24,
+    "qnh_hpa": 1026
   }
 ]

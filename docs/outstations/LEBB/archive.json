@@ -12166,5 +12166,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1016
+  },
+  {
+    "utc": "2027-01-01T06:00:00+00:00",
+    "metar": "METAR LEBB 010600Z 22015G27KT 150V260 CAVOK 10/02 Q1016 NOSIG",
+    "temperature_c": 10,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
