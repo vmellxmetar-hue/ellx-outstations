@@ -11102,5 +11102,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2027-01-01T06:30:00+00:00",
+    "metar": "METAR LFBD 010630Z AUTO 25013KT 6000 RA SCT012/// BKN018/// BKN024/// ///CB 10/09 Q1010 RERA",
+    "temperature_c": 10,
+    "wind_kt": 13,
+    "visibility": 3.73,
+    "qnh_hpa": 1010
   }
 ]
