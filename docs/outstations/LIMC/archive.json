@@ -11382,5 +11382,13 @@
     "wind_kt": 4,
     "visibility": 3.73,
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2027-01-01T04:20:00+00:00",
+    "metar": "METAR LIMC 010420Z VRB02KT 6000 BCFG NSC M02/M02 Q1007 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 2,
+    "visibility": 3.73,
+    "qnh_hpa": 1007
   }
 ]

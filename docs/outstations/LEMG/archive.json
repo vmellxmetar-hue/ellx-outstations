@@ -11158,5 +11158,21 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-01T04:00:00+00:00",
+    "metar": "METAR LEMG 010400Z 31009KT CAVOK 08/01 Q1024 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-01T04:30:00+00:00",
+    "metar": "METAR LEMG 010430Z 31009KT CAVOK 08/01 Q1024 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

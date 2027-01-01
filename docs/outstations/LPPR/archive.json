@@ -11062,5 +11062,13 @@
     "wind_kt": 6,
     "visibility": 2.49,
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-01T04:30:00+00:00",
+    "metar": "METAR LPPR 010430Z 23004KT 160V290 7000 -SHRA FEW018 BKN035 09/08 Q1026",
+    "temperature_c": 9,
+    "wind_kt": 4,
+    "visibility": 4.35,
+    "qnh_hpa": 1026
   }
 ]
