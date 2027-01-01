@@ -11470,5 +11470,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-01T05:20:00+00:00",
+    "metar": "METAR LTBJ 010520Z VRB01KT 9999 SCT030 BKN200 06/03 Q1020 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]
