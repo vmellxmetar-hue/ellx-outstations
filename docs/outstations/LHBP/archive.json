@@ -12342,5 +12342,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2027-01-01T23:00:00+00:00",
+    "metar": "METAR LHBP 012300Z 16013KT CAVOK 04/02 Q1000 TEMPO BKN008",
+    "temperature_c": 4,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

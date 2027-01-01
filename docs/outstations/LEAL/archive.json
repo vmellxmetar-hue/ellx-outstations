@@ -11414,5 +11414,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-01T23:00:00+00:00",
+    "metar": "METAR LEAL 012300Z 30008KT CAVOK 13/00 Q1017 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]

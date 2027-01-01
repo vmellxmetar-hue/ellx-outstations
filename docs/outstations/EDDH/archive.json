@@ -11758,5 +11758,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 979
+  },
+  {
+    "utc": "2027-01-01T22:50:00+00:00",
+    "metar": "METAR EDDH 012250Z AUTO 04008KT 9000 -RA BKN007 BKN020 02/01 Q0979 TEMPO 3500 RASN",
+    "temperature_c": 2,
+    "wind_kt": 8,
+    "visibility": 5.59,
+    "qnh_hpa": 979
   }
 ]

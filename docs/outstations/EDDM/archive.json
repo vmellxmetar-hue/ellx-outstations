@@ -12022,5 +12022,13 @@
     "wind_kt": 21,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2027-01-01T22:50:00+00:00",
+    "metar": "METAR EDDM 012250Z AUTO 23029G44KT 190V250 9999 FEW043 06/00 Q0987 TEMPO 24040G55KT",
+    "temperature_c": 6,
+    "wind_kt": 29,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

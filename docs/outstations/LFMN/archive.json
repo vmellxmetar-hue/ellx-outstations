@@ -11382,5 +11382,21 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T23:00:00+00:00",
+    "metar": "METAR LFMN 012300Z 33010KT 9999 BKN025 09/05 Q1002 NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T23:12:00+00:00",
+    "metar": "METAR LFMN 012312Z 33010KT 9999 SCT025 BKN031 09/07 Q1002 WS R04R WS R04L NOSIG",
+    "temperature_c": 9,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]
