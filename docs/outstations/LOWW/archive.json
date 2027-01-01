@@ -11566,5 +11566,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2027-01-01T10:50:00+00:00",
+    "metar": "METAR LOWW 011050Z 22006KT 200V300 9999 FEW050 08/M01 Q1007 NOSIG",
+    "temperature_c": 8,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1007
   }
 ]

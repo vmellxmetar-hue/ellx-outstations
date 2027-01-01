@@ -11670,5 +11670,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2027-01-01T10:50:00+00:00",
+    "metar": "METAR EKCH 011050Z 24012KT 9999 BKN012CB 05/03 Q0989 TEMPO SCT012",
+    "temperature_c": 5,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

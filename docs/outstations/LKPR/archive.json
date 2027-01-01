@@ -11574,5 +11574,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1002
+  },
+  {
+    "utc": "2027-01-01T11:00:00+00:00",
+    "metar": "METAR LKPR 011100Z 22016KT 9999 BKN030 BKN040 04/M01 Q1001 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

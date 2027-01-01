@@ -11110,5 +11110,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-01T10:50:00+00:00",
+    "metar": "METAR LIRQ 011050Z VRB03KT 9999 FEW045 14/07 Q1011",
+    "temperature_c": 14,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
