@@ -11406,5 +11406,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T01:50:00+00:00",
+    "metar": "METAR LSGG 020150Z AUTO 20008KT 9999 VCSH BKN044 06/03 Q0999 RESHRA TEMPO SHRA",
+    "temperature_c": 6,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]
