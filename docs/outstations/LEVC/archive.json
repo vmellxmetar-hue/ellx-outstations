@@ -11710,5 +11710,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2027-01-02T15:00:00+00:00",
+    "metar": "METAR LEVC 021500Z 26016KT 9999 FEW048 18/07 Q1008 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]

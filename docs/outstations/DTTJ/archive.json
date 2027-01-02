@@ -11518,5 +11518,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1015
+  },
+  {
+    "utc": "2027-01-02T15:00:00+00:00",
+    "metar": "METAR DTTJ 021500Z 23010KT 9999 FEW020 19/11 Q1015 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1015
   }
 ]

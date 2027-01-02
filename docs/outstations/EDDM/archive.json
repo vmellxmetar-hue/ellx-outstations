@@ -12278,5 +12278,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2027-01-02T14:50:00+00:00",
+    "metar": "METAR EDDM 021450Z AUTO 31006KT 9999 FEW036 02/M03 Q0998 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

@@ -11646,5 +11646,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-02T15:00:00+00:00",
+    "metar": "METAR LFMN 021500Z 27017KT CAVOK 15/04 Q0990 TEMPO 26020G30KT",
+    "temperature_c": 15,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]

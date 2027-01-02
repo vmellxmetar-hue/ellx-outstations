@@ -11558,5 +11558,13 @@
     "wind_kt": 11,
     "visibility": 3.73,
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T14:50:00+00:00",
+    "metar": "METAR LIRQ 021450Z 22009KT 4000 -SHRA BR FEW015 SCT028 OVC035 13/12 Q0993",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 2.49,
+    "qnh_hpa": 993
   }
 ]

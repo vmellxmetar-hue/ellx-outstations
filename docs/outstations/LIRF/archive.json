@@ -11582,5 +11582,13 @@
     "wind_kt": 16,
     "visibility": 1.24,
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2027-01-02T14:50:00+00:00",
+    "metar": "METAR LIRF 021450Z 22022KT 6000 RA SCT010 SCT020 BKN040 15/13 Q0999 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 22,
+    "visibility": 3.73,
+    "qnh_hpa": 999
   }
 ]

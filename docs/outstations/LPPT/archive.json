@@ -11614,5 +11614,13 @@
     "wind_kt": 11,
     "visibility": 3.73,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2027-01-02T15:00:00+00:00",
+    "metar": "METAR LPPT 021500Z 27009KT 240V300 3500 -DZ BR FEW005 BKN009 15/14 Q1021 REDZ NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": 2.17,
+    "qnh_hpa": 1021
   }
 ]

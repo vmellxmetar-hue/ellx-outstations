@@ -11614,5 +11614,13 @@
     "wind_kt": 7,
     "visibility": 3.11,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T15:00:00+00:00",
+    "metar": "METAR LPPR 021500Z 29007KT 250V320 3000 DZRA BR SCT001 BKN003 15/14 Q1016",
+    "temperature_c": 15,
+    "wind_kt": 7,
+    "visibility": 1.86,
+    "qnh_hpa": 1016
   }
 ]
