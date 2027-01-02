@@ -11670,5 +11670,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1022
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LEMG 021200Z 29007KT 230V350 9999 SCT050 16/07 Q1022 NOSIG",
+    "temperature_c": 16,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1022
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LEMG 021230Z 29012G22KT 260V330 9999 SCT050 17/07 Q1021 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1021
   }
 ]

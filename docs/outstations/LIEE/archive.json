@@ -11350,5 +11350,21 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-02T11:50:00+00:00",
+    "metar": "METAR LIEE 021150Z 29018G28KT 9999 -RA SCT045 SCT055 16/11 Q1006",
+    "temperature_c": 16,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1006
+  },
+  {
+    "utc": "2027-01-02T12:20:00+00:00",
+    "metar": "METAR LIEE 021220Z 29018G31KT 9999 FEW030 SCT050 16/11 Q1005",
+    "temperature_c": 16,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

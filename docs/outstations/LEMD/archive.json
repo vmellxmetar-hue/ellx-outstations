@@ -11678,5 +11678,21 @@
     "wind_kt": 19,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LEMD 021200Z 23019G29KT 9999 SCT040 BKN050 12/07 Q1013 WS R18L WS R18R NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1013
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LEMD 021230Z 23020G34KT 9999 SCT040 BKN050 12/07 Q1012 WS R18L WS R18R NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

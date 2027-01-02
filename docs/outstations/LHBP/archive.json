@@ -12558,5 +12558,21 @@
     "wind_kt": 0,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LHBP 021200Z 16003KT CAVOK 06/04 Q0998 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 998
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LHBP 021230Z 08003KT 360V120 CAVOK 06/04 Q0998 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]

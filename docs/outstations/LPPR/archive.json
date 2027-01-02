@@ -11566,5 +11566,21 @@
     "wind_kt": 8,
     "visibility": 2.17,
     "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LPPR 021200Z 28008KT 230V320 4000 -DZRA BR BKN003 15/14 Q1018 REDZ",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": 2.49,
+    "qnh_hpa": 1018
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LPPR 021230Z 28008KT 230V320 8000 RADZ SCT003 BKN005 15/14 Q1017",
+    "temperature_c": 15,
+    "wind_kt": 8,
+    "visibility": 4.97,
+    "qnh_hpa": 1017
   }
 ]

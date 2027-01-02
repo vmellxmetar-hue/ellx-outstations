@@ -11974,5 +11974,21 @@
     "wind_kt": 25,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR EPKK 021200Z 26020KT 9999 BKN060 07/M02 Q0993",
+    "temperature_c": 7,
+    "wind_kt": 20,
+    "visibility": "6+",
+    "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR EPKK 021230Z 26018KT 9999 BKN054 07/M02 Q0993",
+    "temperature_c": 7,
+    "wind_kt": 18,
+    "visibility": "6+",
+    "qnh_hpa": 993
   }
 ]

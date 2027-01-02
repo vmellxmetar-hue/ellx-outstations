@@ -11582,5 +11582,21 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LDZD 021200Z 14014KT 7000 RA FEW015 BKN045 12/11 Q0999 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": 4.35,
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LDZD 021230Z 15014KT 4300 RA FEW010 BKN025 12/11 Q0999 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 14,
+    "visibility": 2.67,
+    "qnh_hpa": 999
   }
 ]

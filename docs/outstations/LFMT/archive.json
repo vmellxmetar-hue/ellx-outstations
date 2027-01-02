@@ -11574,5 +11574,21 @@
     "wind_kt": 21,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LFMT 021200Z AUTO 30017KT CAVOK 15/05 Q1000",
+    "temperature_c": 15,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1000
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LFMT 021230Z AUTO 30016KT 9999 FEW046 SCT051 BKN061 15/04 Q1000",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

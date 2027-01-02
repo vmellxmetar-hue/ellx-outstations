@@ -11974,5 +11974,21 @@
     "wind_kt": 3,
     "visibility": 4.97,
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LJLJ 021200Z 22003KT 180V240 8000 RA FEW003 BKN030 OVC040 06/06 Q0994 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 994
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LJLJ 021230Z 11004KT 070V130 8000 -RA FEW003 BKN030 OVC040 06/06 Q0993 RERA NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 993
   }
 ]

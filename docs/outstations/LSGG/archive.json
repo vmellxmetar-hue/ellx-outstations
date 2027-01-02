@@ -11566,5 +11566,21 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2027-01-02T11:50:00+00:00",
+    "metar": "METAR LSGG 021150Z AUTO VRB02KT 9999 -RA BKN008 BKN033 04/02 Q0999 BECMG SCT010",
+    "temperature_c": 4,
+    "wind_kt": 2,
+    "visibility": "6+",
+    "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T12:20:00+00:00",
+    "metar": "METAR LSGG 021220Z AUTO 21004KT 9999 BKN008 SCT053 04/02 Q0999 BECMG SCT010",
+    "temperature_c": 4,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

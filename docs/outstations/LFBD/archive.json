@@ -11574,5 +11574,21 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T12:00:00+00:00",
+    "metar": "METAR LFBD 021200Z AUTO 28008KT 250V310 9999 FEW013/// BKN019/// BKN026/// ///CB 11/08 Q1005",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T12:30:00+00:00",
+    "metar": "METAR LFBD 021230Z AUTO 35012KT 9999 SCT012/// SCT021/// BKN038/// ///CB 08/06 Q1005 RERA",
+    "temperature_c": 8,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

@@ -11966,5 +11966,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-02T11:50:00+00:00",
+    "metar": "METAR EFHK 021150Z 15008KT 9999 BKN008 BKN010 03/01 Q0997 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-02T12:20:00+00:00",
+    "metar": "METAR EFHK 021220Z 11006KT 9999 BKN009 BKN011 03/01 Q0996 TEMPO SCT009 BKN011",
+    "temperature_c": 3,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]

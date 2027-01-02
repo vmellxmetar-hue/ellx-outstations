@@ -12078,5 +12078,21 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 986
+  },
+  {
+    "utc": "2027-01-02T11:50:00+00:00",
+    "metar": "METAR EKCH 021150Z 35012KT 9999 FEW009 BKN012 04/02 Q0987 TEMPO BKN020",
+    "temperature_c": 4,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 987
+  },
+  {
+    "utc": "2027-01-02T12:20:00+00:00",
+    "metar": "METAR EKCH 021220Z 35010G20KT 320V110 9999 -DZ BKN012 BKN040 04/02 Q0987 TEMPO BKN020",
+    "temperature_c": 4,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 987
   }
 ]

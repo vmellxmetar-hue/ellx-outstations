@@ -11942,5 +11942,21 @@
     "wind_kt": 4,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-02T11:50:00+00:00",
+    "metar": "METAR ENGM 021150Z 04003KT 9999 BKN011 M01/M02 Q0990 TEMPO 4000 -SN BKN008",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-02T12:20:00+00:00",
+    "metar": "METAR ENGM 021220Z 05005KT 010V150 9999 FEW011 BKN018 M01/M03 Q0990 TEMPO 4000 -SN BKN008",
+    "temperature_c": -1,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]

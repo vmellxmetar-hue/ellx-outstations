@@ -11958,5 +11958,21 @@
     "wind_kt": 9,
     "visibility": 1.24,
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T11:50:00+00:00",
+    "metar": "METAR LIPZ 021150Z 03009KT 5000 -RA BR FEW003 BKN020 06/06 Q0993 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 9,
+    "visibility": 3.11,
+    "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T12:20:00+00:00",
+    "metar": "METAR LIPZ 021220Z 03012KT 4000 -RA BR SCT003 BKN020 07/06 Q0992 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 12,
+    "visibility": 2.49,
+    "qnh_hpa": 992
   }
 ]
