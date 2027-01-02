@@ -11526,5 +11526,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2027-01-02T09:00:00+00:00",
+    "metar": "METAR LPFR 020900Z 27012KT 9999 FEW025 BKN035 15/12 Q1025",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

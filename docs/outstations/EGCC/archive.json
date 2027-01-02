@@ -11526,5 +11526,13 @@
     "wind_kt": 1,
     "visibility": 2.17,
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2027-01-02T08:50:00+00:00",
+    "metar": "METAR EGCC 020850Z VRB02KT 1000 R23R/0275N BR BCFG SCT003 M03/M03 Q0999 TEMPO 0300 FZFG BKN001",
+    "temperature_c": -3,
+    "wind_kt": 2,
+    "visibility": 0.62,
+    "qnh_hpa": 999
   }
 ]

@@ -11958,5 +11958,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 1008
+  },
+  {
+    "utc": "2027-01-02T09:00:00+00:00",
+    "metar": "METAR LROP 020900Z 25006KT CAVOK 07/07 Q1008 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
