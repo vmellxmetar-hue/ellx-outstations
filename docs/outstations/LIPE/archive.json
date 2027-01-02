@@ -11614,5 +11614,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-01T23:50:00+00:00",
+    "metar": "METAR LIPE 012350Z AUTO 23005KT 9999 ///////// 10/04 Q0997",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
