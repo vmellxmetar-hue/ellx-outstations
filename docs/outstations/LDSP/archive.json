@@ -11494,5 +11494,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2027-01-02T07:00:00+00:00",
+    "metar": "METAR LDSP 020700Z 17009KT 140V200 9999 SCT036 14/08 Q1004 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

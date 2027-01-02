@@ -11486,5 +11486,13 @@
     "wind_kt": 9,
     "visibility": 1.55,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T07:00:00+00:00",
+    "metar": "METAR LPPR 020700Z 26010G20KT 210V320 2500 -RADZ BR BKN003 BKN006 14/13 Q1017 RERA",
+    "temperature_c": 14,
+    "wind_kt": 10,
+    "visibility": 1.55,
+    "qnh_hpa": 1017
   }
 ]

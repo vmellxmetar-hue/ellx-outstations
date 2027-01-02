@@ -11486,5 +11486,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-02T06:50:00+00:00",
+    "metar": "METAR LSGG 020650Z AUTO 27003KT 9000 -RA OVC025 04/03 Q0997 RERA TEMPO RA",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 5.59,
+    "qnh_hpa": 997
   }
 ]

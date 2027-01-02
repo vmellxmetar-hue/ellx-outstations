@@ -11894,5 +11894,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2027-01-02T07:00:00+00:00",
+    "metar": "METAR LKPR 020700Z 23023KT 9999 FEW024 SCT040 03/M01 Q0988 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 23,
+    "visibility": "6+",
+    "qnh_hpa": 988
   }
 ]

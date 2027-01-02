@@ -4582,5 +4582,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1011
+  },
+  {
+    "utc": "2027-01-02T06:50:00+00:00",
+    "metar": "METAR LIRI 020650Z 23009KT 9999 BKN040 13/09 Q1011",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]
