@@ -11710,5 +11710,13 @@
     "wind_kt": 27,
     "visibility": "6+",
     "qnh_hpa": 1007
+  },
+  {
+    "utc": "2027-01-02T09:30:00+00:00",
+    "metar": "METAR LEPA 020930Z 26024KT 9999 SCT025 15/09 Q1008 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 24,
+    "visibility": "6+",
+    "qnh_hpa": 1008
   }
 ]
