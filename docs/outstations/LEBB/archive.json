@@ -12670,5 +12670,29 @@
     "wind_kt": 13,
     "visibility": 1.86,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2027-01-02T10:25:00+00:00",
+    "metar": "SPECI LEBB 021025Z 29012KT 260V320 8000 -RA SCT011 BKN020 OVC030 12/11 Q1009 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": 4.97,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2027-01-02T10:30:00+00:00",
+    "metar": "METAR LEBB 021030Z 29012KT 260V320 9000 -RA SCT011 BKN020 OVC030 12/11 Q1009 RERA NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 12,
+    "visibility": 5.59,
+    "qnh_hpa": 1009
+  },
+  {
+    "utc": "2027-01-02T10:37:00+00:00",
+    "metar": "SPECI LEBB 021037Z 30009KT 260V340 3000 RA SCT010 BKN018 OVC030 12/11 Q1009 NOSIG",
+    "temperature_c": 12,
+    "wind_kt": 9,
+    "visibility": 1.86,
+    "qnh_hpa": 1009
   }
 ]

@@ -11566,5 +11566,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-02T10:30:00+00:00",
+    "metar": "METAR GCTS 021030Z 08022KT 9999 FEW035 21/13 Q1026 NOSIG",
+    "temperature_c": 21,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

@@ -11622,5 +11622,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T10:30:00+00:00",
+    "metar": "METAR LFPG 021030Z 27007KT CAVOK 04/02 Q1000 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]
