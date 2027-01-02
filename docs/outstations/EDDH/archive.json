@@ -11870,5 +11870,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 984
+  },
+  {
+    "utc": "2027-01-02T05:50:00+00:00",
+    "metar": "METAR EDDH 020550Z AUTO 28008KT 9999 SCT008 BKN016 03/02 Q0985 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 985
   }
 ]

@@ -11710,5 +11710,13 @@
     "wind_kt": 6,
     "visibility": 1.99,
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2027-01-02T05:50:00+00:00",
+    "metar": "METAR LIPE 020550Z AUTO 27003KT 3600 BR ///////// 04/04 Q0996",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 2.24,
+    "qnh_hpa": 996
   }
 ]

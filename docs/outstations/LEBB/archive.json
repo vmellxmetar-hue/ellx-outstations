@@ -12590,5 +12590,13 @@
     "wind_kt": 13,
     "visibility": 1.86,
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T06:00:00+00:00",
+    "metar": "METAR LEBB 020600Z 28011KT 250V320 3000 RA SCT007 OVC020 13/13 Q1005 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 11,
+    "visibility": 1.86,
+    "qnh_hpa": 1005
   }
 ]

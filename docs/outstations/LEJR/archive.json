@@ -11590,5 +11590,13 @@
     "wind_kt": 2,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-02T06:00:00+00:00",
+    "metar": "METAR LEJR 020600Z 00000KT 9999 SCT020 BKN027 OVC031 09/08 Q1025",
+    "temperature_c": 9,
+    "wind_kt": 0,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
