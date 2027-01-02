@@ -11750,5 +11750,13 @@
     "wind_kt": 20,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2027-01-02T11:30:00+00:00",
+    "metar": "METAR LEBL 021130Z 27022G32KT 250V310 9999 SCT020 SCT052 19/07 Q1003 NOSIG",
+    "temperature_c": 19,
+    "wind_kt": 22,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]

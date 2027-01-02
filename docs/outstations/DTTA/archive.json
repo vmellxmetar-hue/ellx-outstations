@@ -11390,5 +11390,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2027-01-02T11:30:00+00:00",
+    "metar": "METAR DTTA 021130Z 22006KT 190V260 CAVOK 18/07 Q1012",
+    "temperature_c": 18,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1012
   }
 ]

@@ -12222,5 +12222,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-02T11:20:00+00:00",
+    "metar": "METAR EDDM 021120Z AUTO 28010KT 250V310 9999 FEW028 03/M03 Q0997 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
