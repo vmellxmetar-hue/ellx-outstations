@@ -11990,5 +11990,13 @@
     "wind_kt": 4,
     "visibility": 4.97,
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T13:00:00+00:00",
+    "metar": "METAR LJLJ 021300Z 12005KT 8000 RA FEW003 BKN030 OVC040 06/06 Q0993 NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 4.97,
+    "qnh_hpa": 993
   }
 ]

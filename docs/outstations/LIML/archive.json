@@ -11510,5 +11510,13 @@
     "wind_kt": 2,
     "visibility": 4.97,
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T12:50:00+00:00",
+    "metar": "METAR LIML 021250Z 20003KT 180V250 8000 SCT004 BKN050 04/04 Q0993 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 3,
+    "visibility": 4.97,
+    "qnh_hpa": 993
   }
 ]

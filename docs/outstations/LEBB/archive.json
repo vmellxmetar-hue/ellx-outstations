@@ -12758,5 +12758,13 @@
     "wind_kt": 16,
     "visibility": 4.97,
     "qnh_hpa": 1010
+  },
+  {
+    "utc": "2027-01-02T13:00:00+00:00",
+    "metar": "METAR LEBB 021300Z 31017G29KT 280V340 8000 -RA SCT024 BKN038 OVC050 11/09 Q1010 TEMPO 3000 RA",
+    "temperature_c": 11,
+    "wind_kt": 17,
+    "visibility": 4.97,
+    "qnh_hpa": 1010
   }
 ]

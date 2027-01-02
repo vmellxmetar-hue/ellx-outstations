@@ -11614,5 +11614,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2027-01-02T13:00:00+00:00",
+    "metar": "METAR LFMN 021300Z 30009KT 250V340 9999 FEW021 SCT260 15/10 Q0991 WS R22L WS R22R BECMG 24015KT",
+    "temperature_c": 15,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

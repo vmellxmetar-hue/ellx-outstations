@@ -11526,5 +11526,13 @@
     "wind_kt": 5,
     "visibility": 4.97,
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2027-01-02T12:50:00+00:00",
+    "metar": "METAR LIRQ 021250Z 19004KT 160V220 8000 -RA VCSH SCT012 BKN040 13/12 Q0994",
+    "temperature_c": 13,
+    "wind_kt": 4,
+    "visibility": 4.97,
+    "qnh_hpa": 994
   }
 ]
