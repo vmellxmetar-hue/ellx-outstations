@@ -11494,5 +11494,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 996
+  },
+  {
+    "utc": "2027-01-02T02:30:00+00:00",
+    "metar": "METAR LFPG 020230Z 25009KT 9999 FEW036 02/01 Q0996 NOSIG",
+    "temperature_c": 2,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 996
   }
 ]

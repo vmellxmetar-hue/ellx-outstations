@@ -11414,5 +11414,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T02:20:00+00:00",
+    "metar": "METAR LSGG 020220Z AUTO 20013KT 9999 FEW037 06/03 Q0999 TEMPO SHRA",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

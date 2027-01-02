@@ -11446,5 +11446,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2027-01-02T02:30:00+00:00",
+    "metar": "METAR LFMN 020230Z 29013G24KT 260V330 9999 SCT040 SCT170 OVC250 13/09 Q1000 TEMPO 25020G30KT",
+    "temperature_c": 13,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

@@ -11374,5 +11374,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T02:15:00+00:00",
+    "metar": "METAR LMML 020215Z 28006KT CAVOK 12/07 Q1017",
+    "temperature_c": 12,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1017
   }
 ]
