@@ -11462,5 +11462,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-02T05:30:00+00:00",
+    "metar": "METAR GCFV 020530Z AUTO 05015KT 9999 SCT022 BKN027 OVC034 18/14 Q1024",
+    "temperature_c": 18,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]

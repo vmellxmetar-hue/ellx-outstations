@@ -11406,5 +11406,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2027-01-02T05:20:00+00:00",
+    "metar": "METAR LIRQ 020520Z AUTO 15006KT 130V190 9999 RA OVC031/// 11/11 Q1000",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1000
   }
 ]

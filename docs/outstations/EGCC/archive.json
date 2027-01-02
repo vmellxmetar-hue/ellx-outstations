@@ -11470,5 +11470,13 @@
     "wind_kt": 1,
     "visibility": 0.19,
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2027-01-02T05:20:00+00:00",
+    "metar": "METAR EGCC 020520Z COR AUTO 11003KT 0300 R23R/1400N FZFG VV/// M02/M02 Q0995 NOSIG",
+    "temperature_c": -2,
+    "wind_kt": 3,
+    "visibility": 0.19,
+    "qnh_hpa": 995
   }
 ]
