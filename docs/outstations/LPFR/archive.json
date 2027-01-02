@@ -11438,5 +11438,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-02T03:30:00+00:00",
+    "metar": "METAR LPFR 020330Z 32005KT 9999 BKN030 12/10 Q1025",
+    "temperature_c": 12,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]
