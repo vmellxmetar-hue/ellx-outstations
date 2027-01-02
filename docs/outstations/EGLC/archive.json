@@ -11382,5 +11382,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 993
+  },
+  {
+    "utc": "2027-01-02T00:20:00+00:00",
+    "metar": "METAR EGLC 020020Z AUTO 24007KT 210V270 9999 SCT033 02/00 Q0993",
+    "temperature_c": 2,
+    "wind_kt": 7,
+    "visibility": "6+",
+    "qnh_hpa": 993
   }
 ]

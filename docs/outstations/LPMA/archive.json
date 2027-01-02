@@ -11382,5 +11382,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1030
+  },
+  {
+    "utc": "2027-01-02T00:30:00+00:00",
+    "metar": "METAR LPMA 020030Z 01009KT 310V050 9999 BKN015 16/10 Q1030",
+    "temperature_c": 16,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 1030
   }
 ]

@@ -11270,5 +11270,13 @@
     "wind_kt": 22,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2027-01-02T00:20:00+00:00",
+    "metar": "METAR LIBP 020020Z AUTO 24021G34KT 9999 BKN230/// 15/01 Q1003",
+    "temperature_c": 15,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 1003
   }
 ]
