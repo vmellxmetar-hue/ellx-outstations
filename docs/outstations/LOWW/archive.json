@@ -11790,5 +11790,13 @@
     "wind_kt": 22,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-02T00:50:00+00:00",
+    "metar": "METAR LOWW 020050Z 17021KT CAVOK 06/01 Q0991 BECMG 22010KT",
+    "temperature_c": 6,
+    "wind_kt": 21,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

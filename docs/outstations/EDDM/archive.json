@@ -12054,5 +12054,13 @@
     "wind_kt": 28,
     "visibility": "6+",
     "qnh_hpa": 987
+  },
+  {
+    "utc": "2027-01-02T00:50:00+00:00",
+    "metar": "METAR EDDM 020050Z COR AUTO 25036G54KT 9999 FEW048 07/M01 Q0988 NOSIG",
+    "temperature_c": 7,
+    "wind_kt": 36,
+    "visibility": "6+",
+    "qnh_hpa": 988
   }
 ]

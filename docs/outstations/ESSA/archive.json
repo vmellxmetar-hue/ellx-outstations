@@ -11646,5 +11646,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2027-01-02T00:50:00+00:00",
+    "metar": "METAR ESSA 020050Z 17006KT 9999 BKN006 00/M01 Q0988 TEMPO BKN008",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 988
   }
 ]

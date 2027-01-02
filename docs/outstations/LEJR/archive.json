@@ -11510,5 +11510,13 @@
     "wind_kt": 1,
     "visibility": "6+",
     "qnh_hpa": 1026
+  },
+  {
+    "utc": "2027-01-02T01:00:00+00:00",
+    "metar": "METAR LEJR 020100Z AUTO 03001KT 9999 OVC037 05/04 Q1026",
+    "temperature_c": 5,
+    "wind_kt": 1,
+    "visibility": "6+",
+    "qnh_hpa": 1026
   }
 ]

@@ -12382,5 +12382,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 999
+  },
+  {
+    "utc": "2027-01-02T01:00:00+00:00",
+    "metar": "METAR LHBP 020100Z 17014KT CAVOK 06/02 Q0998 WS ALL RWY TEMPO BKN004",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]
