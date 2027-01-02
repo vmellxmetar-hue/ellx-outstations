@@ -11382,5 +11382,13 @@
     "wind_kt": 8,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2027-01-02T03:50:00+00:00",
+    "metar": "METAR LIRQ 020350Z AUTO 19005KT 7000 -RA BKN022/// 11/11 Q1001 RERA",
+    "temperature_c": 11,
+    "wind_kt": 5,
+    "visibility": 4.35,
+    "qnh_hpa": 1001
   }
 ]

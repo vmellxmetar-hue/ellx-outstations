@@ -11838,5 +11838,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2027-01-02T03:50:00+00:00",
+    "metar": "METAR LOWW 020350Z 22013KT 180V250 9999 -RA FEW028 06/03 Q0994 TEMPO 26012KT",
+    "temperature_c": 6,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 994
   }
 ]

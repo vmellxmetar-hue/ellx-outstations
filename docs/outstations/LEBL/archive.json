@@ -11630,5 +11630,13 @@
     "wind_kt": 26,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T04:00:00+00:00",
+    "metar": "METAR LEBL 020400Z 25026KT 9999 FEW020 14/07 Q1005 NOSIG",
+    "temperature_c": 14,
+    "wind_kt": 26,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

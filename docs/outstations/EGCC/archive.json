@@ -11446,5 +11446,13 @@
     "wind_kt": 2,
     "visibility": 0.28,
     "qnh_hpa": 994
+  },
+  {
+    "utc": "2027-01-02T03:50:00+00:00",
+    "metar": "METAR EGCC 020350Z AUTO 10003KT 080V150 0600 R23R/1400U FZFG SCT001 BKN004 M01/M01 Q0994 TEMPO 0300 BKN001",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": 0.37,
+    "qnh_hpa": 994
   }
 ]
