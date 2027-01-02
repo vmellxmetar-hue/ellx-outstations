@@ -11598,5 +11598,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1000
+  },
+  {
+    "utc": "2027-01-02T13:30:00+00:00",
+    "metar": "METAR LDSP 021330Z 13011KT 8000 RA FEW020 BKN030 OVC055 12/10 Q1000 TEMPO 4000 RA",
+    "temperature_c": 12,
+    "wind_kt": 11,
+    "visibility": 4.97,
+    "qnh_hpa": 1000
   }
 ]

@@ -12046,5 +12046,21 @@
     "wind_kt": 11,
     "visibility": 2.49,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T13:12:00+00:00",
+    "metar": "SPECI LTBJ 021312Z 15007KT 3300 SHRA BR FEW015 SCT025 BKN100 13/12 Q1017 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 7,
+    "visibility": 2.05,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T13:20:00+00:00",
+    "metar": "METAR LTBJ 021320Z 14008KT 110V170 4000 SHRA BR FEW010 SCT025 BKN100 13/12 Q1017 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": 2.49,
+    "qnh_hpa": 1017
   }
 ]

@@ -11846,5 +11846,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 991
+  },
+  {
+    "utc": "2027-01-02T13:20:00+00:00",
+    "metar": "METAR ESSA 021320Z 04006KT CAVOK 00/M00 Q0991 TEMPO BKN012",
+    "temperature_c": 0,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 991
   }
 ]

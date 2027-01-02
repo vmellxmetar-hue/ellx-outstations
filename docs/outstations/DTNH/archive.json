@@ -11470,5 +11470,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1012
+  },
+  {
+    "utc": "2027-01-02T13:30:00+00:00",
+    "metar": "METAR DTNH 021330Z 23016KT CAVOK 21/05 Q1011",
+    "temperature_c": 21,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1011
   }
 ]

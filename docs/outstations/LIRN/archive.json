@@ -11278,5 +11278,13 @@
     "wind_kt": 18,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T13:20:00+00:00",
+    "metar": "METAR LIRN 021320Z 21016G26KT 7000 FEW020 SCT030 15/11 Q1004 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 16,
+    "visibility": 4.35,
+    "qnh_hpa": 1004
   }
 ]
