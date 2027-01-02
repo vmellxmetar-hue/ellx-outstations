@@ -11718,5 +11718,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-02T14:00:00+00:00",
+    "metar": "METAR LEJR 021400Z 25016KT 9999 BKN044 17/11 Q1023",
+    "temperature_c": 17,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]

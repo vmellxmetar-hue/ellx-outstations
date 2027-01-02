@@ -11558,5 +11558,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1014
+  },
+  {
+    "utc": "2027-01-02T13:45:00+00:00",
+    "metar": "METAR LMML 021345Z 22012KT 180V260 9999 FEW023 17/11 Q1014 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1014
   }
 ]

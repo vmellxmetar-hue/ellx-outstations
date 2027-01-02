@@ -11382,5 +11382,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T13:50:00+00:00",
+    "metar": "METAR LIEE 021350Z 29016KT 9999 -SHRA FEW040 SCT055 16/12 Q1004",
+    "temperature_c": 16,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]
