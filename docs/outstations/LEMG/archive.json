@@ -11710,5 +11710,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 1020
+  },
+  {
+    "utc": "2027-01-02T14:30:00+00:00",
+    "metar": "METAR LEMG 021430Z 30019KT 9999 SCT048 17/08 Q1020 NOSIG",
+    "temperature_c": 17,
+    "wind_kt": 19,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

@@ -11606,5 +11606,13 @@
     "wind_kt": 11,
     "visibility": 2.49,
     "qnh_hpa": 1021
+  },
+  {
+    "utc": "2027-01-02T14:30:00+00:00",
+    "metar": "METAR LPPT 021430Z 27011KT 250V320 6000 -DZ FEW006 SCT008 15/14 Q1021 NOSIG",
+    "temperature_c": 15,
+    "wind_kt": 11,
+    "visibility": 3.73,
+    "qnh_hpa": 1021
   }
 ]

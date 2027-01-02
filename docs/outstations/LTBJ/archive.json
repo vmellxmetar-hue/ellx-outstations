@@ -12070,5 +12070,29 @@
     "wind_kt": 8,
     "visibility": 2.49,
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T14:15:00+00:00",
+    "metar": "SPECI LTBJ 021415Z 13009KT 3000 SHRA BR FEW010 SCT025 BKN100 13/12 Q1017 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 1.86,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T14:20:00+00:00",
+    "metar": "METAR LTBJ 021420Z 13009KT 100V160 3000 SHRA BR FEW010 SCT025 BKN100 13/12 Q1017 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 9,
+    "visibility": 1.86,
+    "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T14:23:00+00:00",
+    "metar": "SPECI LTBJ 021423Z 13008KT 100V160 1800 +SHRA FEW010 SCT025 BKN100 13/12 Q1017 BECMG TL1500 8000 NSW",
+    "temperature_c": 13,
+    "wind_kt": 8,
+    "visibility": 1.12,
+    "qnh_hpa": 1017
   }
 ]
