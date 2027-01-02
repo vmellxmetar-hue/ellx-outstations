@@ -11502,5 +11502,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 1025
+  },
+  {
+    "utc": "2027-01-02T05:00:00+00:00",
+    "metar": "METAR GCLA 020500Z AUTO 31010KT 280V340 9999 OVC055 17/11 Q1025",
+    "temperature_c": 17,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1025
   }
 ]

@@ -11710,5 +11710,13 @@
     "wind_kt": 5,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2027-01-02T04:50:00+00:00",
+    "metar": "METAR ESSA 020450Z 20005KT 9999 BKN005 00/M01 Q0989 NOSIG",
+    "temperature_c": 0,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

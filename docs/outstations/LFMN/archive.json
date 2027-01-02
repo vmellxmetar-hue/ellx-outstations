@@ -11486,5 +11486,13 @@
     "wind_kt": 10,
     "visibility": "6+",
     "qnh_hpa": 998
+  },
+  {
+    "utc": "2027-01-02T05:00:00+00:00",
+    "metar": "METAR LFMN 020500Z 33009KT 9999 -RA FEW040 BKN100 10/06 Q0998 WS R04R WSR04L TEMPO 25020G30KT",
+    "temperature_c": 10,
+    "wind_kt": 9,
+    "visibility": "6+",
+    "qnh_hpa": 998
   }
 ]
