@@ -12206,5 +12206,13 @@
     "wind_kt": 16,
     "visibility": 3.11,
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2027-01-02T10:50:00+00:00",
+    "metar": "METAR EDDB 021050Z AUTO 27018KT 7000 -RADZ BKN009 BKN013 03/02 Q0988 TEMPO 26015G25KT BKN010",
+    "temperature_c": 3,
+    "wind_kt": 18,
+    "visibility": 4.35,
+    "qnh_hpa": 988
   }
 ]

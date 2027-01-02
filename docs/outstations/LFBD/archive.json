@@ -11558,5 +11558,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T11:00:00+00:00",
+    "metar": "METAR LFBD 021100Z AUTO 29005KT 260V330 9999 FEW027/// SCT075/// OVC089/// ///TCU 10/08 Q1005",
+    "temperature_c": 10,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]
