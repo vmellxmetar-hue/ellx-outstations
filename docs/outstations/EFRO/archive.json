@@ -12158,5 +12158,13 @@
     "wind_kt": 7,
     "visibility": 3.11,
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-02T07:50:00+00:00",
+    "metar": "METAR EFRO 020750Z AUTO 18008KT 4500 -SN BKN006 OVC019 M02/M02 Q0990",
+    "temperature_c": -2,
+    "wind_kt": 8,
+    "visibility": 2.8,
+    "qnh_hpa": 990
   }
 ]

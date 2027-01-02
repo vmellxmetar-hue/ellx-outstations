@@ -12494,5 +12494,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-02T08:00:00+00:00",
+    "metar": "METAR LHBP 020800Z 30014KT 9999 -SHRA SCT030TCU OVC048 06/04 Q0999 TEMPO 4000 SHRA BKN008 BKN030TCU",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 999
   }
 ]

@@ -12094,5 +12094,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1023
+  },
+  {
+    "utc": "2027-01-02T07:50:00+00:00",
+    "metar": "METAR LTAI 020750Z 34005KT 9999 SCT030 BKN120 BKN180 13/06 Q1023 NOSIG",
+    "temperature_c": 13,
+    "wind_kt": 5,
+    "visibility": "6+",
+    "qnh_hpa": 1023
   }
 ]
