@@ -11438,5 +11438,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1003
+  },
+  {
+    "utc": "2027-01-02T03:00:00+00:00",
+    "metar": "METAR LDZD 020300Z AUTO 16010KT 9999 OVC070/// 12/06 Q1002",
+    "temperature_c": 12,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1002
   }
 ]

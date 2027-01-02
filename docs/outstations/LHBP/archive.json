@@ -12414,5 +12414,13 @@
     "wind_kt": 17,
     "visibility": "6+",
     "qnh_hpa": 997
+  },
+  {
+    "utc": "2027-01-02T03:00:00+00:00",
+    "metar": "METAR LHBP 020300Z 18014G27KT 9999 -RA NSC 06/02 Q0997 WS ALL RWY NOSIG",
+    "temperature_c": 6,
+    "wind_kt": 14,
+    "visibility": "6+",
+    "qnh_hpa": 997
   }
 ]
