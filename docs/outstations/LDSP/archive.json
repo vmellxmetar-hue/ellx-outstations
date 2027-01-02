@@ -11542,5 +11542,13 @@
     "wind_kt": 11,
     "visibility": "6+",
     "qnh_hpa": 1004
+  },
+  {
+    "utc": "2027-01-02T10:00:00+00:00",
+    "metar": "METAR LDSP 021000Z 16012KT 130V200 9999 SCT032 BKN038 15/08 Q1004 TEMPO RA",
+    "temperature_c": 15,
+    "wind_kt": 12,
+    "visibility": "6+",
+    "qnh_hpa": 1004
   }
 ]

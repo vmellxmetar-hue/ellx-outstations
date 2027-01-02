@@ -11934,5 +11934,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 989
+  },
+  {
+    "utc": "2027-01-02T09:50:00+00:00",
+    "metar": "METAR EDDH 020950Z AUTO 26008KT 230V290 9999 FEW006 03/02 Q0989 NOSIG",
+    "temperature_c": 3,
+    "wind_kt": 8,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]

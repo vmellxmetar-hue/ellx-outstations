@@ -11278,5 +11278,13 @@
     "wind_kt": 16,
     "visibility": "6+",
     "qnh_hpa": 1013
+  },
+  {
+    "utc": "2027-01-02T09:50:00+00:00",
+    "metar": "METAR LICJ 020950Z 19015KT 9999 FEW040 15/08 Q1013",
+    "temperature_c": 15,
+    "wind_kt": 15,
+    "visibility": "6+",
+    "qnh_hpa": 1013
   }
 ]

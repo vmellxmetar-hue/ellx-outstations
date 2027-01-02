@@ -11774,5 +11774,13 @@
     "wind_kt": 3,
     "visibility": 3.11,
     "qnh_hpa": 995
+  },
+  {
+    "utc": "2027-01-02T09:50:00+00:00",
+    "metar": "METAR LIPE 020950Z 03005KT 010V070 3500 BR FEW004 SCT070 06/05 Q0994",
+    "temperature_c": 6,
+    "wind_kt": 5,
+    "visibility": 2.17,
+    "qnh_hpa": 994
   }
 ]

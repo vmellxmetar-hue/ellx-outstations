@@ -11406,5 +11406,13 @@
     "wind_kt": 14,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T10:00:00+00:00",
+    "metar": "METAR DTMB 021000Z 22017KT 9999 FEW023 16/09 Q1016",
+    "temperature_c": 16,
+    "wind_kt": 17,
+    "visibility": "6+",
+    "qnh_hpa": 1016
   }
 ]
