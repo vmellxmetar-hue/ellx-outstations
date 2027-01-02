@@ -11406,5 +11406,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1001
+  },
+  {
+    "utc": "2027-01-02T01:30:00+00:00",
+    "metar": "METAR LFMT 020130Z AUTO 25013KT 9999 BKN042 OVC048 OVC054 13/09 Q1001",
+    "temperature_c": 13,
+    "wind_kt": 13,
+    "visibility": "6+",
+    "qnh_hpa": 1001
   }
 ]

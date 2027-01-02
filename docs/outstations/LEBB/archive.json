@@ -12494,5 +12494,13 @@
     "wind_kt": 15,
     "visibility": "6+",
     "qnh_hpa": 1005
+  },
+  {
+    "utc": "2027-01-02T01:30:00+00:00",
+    "metar": "METAR LEBB 020130Z AUTO 22016G27KT 160V270 9999 -RA SCT050 BKN069 14/08 Q1005",
+    "temperature_c": 14,
+    "wind_kt": 16,
+    "visibility": "6+",
+    "qnh_hpa": 1005
   }
 ]

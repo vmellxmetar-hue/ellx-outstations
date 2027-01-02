@@ -11838,5 +11838,13 @@
     "wind_kt": 6,
     "visibility": 2.36,
     "qnh_hpa": 1009
+  },
+  {
+    "utc": "2027-01-02T01:30:00+00:00",
+    "metar": "METAR LROP 020130Z 22007KT 3700 BR NSC 04/04 Q1009 NOSIG",
+    "temperature_c": 4,
+    "wind_kt": 7,
+    "visibility": 2.3,
+    "qnh_hpa": 1009
   }
 ]

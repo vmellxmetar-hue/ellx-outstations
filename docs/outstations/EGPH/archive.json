@@ -11382,5 +11382,13 @@
     "wind_kt": 6,
     "visibility": "6+",
     "qnh_hpa": 992
+  },
+  {
+    "utc": "2027-01-02T01:20:00+00:00",
+    "metar": "METAR EGPH 020120Z 26004KT CAVOK M01/M02 Q0992",
+    "temperature_c": -1,
+    "wind_kt": 4,
+    "visibility": "6+",
+    "qnh_hpa": 992
   }
 ]

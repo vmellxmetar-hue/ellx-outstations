@@ -11790,5 +11790,13 @@
     "wind_kt": 13,
     "visibility": "6+",
     "qnh_hpa": 1019
+  },
+  {
+    "utc": "2027-01-02T01:30:00+00:00",
+    "metar": "METAR OMDW 020130Z 29010KT 9999 SCT040 18/10 Q1020 NOSIG",
+    "temperature_c": 18,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1020
   }
 ]

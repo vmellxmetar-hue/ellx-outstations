@@ -12062,5 +12062,13 @@
     "wind_kt": 36,
     "visibility": "6+",
     "qnh_hpa": 988
+  },
+  {
+    "utc": "2027-01-02T01:20:00+00:00",
+    "metar": "METAR EDDM 020120Z AUTO 25028G40KT 9999 SCT043 06/M01 Q0989 TEMPO 25035G50KT",
+    "temperature_c": 6,
+    "wind_kt": 28,
+    "visibility": "6+",
+    "qnh_hpa": 989
   }
 ]
