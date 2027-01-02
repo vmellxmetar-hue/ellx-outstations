@@ -11870,5 +11870,13 @@
     "wind_kt": 9,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T04:20:00+00:00",
+    "metar": "METAR LTBJ 020420Z 14008KT 7000 SHRA FEW015 BKN021 BKN100 11/10 Q1017 BECMG TL0520 NSW",
+    "temperature_c": 11,
+    "wind_kt": 8,
+    "visibility": 4.35,
+    "qnh_hpa": 1017
   }
 ]

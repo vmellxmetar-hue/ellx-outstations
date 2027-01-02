@@ -11518,5 +11518,13 @@
     "wind_kt": 12,
     "visibility": "6+",
     "qnh_hpa": 1024
+  },
+  {
+    "utc": "2027-01-02T04:30:00+00:00",
+    "metar": "METAR GCRR 020430Z AUTO 02010KT 9999 FEW023 SCT029 16/12 Q1024",
+    "temperature_c": 16,
+    "wind_kt": 10,
+    "visibility": "6+",
+    "qnh_hpa": 1024
   }
 ]
