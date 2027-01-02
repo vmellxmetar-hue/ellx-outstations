@@ -11910,5 +11910,13 @@
     "wind_kt": 7,
     "visibility": "6+",
     "qnh_hpa": 1017
+  },
+  {
+    "utc": "2027-01-02T06:20:00+00:00",
+    "metar": "METAR LTBJ 020620Z 15006KT 120V180 9999 FEW017 BKN026 BKN100 11/10 Q1018 RESHRA NOSIG",
+    "temperature_c": 11,
+    "wind_kt": 6,
+    "visibility": "6+",
+    "qnh_hpa": 1018
   }
 ]

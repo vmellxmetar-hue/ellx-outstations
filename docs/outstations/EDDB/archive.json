@@ -12134,5 +12134,13 @@
     "wind_kt": 16,
     "visibility": 4.97,
     "qnh_hpa": 980
+  },
+  {
+    "utc": "2027-01-02T06:20:00+00:00",
+    "metar": "METAR EDDB 020620Z AUTO 26017KT 8000 -RADZ BKN008 BKN012 OVC017 02/01 Q0981 TEMPO 26015G25KT 4000 -RASN",
+    "temperature_c": 2,
+    "wind_kt": 17,
+    "visibility": 4.97,
+    "qnh_hpa": 981
   }
 ]
