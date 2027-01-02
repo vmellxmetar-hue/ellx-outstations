@@ -11750,5 +11750,13 @@
     "wind_kt": 3,
     "visibility": "6+",
     "qnh_hpa": 990
+  },
+  {
+    "utc": "2027-01-02T07:20:00+00:00",
+    "metar": "METAR ESSA 020720Z 12003KT 090V170 9999 BCFG FEW005 SCT047 M01/M02 Q0990 TEMPO 0700 BCFG",
+    "temperature_c": -1,
+    "wind_kt": 3,
+    "visibility": "6+",
+    "qnh_hpa": 990
   }
 ]
